@@ -1,0 +1,144 @@
+{
+  "status": "intended stationary linear principal model; not a past signal or a verified usable EFT channel",
+  "radial_comparator": {
+    "endpoint_abs_r_over_tau": 30.0,
+    "matter_minus_2R_over_tau": -1.1066065994408434,
+    "tensor_minus_2R_over_tau": -0.5901688136139854,
+    "tensor_minus_matter_over_tau": 0.516437785826858,
+    "scalar_minus_matter_over_tau": 1.1066065994408434
+  },
+  "angular_and_source_samples": [
+    {
+      "r_over_tau": 2.0,
+      "radial_speed_sq": [
+        0.8983698253331817,
+        0.7900128291929869
+      ],
+      "angular_speed_sq": [
+        0.7102530271444487,
+        1.5907637103230976
+      ],
+      "kinetic_scalar_control_times_jprime_sq": 0.39492580911605224,
+      "fast_hrr_residue_fraction": 0.9664521767361502
+    },
+    {
+      "r_over_tau": 3.0,
+      "radial_speed_sq": [
+        0.9744642542065055,
+        0.9096466805381758
+      ],
+      "angular_speed_sq": [
+        0.8173243889231123,
+        1.1773204841526077
+      ],
+      "kinetic_scalar_control_times_jprime_sq": 0.3417332088939743,
+      "fast_hrr_residue_fraction": 0.9243997418351152
+    },
+    {
+      "r_over_tau": 5.0,
+      "radial_speed_sq": [
+        0.9990877568824466,
+        0.9867038866584198
+      ],
+      "angular_speed_sq": [
+        0.7449340527102536,
+        1.007113851832378
+      ],
+      "kinetic_scalar_control_times_jprime_sq": 0.10542669293898718,
+      "fast_hrr_residue_fraction": 0.9996990844056881
+    },
+    {
+      "r_over_tau": 10.0,
+      "radial_speed_sq": [
+        0.9999999072455695,
+        0.9999092083845281
+      ],
+      "angular_speed_sq": [
+        0.6111204073276724,
+        1.0000129858067786
+      ],
+      "kinetic_scalar_control_times_jprime_sq": 0.0016341439667722452,
+      "fast_hrr_residue_fraction": 0.9999011541307108
+    },
+    {
+      "r_over_tau": 20.0,
+      "radial_speed_sq": [
+        0.9999999999999996,
+        0.9999999958776928
+      ],
+      "angular_speed_sq": [
+        0.5526315784041107,
+        1.0000000002424887
+      ],
+      "kinetic_scalar_control_times_jprime_sq": 1.566476741880132e-07,
+      "fast_hrr_residue_fraction": 0.99999998965632
+    },
+    {
+      "r_over_tau": -20.0,
+      "radial_speed_sq": [
+        0.9999999999999996,
+        0.9999999958776928
+      ],
+      "angular_speed_sq": [
+        0.5526315784041107,
+        1.0000000002424887
+      ],
+      "kinetic_scalar_control_times_jprime_sq": 1.566476741880132e-07,
+      "fast_hrr_residue_fraction": 0.99999998965632
+    }
+  ],
+  "angular_tail_limit_speed_sq": [
+    0.5,
+    1.0
+  ],
+  "radial_tail_limit_speed_sq": [
+    1.0,
+    1.0
+  ],
+  "circular_characteristic": {
+    "interior_witness_x": 0.675,
+    "optical_radius_witness_over_tau": 1.0845299260092434,
+    "optical_radius_at_bracket_edges_over_tau": [
+      1.0905677126772448,
+      1.102527583435674
+    ],
+    "orbit_r_over_tau": 0.6802682992510993,
+    "orbit_optical_radius_over_tau": 1.0845271169058592,
+    "characteristic_half_circle_time_over_tau": 3.407142423090366,
+    "matter_half_circle_floor_over_tau": 3.451392295223203,
+    "matter_half_circle_upper_over_tau": 3.9184694706302143,
+    "lead_from_interior_witness_over_tau": 0.044241047074282225,
+    "local_hrr_residue_fraction": 0.9765858544543603,
+    "radial_eikonal_instability_exponent_times_tau": 0.47627355777582964,
+    "radial_linearized_growth_over_half_circle": 5.0669134421939415
+  },
+  "same_end_antipodal_characteristic": {
+    "endpoint_r_over_tau": 20.0,
+    "turn_r_over_tau": 1.5860057670344143,
+    "impact_over_tau": 1.34696966749453,
+    "angle_rad": 3.1415926535822005,
+    "angle_check_abs_error": 1.8694379377848236e-11,
+    "characteristic_time_over_tau": 39.490197667532314,
+    "travel_quadrature_abs_difference": 1.4952927784861458e-11,
+    "matter_time_floor_over_tau": 40.000000004122306,
+    "lead_estimate_over_tau": 0.509802336589992
+  },
+  "short_same_end_front": {
+    "emitter_r_over_tau": 3.0,
+    "receiver_r_over_tau": 3.0000216634735604,
+    "receiver_azimuth_rad": 0.0035563970404374045,
+    "fast_characteristic_time_over_tau": 0.01,
+    "matter_time_lower_bound_over_tau_to_numerical_endpoint": 0.010790806662020971,
+    "characteristic_advance_lower_estimate_over_tau": 0.0007908066620209708,
+    "frozen_cutoff_required": "not determined; no resolved physical packet demonstrated"
+  },
+  "short_same_end_front_refined": {
+    "emitter_r_over_tau": 3.0,
+    "receiver_r_over_tau": 3.000021663473559,
+    "receiver_azimuth_rad": 0.0035563970404374054,
+    "fast_characteristic_time_over_tau": 0.01,
+    "matter_time_lower_bound_over_tau_to_numerical_endpoint": 0.010790806662020973,
+    "characteristic_advance_lower_estimate_over_tau": 0.0007908066620209726,
+    "frozen_cutoff_required": "not determined; no resolved physical packet demonstrated"
+  }
+}

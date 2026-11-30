@@ -1,0 +1,173 @@
+{
+  "status": "operational RN precursor control and fixed-cylinder information bound; no matched FGM evolution",
+  "source": {
+    "delta_m": 0.0132650989456429,
+    "junction_max_error": 1.1185496973098452e-14
+  },
+  "inside_station": [
+    {
+      "launch_v": -20,
+      "elapsed_proper": 10.44881630695661,
+      "control_elapsed_proper": 10.44881630695661,
+      "excess_proper": 0.0,
+      "slope": 1.0,
+      "slope_finite_difference_error": 1.2221335055073723e-12
+    },
+    {
+      "launch_v": -8,
+      "elapsed_proper": 10.449487636033101,
+      "control_elapsed_proper": 10.44881630695661,
+      "excess_proper": 0.000671329076491034,
+      "slope": 1.0013933987723305,
+      "slope_finite_difference_error": 1.0698086860827516e-10
+    },
+    {
+      "launch_v": 0,
+      "elapsed_proper": 10.475704779285069,
+      "control_elapsed_proper": 10.44881630695661,
+      "excess_proper": 0.02688847232845859,
+      "slope": 1.0060372463304588,
+      "slope_finite_difference_error": 2.4415136579136743e-11
+    },
+    {
+      "launch_v": 4,
+      "elapsed_proper": 10.500445543182742,
+      "control_elapsed_proper": 10.44881630695661,
+      "excess_proper": 0.051629236226132136,
+      "slope": 1.0038284887017368,
+      "slope_finite_difference_error": 2.9017965808009194e-10
+    },
+    {
+      "launch_v": 8,
+      "elapsed_proper": 10.501962656750154,
+      "control_elapsed_proper": 10.44881630695661,
+      "excess_proper": 0.05314634979354338,
+      "slope": 1.0,
+      "slope_finite_difference_error": 2.3305801732931286e-12
+    }
+  ],
+  "outside_station": [
+    {
+      "launch_v": -30,
+      "elapsed_proper": 38.72493829002783,
+      "control_elapsed_proper": 38.72493829002783,
+      "excess_proper": 0.0,
+      "slope": 1.0,
+      "slope_finite_difference_error": 5.542233338928781e-13
+    },
+    {
+      "launch_v": -15,
+      "elapsed_proper": 38.725004791654854,
+      "control_elapsed_proper": 38.724938290027815,
+      "excess_proper": 6.650162703891738e-05,
+      "slope": 1.0000595888866917,
+      "slope_finite_difference_error": 4.797051644800376e-12
+    },
+    {
+      "launch_v": -5,
+      "elapsed_proper": 38.729865962342124,
+      "control_elapsed_proper": 38.72493829002786,
+      "excess_proper": 0.004927672314266829,
+      "slope": 1.0013722091421629,
+      "slope_finite_difference_error": 1.7804646645913635e-11
+    },
+    {
+      "launch_v": 0,
+      "elapsed_proper": 38.740795996572686,
+      "control_elapsed_proper": 38.72493829002784,
+      "excess_proper": 0.015857706544842642,
+      "slope": 1.0035965385201515,
+      "slope_finite_difference_error": 2.538547150265913e-11
+    },
+    {
+      "launch_v": 4,
+      "elapsed_proper": 38.75707198097924,
+      "control_elapsed_proper": 38.724938290027815,
+      "excess_proper": 0.03213369095142582,
+      "slope": 1.0002010256313982,
+      "slope_finite_difference_error": 1.2941803184673972e-10
+    },
+    {
+      "launch_v": 8,
+      "elapsed_proper": 38.740583442982825,
+      "control_elapsed_proper": 38.72493829002783,
+      "excess_proper": 0.015645152954995467,
+      "slope": 0.994953837230757,
+      "slope_finite_difference_error": 4.600209102534336e-12
+    },
+    {
+      "launch_v": 16,
+      "elapsed_proper": 38.70230457323394,
+      "control_elapsed_proper": 38.7249382900278,
+      "excess_proper": -0.02263371679386239,
+      "slope": 0.9948366347887775,
+      "slope_finite_difference_error": 3.273714632712199e-12
+    }
+  ],
+  "outer_onset": {
+    "first_echo_launch_v_plus_at_support_boundary": -20.16450360956365,
+    "earliest_affected_receipt_tau_from_v_plus_zero": 19.791768649131335
+  },
+  "conditional_exit": {
+    "fgm_frozen_optimal_seed_r_minus_rp_at_fixed_local_v0": 2.4219384468789924e-21,
+    "backward_integrated_threshold_r_minus_rp_at_v0": 0.01456637567924631,
+    "strong_pulse_exact_over_linear": 1.001379055492975,
+    "positive_pulse_threshold_over_frozen_seed": 6.014345945916639e+18,
+    "weak_pulse_exact_over_linear": 1.0000012719676485,
+    "linear_response_per_unit_positive_luminosity": 1.5086326889192962,
+    "estimated_closure_luminosity_at_this_epoch": 1.6053864301548042e-21,
+    "estimated_delivered_mass_at_closure": 2.2041201503969736e-21
+  },
+  "constant_tension_weak_field_screen": {
+    "dwell_frozen_proxy": 505155.8952782187,
+    "e_fold_length": 1104.3152607484653,
+    "e_folds_during_dwell": 457.4381186544883,
+    "tension_force_fractional_mismatch": -0.0020249265553777818
+  },
+  "fixed_cylinder": [
+    {
+      "sigma": 0.1,
+      "hard_prefix_delta_ane": -0.0132691975319103,
+      "cylinder_excess_energy": 0.002149819076447615,
+      "receiver_arc_relative_entropy": 0.003341106506369354,
+      "all_records_tv_bound": 0.040872402097071284,
+      "energy_only_tv_bound": 0.04152761153728952,
+      "straddling_cut_modular_energy": -0.0004691696856681052,
+      "straddling_cut_endpoint_term": 0.0009299544709197608,
+      "straddling_cut_tv_bound": 0.01517868217685013
+    },
+    {
+      "sigma": 0.01,
+      "hard_prefix_delta_ane": -0.027154632344972653,
+      "cylinder_excess_energy": 0.0006795432203843251,
+      "receiver_arc_relative_entropy": 0.0010898908127039363,
+      "all_records_tv_bound": 0.023344065763100656,
+      "energy_only_tv_bound": 0.02334772337969867,
+      "straddling_cut_modular_energy": 5.885001713627137e-07,
+      "straddling_cut_endpoint_term": 1.651307956529976e-05,
+      "straddling_cut_tv_bound": 0.0029241733649582467
+    },
+    {
+      "sigma": 0.001,
+      "hard_prefix_delta_ane": -0.04933032420163696,
+      "cylinder_excess_energy": 0.00021488580722398533,
+      "receiver_arc_relative_entropy": 0.00034475324417049323,
+      "all_records_tv_bound": 0.013129227779471519,
+      "energy_only_tv_bound": 0.013129248346134012,
+      "straddling_cut_modular_energy": 2.53978176323778e-07,
+      "straddling_cut_endpoint_term": 2.936410839971258e-07,
+      "straddling_cut_tv_bound": 0.0005232682200941042
+    },
+    {
+      "sigma": 1e-05,
+      "hard_prefix_delta_ane": -0.15668015133189736,
+      "cylinder_excess_energy": 2.1488563816022988e-05,
+      "receiver_arc_relative_entropy": 3.44754052921686e-05,
+      "all_records_tv_bound": 0.0041518312400776,
+      "energy_only_tv_bound": 0.004151831240727975,
+      "straddling_cut_modular_energy": 4.552765535522814e-10,
+      "straddling_cut_endpoint_term": 9.285742045014731e-11,
+      "straddling_cut_tv_bound": 1.6554968649961688e-05
+    }
+  ]
+}

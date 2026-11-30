@@ -1,0 +1,62 @@
+{
+  "status": "necessary local source test; no backward signal or claim about general wormholes",
+  "ring_radius_m": 1.0,
+  "cap_proper_radius_m": 0.01,
+  "k_per_m": 212.91782203064056,
+  "sample_half_width_m": 0.0009,
+  "sample_half_duration_s": 3.0020768567833684e-12,
+  "sampler_eigenvalue": 2.365020372431352,
+  "sampler_derivative_ratio_times_length4": 31.28524385877703,
+  "zeta0_over_k4": 0.00042217159850974073,
+  "zeta_ground_convention_mu_equals_k": {
+    "rho_J_m3": -3.1196155054901096e-20,
+    "p_parallel_J_m3": 3.1196155054901096e-20,
+    "p_transverse_J_m3": -1.7480898330720675e-20,
+    "rho_minus_p_transverse_J_m3": -1.371525672418042e-20,
+    "trace_J_m3": 2.743051344836084e-20
+  },
+  "required_D_J_m3": -2.1830378138796982e+47,
+  "reference_D_J_m3": -1.371525672418042e-20,
+  "D_difference_cost_upper_J_m3": 6.364369464772357e-15,
+  "state_independent_min_species_necessary": 3.430085449175804e+61,
+  "single_scalar_critical_half_width_m": 3.7189131887786774e-19,
+  "single_scalar_critical_half_duration_s": 1.240495912935434e-27,
+  "homogeneous_vacuum_trace_species_necessary": 1.5916857101412728e+67,
+  "separate_classical_cmc_scalar_probe": {
+    "spatial_R_lower_per_m2": -738048.4827035788,
+    "constant_K_expansion_per_m": 354.23232894197196,
+    "scalar_pi2_lower_per_m2": 14834.774502341752,
+    "end_scalar_pi2_per_m2": 752883.2572059205,
+    "reflection_sphere_future_expansions_per_m": [
+      708.4646578839439,
+      708.4646578839439
+    ],
+    "flrw_clock_to_bang_or_crunch_s": 3.138844838493876e-12,
+    "contracting_comoving_reach_m": 0.0014115030141190381,
+    "cross_disc_axis_path_m": 0.25,
+    "cross_disc_chart_clear": true,
+    "expanding_cross_disc_transit_s": 7.458338929372257e-09,
+    "expanding_cross_disc_frequency_received_over_emitted": 0.07492872329318413,
+    "contracting_same_axis_transit_excluded": true,
+    "asymptotically_flat_variant": {
+      "matter_matching_r0_m": 2.0,
+      "matter_cutoff_r1_m": 3.0,
+      "ADM_mass_each_end_kg": 1.1873311199932246e+33,
+      "vacuum_schwarzschild_radius_m": 1763462.23791637,
+      "inner_match_compactness": 501922.1714706137,
+      "contracting_match_future_expansions_per_m": [
+        -707.4646578839439,
+        -709.4646578839439
+      ],
+      "contracting_vacuum_separator_exists": true,
+      "localized_scalar_preserves_axial_forward_control": true
+    },
+    "end": "non-vacuum stiff-fluid FLRW, not the flat-spacetime FKZ collar"
+  },
+  "assumptions": [
+    "exact R^(1,1) x H^2 plateau in common globally hyperbolic diamond",
+    "free minimal massless scalars in Hadamard states with standard kinetic sign",
+    "Einstein G fixed, Lambda=0; all local curvature-squared ambiguity cancels in D",
+    "other sources, if present, obey DEC and cannot lower D"
+  ]
+}

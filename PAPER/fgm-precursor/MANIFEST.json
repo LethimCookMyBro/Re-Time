@@ -1,0 +1,34 @@
+[
+  {
+    "file": "Panebianco_2020_Chiral_Relative_Entropy.pdf",
+    "url": "https://arxiv.org/pdf/1911.10136v3",
+    "bytes": 229527,
+    "pages": 17,
+    "sha256": "0763e5d50c06267bb1e7049b323566243edbe646178a19e1ecf8421d7918a587",
+    "first_page_head": "arXiv:1911.10136v3 [math-ph] 13 Jan 2020 A formula for the relative entropy in chiral CFT Lorenzo Panebianco* *Dipartimento di Matematica, Universit\u00e0 di Roma \u201cLa Sapienza\u201d Piazzale Aldo Moro 5, 00185\u2013Roma, Italy E-mail: panebianco@mat."
+  },
+  {
+    "file": "Tsai_2026_Hexagon_Loop_No_Shortcut_v4.pdf",
+    "url": "https://hexagonmath.org/pdf/2611.00646v4",
+    "bytes": 344514,
+    "pages": 19,
+    "sha256": "7eac958a5aa6c472527b4191333f2e49fb91d50dde9c37aa8c13bdbcf5906720",
+    "first_page_head": "Can moving the mouths of a self-supporting wormhole make a shortcut? A no-shortcut theorem in a two-dimensional loop model MengHan Tsai 26 November 2026 (version 4) Abstract The Morris\u2013Thorne\u2013Yurtsever route to a time machine moves one"
+  },
+  {
+    "file": "Koga_Maeda_Saito_Yoshida_2026_Dynamical_Formation.pdf",
+    "url": "https://arxiv.org/pdf/2602.13609v1",
+    "bytes": 4991959,
+    "pages": 29,
+    "sha256": "f14d029fad0ece7feb3fa8b339bdaf36aa5f98accd53f55e1aacdba53841f106",
+    "first_page_head": "YITP-26-15, KUNS-3091 Dynamical Formation of Self-Similar Wormholes Yasutaka Koga1a,b, Ryota Maeda 2b, Daiki Saito 3c, and Daisuke Yoshida 4d aDepartment of Information and Computer Science, Osaka Institute of Technology, Hirakata 573-"
+  },
+  {
+    "file": "Ditta_Channuie_2026_Transient_Wormholes.pdf",
+    "url": "https://arxiv.org/pdf/2607.04041v1",
+    "bytes": 748387,
+    "pages": 12,
+    "sha256": "f51658f634ccb84aeb4bfc759b355bd52fff445abe1e537cb7c8804bf42f85f6",
+    "first_page_head": "Transient Dynamical Wormholes with Decaying Radial Energy Flux Allah Ditta1, 2, \u2217and Phongpichit Channuie1, 3, \u2020 1School of Science, Walailak University, Nakhon Si Thammarat, 80160, Thailand 2Center of Excellence in High Energy Physics"
+  }
+]
