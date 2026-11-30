@@ -48,10 +48,11 @@ def fixed_radius(delta, r=R0):
     return 1-delta-r*shift**2, a/(beta+shift)
 
 
-def evolve(mass=PULSE, n=2400, eta=ETA, *, profile=None):
+def evolve(mass=PULSE, n=2400, eta=ETA, *, profile=None, duration=END):
     """Use a supplied (m_A, dm_A/dv) only as a signed null-dust comparator."""
-    if not (math.isfinite(mass) and mass >= 0 and n >= 400 and 0 <= eta <= 1):
-        raise ValueError("invalid pulse, steps, or pressure slope")
+    if not (math.isfinite(mass) and mass >= 0 and n >= 400 and 0 <= eta <= 1
+            and math.isfinite(duration) and duration > 0):
+        raise ValueError("invalid pulse, steps, pressure slope, or duration")
     source=(lambda v:incoming(v,mass)) if profile is None else profile
     if tuple(source(0.))!=(1.,0.):
         raise ValueError("source must match the identical static past at v=0")
@@ -90,7 +91,7 @@ def evolve(mass=PULSE, n=2400, eta=ETA, *, profile=None):
     grid = [0.]
     rows = [y0]
     event = None
-    for t in np.linspace(0,END,n+1)[1:]:
+    for t in np.linspace(0,duration,n+1)[1:]:
         s,y = grid[-1],rows[-1]
         h = t-s
         nxt = rk4(rhs,s,y,h)

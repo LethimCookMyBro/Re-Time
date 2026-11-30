@@ -1,0 +1,19 @@
+CHRONOS-X / quantized mass pump and causal scope discriminator
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: project with the two new Python files, same fixture and OPENBLAS_NUM_THREADS=1.
+Output: Ran 252 tests in 51.821s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_mmp_quantum_pump.py'
+Output: Ran 6 tests in 1.650s; OK; Exit: 0
+
+Command: python -B research-mission/mmp-quantum-pump-verification/run.py
+Input: PYTHONPATH=chronos/chronos_next_drive, OPENBLAS_NUM_THREADS=1; 79 sites, fixed center 1.52/halfwidth 0.135, 10 classical mode cuts, quantum weak/strong and Fock/dt sweeps.
+Output: 4/2 caps=4/5 steps=880, A=-2: Q=-8.1871364204e-05, C=-9.0492762656e-05, Qbare=+0.00556971336, RMS=7.34535749, Cov=-0.0003943532, W=0.000239742341, early=0.000111388, N_X=4.69526e-05, p_exc=3.288173e-05, success<=0.504320945
+Output: Throat clock not computed. Fixed low-mode sign and RMS do not establish local gravitational support. Full raw outputs in experiment.log and quantum-pump-results.json. Exit: 0.
+
+Command: python -B research-mission/mmp-quantum-pump-verification/perturbation_oracle.py --na 10 --nb 12 --steps 2150 --amplitude 1.2
+Input: independent single-mode operator projection, retarded Kubo spectral sum, explicit backward accumulation.
+Output: Status: PASS; Projection error: 0; Covariance column error: 1.30249889884e-18; Exit: 0.

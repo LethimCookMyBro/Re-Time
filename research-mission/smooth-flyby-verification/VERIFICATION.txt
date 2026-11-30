@@ -1,0 +1,24 @@
+CHRONOS-X / smooth common-exterior flyby
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: added flyby solver and 7 tests, same fixture; OPENBLAS_NUM_THREADS=1.
+Output: Ran 273 tests in 60.561s; OK; Exit: 0.
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_smooth_flyby.py'
+Output: Ran 7 tests in 1.895s; OK; Exit: 0.
+Command: python -B chronos/chronos_next_drive/smooth_flyby.py --output research-mission/smooth-flyby-verification/results.json
+Input: R=1,H=.5,d=.35,b=5,D=15,beta=.6; OPENBLAS_NUM_THREADS=1.
+exact closed-null T=16.9322356372; station t=19.1112650918; per-lap energy factor=1.51956916274
+write=19.0712650918 receive=19.0849864532; advance=-0.0137213614; miss_x=+1.55e-15
+write=19.0912650918 receive=19.0981146544; advance=-0.00684956254; miss_x=+0
+write=19.1112650918 receive=19.1112650918; advance=-1.0658141e-14; miss_x=-1.78e-15
+write=19.1312650918 receive=19.1244379753; advance=+0.00682711649; miss_x=-1.55e-15
+write=19.1512650918 receive=19.1376335169; advance=+0.0136315749; miss_x=+2.44e-15
+write=19.1912650918 receive=19.1640934335; advance=+0.0271716583; miss_x=-1.33e-15
+write=19.2312650918 receive=19.1906465837; advance=+0.0406185082; miss_x=+1.55e-15
+d(receive)/d(write)=0.6580812671, inverse Doppler=0.6580812671; quad delta=-7.11e-15
+4pi G radial ANEC=-3.042323445; G times net proper energy=-1.160115186; G times transverse NEC volume=-0.5
+screen factors=[0.03511167975025131, 18.742517354336773]; RK4 error=1.03e-11; 13 s scaled radius=9.5948919e+10 m
+Exit: 0

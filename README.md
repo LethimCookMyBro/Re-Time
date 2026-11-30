@@ -76,6 +76,32 @@ The pump runner regenerates [the checked-in data](research-mission/mmp-squeezed-
 [Original run notes and results](research-mission/mmp-squeezed-pump-verification/VERIFICATION.txt) |
 [Primary-source metadata](PAPER/mmp-squeezed-pump/MANIFEST.json).
 
+## Reproduce the smooth flyby and causal-source checkpoint
+
+The [smooth flyby](chronos/chronos_next_drive/SMOOTH_FLYBY.md) returns a free
+null ray to the same station 0.0406185082 R/c before emission **in an imposed
+metric**. Its exotic source and Hadamard-state obstruction are distinct from
+the ray calculation. No physical source or independently selectable past
+bit is demonstrated.
+
+This checkpoint also includes the
+[quantized pump](chronos/chronos_next_drive/MMP_QUANTUM_PUMP.md),
+[fixed-clock response](chronos/chronos_next_drive/FGM_CLOCK_RESPONSE.md),
+and [finite angular collar](chronos/chronos_next_drive/FGM_ANGULAR_COLLAR.md).
+These are progressively stricter locality and matching controls, not a
+coupled semiclassical time machine.
+
+From the checkout root (Python 3.11+ and NumPy; POSIX shell):
+
+```sh
+OPENBLAS_NUM_THREADS=1 python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_smooth_flyby.py'
+OPENBLAS_NUM_THREADS=1 python -B chronos/chronos_next_drive/smooth_flyby.py --output research-mission/smooth-flyby-verification/results.json
+```
+
+[Flyby results](research-mission/smooth-flyby-verification/results.json) |
+[Run notes](research-mission/smooth-flyby-verification/VERIFICATION.txt) |
+[Primary-source metadata](PAPER/smooth-flyby/MANIFEST.json).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

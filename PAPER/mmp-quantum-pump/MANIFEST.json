@@ -1,0 +1,51 @@
+[
+  {
+    "file": "wadood-et-al-2611.03943v1.pdf",
+    "title": "Pump quantization changes optimal measurements for quantum sensing",
+    "authors": [
+      "S. A. Wadood",
+      "L. Bello",
+      "T. Ilias",
+      "J. W. Fleischer"
+    ],
+    "year": 2026,
+    "doi": null,
+    "arxiv": "2611.03943v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.03943v1",
+    "pages": 11,
+    "bytes": 1335609,
+    "sha256": "675920ebceda60441dae133d559d59e7199d9749e603e69e96d31d37a4c13bf5",
+    "kind": "arXiv preprint"
+  },
+  {
+    "file": "ahmadi-2606.20306v1.pdf",
+    "title": "Quantum Batteries as Work Sources for Phase-Locked Parametric Amplification",
+    "authors": [
+      "Borhan Ahmadi"
+    ],
+    "year": 2026,
+    "doi": null,
+    "arxiv": "2606.20306v1",
+    "pdf_url": "https://arxiv.org/pdf/2606.20306v1",
+    "pages": 16,
+    "bytes": 1055388,
+    "sha256": "c6e72bf043ae60e48044b5b89fe7b068d5b469fa7d436a0fb4151164ccf60e15",
+    "kind": "arXiv preprint"
+  },
+  {
+    "file": "fewster-ford-1909.07295v1.pdf",
+    "title": "Probability Distributions for Space and Time Averaged Quantum Stress Tensors",
+    "authors": [
+      "Christopher J. Fewster",
+      "L. H. Ford"
+    ],
+    "year": 2020,
+    "doi": "10.1103/PhysRevD.101.025006",
+    "arxiv": "1909.07295v1",
+    "pdf_url": "https://arxiv.org/pdf/1909.07295v1",
+    "pages": 32,
+    "bytes": 946266,
+    "sha256": "46eb8c32e8dc3de6bf604b7106b1e06d02068be1f0d547fba4f042ed525cc578",
+    "kind": "arXiv author version of journal article"
+  }
+]

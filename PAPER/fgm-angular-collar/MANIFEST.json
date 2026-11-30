@@ -1,0 +1,80 @@
+[
+  {
+    "file": "burton-osburn-2010.12984v1.pdf",
+    "title": "Reissner-Nordström perturbation framework with gravitational wave applications",
+    "authors": [
+      "Justin Y. J. Burton",
+      "Thomas Osburn"
+    ],
+    "year": 2020,
+    "doi": "10.1103/PhysRevD.102.104030",
+    "arxiv": "2010.12984v1",
+    "pdf_url": "https://arxiv.org/pdf/2010.12984v1",
+    "pages": 21,
+    "bytes": 1054477,
+    "sha256": "c254d0ffd8c7f02a0b2f5a973921444465277d5562395747fa9b18989da21135"
+  },
+  {
+    "file": "ortaggio-podolsky-zofka-0708.4299v1.pdf",
+    "title": "Robinson-Trautman spacetimes with an electromagnetic field in higher dimensions",
+    "authors": [
+      "Marcello Ortaggio",
+      "Jiří Podolský",
+      "Martin Žofka"
+    ],
+    "year": 2008,
+    "doi": "10.1088/0264-9381/25/2/025006",
+    "arxiv": "0708.4299v1",
+    "pdf_url": "https://arxiv.org/pdf/0708.4299v1",
+    "pages": 17,
+    "bytes": 276306,
+    "sha256": "ed4198634bbf565e11b3a974f7ea6708025ea763ab9107d5d6f8ced62fb9a152"
+  },
+  {
+    "file": "kozameh-kreiss-reula-0708.1933v1.pdf",
+    "title": "On the well posedness of Robinson Trautman Maxwell solutions",
+    "authors": [
+      "Carlos Kozameh",
+      "Heinz-Otto Kreiss",
+      "Oscar Reula"
+    ],
+    "year": 2008,
+    "doi": "10.1088/0264-9381/25/2/025004",
+    "arxiv": "0708.1933v1",
+    "pdf_url": "https://arxiv.org/pdf/0708.1933v1",
+    "pages": 9,
+    "bytes": 98973,
+    "sha256": "fc8bd66e26d9268649c0dd0b114de875ecb61097e4201106fc34d413f21f19ab"
+  },
+  {
+    "file": "kodama-ishibashi-0308128v4.pdf",
+    "title": "Master equations for perturbations of generalised static black holes with charge in higher dimensions",
+    "authors": [
+      "Hideo Kodama",
+      "Akihiro Ishibashi"
+    ],
+    "year": 2004,
+    "doi": "10.1143/PTP.111.29",
+    "arxiv": "hep-th/0308128v4",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0308128v4",
+    "pages": 46,
+    "bytes": 472350,
+    "sha256": "317219dcee4b2195b0a4c06c9d984daeb5f594f403235b653c6771a5beedcaf6"
+  },
+  {
+    "file": "../fgm-budget/Fu_GradoWhite_Marolf_2019_Short_Transit_v2.pdf",
+    "title": "Traversable Asymptotically Flat Wormholes with Short Transit Times",
+    "authors": [
+      "Zicao Fu",
+      "Brianna Grado-White",
+      "Donald Marolf"
+    ],
+    "year": 2019,
+    "doi": "10.1088/1361-6382/ab56e4",
+    "arxiv": "1908.03273v2",
+    "pdf_url": "https://arxiv.org/pdf/1908.03273v2",
+    "pages": 24,
+    "bytes": 511359,
+    "sha256": "39afdb29500c8b8daf5e587ef7d806c304a97e00596d7f531c5c2f0f78e591d6"
+  }
+]

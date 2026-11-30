@@ -1,0 +1,76 @@
+[
+  {
+    "title": "Closed Timelike Curves",
+    "authors": [
+      "Kip S. Thorne"
+    ],
+    "year": 1993,
+    "doi": null,
+    "pdf_url": "https://www.its.caltech.edu/~kip/scripts/PubScans/II-121.pdf",
+    "notes": "Chapter in General Relativity and Gravitation 1992 (1993), pp. 295–315; Fig. 3c.",
+    "archived_from": "https://s3.cern.ch/inspire-prod-files-9/9e243ddb6420681ac2362781c9754c04",
+    "file": "thorne-1993-author-scan.pdf",
+    "pages": 22,
+    "bytes": 1499873,
+    "sha256": "8ae1d226b51ab6710136ea85462e87bd4f03bb54235e420c7ff88e514158a7a5"
+  },
+  {
+    "title": "Do vacuum fluctuations prevent the creation of closed timelike curves?",
+    "authors": [
+      "Sung-Won Kim",
+      "Kip S. Thorne"
+    ],
+    "year": 1991,
+    "doi": "10.1103/PhysRevD.43.3929",
+    "pdf_url": "https://authors.library.caltech.edu/records/r7x78-rnb75/files/KIMprd91.pdf?download=1",
+    "notes": "Publisher PDF from Caltech; collinear comparator in Sec. III.",
+    "file": "kim-thorne-1991-caltech.pdf",
+    "pages": 19,
+    "bytes": 3685882,
+    "sha256": "5410c35fe104b9926054577fae85e39d0c1ac15d4e8a0ba2e5afc2826b697e17"
+  },
+  {
+    "title": "Twenty Years of the Weyl Anomaly",
+    "authors": [
+      "M. J. Duff"
+    ],
+    "year": 1994,
+    "doi": "10.1088/0264-9381/11/6/004",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/9308075v1",
+    "notes": "Trace anomaly, Sec. 3.",
+    "file": "duff-9308075v1.pdf",
+    "pages": 43,
+    "bytes": 269642,
+    "sha256": "6392019afff0f26b6a3153f83c40a17bab7c1771df0c25f79abc1906c8fd1b53"
+  },
+  {
+    "title": "Quantum Field Theory on Spacetimes with a Compactly Generated Cauchy Horizon",
+    "authors": [
+      "Bernard S. Kay",
+      "Marek J. Radzikowski",
+      "Robert M. Wald"
+    ],
+    "year": 1997,
+    "doi": "10.1007/s002200050042",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/9603012v2",
+    "notes": "Existing copy, Theorem 2.",
+    "file": "../05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf",
+    "pages": 37,
+    "bytes": 338425,
+    "sha256": "c792b86e657f495288127559714ca62167a01ed47bf4b308e84ecc6b1dd74788"
+  },
+  {
+    "title": "van Vleck determinants: Traversable wormhole spacetimes",
+    "authors": [
+      "Matt Visser"
+    ],
+    "year": 1994,
+    "doi": "10.1103/PhysRevD.49.3963",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/9311026",
+    "notes": "Existing copy, optical comparison.",
+    "file": "../07_Visser_1994_van_Vleck_Wormholes.pdf",
+    "pages": 42,
+    "bytes": 275260,
+    "sha256": "d1313fcd45c6d3786a1e8bedb367d360d02163311876dc7d667d9c359d5279fb"
+  }
+]

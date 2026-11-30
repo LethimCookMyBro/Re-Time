@@ -1,0 +1,195 @@
+{
+  "scope": "first-order local round collars only, no selected physical launcher or common exterior",
+  "eigenvalues": [
+    1.6246200467487437,
+    -8.655870046748742
+  ],
+  "cuts_v": [
+    2.0,
+    6.0
+  ],
+  "cases": [
+    {
+      "name": "positive_unbalanced",
+      "coeff": [
+        1.0
+      ],
+      "same_angle_mean": true,
+      "minimum_angular_power_fraction": 0.4,
+      "physical_each_pulse_mass": 1.0000000000000004,
+      "relative_moment_residuals": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "common_optical": {
+        "mass": 1.0000000000000004,
+        "affine_flux": 0.5698516862834448,
+        "theta": -0.4451966299089412,
+        "log_area": -4.417835528013628
+      },
+      "half_difference_optical": {
+        "mass": 1.0000000000000004,
+        "affine_flux": 0.5698516862834448,
+        "theta": -0.4451966299089412,
+        "log_area": -4.417835528013628
+      },
+      "peak_quadrupole_expansion": 0.26711797794536474,
+      "full": {
+        "bulk": 23.164517171211067,
+        "boundary": -22.897399193265652,
+        "source": 0.2671179779453647,
+        "residual": 4.957145804951324e-14,
+        "p": -47.70875335738107,
+        "m": 66.14066953368986,
+        "incoming_maxwell_coeff": -20.66895922927808
+      },
+      "interior": {
+        "bulk": 1.0266136631763518,
+        "boundary": -0.7594956852309865,
+        "source": 0.2671179779453647,
+        "residual": 6.106226635438361e-16,
+        "p": -0.8911764730328737,
+        "m": 1.2355428793904115,
+        "incoming_maxwell_coeff": -0.38610714980950356
+      },
+      "peak_incoming_maxwell_coeff": 20.66895922927808
+    },
+    {
+      "name": "optical_two_moments",
+      "coeff": [
+        0.22663092400769308,
+        -0.5,
+        0.2733690759923069
+      ],
+      "same_angle_mean": true,
+      "minimum_angular_power_fraction": 0.4,
+      "physical_each_pulse_mass": 0.9999999999999991,
+      "relative_moment_residuals": [
+        6.661338147750945e-16,
+        7.637688966197645e-16,
+        0.2886854356004743,
+        0.996409849147604
+      ],
+      "common_optical": {
+        "mass": 0.9999999999999991,
+        "affine_flux": 0.4724236409731779,
+        "theta": -0.3690809695102952,
+        "log_area": -3.092611352656513
+      },
+      "half_difference_optical": {
+        "mass": 6.661338147750939e-16,
+        "affine_flux": 3.7470027081099033e-16,
+        "theta": -2.9273458657108615e-16,
+        "log_area": -2.876257428790792e-15
+      },
+      "peak_quadrupole_expansion": 0.06053719416082459,
+      "full": {
+        "bulk": 2.5333693447988463,
+        "boundary": -2.5333693447988437,
+        "source": 2.0166160408230378e-16,
+        "residual": 2.462873655018072e-15,
+        "p": -5.278498761686877,
+        "m": 7.317806863925734,
+        "incoming_maxwell_coeff": -2.2868146449767917
+      },
+      "interior": {
+        "bulk": 0.027528149514665194,
+        "boundary": -0.07771524620692914,
+        "source": -0.05018709669226384,
+        "residual": -1.1102230246251565e-16,
+        "p": -0.08438371252147814,
+        "m": 0.08286991776757681,
+        "incoming_maxwell_coeff": -0.025896849302367752
+      },
+      "peak_incoming_maxwell_coeff": 2.2868146449767917
+    },
+    {
+      "name": "optical_and_rt_four_moments",
+      "coeff": [
+        0.04850032470167043,
+        -0.2849585632864337,
+        0.45128868212653633,
+        -0.21504143671356632,
+        0.00021099317179324286
+      ],
+      "same_angle_mean": true,
+      "minimum_angular_power_fraction": 0.4,
+      "physical_each_pulse_mass": 0.9999999999999987,
+      "relative_moment_residuals": [
+        8.358927699320129e-16,
+        8.042455856003608e-16,
+        1.0406612062434653e-15,
+        -6.054181613182656e-15
+      ],
+      "common_optical": {
+        "mass": 0.9999999999999987,
+        "affine_flux": 0.40888666480270697,
+        "theta": -0.31944270687711473,
+        "log_area": -2.228376248872447
+      },
+      "half_difference_optical": {
+        "mass": 8.636483455476407e-16,
+        "affine_flux": 3.42723082986246e-16,
+        "theta": -2.6775240858300463e-16,
+        "log_area": -1.782919356871092e-15
+      },
+      "peak_quadrupole_expansion": 0.05014836102080677,
+      "full": {
+        "bulk": 3.810111794174909e-15,
+        "boundary": -3.894592770520542e-15,
+        "source": 1.7366822396673322e-16,
+        "residual": -2.581492003123666e-16,
+        "p": -8.114704517253944e-15,
+        "m": 1.1249641622350372e-14,
+        "incoming_maxwell_coeff": -3.5155130069844913e-15
+      },
+      "interior": {
+        "bulk": -0.06711842834901098,
+        "boundary": 0.01697006732820413,
+        "source": -0.050148361020806755,
+        "residual": -9.71445146547012e-17,
+        "p": 0.02379103502536002,
+        "m": -0.05243054609282895,
+        "incoming_maxwell_coeff": 0.016384545654009045
+      },
+      "peak_incoming_maxwell_coeff": 0.06171122316519683
+    }
+  ],
+  "monopole_nonlinear_fd": [
+    {
+      "epsilon": 0.0001,
+      "radius": [
+        1.5996465305389909,
+        1.6003533842412883
+      ],
+      "d_r": -3.534268511486971,
+      "error": -8.907606874331009e-08
+    },
+    {
+      "epsilon": 1e-05,
+      "radius": [
+        1.5999646568896677,
+        1.6000353422581375
+      ],
+      "d_r": -3.534268423488473,
+      "error": -1.0775709213817208e-09
+    },
+    {
+      "epsilon": 1e-06,
+      "radius": [
+        1.5999964657273205,
+        1.600003534264161
+      ],
+      "d_r": -3.5342684202577246,
+      "error": 2.153177636188275e-09
+    }
+  ],
+  "gauge": {
+    "bulk": -10.047001159124713,
+    "boundary": 10.047001159124711,
+    "sum": -1.7763568394002505e-15
+  },
+  "optional_late_negative_flux_ratio": 1.9531131592265993
+}

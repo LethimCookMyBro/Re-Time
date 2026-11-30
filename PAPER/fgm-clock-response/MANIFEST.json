@@ -1,0 +1,69 @@
+[
+  {
+    "file": "lee-zurek-2408.03363v2.pdf",
+    "title": "Proper Time Observables of General Gravitational Perturbations in Laser Interferometry-based Gravitational Wave Detectors",
+    "authors": [
+      "Vincent S. H. Lee",
+      "Kathryn M. Zurek"
+    ],
+    "year": 2025,
+    "doi": "10.1103/6q7d-jz26",
+    "arxiv": "2408.03363v2",
+    "pdf_url": "https://arxiv.org/pdf/2408.03363v2",
+    "pages": 8,
+    "bytes": 353590,
+    "sha256": "9d315b9be66907130a067b82ddfe5ae17b08e235852fc3dbae970e9f7539a71e",
+    "kind": "arXiv author version of journal article"
+  },
+  {
+    "file": "karydas-et-al-2610.40615v1.pdf",
+    "title": "On Geometric Observables in Gravity",
+    "authors": [
+      "Manthos Karydas",
+      "Murat Koloğlu",
+      "Allic Sivaramakrishnan"
+    ],
+    "year": 2026,
+    "doi": null,
+    "arxiv": "2610.40615v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.40615v1",
+    "pages": 55,
+    "bytes": 594072,
+    "sha256": "1ab6e09754b1aa5c5497f30d4446b5fd8e8097c909e3d0fed258a0c835e95fcb",
+    "kind": "arXiv preprint"
+  },
+  {
+    "file": "le-poncin-lafitte-et-al-0403094v2.pdf",
+    "title": "World function and time transfer: general post-Minkowskian expansions",
+    "authors": [
+      "Christophe Le Poncin-Lafitte",
+      "Bernard Linet",
+      "Pierre Teyssandier"
+    ],
+    "year": 2004,
+    "doi": "10.1088/0264-9381/21/18/012",
+    "arxiv": "gr-qc/0403094v2",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/0403094v2",
+    "pages": 22,
+    "bytes": 269016,
+    "sha256": "3307a6c0f89c76f0309ddbd4a0a41717350066d3316fe1831cbd3eb13cd5ac90",
+    "kind": "arXiv author version of journal article"
+  },
+  {
+    "file": "../fgm-budget/Fu_GradoWhite_Marolf_2019_Short_Transit_v2.pdf",
+    "title": "Traversable Asymptotically Flat Wormholes with Short Transit Times",
+    "authors": [
+      "Zicao Fu",
+      "Brianna Grado-White",
+      "Donald Marolf"
+    ],
+    "year": 2019,
+    "doi": "10.1088/1361-6382/ab56e4",
+    "arxiv": "1908.03273v2",
+    "pdf_url": "https://arxiv.org/pdf/1908.03273v2",
+    "pages": 24,
+    "bytes": 511359,
+    "sha256": "39afdb29500c8b8daf5e587ef7d806c304a97e00596d7f531c5c2f0f78e591d6",
+    "kind": "arXiv author version of journal article"
+  }
+]

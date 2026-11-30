@@ -1,0 +1,23 @@
+CHRONOS-X / fixed-clock shell response and frozen FGM opening-only gate
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: current source plus 7 new fixed-clock, source-sign, support and gauge tests; same fixture and OPENBLAS_NUM_THREADS=1.
+Output: Ran 259 tests in 55.380s; OK; Exit: 0.
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_fgm_clock_response.py'
+Output: Ran 7 tests in 2.127s; OK; Exit: 0.
+Command: python -B chronos/chronos_next_drive/fgm_clock_response.py --output research-mission/fgm-clock-response-verification/results.json
+Input: same physically anchored proper-time launch across arms, default RN Q=.99999, R0=1.15, eta=.85; positive spline and signed comparison, centered FD; OPENBLAS_NUM_THREADS=1.
+Output (literal final replay):
+no causal overlap: launch label=-150.000000000, analytic=+0, FD=+0, tau+=14.973088004
+same precursor: launch label=0.000000000, analytic=+394.8184539, FD=+394.8184363, tau+=14.9731274861
+pulse already on: launch label=13.000000000, analytic=+1319.048686, FD=+1319.048594, tau+=14.973219911
+prepared ringdown: launch label=235.711105662, analytic=-3738.567836, FD=-3738.565806, tau+=14.9727141664
+signed exterior only: launch label=-21.687500000, analytic=-0.1834525308, FD=-0.1834525312, tau+=14.9730861695
+static=14.9730880039; postlaunch bound sample minimum slack=0; prepared minimum=-3738.567836; gauge=4.93e-16
+prepared finite +1e-4: tau=14.6193596178; min seam f=0.0159663921
+frozen FGM opening-only: required log gain=73.455738; required w=4.7686515e+11; residual at w=1=180.45557
+Exit: 0
+Independent advisor calculations found fixed-clock derivative 1319.04868585 at v=13 and 14.973088003906 M control. A separate direct-component gauge check independently found a near-zero combination (~1.1e-13) with nonzero relay and seam terms. Rival calculations retained as corroboration, not physical experiment.
