@@ -1,0 +1,39 @@
+CHRONOS-X / Sourced meridional circulation, perturbative closure and a positive clock return
+Changed model: leading barotropic meridional stream coupled to the mixed Einstein equation on a static Gamma=2 TOV reference; exact energy-stream normalization and ideal same-clock optical test. No nonlinear GRNS reproduction or independently chosen earlier bit demonstrated.
+MODIFIED_FILE: ./chronos\chronos_next_drive\meridional_twist.py
+MODIFIED_FILE SHA256: 4C15606926E24FFB7AB1E875F444122ED541F4C7B7C26E05786CF2C4B515BEC1
+DIFF_FILE: ./research-mission\meridional-twist-verification\DIFF_FILE.patch
+DIFF_FILE SHA256: 6D1365670F013BDE7EC0C9E40AF1E1970E4A81F2853AF5F98D060FA23A5AC5FC
+VERIFICATION: ./research-mission\meridional-twist-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\meridional-twist-verification\ROLLBACK.sh
+Original notes preserved and hashed in before/hashes.json; live model remains added. No UI or remote changes.
+
+BASELINE
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: existing workspace with Maeda fixture and previous finite cone gate, before adding new regressions, OPENBLAS_NUM_THREADS=1.
+Output: Ran 183 tests in 27.031s; OK; exit 0.
+
+MODIFIED
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same environment and five additional checks: background/units, angular mode coupling, forced constant-drive control, clock signs/regular gauge envelope, amplitude scaling.
+Output: Ran 188 tests in 27.645s; OK; exit 0.
+Command: python -B chronos/chronos_next_drive/meridional_twist.py --output chronos/chronos_next_drive/meridional_twist_results.json
+Input: Gamma=2, central p=9.1e34 erg/cm^3, rest density=7.9e14 g/cm^3, E0-boundary, Birkl energy stream amplitude 3e34 g/s, radial/angle bases (6,3)/(8,4)/(10,5), same support plus half-amplitude and forced control.
+Output: Meridional mode: max twist/matter=5.06872039e-05; fast loop=151.636547560 us; directional difference=0.369070283 us; physical independent bit NOT_DEMONSTRATED
+Exit: 0.
+Command: python -B chronos/chronos_next_drive/meridional_twist.py --output research-mission/meridional-twist-verification/replay.json
+Output: Meridional mode: max twist/matter=5.06872039e-05; fast loop=151.636547560 us; directional difference=0.369070283 us; physical independent bit NOT_DEMONSTRATED
+Output: Byte-identical replay: E6469A48EBD668A128EBCE36B9C398D3353396F5859ACBABB578783B66A6B9C1
+Exit: 0.
+Independent radial-FD/Legendre agent check: lambda=37237.00077 at J=800, ellmax=9; residual 4.55e-12. Constant-drive independent FV: psi_max=3.98872859e-5.
+
+ROLLBACK (isolated copy; no live removal)
+Set CHRONOS_ROLLBACK to the rollback path above with OPENBLAS_NUM_THREADS=1.
+Command: & 'D:/Git/bin/bash.exe' -c 'p=$(cygpath -u "$CHRONOS_ROLLBACK"); chmod +x "$p" && test -x "$p" && "$p" restore-check-base'
+Input: unaffected baseline source/fixture and exact before-note hashes. No new mode module in the isolated restore.
+RESTORED research-mission\RESEARCH_LOG.md 618D15E960B36A3FA5E7CA34A002AC6189A0105A61673C3288C2603D6B109026
+RESTORED research-mission\NEXT_EXPERIMENT.md D179798B67089DCAE64158AA85E6F7A53495AF751F4FF7EE8DCBD2021668886B
+
+Output: Ran 183 tests in 27.782s; OK; exit 0.
+Patch forward --check against restored copy and reverse --check against live: both exit 0.
+PDF archive: already verified Birkl copy in PAPER/finite-cone, and two newly archived versions recorded in PAPER/meridional-twist/MANIFEST.json.

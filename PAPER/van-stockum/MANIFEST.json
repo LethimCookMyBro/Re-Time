@@ -1,0 +1,42 @@
+[
+  {
+    "file": "tipler-1974.pdf",
+    "title": "Rotating cylinders and the possibility of global causality violation",
+    "authors": "Frank J. Tipler",
+    "year": 1974,
+    "doi": "10.1103/PhysRevD.9.2203",
+    "pdf_url": "https://www.franktipler.com/tipler-rotating-cylinders.pdf",
+    "pages": 4,
+    "sha256": "376392a3c55920d3fea5ecc241d9c861c2b2aa340d2307f21c41a88e7a55ef0d"
+  },
+  {
+    "file": "zofka-gr-qc-0403027v1.pdf",
+    "title": "Comments on photonic shells",
+    "authors": "Martin Zofka",
+    "year": 2004,
+    "doi": "10.1088/0264-9381/21/2/010",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/0403027v1",
+    "pages": 7,
+    "sha256": "a87884ca3d2f0b94c14a2c2f81220a72ed347211bc8ba77254b040e460ccc71d"
+  },
+  {
+    "file": "marvan-2207.04740v2.pdf",
+    "title": "Matching van Stockum dust to Papapetrou vacuum",
+    "authors": "Michal Marvan",
+    "year": 2023,
+    "doi": "10.1016/j.geomphys.2023.104878",
+    "pdf_url": "https://arxiv.org/pdf/2207.04740v2",
+    "pages": 13,
+    "sha256": "632d83dea6afc63422c808ca2359ddbfe14803affcdaeffa2625405440cc4e88"
+  },
+  {
+    "file": "mena-natario-tod-0710.4696v2.pdf",
+    "title": "Avoiding closed timelike curves with a collapsing rotating null dust shell",
+    "authors": "Filipe C. Mena; José Natário; Paul Tod",
+    "year": 2008,
+    "doi": "10.1088/0264-9381/25/4/045016",
+    "pdf_url": "https://arxiv.org/pdf/0710.4696v2",
+    "pages": 6,
+    "sha256": "265cf5d0559f98fffbd0bc7cd60bad078ab1647487e4e69db96c51866edbe5d3"
+  }
+]

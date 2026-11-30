@@ -1,0 +1,34 @@
+[
+  {
+    "file": "rinne-lindblom-scheel-0704.0782v2.pdf",
+    "source": "https://arxiv.org/pdf/0704.0782v2",
+    "title": "Testing outer boundary treatments for the Einstein equations",
+    "authors": [
+      "Oliver Rinne",
+      "Lee Lindblom",
+      "Mark A. Scheel"
+    ],
+    "year": 2007,
+    "doi": "10.1088/0264-9381/24/16/006",
+    "arxiv": "0704.0782v2",
+    "pages": 29,
+    "bytes": 650439,
+    "sha256": "c6aee2f08db6817aecbf100204d7a5fb572f314bf37b4f760ba2bc752053980f"
+  },
+  {
+    "file": "blackstad-raj-venugopalan-2608.27585v1.pdf",
+    "source": "https://arxiv.org/pdf/2608.27585v1",
+    "title": "Tidal effects on radiation in gravitational shockwave collisions",
+    "authors": [
+      "Isabelle Blackstad",
+      "Himanshu Raj",
+      "Raju Venugopalan"
+    ],
+    "year": 2026,
+    "doi": null,
+    "arxiv": "2608.27585v1",
+    "pages": 50,
+    "bytes": 779196,
+    "sha256": "490cdf024af2358cf438f87fe00f2b801f3d6ede6c594f9597c42a51f1646a05"
+  }
+]

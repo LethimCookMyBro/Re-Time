@@ -1,0 +1,45 @@
+[
+  {
+    "file": "dibartolo-gambini-pullin-0404052v4.pdf",
+    "title": "Consistent and mimetic discretizations in general relativity",
+    "authors": [
+      "Cayetano Di Bartolo",
+      "Rodolfo Gambini",
+      "Jorge Pullin"
+    ],
+    "year": 2005,
+    "doi": "10.1063/1.1841483",
+    "source": "https://arxiv.org/pdf/gr-qc/0404052v4",
+    "pages": 15,
+    "bytes": 214807,
+    "sha256": "3fd565e7e7802ebde1a31ccc697759a6d193f7d9abe9d0cdf75b681b29f6acb3"
+  },
+  {
+    "file": "meier-0312052v1.pdf",
+    "title": "Constrained Transport Algorithms for Numerical Relativity. I. Development of a Finite Difference Scheme",
+    "authors": [
+      "David L. Meier"
+    ],
+    "year": 2003,
+    "doi": "10.1086/377166",
+    "source": "https://arxiv.org/pdf/astro-ph/0312052v1",
+    "pages": 27,
+    "bytes": 237917,
+    "sha256": "050af1e3bfac61c8b7e829b0eb86ac90da1f8ddf9fe2607df15b79403d6a214b"
+  },
+  {
+    "file": "guo-hu-lin-2508.04560v1.pdf",
+    "title": "Discretizing linearized Einstein-Bianchi system by symmetric and traceless tensors",
+    "authors": [
+      "Yuyang Guo",
+      "Jun Hu",
+      "Ting Lin"
+    ],
+    "year": 2025,
+    "doi": null,
+    "source": "https://arxiv.org/pdf/2508.04560v1",
+    "pages": 28,
+    "bytes": 544062,
+    "sha256": "c9dc799e9637d7e9bdd7a5e869fd1ec658414ef496f4d5c3054dfd982612921d"
+  }
+]

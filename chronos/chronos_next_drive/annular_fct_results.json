@@ -1,0 +1,925 @@
+{
+  "qualification": "NOT_QUALIFIED_FOR_STRONG_FIELD",
+  "zero_density_violations_in_tested_FCT_states": true,
+  "flat_control": true,
+  "coarse_same_parameters_replay_sha256": {
+    "plus.csv": "15a29b36c5db69a9450bcd47d923b53d4ce66238650b340dee30a663e8c2dee5",
+    "minus.csv": "ea026a7ea279a7ede661ce8ed223f1582985d1adf67e481cfad24a087aeae772",
+    "SUMMARY.json": "43b8ba994784cc6a9bcdccc153b2a06db613b1732bd8b1ed4f842a3e58690854"
+  },
+  "tensor_control": [
+    {
+      "dx": 0.168,
+      "n": 24,
+      "order_two": 0.002624770321564,
+      "order_four": -0.003736660049564,
+      "reference": -0.006881713891674
+    },
+    {
+      "dx": 0.112,
+      "n": 35,
+      "order_two": 0.0036738482058,
+      "order_four": -0.00558190644635,
+      "reference": -0.006881713891674
+    },
+    {
+      "dx": 0.084,
+      "n": 51,
+      "order_two": 0.002900693034028,
+      "order_four": -0.006583113150479,
+      "reference": -0.006881713891674
+    }
+  ],
+  "nonlinear_tau_2_8": [
+    {
+      "case": "coarse",
+      "dx": 0.168,
+      "amplitude": 0.006,
+      "order_two": 0.004814439081499626,
+      "order_four": -0.0011666899022007128,
+      "retarded": -0.006881713891673903,
+      "relative_error_tau_2_8": 0.8304652125087217,
+      "max_GH": 0.000839761414678569,
+      "max_hamiltonian_on_axis": 0.0006290841113317976,
+      "max_mass_defect": 2.122587708577076e-20,
+      "min_density": 0.0,
+      "minimum_outgoing_cfl_margin": 0.5745946592212462,
+      "limit_stages_max": 162,
+      "max_abs_error_all_samples": 0.0057150239894731905
+    },
+    {
+      "case": "medium",
+      "dx": 0.112,
+      "amplitude": 0.006,
+      "order_two": 0.0065919049269858665,
+      "order_four": -0.0025381525119794416,
+      "retarded": -0.006881713891673903,
+      "relative_error_tau_2_8": 0.6311743626757981,
+      "max_GH": 0.0008467019626842184,
+      "max_hamiltonian_on_axis": 0.0001953190247901362,
+      "max_mass_defect": 1.391743156639625e-20,
+      "min_density": 0.0,
+      "minimum_outgoing_cfl_margin": 0.1973163520980056,
+      "limit_stages_max": 240,
+      "max_abs_error_all_samples": 0.004343561379694462
+    },
+    {
+      "case": "fine",
+      "dx": 0.084,
+      "amplitude": 0.006,
+      "order_two": 0.006590969165875973,
+      "order_four": -0.00290851760692402,
+      "retarded": -0.006881713891673903,
+      "relative_error_tau_2_8": 0.5773556336826211,
+      "max_GH": 6.578124437669336e-05,
+      "max_hamiltonian_on_axis": 0.0001113213917285671,
+      "max_mass_defect": 1.078569237428051e-20,
+      "min_density": 0.0,
+      "minimum_outgoing_cfl_margin": 0.2272165050346188,
+      "limit_stages_max": 321,
+      "max_abs_error_all_samples": 0.003973196284749883
+    },
+    {
+      "case": "fine-half",
+      "dx": 0.084,
+      "amplitude": 0.003,
+      "order_two": 0.007337340863967563,
+      "order_four": -0.0020983227239271553,
+      "retarded": -0.006881713891673903,
+      "relative_error_tau_2_8": 0.695087189476754,
+      "max_GH": 1.643040719000437e-05,
+      "max_hamiltonian_on_axis": 3.043834574501931e-05,
+      "max_mass_defect": 4.513263206511365e-21,
+      "min_density": 0.0,
+      "minimum_outgoing_cfl_margin": 0.2876087416120228,
+      "limit_stages_max": 321,
+      "max_abs_error_all_samples": 0.0047833911677467485
+    },
+    {
+      "case": "box",
+      "dx": 0.168,
+      "amplitude": 0.006,
+      "order_two": 0.004814101822590795,
+      "order_four": -0.001167102672396702,
+      "retarded": -0.006881713891673903,
+      "relative_error_tau_2_8": 0.8304052317826284,
+      "max_GH": 0.0001659733855833045,
+      "max_hamiltonian_on_axis": 0.000695576940681269,
+      "max_mass_defect": 2.124490016181913e-20,
+      "min_density": 0.0,
+      "minimum_outgoing_cfl_margin": 0.4828494678253966,
+      "limit_stages_max": 162,
+      "max_abs_error_all_samples": 0.005714611219277201
+    },
+    {
+      "case": "time-half",
+      "dx": 0.168,
+      "amplitude": 0.006,
+      "order_two": 0.005842871653919707,
+      "order_four": -0.0006765468174518334,
+      "retarded": -0.006881713891673903,
+      "relative_error_tau_2_8": 0.9016891971823503,
+      "max_GH": 0.0008238018964088945,
+      "max_hamiltonian_on_axis": 0.000656037813928492,
+      "max_mass_defect": 2.628161317561111e-20,
+      "min_density": 0.0,
+      "minimum_outgoing_cfl_margin": 0.7854521907333154,
+      "limit_stages_max": 321,
+      "max_abs_error_all_samples": 0.00620516707422207
+    }
+  ],
+  "actual_runs": {
+    "coarse": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860058013622648,
+        2.860058012464277
+      ],
+      "GH_max": [
+        0.0008397552076378849,
+        0.000839761414678569
+      ],
+      "Hamiltonian_axis_max": [
+        0.0006282662660015702,
+        0.0006290841113317976
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        5.42880694213449e-30,
+        5.35007377247131e-30
+      ],
+      "limited_stages": [
+        162,
+        162
+      ],
+      "min_outgoing_cfl_margin": [
+        0.5745946592212462,
+        0.5745946592214439
+      ],
+      "max_mass_balance_defect": [
+        2.122587708577076e-20,
+        1.953756046400667e-20
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.1683994315383149e-05,
+          "minus": 1.1683994315429256e-05,
+          "contrast_over_eps2": -1.2807608736344607e-12,
+          "mixed2_contrast_over_eps2": -1.2846666366690222e-12,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 1.7351082076128246e-05,
+          "minus": 1.735107560530526e-05,
+          "contrast_over_eps2": 1.7974508293462783e-07,
+          "mixed2_contrast_over_eps2": 1.8589787294758696e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.025946558142496e-06,
+          "minus": 3.02758390421901e-06,
+          "contrast_over_eps2": -4.548183545872321e-05,
+          "mixed2_contrast_over_eps2": -5.837327512779625e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": -1.1277421669085195e-05,
+          "minus": -1.128323957244725e-05,
+          "contrast_over_eps2": 0.00016160842672375498,
+          "mixed2_contrast_over_eps2": 0.00029510280915838233,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 1.1967147458412633e-05,
+          "minus": 1.1949559238877216e-05,
+          "contrast_over_eps2": 0.0004885616537615929,
+          "mixed2_contrast_over_eps2": -0.0014180004772244232,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -0.00010970109116385014,
+          "minus": -0.0001096905856897636,
+          "contrast_over_eps2": -0.0002918187246258988,
+          "mixed2_contrast_over_eps2": -0.0012441681901153533,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.00023204764388180026,
+          "minus": -0.00023205523647689465,
+          "contrast_over_eps2": 0.0002109054192885886,
+          "mixed2_contrast_over_eps2": 0.002866274343354631,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.0004007222841426799,
+          "minus": -0.00040068028330620065,
+          "contrast_over_eps2": -0.0011666899022007128,
+          "mixed2_contrast_over_eps2": 0.004814439081499626,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "medium": {
+      "dx": 0.112,
+      "n": 35,
+      "outer_evolved_coordinate": 3.584,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860032914162421,
+        2.860032915426968
+      ],
+      "GH_max": [
+        0.0008467019626842184,
+        0.0008467008600372926
+      ],
+      "Hamiltonian_axis_max": [
+        0.0001950329510984784,
+        0.0001953190247901362
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        2.253433916924463e-46,
+        1.364370098011963e-46
+      ],
+      "limited_stages": [
+        240,
+        240
+      ],
+      "min_outgoing_cfl_margin": [
+        0.1973163520980056,
+        0.1973163520980059
+      ],
+      "max_mass_balance_defect": [
+        1.177098425268158e-20,
+        1.391743156639625e-20
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.2812545921669011e-05,
+          "minus": 1.2812545921669011e-05,
+          "contrast_over_eps2": 0.0,
+          "mixed2_contrast_over_eps2": -4.705738595857224e-17,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 2.2581535195406028e-05,
+          "minus": 2.258153516503241e-05,
+          "contrast_over_eps2": 8.437116369533443e-10,
+          "mixed2_contrast_over_eps2": 8.940950389514684e-10,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 2.1176541464805493e-05,
+          "minus": 2.1176513681154123e-05,
+          "contrast_over_eps2": 7.71768093602739e-07,
+          "mixed2_contrast_over_eps2": 1.4157739298782692e-06,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 1.9192431404340973e-05,
+          "minus": 1.9193653866311946e-05,
+          "contrast_over_eps2": -3.3957276971462455e-05,
+          "mixed2_contrast_over_eps2": -5.7976518474004386e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 3.429614938749534e-05,
+          "minus": 3.4256872794884175e-05,
+          "contrast_over_eps2": 0.0010910164614212315,
+          "mixed2_contrast_over_eps2": 0.0007398467797817645,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -2.6417162213703524e-05,
+          "minus": -2.650256066223802e-05,
+          "contrast_over_eps2": 0.002372179125958197,
+          "mixed2_contrast_over_eps2": -0.001047483882323782,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.00012035570597412064,
+          "minus": -0.00012048660951663742,
+          "contrast_over_eps2": 0.003636209514355003,
+          "mixed2_contrast_over_eps2": 0.002904495883264447,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.00028449815151101706,
+          "minus": -0.0002844067780205858,
+          "contrast_over_eps2": -0.0025381525119794416,
+          "mixed2_contrast_over_eps2": 0.0065919049269858665,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "fine": {
+      "dx": 0.084,
+      "n": 51,
+      "outer_evolved_coordinate": 4.032,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860030922057493,
+        2.860030924778888
+      ],
+      "GH_max": [
+        6.578124437669336e-05,
+        6.578124419558302e-05
+      ],
+      "Hamiltonian_axis_max": [
+        0.0001110206805040873,
+        0.0001113213917285671
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        7.905477582221228e-59,
+        1.149821215421834e-58
+      ],
+      "limited_stages": [
+        321,
+        321
+      ],
+      "min_outgoing_cfl_margin": [
+        0.2272165050346188,
+        0.2272165050346188
+      ],
+      "max_mass_balance_defect": [
+        1.078569237428051e-20,
+        8.034861309718476e-21
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.281027161425044e-05,
+          "minus": 1.281027161425044e-05,
+          "contrast_over_eps2": 0.0,
+          "mixed2_contrast_over_eps2": 0.0,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 2.2969972904483874e-05,
+          "minus": 2.2969972905059324e-05,
+          "contrast_over_eps2": -1.598473520672357e-11,
+          "mixed2_contrast_over_eps2": -1.6256538668020282e-11,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 2.271661006165465e-05,
+          "minus": 2.2716598804990206e-05,
+          "contrast_over_eps2": 3.126851234488204e-07,
+          "mixed2_contrast_over_eps2": 2.997339487453763e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 2.2498206445386773e-05,
+          "minus": 2.2498644031970027e-05,
+          "contrast_over_eps2": -1.215518286816586e-05,
+          "mixed2_contrast_over_eps2": -1.3223786844318497e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 3.0254811261347554e-05,
+          "minus": 3.0240294450088784e-05,
+          "contrast_over_eps2": 0.00040324475718805464,
+          "mixed2_contrast_over_eps2": 0.0009373817587888318,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -2.922097161254926e-07,
+          "minus": -3.481191736138889e-07,
+          "contrast_over_eps2": 0.0015530404857887863,
+          "mixed2_contrast_over_eps2": -0.0013227422959404265,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -8.254232853432298e-05,
+          "minus": -8.267972959509319e-05,
+          "contrast_over_eps2": 0.003816696132505792,
+          "mixed2_contrast_over_eps2": 0.0007221133546673761,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.00028770495136864376,
+          "minus": -0.0002876002447347945,
+          "contrast_over_eps2": -0.00290851760692402,
+          "mixed2_contrast_over_eps2": 0.006590969165875973,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "fine-half": {
+      "dx": 0.084,
+      "n": 51,
+      "outer_evolved_coordinate": 4.032,
+      "amplitude": 0.003,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860007493885755,
+        2.860007495050601
+      ],
+      "GH_max": [
+        1.643040719000437e-05,
+        1.643040713897488e-05
+      ],
+      "Hamiltonian_axis_max": [
+        3.038271581772549e-05,
+        3.043834574501931e-05
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        6.77976792894491e-65,
+        6.752094612240952e-65
+      ],
+      "limited_stages": [
+        321,
+        321
+      ],
+      "min_outgoing_cfl_margin": [
+        0.2876087416120228,
+        0.2876087416120228
+      ],
+      "max_mass_balance_defect": [
+        4.460603511410862e-21,
+        4.513263206511365e-21
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 3.2025672236188417e-06,
+          "minus": 3.2025672236188417e-06,
+          "contrast_over_eps2": 0.0,
+          "mixed2_contrast_over_eps2": 0.0,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 5.742440788862695e-06,
+          "minus": 5.74244078893797e-06,
+          "contrast_over_eps2": -8.363885665504714e-12,
+          "mixed2_contrast_over_eps2": -8.6898992354257e-12,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 5.680797983360562e-06,
+          "minus": 5.680796427275053e-06,
+          "contrast_over_eps2": 1.7289838988463605e-07,
+          "mixed2_contrast_over_eps2": 1.6294973597388985e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 5.629433084680392e-06,
+          "minus": 5.629499891679471e-06,
+          "contrast_over_eps2": -7.422999897672011e-06,
+          "mixed2_contrast_over_eps2": -8.731698593589884e-06,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 7.821647960256172e-06,
+          "minus": 7.817422198692016e-06,
+          "contrast_over_eps2": 0.0004695290626839741,
+          "mixed2_contrast_over_eps2": 0.00099308372447818,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -5.441338797739166e-07,
+          "minus": -5.574877186251426e-07,
+          "contrast_over_eps2": 0.001483759872358441,
+          "mixed2_contrast_over_eps2": -0.001410041307257814,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -2.2064858395122114e-05,
+          "minus": -2.2095832634071165e-05,
+          "contrast_over_eps2": 0.0034415821054500652,
+          "mixed2_contrast_over_eps2": 0.0004327708897316083,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -7.373125995754166e-05,
+          "minus": -7.371237505302632e-05,
+          "contrast_over_eps2": -0.0020983227239271553,
+          "mixed2_contrast_over_eps2": 0.007337340863967563,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "box": {
+      "dx": 0.168,
+      "n": 28,
+      "outer_evolved_coordinate": 4.2,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860058201800148,
+        2.860058200641909
+      ],
+      "GH_max": [
+        0.0001659733838642012,
+        0.0001659733855833045
+      ],
+      "Hamiltonian_axis_max": [
+        0.0006947590778332348,
+        0.000695576940681269
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        5.428787039125904e-30,
+        5.350052039012296e-30
+      ],
+      "limited_stages": [
+        162,
+        162
+      ],
+      "min_outgoing_cfl_margin": [
+        0.4828494678253966,
+        0.4828494678253966
+      ],
+      "max_mass_balance_defect": [
+        2.124490016181913e-20,
+        2.048783863508131e-20
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.1683994315383152e-05,
+          "minus": 1.1683994315429263e-05,
+          "contrast_over_eps2": -1.2808549884063779e-12,
+          "mixed2_contrast_over_eps2": -1.2847607514409392e-12,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 1.7351081888179777e-05,
+          "minus": 1.7351075417355768e-05,
+          "contrast_over_eps2": 1.7974511135728893e-07,
+          "mixed2_contrast_over_eps2": 1.858979019349367e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.025963581281871e-06,
+          "minus": 3.027600925540061e-06,
+          "contrast_over_eps2": -4.548178494972505e-05,
+          "mixed2_contrast_over_eps2": -5.837322541600903e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": -1.128543427207368e-05,
+          "minus": -1.1291252154687581e-05,
+          "contrast_over_eps2": 0.0001616078503861617,
+          "mixed2_contrast_over_eps2": 0.0002951022485365913,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 1.209941913513407e-05,
+          "minus": 1.2081830118134574e-05,
+          "contrast_over_eps2": 0.0004885838055415301,
+          "mixed2_contrast_over_eps2": -0.0014179787759150539,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -0.00011215924473228245,
+          "minus": -0.00011214873889778265,
+          "contrast_over_eps2": -0.0002918287361054667,
+          "mixed2_contrast_over_eps2": -0.001244181120166655,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.00023819858502901944,
+          "minus": -0.0002382061722338624,
+          "contrast_over_eps2": 0.00021075569008238365,
+          "mixed2_contrast_over_eps2": 0.002866134828353848,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.0004030531533307614,
+          "minus": -0.0004030111376345551,
+          "contrast_over_eps2": -0.001167102672396702,
+          "mixed2_contrast_over_eps2": 0.004814101822590795,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "time-half": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.16,
+      "final_tau": [
+        2.86005801388823,
+        2.860058013086556
+      ],
+      "GH_max": [
+        0.000823794782458745,
+        0.0008238018964088945
+      ],
+      "Hamiltonian_axis_max": [
+        0.0006552636706930807,
+        0.000656037813928492
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        3.273620004261383e-30,
+        3.254311789463569e-30
+      ],
+      "limited_stages": [
+        321,
+        321
+      ],
+      "min_outgoing_cfl_margin": [
+        0.7854521907333247,
+        0.7854521907333154
+      ],
+      "max_mass_balance_defect": [
+        2.166286152487704e-20,
+        2.628161317561111e-20
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.1725625052239536e-05,
+          "minus": 1.172562505226791e-05,
+          "contrast_over_eps2": -7.881641574201265e-13,
+          "mixed2_contrast_over_eps2": -7.896699937708008e-13,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 1.7309100137438448e-05,
+          "minus": 1.7309094184944677e-05,
+          "contrast_over_eps2": 1.6534704918467568e-07,
+          "mixed2_contrast_over_eps2": 1.7349429902119743e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 2.98472668213315e-06,
+          "minus": 2.986200894997549e-06,
+          "contrast_over_eps2": -4.0950357344410246e-05,
+          "mixed2_contrast_over_eps2": -5.146900803672248e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": -1.1580501295385007e-05,
+          "minus": -1.158578651067395e-05,
+          "contrast_over_eps2": 0.00014681153580398029,
+          "mixed2_contrast_over_eps2": 0.00026046496435610584,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 1.6300325316114145e-05,
+          "minus": 1.627865105930299e-05,
+          "contrast_over_eps2": 0.0006020626891987765,
+          "mixed2_contrast_over_eps2": -0.0012145111737881858,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -0.00010336720237558482,
+          "minus": -0.00010335191615325045,
+          "contrast_over_eps2": -0.0004246172870659141,
+          "mixed2_contrast_over_eps2": -0.0017151987665345724,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.0002315245162383195,
+          "minus": -0.0002315227354408462,
+          "contrast_over_eps2": -4.946659648044455e-05,
+          "mixed2_contrast_over_eps2": 0.002170313157782417,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.0004058721184366921,
+          "minus": -0.0004058477627512638,
+          "contrast_over_eps2": -0.0006765468174518334,
+          "mixed2_contrast_over_eps2": 0.005842871653919707,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "replay": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860058013622648,
+        2.860058012464277
+      ],
+      "GH_max": [
+        0.0008397552076378849,
+        0.000839761414678569
+      ],
+      "Hamiltonian_axis_max": [
+        0.0006282662660015702,
+        0.0006290841113317976
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        5.42880694213449e-30,
+        5.35007377247131e-30
+      ],
+      "limited_stages": [
+        162,
+        162
+      ],
+      "min_outgoing_cfl_margin": [
+        0.5745946592212462,
+        0.5745946592214439
+      ],
+      "max_mass_balance_defect": [
+        2.122587708577076e-20,
+        1.953756046400667e-20
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.1683994315383149e-05,
+          "minus": 1.1683994315429256e-05,
+          "contrast_over_eps2": -1.2807608736344607e-12,
+          "mixed2_contrast_over_eps2": -1.2846666366690222e-12,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 1.7351082076128246e-05,
+          "minus": 1.735107560530526e-05,
+          "contrast_over_eps2": 1.7974508293462783e-07,
+          "mixed2_contrast_over_eps2": 1.8589787294758696e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.025946558142496e-06,
+          "minus": 3.02758390421901e-06,
+          "contrast_over_eps2": -4.548183545872321e-05,
+          "mixed2_contrast_over_eps2": -5.837327512779625e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": -1.1277421669085195e-05,
+          "minus": -1.128323957244725e-05,
+          "contrast_over_eps2": 0.00016160842672375498,
+          "mixed2_contrast_over_eps2": 0.00029510280915838233,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 1.1967147458412633e-05,
+          "minus": 1.1949559238877216e-05,
+          "contrast_over_eps2": 0.0004885616537615929,
+          "mixed2_contrast_over_eps2": -0.0014180004772244232,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -0.00010970109116385014,
+          "minus": -0.0001096905856897636,
+          "contrast_over_eps2": -0.0002918187246258988,
+          "mixed2_contrast_over_eps2": -0.0012441681901153533,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.00023204764388180026,
+          "minus": -0.00023205523647689465,
+          "contrast_over_eps2": 0.0002109054192885886,
+          "mixed2_contrast_over_eps2": 0.002866274343354631,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.0004007222841426799,
+          "minus": -0.00040068028330620065,
+          "contrast_over_eps2": -0.0011666899022007128,
+          "mixed2_contrast_over_eps2": 0.004814439081499626,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "flat": {
+      "dx": 0.168,
+      "n": 9,
+      "outer_evolved_coordinate": 1.008,
+      "amplitude": 0.0,
+      "duration": 0.4,
+      "cfl": 0.32,
+      "final_tau": [
+        0.4,
+        0.4
+      ],
+      "GH_max": [
+        0.0,
+        0.0
+      ],
+      "Hamiltonian_axis_max": [
+        0.0,
+        0.0
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        0.0,
+        0.0
+      ],
+      "limited_stages": [
+        0,
+        0
+      ],
+      "min_outgoing_cfl_margin": [
+        0.7023809523809523,
+        0.7023809523809523
+      ],
+      "max_mass_balance_defect": [
+        0.0,
+        0.0
+      ],
+      "samples": [],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    }
+  },
+  "physical_earlier_bit": "NOT_DEMONSTRATED"
+}

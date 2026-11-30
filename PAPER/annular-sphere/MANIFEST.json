@@ -1,0 +1,38 @@
+[
+  {
+    "file": "minguzzi-lorentzian-causality-2019.pdf",
+    "title": "Lorentzian causality theory",
+    "authors": ["Ettore Minguzzi"],
+    "year": 2019,
+    "record": "Living Reviews in Relativity 22, article 3; open publisher PDF archived by INSPIRE/CERN",
+    "doi": "10.1007/s41114-019-0019-x",
+    "source": "https://s3.cern.ch/inspire-prod-files-7/7a575d682fd15aaad8463a778fac1609",
+    "pages": 202,
+    "bytes": 2775216,
+    "sha256": "0FE164B293C9697D6F1DD24AE329D7E7087B5655B910B53AB3425EB96EE9588D"
+  },
+  {
+    "file": "krasnikov-cdch-1405.2277v2.pdf",
+    "title": "Time machines with the compactly determined Cauchy horizon",
+    "authors": ["Serguei Krasnikov"],
+    "year": 2014,
+    "record": "Physical Review D 90, 024067; downloaded author e-print v2",
+    "doi": "10.1103/PhysRevD.90.024067",
+    "source": "https://arxiv.org/pdf/1405.2277v2",
+    "pages": 19,
+    "bytes": 430512,
+    "sha256": "AC6FDB1509507B88E936E2107649C03EC9695A276EB7775011D1FC64E3A30393"
+  },
+  {
+    "file": "krasnikov-handy-9711040v1.pdf",
+    "title": "Time Machines with Non-compactly Generated Cauchy Horizons and Handy Singularities",
+    "authors": ["S. V. Krasnikov"],
+    "year": 1997,
+    "record": "author arXiv preprint v1 for the 8th Marcel Grossmann Conference proceedings; arXiv DOI only",
+    "doi": "10.48550/arXiv.gr-qc/9711040",
+    "source": "https://arxiv.org/pdf/gr-qc/9711040v1",
+    "pages": 5,
+    "bytes": 67011,
+    "sha256": "65ADDA68DDB1DF1018841D9C1AFFE2F8D4D98CCB95C41BFF00CB1F6619BC4CCB"
+  }
+]

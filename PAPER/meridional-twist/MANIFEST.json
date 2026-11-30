@@ -1,0 +1,22 @@
+[
+  {
+    "file": "suvorov-glampedakis-2309.08071v2.pdf",
+    "title": "Magnetic equilibria of relativistic axisymmetric stars: The impact of flow constants",
+    "authors": "Arthur G. Suvorov; Kostas Glampedakis",
+    "year": 2023,
+    "doi": "10.1103/PhysRevD.108.084006",
+    "pdf_url": "https://arxiv.org/pdf/2309.08071v2",
+    "pages": 20,
+    "sha256": "669a65fad8cdfba5d8e4f687dc2e57e76d3ee2a1644a57497b591bdd66ddb280"
+  },
+  {
+    "file": "helfer-aurrekoetxea-lim-1808.06678v3.pdf",
+    "title": "Cosmic string loop collapse in full general relativity",
+    "authors": "Thomas Helfer; Josu C. Aurrekoetxea; Eugene A. Lim",
+    "year": 2019,
+    "doi": "10.1103/PhysRevD.99.104028",
+    "pdf_url": "https://arxiv.org/pdf/1808.06678v3",
+    "pages": 10,
+    "sha256": "c749a3c625ef8816c6849772baf5853ec5658bef84fc272de21f530cadab228f"
+  }
+]

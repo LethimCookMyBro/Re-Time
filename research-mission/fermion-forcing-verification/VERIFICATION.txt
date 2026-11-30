@@ -1,0 +1,409 @@
+CHRONOS-X: shell-sourced retarded 2D fermion stress benchmark, no 4D closure
+Root: .
+MODIFIED_FILE: ./chronos/chronos_next_drive/fermion_forcing.py
+DIFF_FILE: ./research-mission/fermion-forcing-verification/DIFF_FILE.patch
+VERIFICATION: ./research-mission/fermion-forcing-verification/VERIFICATION.txt
+ROLLBACK: ./research-mission/fermion-forcing-verification/ROLLBACK.sh
+BASELINE COMMAND: python -m unittest discover -s chronos/chronos_next_drive -p test_*.py
+...................
+----------------------------------------------------------------------
+Ran 19 tests in 0.723s
+
+OK
+EXIT: 0
+MODIFIED/DIFF COMMAND: git apply --check --reverse research-mission/fermion-forcing-verification/DIFF_FILE.patch
+EXIT: 0
+
+MODIFIED/REPLAY COMMAND: python chronos/chronos_next_drive/fermion_forcing.py --output research-mission/fermion-forcing-verification/replay.json
+{
+  "scope": "prescribed RN segment + frozen remainder, local NS state on a 2D probe loop, not a 4D Einstein-fermion solution",
+  "shell": {
+    "m_minus": 1,
+    "Q": 1,
+    "delta_m": 0.01,
+    "inner_r": 100,
+    "R": 10000000000.0,
+    "outer_r": 20000000000.0,
+    "displacement_amplitude": 100000000.0,
+    "frequency": 1.0025e-15,
+    "period": 3350000000000.0
+  },
+  "kernel": {
+    "inner_laps": 0.0029850746080243473,
+    "outer_laps": 0.0029850746272836294,
+    "frozen_laps": 0.9940298507646921,
+    "end_fraction": -2.985074628067164e-17,
+    "clock_coefficient": 1.0000000004019999e-14
+  },
+  "dimensionless_frequency": 0.0033583750000000002,
+  "ramp_in_laps": 1870.900452504436,
+  "max_fractional_lap_forcing": 5.970149237291512e-17,
+  "proved_uniform_first_order_stress_ratio": 4.0508856555856495e-16,
+  "samples": 49,
+  "final_sample_laps": 14967.203620035489,
+  "peak_sampled_stress_ratio": [
+    1.1940284091014064e-16,
+    1.1940284091014044e-16
+  ],
+  "peak_sampled_chiral_imbalance_ratio": 3.5048662677182046e-19,
+  "max_8_16_node_difference": 2.341930812374879e-31,
+  "synthetic_linear_resonance_checks": {
+    "1": {
+      "first_sample": 1.4460503928850372e-17,
+      "last_sample": 1.4460503928850372e-17,
+      "three_single_lap_increments": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "increment_from_forcing": -0.0
+    },
+    "2": {
+      "first_sample": -1.8626947902285234e-14,
+      "last_sample": -2.3482207444823488e-14,
+      "three_single_lap_increments": [
+        -1.6184198475127618e-15,
+        -1.618419847512727e-15,
+        -1.618419847512765e-15
+      ],
+      "increment_from_forcing": -1.6184198475127624e-15
+    }
+  },
+  "synthetic_exact_return_map_counterexample": {
+    "epsilon": 0.04,
+    "minimum_lap_lower_bound": 0.96,
+    "orbit_lap": 1,
+    "phase": 0.25,
+    "dimensionless_frequency": 3.141592653589793,
+    "two_step_derivative": 0.984208632958257,
+    "delta_T_over_abs_static_at_two_n_laps": {
+      "1": 0.0040335335843944,
+      "10": 0.04674284727959076,
+      "100": 2.88428131441261,
+      "400": 42278.111573110014
+    }
+  },
+  "series": {
+    "elapsed_laps": [
+      0.0,
+      311.8167420840727,
+      623.6334841681454,
+      935.450226252218,
+      1247.2669683362908,
+      1559.0837104203636,
+      1870.900452504436,
+      2182.717194588509,
+      2494.5339366725816,
+      2806.3506787566544,
+      3118.167420840727,
+      3429.9841629248,
+      3741.800905008872,
+      4053.617647092945,
+      4365.434389177018,
+      4677.25113126109,
+      4989.067873345163,
+      5300.884615429236,
+      5612.701357513309,
+      5924.5180995973815,
+      6236.334841681454,
+      6548.151583765527,
+      6859.9683258496,
+      7171.7850679336725,
+      7483.601810017744,
+      7795.418552101817,
+      8107.23529418589,
+      8419.052036269963,
+      8730.868778354035,
+      9042.685520438108,
+      9354.50226252218,
+      9666.319004606254,
+      9978.135746690326,
+      10289.9524887744,
+      10601.769230858472,
+      10913.585972942545,
+      11225.402715026617,
+      11537.21945711069,
+      11849.036199194763,
+      12160.852941278836,
+      12472.669683362908,
+      12784.486425446981,
+      13096.303167531054,
+      13408.119909615127,
+      13719.9366516992,
+      14031.753393783272,
+      14343.570135867345,
+      14655.386877951418,
+      14967.203620035489
+    ],
+    "in_first": [
+      0.0,
+      -1.0497852620790714e-18,
+      1.0291939519797717e-17,
+      5.963213708969119e-17,
+      4.9473430496778916e-17,
+      -5.847349080450485e-17,
+      -1.1940284091013184e-16,
+      -5.987376269335703e-17,
+      5.952907821678437e-17,
+      1.1940284091013812e-16,
+      5.987376269335068e-17,
+      -5.95290782167785e-17,
+      -1.1940284091013935e-16,
+      -5.987376269335471e-17,
+      5.952907821678522e-17,
+      1.1940284091013563e-16,
+      5.987376269335277e-17,
+      -5.952907821677904e-17,
+      -1.1940284091013955e-16,
+      -5.987376269335217e-17,
+      5.952907821678394e-17,
+      1.1940284091013373e-16,
+      5.987376269335798e-17,
+      -5.952907821678577e-17,
+      -1.19402840910137e-16,
+      -5.987376269335179e-17,
+      5.952907821678103e-17,
+      1.194028409101366e-16,
+      5.987376269335629e-17,
+      -5.952907821678506e-17,
+      -1.1940284091013484e-16,
+      -5.987376269335353e-17,
+      5.952907821677971e-17,
+      1.1940284091014064e-16,
+      5.987376269335093e-17,
+      -5.952907821678251e-17,
+      -1.1940284091013462e-16,
+      -5.987376269335604e-17,
+      5.952907821678384e-17,
+      1.194028409101375e-16,
+      5.98737626933519e-17,
+      -5.952907821678066e-17,
+      -1.1940284091013667e-16,
+      -5.987376269335678e-17,
+      5.952907821678682e-17,
+      1.1940284091013373e-16,
+      5.987376269335466e-17,
+      -5.952907821678097e-17,
+      -1.1940284091013928e-16
+    ],
+    "out_last": [
+      0.0,
+      -1.055587412280285e-18,
+      1.0400332196573985e-17,
+      5.977070382044798e-17,
+      4.923713869698408e-17,
+      -5.882397743127667e-17,
+      -1.194028409101321e-16,
+      -5.952907821678602e-17,
+      5.987376269335542e-17,
+      1.1940284091013792e-16,
+      5.952907821677982e-17,
+      -5.987376269334967e-17,
+      -1.1940284091013958e-16,
+      -5.95290782167837e-17,
+      5.98737626933561e-17,
+      1.1940284091013516e-16,
+      5.952907821678206e-17,
+      -5.987376269335113e-17,
+      -1.1940284091013963e-16,
+      -5.952907821678123e-17,
+      5.98737626933546e-17,
+      1.194028409101335e-16,
+      5.952907821678648e-17,
+      -5.987376269335719e-17,
+      -1.19402840910137e-16,
+      -5.95290782167811e-17,
+      5.987376269335163e-17,
+      1.1940284091013696e-16,
+      5.952907821678431e-17,
+      -5.987376269335623e-17,
+      -1.194028409101349e-16,
+      -5.95290782167829e-17,
+      5.987376269335065e-17,
+      1.1940284091014044e-16,
+      5.952907821677971e-17,
+      -5.987376269335363e-17,
+      -1.1940284091013484e-16,
+      -5.952907821678532e-17,
+      5.987376269335543e-17,
+      1.1940284091013672e-16,
+      5.952907821678084e-17,
+      -5.987376269335189e-17,
+      -1.1940284091013696e-16,
+      -5.952907821678586e-17,
+      5.987376269335778e-17,
+      1.1940284091013356e-16,
+      5.952907821678341e-17,
+      -5.987376269335238e-17,
+      -1.1940284091013967e-16
+    ]
+  }
+}
+EXIT: 0
+
+Replayed JSON bytes match SHA-256 B71C27A6E058CAF2E0E0CA99790F8F0BE1AFE222BD4EB3A76341513BABAFFFAF.
+MODIFIED/RESEARCH COMMAND: python -m unittest discover -s chronos/chronos_next_drive -p test_*.py -v
+test_affine_dirichlet_equality (test_abel_clearance.ClearanceTests.test_affine_dirichlet_equality) ... ok
+test_affine_static (test_abel_clearance.ClearanceTests.test_affine_static) ... ok
+test_archive_fixed_observer_changes_interpretation (test_abel_clearance.ClearanceTests.test_archive_fixed_observer_changes_interpretation) ... ok
+test_cross_ramp_quadrature (test_abel_clearance.ClearanceTests.test_cross_ramp_quadrature) ... ok
+test_curved_nonaffine_dirichlet_identity (test_abel_clearance.ClearanceTests.test_curved_nonaffine_dirichlet_identity) ... ok
+test_fixed_exterior_asymptotic (test_abel_clearance.ClearanceTests.test_fixed_exterior_asymptotic) ... ok
+test_infeasible_inputs_do_not_turn_into_positive_bounds (test_abel_clearance.ClearanceTests.test_infeasible_inputs_do_not_turn_into_positive_bounds) ... ok
+test_peak_gate_inverts_and_is_scale_invariant (test_abel_clearance.ClearanceTests.test_peak_gate_inverts_and_is_scale_invariant) ... ok
+test_prescribed_fixed_point_has_longer_exterior_lap (test_abel_clearance.ClearanceTests.test_prescribed_fixed_point_has_longer_exterior_lap) ... ok
+test_wrong_archive_rejected (test_abel_clearance.ClearanceTests.test_wrong_archive_rejected) ... ok
+test_both_leg_kernels_against_moving_crossing (test_fermion_forcing.RetardedTests.test_both_leg_kernels_against_moving_crossing) ... ok
+test_exact_two_step_subharmonic_recurrence (test_fermion_forcing.RetardedTests.test_exact_two_step_subharmonic_recurrence) ... ok
+test_fundamental_memory_but_only_second_harmonic_grows_linearly (test_fermion_forcing.RetardedTests.test_fundamental_memory_but_only_second_harmonic_grows_linearly) ... ok
+test_linear_retarded_sum_against_nonlinear_schwarzian_transport (test_fermion_forcing.RetardedTests.test_linear_retarded_sum_against_nonlinear_schwarzian_transport) ... ok
+test_shell_local_front_and_all_time_linear_bound (test_fermion_forcing.RetardedTests.test_shell_local_front_and_all_time_linear_bound) ... ok
+test_check_alternate_geometry_and_continuum_limit (test_frozen_endpoint.FrozenEndpointTests.test_check_alternate_geometry_and_continuum_limit) ... ok
+test_d_rescaling (test_frozen_endpoint.FrozenEndpointTests.test_d_rescaling) ... ok
+test_disallowed_axial_branch (test_frozen_endpoint.FrozenEndpointTests.test_disallowed_axial_branch) ... ok
+test_zero_exact_and_slope (test_frozen_endpoint.FrozenEndpointTests.test_zero_exact_and_slope) ... ok
+test_harmonic_against_direct_moving_crossing (test_shell_front.ShellFrontTests.test_harmonic_against_direct_moving_crossing) ... ok
+test_harmonic_zero_frequency_limits_to_static_echo_change (test_shell_front.ShellFrontTests.test_harmonic_zero_frequency_limits_to_static_echo_change) ... ok
+test_inside_clock_is_a_sign_inversion_control_not_a_past_return (test_shell_front.ShellFrontTests.test_inside_clock_is_a_sign_inversion_control_not_a_past_return) ... ok
+test_two_physical_dust_trajectories_and_both_comparators (test_shell_front.ShellFrontTests.test_two_physical_dust_trajectories_and_both_comparators) ... ok
+test_units_and_out_of_domain (test_shell_front.ShellFrontTests.test_units_and_out_of_domain) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.845s
+
+OK
+EXIT: 0
+
+MODIFIED/LEGACY COMMAND: python -m unittest discover -s chronos -p test_*.py
+...............................................................
+----------------------------------------------------------------------
+Ran 63 tests in 16.354s
+
+OK
+EXIT: 0
+
+MODIFIED/CATALOG COMMAND: npm.cmd --prefix chronos-x test
+
+> chronos-x@1.0.0 test
+> node --test tests/data.test.mjs
+
+TAP version 13
+# Subtest: catalog and generated track exactly the approved source inventory
+ok 1 - catalog and generated track exactly the approved source inventory
+  ---
+  duration_ms: 50.576
+  type: 'test'
+  ...
+# Subtest: paper bylines, versions, primary URLs, and graph provenance remain explicit
+ok 2 - paper bylines, versions, primary URLs, and graph provenance remain explicit
+  ---
+  duration_ms: 20.525
+  type: 'test'
+  ...
+# Subtest: raw Markdown link overlays preserve URLs and expose offline counterparts
+ok 3 - raw Markdown link overlays preserve URLs and expose offline counterparts
+  ---
+  duration_ms: 3.5153
+  type: 'test'
+  ...
+# Subtest: Misner test-field probe bundles its original document and linked raw evidence
+ok 4 - Misner test-field probe bundles its original document and linked raw evidence
+  ---
+  duration_ms: 0.5637
+  type: 'test'
+  ...
+# Subtest: physical route gates and Maeda v1.0 are verified source assets
+ok 5 - physical route gates and Maeda v1.0 are verified source assets
+  ---
+  duration_ms: 0.7844
+  type: 'test'
+  ...
+# Subtest: affine replay keeps distinct clock norms and traceable analytic bounds
+ok 6 - affine replay keeps distinct clock norms and traceable analytic bounds
+  ---
+  duration_ms: 0.371
+  type: 'test'
+  ...
+# Subtest: sync is repeatable and check is read-only
+ok 7 - sync is repeatable and check is read-only
+  ---
+  duration_ms: 248.8908
+  type: 'test'
+  ...
+# Subtest: check rejects corrupt fixtures, keeps unexpected files, and rejects unverified source PDF
+ok 8 - check rejects corrupt fixtures, keeps unexpected files, and rejects unverified source PDF
+  ---
+  duration_ms: 114.4908
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 519.2475
+EXIT: 0
+
+MODIFIED/BASE-SHA COMMAND: python chronos-x/scripts/check-original.py
+OK: 53 classic sources/results match ZIP chronos-pre-x-20261130-141641.zip byte-for-byte
+EXIT: 0
+
+ROLLBACK/EXECUTABLE COMMAND: D:/Git/bin/bash.exe -c 'chmod +x research-mission/fermion-forcing-verification/ROLLBACK.sh && test -x research-mission/fermion-forcing-verification/ROLLBACK.sh'
+EXIT: 0
+
+ROLLBACK/RESTORE COMMAND: D:/Git/bin/bash.exe research-mission/fermion-forcing-verification/ROLLBACK.sh restore-check-fermion
+RESTORED RESEARCH_LOG.md D8078F366246B0F6C17693F539EF1DE5A16703CF029F2F1F9B49F866819FF0A2
+RESTORED NEXT_EXPERIMENT.md 7CE04F2D0D26E3E360AE13ADC282B51541A4AA81B5B1AA80DDA8A8C9240BC89A
+Baseline materialized; working files were not reverted. ./research-mission\fermion-forcing-verification\restore-check-fermion
+EXIT: 0
+
+ROLLBACK/TEST COMMAND: python -m unittest discover -s research-mission/fermion-forcing-verification/restore-check-fermion/chronos/chronos_next_drive -p test_*.py
+...................
+----------------------------------------------------------------------
+Ran 19 tests in 0.651s
+
+OK
+EXIT: 0
+
+MODIFIED/PAPER COMMAND: $cmd | python
+from pathlib import Path
+import pymupdf, hashlib, re, unicodedata
+path=Path("PAPER/fermion-forcing")
+manifest=(path/"README.md").read_text(encoding="utf-8")
+expected={"Lapierre":("lapierre","moosavi","geometricapproachtoinhomogeneousfloquetsystems"),
+          "Petrov":("petrov","dynamicalcasimireffect"),"Sadhukhan":("sadhukhan","polarmetric")}
+assert len(list(path.glob("*.pdf")))==3
+for p in sorted(path.glob("*.pdf")):
+ b=p.read_bytes(); sha=hashlib.sha256(b).hexdigest()
+ assert b.startswith(b"%PDF-") and b.rstrip().endswith(b"%%EOF")
+ with pymupdf.open(p) as doc:
+  text=re.sub(r"\W","",unicodedata.normalize("NFKD",doc[0].get_text().lower()))
+  assert not doc.is_repaired and all(x in text for x in expected[p.name.split("_")[0]]),p
+  assert f"{p.name}) | {doc.page_count} | {len(b)} | {sha}" in manifest,p
+  print(p.name,doc.page_count,sha)
+Lapierre_Moosavi_2021_Floquet_CFT.pdf 15 3367ad8d5e18d3cea7acde2d257df7a215616b88a1e45c27efda484251c76693
+Petrov_2005_Dynamical_Casimir.pdf 19 bb87c724410e632f2c8326e1dc6dc21cf4ef041aff797731876861d306b4b25f
+Sadhukhan_2026_Polar_MMP_Perturbations_v2.pdf 65 ce6e053dbad8aab48c5e80ab5d13ff9e846bbc95da505029ab91bb2af18b56fa
+EXIT: 0
+
+MODIFIED/REDUCED-READOUT COMMAND: $cmd | python
+from cmath import exp
+from math import sin, pi
+eps=1e-5
+s=1j+eps
+E=exp(pi*s)
+g=E+(1-E)/s*(-(2/3)*(s*s+4)/(pi*(s*s+1)))
+res=eps*g
+assert abs(res-2/pi)<2e-5, res
+times=[x/13 for x in range(100)]
+tprobe=0.37
+v1=lambda t:sin(t)
+v2=lambda t:-sin(t)
+boost=max(abs(v2(t+pi)-v1(t))+abs(v1(t+tprobe+pi)-v2(t+tprobe)) for t in times)
+assert boost<1e-14, boost
+print(f"Reduced R1 control: eps * G_e(i+eps) = {res}; odd pure boost readout residual = {boost:.3e}")
+Reduced R1 control: eps * G_e(i+eps) = (0.6366197720566461+1.3793645333085526e-05j); odd pure boost readout residual = 1.138e-15
+EXIT: 0

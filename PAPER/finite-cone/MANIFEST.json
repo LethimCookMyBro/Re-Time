@@ -1,0 +1,62 @@
+[
+  {
+    "file": "harmark-hep-th-0408141v2.pdf",
+    "title": "Stationary and Axisymmetric Solutions of Higher-Dimensional General Relativity",
+    "authors": "Troels Harmark",
+    "year": 2004,
+    "doi": "10.1103/PhysRevD.70.124002",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0408141v2",
+    "pages": 47,
+    "sha256": "fcf4223708ff1cfdc42471dc226ce860a8f30096e6fa30b5ecd8df0664eb0919"
+  },
+  {
+    "file": "raeymaekers-1106.5098v2.pdf",
+    "title": "Chronology protection in stationary three-dimensional spacetimes",
+    "authors": "Joris Raeymaekers",
+    "year": 2011,
+    "doi": "10.1007/JHEP11(2011)024",
+    "pdf_url": "https://arxiv.org/pdf/1106.5098v2",
+    "pages": 20,
+    "sha256": "96e09ea13d3c3fe81b57f8865ca95b2c07483d74456765b8b92f7fc6a7b123b0"
+  },
+  {
+    "file": "astesiano-et-al-2310.04157v2.pdf",
+    "title": "Particle motion in a rotating dust spacetime",
+    "authors": "Davide Astesiano; Donato Bini; Andrea Geralico; Matteo Luca Ruggiero",
+    "year": 2024,
+    "doi": "10.1103/PhysRevD.109.124011",
+    "pdf_url": "https://arxiv.org/pdf/2310.04157v2",
+    "pages": 13,
+    "sha256": "c5f0e7af39bb4d1e2d236dd8c1e95d15446fc69065e5f25c250b67d3ac4cac87"
+  },
+  {
+    "file": "birkl-et-al-1011.5475v1.pdf",
+    "title": "Stationary, axisymmetric neutron stars with meridional circulation in general relativity",
+    "authors": "Reiner Birkl; Nikolaos Stergioulas; Ewald Müller",
+    "year": 2011,
+    "doi": "10.1103/PhysRevD.84.023003",
+    "pdf_url": "https://arxiv.org/pdf/1011.5475v1",
+    "pages": 21,
+    "sha256": "b752db7bd0de931c7562d9b8be4b5d9113ad103a9a1cde1ac0961d31ed1181d2"
+  },
+  {
+    "file": "rosa-letelier-0804.0357v2.pdf",
+    "title": "A Comment on Bonnor-Steadman Closed Timelike Curves",
+    "authors": "Valeria M. Rosa; Patricio S. Letelier",
+    "year": 2009,
+    "doi": "10.1007/s10714-008-0687-4",
+    "pdf_url": "https://arxiv.org/pdf/0804.0357v2",
+    "pages": 2,
+    "sha256": "50a086c3938c5cf699793ee8aad85b4fce94863782fd8d61af3b8e7519520b37"
+  },
+  {
+    "file": "rosa-letelier-gr-qc-0703148v2.pdf",
+    "title": "Stability of Closed Timelike Geodesics",
+    "authors": "Valeria M. Rosa; Patricio S. Letelier",
+    "year": 2007,
+    "doi": "10.1016/j.physleta.2007.05.041",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/0703148v2",
+    "pages": 5,
+    "sha256": "f9ada815739fada98d12d73109eb763f9af6f638b0b51e71e3fb18c65877ad50"
+  }
+]

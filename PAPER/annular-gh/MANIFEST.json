@@ -1,0 +1,35 @@
+[
+  {
+    "file": "lindblom-et-al-gr-qc-0512093v3.pdf",
+    "source": "https://arxiv.org/pdf/gr-qc/0512093v3",
+    "doi": "10.1088/0264-9381/23/16/S09",
+    "year": 2006,
+    "title": "A New Generalized Harmonic Evolution System",
+    "authors": [
+      "Lee Lindblom",
+      "Mark A. Scheel",
+      "Lawrence E. Kidder",
+      "Robert Owen",
+      "Oliver Rinne"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 16,
+    "bytes": 282283,
+    "sha256": "90c342856f99bb1c55c1066a91bb0e851e87276ea32200e47cbb94f5221e6545"
+  },
+  {
+    "file": "pretorius-east-1807.11562v2.pdf",
+    "source": "https://arxiv.org/pdf/1807.11562v2",
+    "doi": "10.1103/PhysRevD.98.084053",
+    "year": 2018,
+    "title": "Black Hole Formation from the Collision of Plane-Fronted Gravitational Waves",
+    "authors": [
+      "Frans Pretorius",
+      "William E. East"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 21,
+    "bytes": 4221741,
+    "sha256": "c1638fe8a0d802ed1564927e040a896449e2cbcc97fd6e1bc2b9257defab1fee"
+  }
+]

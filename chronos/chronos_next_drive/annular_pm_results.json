@@ -1,0 +1,1487 @@
+{
+  "status": "NOT_QUALIFIED_FOR_STRONG_FIELD",
+  "earlier_bit": "NOT_DEMONSTRATED",
+  "default_replay_sha256": {
+    "plus.csv": "15a29b36c5db69a9450bcd47d923b53d4ce66238650b340dee30a663e8c2dee5",
+    "minus.csv": "ea026a7ea279a7ede661ce8ed223f1582985d1adf67e481cfad24a087aeae772",
+    "SUMMARY.json": "43b8ba994784cc6a9bcdccc153b2a06db613b1732bd8b1ed4f842a3e58690854"
+  },
+  "groups": [
+    {
+      "cases": [
+        "weak-fct0",
+        "weak-fct1",
+        "weak-pm0",
+        "weak-pm1"
+      ],
+      "dx": 0.168,
+      "eps": 0.00075,
+      "fct_minus_pm_d0": 3.5923119994142865e-05,
+      "fct_minus_pm_d1": 0.0043487519558817475,
+      "damping_effect_fct": 0.000852380778885197,
+      "damping_effect_pm": -0.0034604480570024077,
+      "interaction": 0.004312828835887605
+    },
+    {
+      "cases": [
+        "fine-weak-fct0",
+        "fine-weak-fct1",
+        "fine-weak-pm0",
+        "fine-weak-pm1"
+      ],
+      "dx": 0.084,
+      "eps": 0.00075,
+      "fct_minus_pm_d0": 8.815247186423625e-05,
+      "fct_minus_pm_d1": 0.0034351409124870535,
+      "damping_effect_fct": 0.0038650687159823595,
+      "damping_effect_pm": 0.0005180802753595422,
+      "interaction": 0.0033469884406228173
+    },
+    {
+      "cases": [
+        "coarse-fct0",
+        "replay",
+        "coarse-pm0",
+        "coarse-pm1"
+      ],
+      "dx": 0.168,
+      "eps": 0.006,
+      "fct_minus_pm_d0": 0.0002798610078609963,
+      "fct_minus_pm_d1": 0.005300296236096118,
+      "damping_effect_fct": 0.0024093623652960885,
+      "damping_effect_pm": -0.002611072862939033,
+      "interaction": 0.005020435228235122
+    }
+  ],
+  "rows": {
+    "replay": {
+      "case": "replay",
+      "dx": 0.168,
+      "n": 24,
+      "eps": 0.006,
+      "stress": "fct",
+      "damping": 1,
+      "threads": 3,
+      "late": -0.0011666899022007128,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.8304652125087217,
+      "max_sample_abs_error": 0.0057150239894731905,
+      "prearrival_2": 0.00016160842672375498,
+      "max_GH_core": 0.000839761414678569
+    },
+    "weak-fct0": {
+      "case": "weak-fct0",
+      "dx": 0.168,
+      "n": 24,
+      "eps": 0.00075,
+      "stress": "fct",
+      "damping": 0,
+      "threads": 3,
+      "late": -0.0037843261249114455,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.45008958749504935,
+      "max_sample_abs_error": 0.0051899579303668585,
+      "prearrival_2": -6.847746825658492e-05,
+      "max_GH_core": 3.691775256941731e-05
+    },
+    "weak-fct1": {
+      "case": "weak-fct1",
+      "dx": 0.168,
+      "n": 24,
+      "eps": 0.00075,
+      "stress": "fct",
+      "damping": 1,
+      "threads": 3,
+      "late": -0.0029319453460262485,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.573951287109804,
+      "max_sample_abs_error": 0.003949768545647655,
+      "prearrival_2": -1.6796906310183267e-05,
+      "max_GH_core": 9.906284385349985e-06
+    },
+    "weak-pm0": {
+      "case": "weak-pm0",
+      "dx": 0.168,
+      "n": 24,
+      "eps": 0.00075,
+      "stress": "pm2",
+      "damping": 0,
+      "threads": 3,
+      "late": -0.0038202492449055884,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.44486950416121507,
+      "max_sample_abs_error": 0.005196228538360606,
+      "prearrival_2": -6.890874773550464e-05,
+      "max_GH_core": 3.594753921374877e-05
+    },
+    "weak-pm1": {
+      "case": "weak-pm1",
+      "dx": 0.168,
+      "n": 24,
+      "eps": 0.00075,
+      "stress": "pm2",
+      "damping": 1,
+      "threads": 3,
+      "late": -0.007280697301907996,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.05797733188484022,
+      "max_sample_abs_error": 0.008292870004201446,
+      "prearrival_2": -6.847924797943913e-05,
+      "max_GH_core": 9.891203648910409e-06
+    },
+    "fine-weak-pm0": {
+      "case": "fine-weak-pm0",
+      "dx": 0.084,
+      "n": 51,
+      "eps": 0.00075,
+      "stress": "pm2",
+      "damping": 0,
+      "threads": 4,
+      "late": -0.006737985081423916,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.020885612583208757,
+      "max_sample_abs_error": 0.0021626787044970583,
+      "prearrival_2": 2.3541556008447054e-06,
+      "max_GH_core": 1.193524237090614e-06
+    },
+    "fine-weak-pm1": {
+      "case": "fine-weak-pm1",
+      "dx": 0.084,
+      "n": 51,
+      "eps": 0.00075,
+      "stress": "pm2",
+      "damping": 1,
+      "threads": 4,
+      "late": -0.006219904806064374,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.0961692241245663,
+      "max_sample_abs_error": 0.0006618090856095292,
+      "prearrival_2": -2.0983566251160617e-07,
+      "max_GH_core": 1.025998484531585e-06
+    },
+    "fine-weak-fct1": {
+      "case": "fine-weak-fct1",
+      "dx": 0.084,
+      "n": 51,
+      "eps": 0.00075,
+      "stress": "fct",
+      "damping": 1,
+      "threads": 4,
+      "late": -0.0027847638935773206,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.5953386122392315,
+      "max_sample_abs_error": 0.004096949998096583,
+      "prearrival_2": -3.012383955667351e-06,
+      "max_GH_core": 1.025998479207936e-06
+    },
+    "fine-weak-fct0": {
+      "case": "fine-weak-fct0",
+      "dx": 0.084,
+      "n": 51,
+      "eps": 0.00075,
+      "stress": "fct",
+      "damping": 0,
+      "threads": 4,
+      "late": -0.00664983260955968,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.03369528082165307,
+      "max_sample_abs_error": 0.0021835040642653653,
+      "prearrival_2": 2.342326780089413e-06,
+      "max_GH_core": 1.193524224295294e-06
+    },
+    "coarse-pm0": {
+      "case": "coarse-pm0",
+      "dx": 0.168,
+      "n": 24,
+      "eps": 0.006,
+      "stress": "pm2",
+      "damping": 0,
+      "threads": 3,
+      "late": -0.0038559132753577976,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.43968706981221395,
+      "max_sample_abs_error": 0.005113269117462769,
+      "prearrival_2": -6.989438220989507e-05,
+      "max_GH_core": 0.002994880800680594
+    },
+    "coarse-pm1": {
+      "case": "coarse-pm1",
+      "dx": 0.168,
+      "n": 24,
+      "eps": 0.006,
+      "stress": "pm2",
+      "damping": 1,
+      "threads": 3,
+      "late": -0.006466986138296831,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.060265183921529575,
+      "max_sample_abs_error": 0.006330828085737655,
+      "prearrival_2": 9.515271716999418e-05,
+      "max_GH_core": 0.0008389050105158991
+    },
+    "coarse-fct0": {
+      "case": "coarse-fct0",
+      "dx": 0.168,
+      "n": 24,
+      "eps": 0.006,
+      "stress": "fct",
+      "damping": 0,
+      "threads": 3,
+      "late": -0.0035760522674968013,
+      "retarded": -0.006881713891673903,
+      "relative_late_error": 0.4803544111557121,
+      "max_sample_abs_error": 0.005065496976417121,
+      "prearrival_2": -6.647278919406009e-05,
+      "max_GH_core": 0.002996791441168318
+    }
+  },
+  "runs": {
+    "replay": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860058013622648,
+        2.860058012464277
+      ],
+      "GH_max": [
+        0.0008397552076378849,
+        0.000839761414678569
+      ],
+      "Hamiltonian_axis_max": [
+        0.0006282662660015702,
+        0.0006290841113317976
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        5.42880694213449e-30,
+        5.35007377247131e-30
+      ],
+      "limited_stages": [
+        162,
+        162
+      ],
+      "min_outgoing_cfl_margin": [
+        0.5745946592212462,
+        0.5745946592214439
+      ],
+      "max_mass_balance_defect": [
+        2.122587708577076e-20,
+        1.953756046400667e-20
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.1683994315383149e-05,
+          "minus": 1.1683994315429256e-05,
+          "contrast_over_eps2": -1.2807608736344607e-12,
+          "mixed2_contrast_over_eps2": -1.2846666366690222e-12,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 1.7351082076128246e-05,
+          "minus": 1.735107560530526e-05,
+          "contrast_over_eps2": 1.7974508293462783e-07,
+          "mixed2_contrast_over_eps2": 1.8589787294758696e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.025946558142496e-06,
+          "minus": 3.02758390421901e-06,
+          "contrast_over_eps2": -4.548183545872321e-05,
+          "mixed2_contrast_over_eps2": -5.837327512779625e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": -1.1277421669085195e-05,
+          "minus": -1.128323957244725e-05,
+          "contrast_over_eps2": 0.00016160842672375498,
+          "mixed2_contrast_over_eps2": 0.00029510280915838233,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 1.1967147458412633e-05,
+          "minus": 1.1949559238877216e-05,
+          "contrast_over_eps2": 0.0004885616537615929,
+          "mixed2_contrast_over_eps2": -0.0014180004772244232,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -0.00010970109116385014,
+          "minus": -0.0001096905856897636,
+          "contrast_over_eps2": -0.0002918187246258988,
+          "mixed2_contrast_over_eps2": -0.0012441681901153533,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.00023204764388180026,
+          "minus": -0.00023205523647689465,
+          "contrast_over_eps2": 0.0002109054192885886,
+          "mixed2_contrast_over_eps2": 0.002866274343354631,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.0004007222841426799,
+          "minus": -0.00040068028330620065,
+          "contrast_over_eps2": -0.0011666899022007128,
+          "mixed2_contrast_over_eps2": 0.004814439081499626,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "weak-fct0": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.00075,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860000635736809,
+        2.860000635722748
+      ],
+      "GH_max": [
+        3.691183866122697e-05,
+        3.691775256941731e-05
+      ],
+      "Hamiltonian_axis_max": [
+        2.393006423657582e-05,
+        2.393781362952868e-05
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        1.031659255816988e-34,
+        1.020699542176331e-34
+      ],
+      "limited_stages": [
+        162,
+        162
+      ],
+      "min_outgoing_cfl_margin": [
+        0.6739664298422667,
+        0.6739664298422667
+      ],
+      "max_mass_balance_defect": [
+        2.869251171703253e-21,
+        2.51102751556967e-21
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 2.0401445874853181e-07,
+          "minus": 2.0401445874854447e-07,
+          "contrast_over_eps2": -2.249343048819753e-14,
+          "mixed2_contrast_over_eps2": -5.411599385235808e-15,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 3.6184947541467226e-07,
+          "minus": 3.618494837949184e-07,
+          "contrast_over_eps2": -1.4898215363864835e-08,
+          "mixed2_contrast_over_eps2": -6.244206137906332e-09,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.5822751521381254e-07,
+          "minus": 3.5822653060060593e-07,
+          "contrast_over_eps2": 1.7504234784230974e-06,
+          "mixed2_contrast_over_eps2": -1.1218252007184057e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 3.6867892682772246e-07,
+          "minus": 3.687174454036168e-07,
+          "contrast_over_eps2": -6.847746825658492e-05,
+          "mixed2_contrast_over_eps2": 6.738357953992256e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 3.8442613834531906e-07,
+          "minus": 3.8409303376438666e-07,
+          "contrast_over_eps2": 0.0005921859216575982,
+          "mixed2_contrast_over_eps2": -0.00130254704663863,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -7.024873218045903e-07,
+          "minus": -7.021961530785334e-07,
+          "contrast_over_eps2": -0.0005176332907676497,
+          "mixed2_contrast_over_eps2": -0.0014430763925021184,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -2.0265721195763763e-06,
+          "minus": -2.0256288590809576e-06,
+          "contrast_over_eps2": -0.0016769075474109148,
+          "mixed2_contrast_over_eps2": 0.0009672206329948129,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -4.33913414484505e-06,
+          "minus": -4.337005461399787e-06,
+          "contrast_over_eps2": -0.0037843261249114455,
+          "mixed2_contrast_over_eps2": 0.0021193663224398068,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY",
+      "stress_mode": "fct",
+      "damping_rate": 0
+    },
+    "weak-fct1": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.00075,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860000897021742,
+        2.860000897046836
+      ],
+      "GH_max": [
+        9.90617288797644e-06,
+        9.906284385349985e-06
+      ],
+      "Hamiltonian_axis_max": [
+        1.350281277020672e-05,
+        1.351262529788922e-05
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        1.032930698007336e-34,
+        1.021929256407212e-34
+      ],
+      "limited_stages": [
+        162,
+        162
+      ],
+      "min_outgoing_cfl_margin": [
+        0.6739664298423598,
+        0.6739664298423598
+      ],
+      "max_mass_balance_defect": [
+        3.349122543838367e-21,
+        3.145441540080195e-21
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.8256310194202993e-07,
+          "minus": 1.8256310194236308e-07,
+          "contrast_over_eps2": -5.922642596745902e-13,
+          "mixed2_contrast_over_eps2": -5.749941990277942e-13,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 2.7110301103465884e-07,
+          "minus": 2.7110300461435483e-07,
+          "contrast_over_eps2": 1.1413873808107612e-08,
+          "mixed2_contrast_over_eps2": 2.0120469098186188e-08,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 4.422090702029085e-08,
+          "minus": 4.4238120546418804e-08,
+          "contrast_over_eps2": -3.06018242274758e-05,
+          "mixed2_contrast_over_eps2": -4.357284843103712e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": -1.701273667267094e-07,
+          "minus": -1.7011791846690993e-07,
+          "contrast_over_eps2": -1.6796906310183267e-05,
+          "mixed2_contrast_over_eps2": 0.00011907553183068642,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 2.5916153551662997e-07,
+          "minus": 2.5819854567078364e-07,
+          "contrast_over_eps2": 0.0017119819481712475,
+          "mixed2_contrast_over_eps2": -0.00018274602854015246,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -2.0043466726290214e-06,
+          "minus": -2.0046760014110233e-06,
+          "contrast_over_eps2": 0.0005854733902255787,
+          "mixed2_contrast_over_eps2": -0.0003398335001479829,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -4.30832246540823e-06,
+          "minus": -4.308287090765736e-06,
+          "contrast_over_eps2": -6.288825332222927e-05,
+          "mixed2_contrast_over_eps2": 0.0025813324266795346,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -7.3794987874643724e-06,
+          "minus": -7.377849568207233e-06,
+          "contrast_over_eps2": -0.0029319453460262485,
+          "mixed2_contrast_over_eps2": 0.0029716158879970105,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "weak-pm0": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.00075,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860000672805286,
+        2.860000672853334
+      ],
+      "GH_max": [
+        3.594699859913878e-05,
+        3.594753921374877e-05
+      ],
+      "Hamiltonian_axis_max": [
+        2.535371509839138e-05,
+        2.535847167054323e-05
+      ],
+      "min_density": null,
+      "center_energy_max": [
+        0.0,
+        0.0
+      ],
+      "limited_stages": null,
+      "min_outgoing_cfl_margin": null,
+      "max_mass_balance_defect": null,
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 2.0401445874843888e-07,
+          "minus": 2.0401445874845108e-07,
+          "contrast_over_eps2": -2.1693454926901804e-14,
+          "mixed2_contrast_over_eps2": -5.88217324482153e-15,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 3.6184947956915764e-07,
+          "minus": 3.6184948799903435e-07,
+          "contrast_over_eps2": -1.4986447491963297e-08,
+          "mixed2_contrast_over_eps2": -6.3419272937685695e-09,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.5822494550809926e-07,
+          "minus": 3.582239459595236e-07,
+          "contrast_over_eps2": 1.7769752456377762e-06,
+          "mixed2_contrast_over_eps2": -1.1202986946838818e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 3.687097151042468e-07,
+          "minus": 3.68748476274848e-07,
+          "contrast_over_eps2": -6.890874773550464e-05,
+          "mixed2_contrast_over_eps2": 6.694715078649788e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 3.836277833631256e-07,
+          "minus": 3.832890155822769e-07,
+          "contrast_over_eps2": 0.0006022538326199939,
+          "mixed2_contrast_over_eps2": -0.001291759793940854,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -7.068570773917818e-07,
+          "minus": -7.065715410544665e-07,
+          "contrast_over_eps2": -0.0005076201552271496,
+          "mixed2_contrast_over_eps2": -0.001433722785129156,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -2.033942133650528e-06,
+          "minus": -2.032995345938113e-06,
+          "contrast_over_eps2": -0.0016831781554046625,
+          "mixed2_contrast_over_eps2": 0.0009587631862831575,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -4.346529899129506e-06,
+          "minus": -4.344381008929247e-06,
+          "contrast_over_eps2": -0.0038202492449055884,
+          "mixed2_contrast_over_eps2": 0.0020801099552286194,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "TRUNCATED_STRESS_DIAGNOSTIC_ONLY",
+      "stress_mode": "pm2",
+      "damping_rate": 0
+    },
+    "weak-pm1": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.00075,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860000919029041,
+        2.860000919084132
+      ],
+      "GH_max": [
+        9.891064491325871e-06,
+        9.891203648910409e-06
+      ],
+      "Hamiltonian_axis_max": [
+        1.303424170538324e-05,
+        1.304265307314637e-05
+      ],
+      "min_density": null,
+      "center_energy_max": [
+        0.0,
+        0.0
+      ],
+      "limited_stages": null,
+      "min_outgoing_cfl_margin": null,
+      "max_mass_balance_defect": null,
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.8256310195879478e-07,
+          "minus": 1.8256310195914616e-07,
+          "contrast_over_eps2": -6.246867986000465e-13,
+          "mixed2_contrast_over_eps2": -6.086872873741319e-13,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 2.710936401351321e-07,
+          "minus": 2.710936606106234e-07,
+          "contrast_over_eps2": -3.640087348418399e-08,
+          "mixed2_contrast_over_eps2": -2.7702968375685158e-08,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 4.4444674783401073e-08,
+          "minus": 4.445389225847941e-08,
+          "contrast_over_eps2": -1.6386622361488034e-05,
+          "mixed2_contrast_over_eps2": -2.936878429243472e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": -2.0013332438303144e-07,
+          "minus": -2.00094804806043e-07,
+          "contrast_over_eps2": -6.847924797943913e-05,
+          "mixed2_contrast_over_eps2": 6.738868804047315e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 7.908564299947529e-07,
+          "minus": 7.903077886006561e-07,
+          "contrast_over_eps2": 0.0009753624783942718,
+          "mixed2_contrast_over_eps2": -0.0009186326581810796,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -1.296294620551867e-06,
+          "minus": -1.2951646141743686e-06,
+          "contrast_over_eps2": -0.002008900226663676,
+          "mixed2_contrast_over_eps2": -0.0029348720615232637,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -3.901277010536513e-06,
+          "minus": -3.898588361999562e-06,
+          "contrast_over_eps2": -0.004779819621245502,
+          "mixed2_contrast_over_eps2": -0.002137835458079967,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -7.728153948509678e-06,
+          "minus": -7.724058556277354e-06,
+          "contrast_over_eps2": -0.007280697301907996,
+          "mixed2_contrast_over_eps2": -0.0013805418147968007,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "TRUNCATED_STRESS_DIAGNOSTIC_ONLY",
+      "stress_mode": "pm2",
+      "damping_rate": 1
+    },
+    "fine-weak-pm0": {
+      "dx": 0.084,
+      "n": 51,
+      "outer_evolved_coordinate": 4.032,
+      "amplitude": 0.00075,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.86000045800576,
+        2.860000458103428
+      ],
+      "GH_max": [
+        1.193524237090614e-06,
+        1.193524236523576e-06
+      ],
+      "Hamiltonian_axis_max": [
+        1.102275933005189e-06,
+        1.106778529473372e-06
+      ],
+      "min_density": null,
+      "center_energy_max": [
+        0.0,
+        0.0
+      ],
+      "limited_stages": null,
+      "min_outgoing_cfl_margin": null,
+      "max_mass_balance_defect": null,
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 2.0073711522324736e-07,
+          "minus": 2.0073711522324736e-07,
+          "contrast_over_eps2": 0.0,
+          "mixed2_contrast_over_eps2": 0.0,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 3.600004834746057e-07,
+          "minus": 3.6000048347446593e-07,
+          "contrast_over_eps2": 2.484629978612614e-13,
+          "mixed2_contrast_over_eps2": -1.1961987510669063e-13,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.6001179852309564e-07,
+          "minus": 3.6001181033159514e-07,
+          "contrast_over_eps2": -2.0992887999328788e-08,
+          "mixed2_contrast_over_eps2": -2.8535529953265163e-08,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 3.598459504315948e-07,
+          "minus": 3.598446262190693e-07,
+          "contrast_over_eps2": 2.3541556008447054e-06,
+          "mixed2_contrast_over_eps2": 8.552869462061805e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 4.346106312058776e-07,
+          "minus": 4.3449941715815475e-07,
+          "contrast_over_eps2": 0.00019771386261843688,
+          "mixed2_contrast_over_eps2": 0.0007127086402491106,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": 1.0403700548688264e-07,
+          "minus": 1.0305575986126638e-07,
+          "contrast_over_eps2": 0.0017444366677622418,
+          "mixed2_contrast_over_eps2": -0.001160640349167582,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -1.158242345246408e-06,
+          "minus": -1.159001929315541e-06,
+          "contrast_over_eps2": 0.0013503716784588856,
+          "mixed2_contrast_over_eps2": -0.0015901092237091113,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -5.092158310163686e-06,
+          "minus": -5.088368193555385e-06,
+          "contrast_over_eps2": -0.006737985081423916,
+          "mixed2_contrast_over_eps2": 0.002640409741747735,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "TRUNCATED_STRESS_DIAGNOSTIC_ONLY",
+      "stress_mode": "pm2",
+      "damping_rate": 0
+    },
+    "fine-weak-pm1": {
+      "dx": 0.084,
+      "n": 51,
+      "outer_evolved_coordinate": 4.032,
+      "amplitude": 0.00075,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860000461570116,
+        2.86000046166775
+      ],
+      "GH_max": [
+        1.025998484531585e-06,
+        1.025998481005326e-06
+      ],
+      "Hamiltonian_axis_max": [
+        1.565018441877494e-06,
+        1.571701667555275e-06
+      ],
+      "min_density": null,
+      "center_energy_max": [
+        0.0,
+        0.0
+      ],
+      "limited_stages": null,
+      "min_outgoing_cfl_margin": null,
+      "max_mass_balance_defect": null,
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 2.0016043819597617e-07,
+          "minus": 2.0016043819597617e-07,
+          "contrast_over_eps2": 0.0,
+          "mixed2_contrast_over_eps2": 0.0,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 3.5890152468276244e-07,
+          "minus": 3.589015246840527e-07,
+          "contrast_over_eps2": -2.2937652211646453e-12,
+          "mixed2_contrast_over_eps2": -2.6634480452551886e-12,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.550812231824517e-07,
+          "minus": 3.550812096982737e-07,
+          "contrast_over_eps2": 2.3971872005176973e-08,
+          "mixed2_contrast_over_eps2": 1.6480131931517213e-08,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 3.51925028729649e-07,
+          "minus": 3.519251467622092e-07,
+          "contrast_over_eps2": -2.0983566251160617e-07,
+          "mixed2_contrast_over_eps2": -1.7101111155851695e-06,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 5.194927813011108e-07,
+          "minus": 5.19538356102101e-07,
+          "contrast_over_eps2": -8.102186842699406e-05,
+          "mixed2_contrast_over_eps2": 0.0004339481386722142,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": 8.523184651273687e-08,
+          "minus": 8.441749140804592e-08,
+          "contrast_over_eps2": 0.001447742408339455,
+          "mixed2_contrast_over_eps2": -0.0014573092712804063,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -1.3186578243961042e-06,
+          "minus": -1.3204349273654444e-06,
+          "contrast_over_eps2": 0.0031592941677158043,
+          "mixed2_contrast_over_eps2": 0.00021886105010439873,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -4.996276417104662e-06,
+          "minus": -4.992777720651251e-06,
+          "contrast_over_eps2": -0.006219904806064374,
+          "mixed2_contrast_over_eps2": 0.0031584074013625194,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "TRUNCATED_STRESS_DIAGNOSTIC_ONLY",
+      "stress_mode": "pm2",
+      "damping_rate": 1
+    },
+    "fine-weak-fct1": {
+      "dx": 0.084,
+      "n": 51,
+      "outer_evolved_coordinate": 4.032,
+      "amplitude": 0.00075,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.86000045717266,
+        2.860000457269777
+      ],
+      "GH_max": [
+        1.025998479207936e-06,
+        1.025998475704445e-06
+      ],
+      "Hamiltonian_axis_max": [
+        2.026917692842991e-06,
+        2.027051740110425e-06
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        2.726527103133614e-69,
+        3.958201189201014e-69
+      ],
+      "limited_stages": [
+        321,
+        321
+      ],
+      "min_outgoing_cfl_margin": [
+        0.6617507835184318,
+        0.6617507835184318
+      ],
+      "max_mass_balance_defect": [
+        9.524780743151993e-22,
+        1.035369634933762e-21
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 2.0016043819597617e-07,
+          "minus": 2.0016043819597617e-07,
+          "contrast_over_eps2": 0.0,
+          "mixed2_contrast_over_eps2": 0.0,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 3.589015246842214e-07,
+          "minus": 3.5890152468560227e-07,
+          "contrast_over_eps2": -2.4548897106867968e-12,
+          "mixed2_contrast_over_eps2": -2.823443157514334e-12,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.550836165388147e-07,
+          "minus": 3.5508358571593745e-07,
+          "contrast_over_eps2": 5.47962262481959e-08,
+          "mixed2_contrast_over_eps2": 4.730585959140273e-08,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 3.5180808086794857e-07,
+          "minus": 3.5180977533392363e-07,
+          "contrast_over_eps2": -3.012383955667351e-06,
+          "mixed2_contrast_over_eps2": -4.5116095002972496e-06,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 5.017467716986304e-07,
+          "minus": 5.014209582945474e-07,
+          "contrast_over_eps2": 0.0005792238294808048,
+          "mixed2_contrast_over_eps2": 0.0010937040168213176,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -6.021727881139035e-08,
+          "minus": -6.091414167136331e-08,
+          "contrast_over_eps2": 0.0012388673066185997,
+          "mixed2_contrast_over_eps2": -0.0016657631797949897,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -1.4415030186224765e-06,
+          "minus": -1.442775406723576e-06,
+          "contrast_over_eps2": 0.002262023290843393,
+          "mixed2_contrast_over_eps2": -0.0006789163457860634,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -4.665322929694495e-06,
+          "minus": -4.6637565000043575e-06,
+          "contrast_over_eps2": -0.0027847638935773206,
+          "mixed2_contrast_over_eps2": 0.006594709610343022,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY"
+    },
+    "fine-weak-fct0": {
+      "dx": 0.084,
+      "n": 51,
+      "outer_evolved_coordinate": 4.032,
+      "amplitude": 0.00075,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860000452402304,
+        2.860000452493675
+      ],
+      "GH_max": [
+        1.193524224295294e-06,
+        1.193524223771841e-06
+      ],
+      "Hamiltonian_axis_max": [
+        9.44425195819449e-07,
+        9.4687319319082e-07
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        2.805760635765017e-69,
+        4.038222858804099e-69
+      ],
+      "limited_stages": [
+        321,
+        321
+      ],
+      "min_outgoing_cfl_margin": [
+        0.6617507472418646,
+        0.6617507472418646
+      ],
+      "max_mass_balance_defect": [
+        1.221765207974979e-21,
+        1.258523138256089e-21
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 2.0073711522324736e-07,
+          "minus": 2.0073711522324736e-07,
+          "contrast_over_eps2": 0.0,
+          "mixed2_contrast_over_eps2": 0.0,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 3.6000048347465535e-07,
+          "minus": 3.600004834745186e-07,
+          "contrast_over_eps2": 2.430984558619842e-13,
+          "mixed2_contrast_over_eps2": -1.2385503984296213e-13,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.600117948694435e-07,
+          "minus": 3.600118066361255e-07,
+          "contrast_over_eps2": -2.0918545799843714e-08,
+          "mixed2_contrast_over_eps2": -2.8460712097722823e-08,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 3.5984650240437803e-07,
+          "minus": 3.5984518484556423e-07,
+          "contrast_over_eps2": 2.342326780089413e-06,
+          "mixed2_contrast_over_eps2": 8.445361734584377e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 4.3445142543998143e-07,
+          "minus": 4.343416710052162e-07,
+          "contrast_over_eps2": 0.00019511899513813957,
+          "mixed2_contrast_over_eps2": 0.0007096246492381661,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": 1.0678948075737964e-07,
+          "minus": 1.0582568636765474e-07,
+          "contrast_over_eps2": 0.001713412248399828,
+          "mixed2_contrast_over_eps2": -0.0011912393980571014,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -1.149616886013235e-06,
+          "minus": -1.1503647558174984e-06,
+          "contrast_over_eps2": 0.0013295463186905783,
+          "mixed2_contrast_over_eps2": -0.0016114425465379425,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -5.079486938167337e-06,
+          "minus": -5.07574640732446e-06,
+          "contrast_over_eps2": -0.00664983260955968,
+          "mixed2_contrast_over_eps2": 0.0027297091468698534,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY",
+      "stress_mode": "fct",
+      "damping_rate": 0
+    },
+    "coarse-pm0": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860044783050202,
+        2.860044782797921
+      ],
+      "GH_max": [
+        0.002994843107318192,
+        0.002994880800680594
+      ],
+      "Hamiltonian_axis_max": [
+        0.001156846402023029,
+        0.001157714418658754
+      ],
+      "min_density": null,
+      "center_energy_max": [
+        0.0,
+        0.0
+      ],
+      "limited_stages": null,
+      "min_outgoing_cfl_margin": null,
+      "max_mass_balance_defect": null,
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.30568877269278e-05,
+          "minus": 1.3056887726926672e-05,
+          "contrast_over_eps2": 3.134021904840911e-14,
+          "mixed2_contrast_over_eps2": 1.3223125454358799e-14,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 2.3159037314332552e-05,
+          "minus": 2.3159037676709778e-05,
+          "contrast_over_eps2": -1.0066034042510785e-08,
+          "mixed2_contrast_over_eps2": -4.399524232848761e-09,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 2.2947105123009455e-05,
+          "minus": 2.2947005199567203e-05,
+          "contrast_over_eps2": 2.7756511736678115e-06,
+          "mixed2_contrast_over_eps2": -1.018667933664457e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 2.34673205386031e-05,
+          "minus": 2.3469836736362657e-05,
+          "contrast_over_eps2": -6.989438220989507e-05,
+          "mixed2_contrast_over_eps2": 6.349085664854659e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 2.614494187929122e-05,
+          "minus": 2.612216890085929e-05,
+          "contrast_over_eps2": 0.0006325827342203038,
+          "mixed2_contrast_over_eps2": -0.001267946026301556,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -4.317613693601426e-05,
+          "minus": -4.316139423861141e-05,
+          "contrast_over_eps2": -0.0004095193723013641,
+          "mixed2_contrast_over_eps2": -0.0013673162361705138,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.0001291196565627753,
+          "minus": -0.00012906204868833306,
+          "contrast_over_eps2": -0.0016002187345068252,
+          "mixed2_contrast_over_eps2": 0.0010371487118552983,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.0002805344681803922,
+          "minus": -0.00028039565530247934,
+          "contrast_over_eps2": -0.0038559132753577976,
+          "mixed2_contrast_over_eps2": 0.0020973235979336274,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "TRUNCATED_STRESS_DIAGNOSTIC_ONLY",
+      "stress_mode": "pm2",
+      "damping_rate": 0
+    },
+    "coarse-pm1": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.86006057876811,
+        2.860060578483546
+      ],
+      "GH_max": [
+        0.000838894904251308,
+        0.0008389050105158991
+      ],
+      "Hamiltonian_axis_max": [
+        0.0005100650322520206,
+        0.0005112079570945828
+      ],
+      "min_density": null,
+      "center_energy_max": [
+        0.0,
+        0.0
+      ],
+      "limited_stages": null,
+      "min_outgoing_cfl_margin": null,
+      "max_mass_balance_defect": null,
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.1683994316397064e-05,
+          "minus": 1.1683994316443485e-05,
+          "contrast_over_eps2": -1.2894664900367965e-12,
+          "mixed2_contrast_over_eps2": -1.303724877982244e-12,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 1.735046839017712e-05,
+          "minus": 1.7350463552384837e-05,
+          "contrast_over_eps2": 1.3438311897031274e-07,
+          "mixed2_contrast_over_eps2": 1.4048028470608478e-07,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 3.0938601636479753e-06,
+          "minus": 3.094712362742921e-06,
+          "contrast_over_eps2": -2.367219708182841e-05,
+          "mixed2_contrast_over_eps2": -3.6651157225152214e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": -1.3942392960637022e-05,
+          "minus": -1.3945818458455142e-05,
+          "contrast_over_eps2": 9.515271716999418e-05,
+          "mixed2_contrast_over_eps2": 0.00022862451610013214,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 5.7818793033481454e-05,
+          "minus": 5.7814954577257116e-05,
+          "contrast_over_eps2": 0.00010662378400938806,
+          "mixed2_contrast_over_eps2": -0.001793812135853255,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -4.836222993864204e-05,
+          "minus": -4.832206084566836e-05,
+          "contrast_over_eps2": -0.0011158081381579365,
+          "mixed2_contrast_over_eps2": -0.0020722426614427384,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.00020238460244128501,
+          "minus": -0.00020228316244398487,
+          "contrast_over_eps2": -0.002817777702781711,
+          "mixed2_contrast_over_eps2": -0.00017946260312673323,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.00045419030503123143,
+          "minus": -0.00045395749353025275,
+          "contrast_over_eps2": -0.006466986138296831,
+          "mixed2_contrast_over_eps2": -0.0005153303718494654,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "TRUNCATED_STRESS_DIAGNOSTIC_ONLY",
+      "stress_mode": "pm2",
+      "damping_rate": 1
+    },
+    "coarse-fct0": {
+      "dx": 0.168,
+      "n": 24,
+      "outer_evolved_coordinate": 3.528,
+      "amplitude": 0.006,
+      "duration": 2.86,
+      "cfl": 0.32,
+      "final_tau": [
+        2.860041017180854,
+        2.860041014118081
+      ],
+      "GH_max": [
+        0.002996765483482134,
+        0.002996791441168318
+      ],
+      "Hamiltonian_axis_max": [
+        0.001000473032278917,
+        0.001001373384415642
+      ],
+      "min_density": [
+        0.0,
+        0.0
+      ],
+      "center_energy_max": [
+        5.442386780255647e-30,
+        5.361063973180539e-30
+      ],
+      "limited_stages": [
+        162,
+        162
+      ],
+      "min_outgoing_cfl_margin": [
+        0.5747745774599058,
+        0.5747745774606068
+      ],
+      "max_mass_balance_defect": [
+        2.125711972876186e-20,
+        1.89955728532908e-20
+      ],
+      "samples": [
+        {
+          "tau": 0.6,
+          "plus": 1.3056887726973689e-05,
+          "minus": 1.3056887726972745e-05,
+          "contrast_over_eps2": 2.6210963978924738e-14,
+          "mixed2_contrast_over_eps2": 1.9293528243014617e-14,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.25,
+          "plus": 2.3159034803132964e-05,
+          "minus": 2.315903513925676e-05,
+          "contrast_over_eps2": -9.336772085668864e-09,
+          "mixed2_contrast_over_eps2": -3.6081491617551372e-09,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 1.75,
+          "plus": 2.2948444480621936e-05,
+          "minus": 2.2948352040829408e-05,
+          "contrast_over_eps2": 2.5677720146804835e-06,
+          "mixed2_contrast_over_eps2": -1.0305962312960934e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.0,
+          "plus": 2.3451795410780718e-05,
+          "minus": 2.3454188431191704e-05,
+          "contrast_over_eps2": -6.647278919406009e-05,
+          "mixed2_contrast_over_eps2": 6.694124523147324e-05,
+          "reference_2pm": -0.0
+        },
+        {
+          "tau": 2.4,
+          "plus": 2.6542620964584105e-05,
+          "minus": 2.6522709303723213e-05,
+          "contrast_over_eps2": 0.000553101690580335,
+          "mixed2_contrast_over_eps2": -0.0013534923477333813,
+          "reference_2pm": 6.279926214003477e-06
+        },
+        {
+          "tau": 2.55,
+          "plus": -4.0922167770945735e-05,
+          "minus": -4.0904572302524415e-05,
+          "contrast_over_eps2": -0.0004887630117033284,
+          "mixed2_contrast_over_eps2": -0.00144261548058172,
+          "reference_2pm": 0.0009508316355699199
+        },
+        {
+          "tau": 2.65,
+          "plus": -0.00012528386284666528,
+          "minus": -0.00012522797476930068,
+          "contrast_over_eps2": -0.0015524465934611774,
+          "mixed2_contrast_over_eps2": 0.0011016483751444123,
+          "reference_2pm": 0.0035130503829559436
+        },
+        {
+          "tau": 2.8,
+          "plus": -0.00027663105719251564,
+          "minus": -0.00027650231931088576,
+          "contrast_over_eps2": -0.0035760522674968013,
+          "mixed2_contrast_over_eps2": 0.002406635801091459,
+          "reference_2pm": -0.006881713891673903
+        }
+      ],
+      "interpretation": "LOCAL_NUMERICAL_QUALIFICATION_ONLY",
+      "stress_mode": "fct",
+      "damping_rate": 0
+    }
+  },
+  "tensor_same_ssprk3": [
+    "dx=0.168 n=24 tensor_L2_Ezz=+2.078501721022e-03 tensor_L4_Ezz=-3.813865500811e-03 compatible=-5.788723314500e-03 retarded=-6.881713891674e-03",
+    "dx=0.112 n=35 tensor_L2_Ezz=+3.249340318358e-03 tensor_L4_Ezz=-5.715550816650e-03 compatible=-7.496416764751e-03 retarded=-6.881713891674e-03",
+    "dx=0.084 n=51 tensor_L2_Ezz=+2.599395241722e-03 tensor_L4_Ezz=-6.759797039951e-03 compatible=-7.988511310712e-03 retarded=-6.881713891674e-03"
+  ],
+  "manufactured_gauge": [
+    {
+      "dx": 0.168,
+      "standard_curvature": -4.424257829854525,
+      "compatible_curvature": 0.0
+    },
+    {
+      "dx": 0.084,
+      "standard_curvature": -0.34805073910811757,
+      "compatible_curvature": 1.4210854715202004e-13
+    }
+  ]
+}

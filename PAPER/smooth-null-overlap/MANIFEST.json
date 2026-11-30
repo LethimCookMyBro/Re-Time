@@ -1,0 +1,49 @@
+[
+  {
+    "file": "luk-rodnianski-2009.08968v1.pdf",
+    "source": "https://arxiv.org/pdf/2009.08968v1",
+    "doi": "10.48550/arXiv.2009.08968",
+    "year": 2020,
+    "title": "High-frequency limits and null dust shell solutions in general relativity",
+    "authors": [
+      "Jonathan Luk",
+      "Igor Rodnianski"
+    ],
+    "edition": "arXiv v1",
+    "status": "SAVED_AND_REOPENED",
+    "pages": 95,
+    "bytes": 1031311,
+    "sha256": "707c78eaa5a69206e3905ac6277529e20ee8daad7aa090735333747666b92dce"
+  },
+  {
+    "file": "exposito-patino-cardoso-ruter-2607.15761v1.pdf",
+    "source": "https://arxiv.org/pdf/2607.15761v1",
+    "doi": "10.48550/arXiv.2607.15761",
+    "year": 2026,
+    "title": "The weight of light: colliding pulses of radiation in General Relativity",
+    "authors": [
+      "Jorge Exposito Patino",
+      "Vitor Cardoso",
+      "Hannes R. Ruter"
+    ],
+    "edition": "arXiv v1",
+    "status": "SAVED_AND_REOPENED",
+    "pages": 9,
+    "bytes": 1074304,
+    "sha256": "b30147e5ce7190d87ae16cbd05c2fd27682a2bea3b0526f185f09971083efdc0"
+  },
+  {
+    "file": "tsoubelis-wang-1991.pdf",
+    "source": "https://www.researchgate.net/profile/Dimitri-Tsoubelis/publication/252411013_On_the_gravitational_interaction_of_plane_symmetric_clouds_of_null_dust/links/53f58c400cf22be01c3f8852/On-the-gravitational-interaction-of-plane-symmetric-clouds-of-null-dust.pdf",
+    "doi": "10.1063/1.529377",
+    "year": 1991,
+    "title": "On the gravitational interaction of plane symmetric clouds of null dust",
+    "authors": [
+      "Dimitri Tsoubelis",
+      "Anzhong Wang"
+    ],
+    "edition": "author-uploaded copy",
+    "status": "NOT_SAVED",
+    "detail": "HTTP Error 403: Forbidden"
+  }
+]

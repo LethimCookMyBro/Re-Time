@@ -1,0 +1,175 @@
+{
+  "orbit_identity": {
+    "kerr_ergoregion": [
+      {
+        "step": 0.002,
+        "gtt": 0.11001397840371085,
+        "axial_norm": 4.563902756525349,
+        "ray_angle": 0.07778982738592688,
+        "null_ricci": 2.638368440345679e-07,
+        "angle_ricci": 2.6024546866121323e-07,
+        "absolute_residual": 3.591375373354659e-09,
+        "clock_ray_energy": 0.060859411860691284
+      },
+      {
+        "step": 0.001,
+        "gtt": 0.11001397840371085,
+        "axial_norm": 4.563902756525349,
+        "ray_angle": 0.07778982738592688,
+        "null_ricci": 6.59620353383203e-08,
+        "angle_ricci": 6.507295868818375e-08,
+        "absolute_residual": 8.89076650136552e-10,
+        "clock_ray_energy": 0.060859411860691284
+      },
+      {
+        "step": 0.0005,
+        "gtt": 0.11001397840371085,
+        "axial_norm": 4.563902756525349,
+        "ray_angle": 0.07778982738592688,
+        "null_ricci": 1.632512070605481e-08,
+        "angle_ricci": 1.602891896990144e-08,
+        "absolute_residual": 2.962017361533692e-10,
+        "clock_ray_energy": 0.060859411860691284
+      }
+    ],
+    "infinite_Class_III": [
+      {
+        "step": 0.002,
+        "gtt": 2.77006795287675,
+        "axial_norm": -0.23621528918184842,
+        "ray_angle": -1.6006226069935667,
+        "null_ricci": 7.700293255536234e-08,
+        "angle_ricci": 3.4805890600231315e-09,
+        "absolute_residual": 7.35223434953392e-08,
+        "clock_ray_energy": 1.9307310163703464
+      },
+      {
+        "step": 0.001,
+        "gtt": 2.77006795287675,
+        "axial_norm": -0.23621528918184842,
+        "ray_angle": -1.6006226069935667,
+        "null_ricci": 2.0349311940435647e-08,
+        "angle_ricci": -4.1824469998452685e-09,
+        "absolute_residual": 2.4531758940280915e-08,
+        "clock_ray_energy": 1.9307310163703464
+      },
+      {
+        "step": 0.0005,
+        "gtt": 2.77006795287675,
+        "axial_norm": -0.23621528918184842,
+        "ray_angle": -1.6006226069935667,
+        "null_ricci": 5.273835521550795e-09,
+        "angle_ricci": -2.5866412185771015e-08,
+        "absolute_residual": 3.1140247707321807e-08,
+        "clock_ray_energy": 1.9307310163703464
+      }
+    ],
+    "singular_Bonnor": [
+      {
+        "step": 0.002,
+        "gtt": -1.0,
+        "axial_norm": -0.662666395277834,
+        "ray_angle": -1.8997391781278457,
+        "null_ricci": 1.9027183089729218,
+        "angle_ricci": 1.90265741526796,
+        "absolute_residual": 6.089370496176194e-05,
+        "clock_ray_energy": 0.7571075011912493
+      },
+      {
+        "step": 0.001,
+        "gtt": -1.0,
+        "axial_norm": -0.662666395277834,
+        "ray_angle": -1.8997391781278457,
+        "null_ricci": 1.902707463032912,
+        "angle_ricci": 1.902692239336342,
+        "absolute_residual": 1.522369657003253e-05,
+        "clock_ray_energy": 0.7571075011912493
+      },
+      {
+        "step": 0.0005,
+        "gtt": -1.0,
+        "axial_norm": -0.662666395277834,
+        "ray_angle": -1.8997391781278457,
+        "null_ricci": 1.9027047512501472,
+        "angle_ricci": 1.9027009443400447,
+        "absolute_residual": 3.806910102488459e-06,
+        "clock_ray_energy": 0.7571075011912493
+      }
+    ],
+    "softened_Bonnor": [
+      {
+        "step": 0.002,
+        "gtt": -1.0,
+        "axial_norm": -0.09259259259259256,
+        "ray_angle": -1.633407958976864,
+        "null_ricci": -3.27471749483239,
+        "angle_ricci": -3.2747263364665526,
+        "absolute_residual": 8.841634162592982e-06,
+        "clock_ray_energy": 0.7057212280843418
+      },
+      {
+        "step": 0.001,
+        "gtt": -1.0,
+        "axial_norm": -0.09259259259259256,
+        "ray_angle": -1.633407958976864,
+        "null_ricci": -3.274723649494744,
+        "angle_ricci": -3.2747258598169493,
+        "absolute_residual": 2.2103222052649585e-06,
+        "clock_ray_energy": 0.7057212280843418
+      },
+      {
+        "step": 0.0005,
+        "gtt": -1.0,
+        "axial_norm": -0.09259259259259256,
+        "ray_angle": -1.633407958976864,
+        "null_ricci": -3.2747251887211797,
+        "angle_ricci": -3.2747257413866167,
+        "absolute_residual": 5.52665436970301e-07,
+        "clock_ray_energy": 0.7057212280843418
+      }
+    ]
+  },
+  "soft_core": [
+    {
+      "epsilon_over_m": 0.35,
+      "witness_r_over_m": 0.4949747468305833,
+      "max_N_over_r": 3.142042281304086,
+      "axial_norm_at_stress_witness": -0.9643726379440668,
+      "null_ricci_min_unit_dust_energy": -20.033743795887563,
+      "null_ricci_min_times_positive_base_factor": -30.228019100475766
+    },
+    {
+      "epsilon_over_m": 0.5,
+      "witness_r_over_m": 0.7071067811865476,
+      "max_N_over_r": 1.539600717839002,
+      "axial_norm_at_stress_witness": -0.09259259259259256,
+      "null_ricci_min_unit_dust_energy": -6.575193920130123,
+      "null_ricci_min_times_positive_base_factor": -7.257747386024228
+    },
+    {
+      "epsilon_over_m": 0.75,
+      "witness_r_over_m": 1.0606601717798214,
+      "max_N_over_r": 0.6842669857062231,
+      "axial_norm_at_stress_witness": 0.8616255144032925,
+      "null_ricci_min_unit_dust_energy": -1.4059311868518336,
+      "null_ricci_min_times_positive_base_factor": -1.4336291132887367
+    },
+    {
+      "epsilon_over_m": 1.0,
+      "witness_r_over_m": 1.4142135623730951,
+      "max_N_over_r": 0.3849001794597505,
+      "axial_norm_at_stress_witness": 1.8518518518518523,
+      "null_ricci_min_unit_dust_energy": -0.450817779160635,
+      "null_ricci_min_times_positive_base_factor": -0.45360921162651424
+    }
+  ],
+  "noncircular_twist_control": {
+    "full_ricci": 0.06845,
+    "positive_twist_square": 0.06845,
+    "error": 0.0
+  },
+  "Class_III_ring_angle_overshoot": 0.029826280198670174,
+  "Class_III_path_C0_fraction_bound": 0.009950002475124996,
+  "classical_circular_regular_isolated_NEC_gate": "EXCLUDED_BY_MAXIMUM_PRINCIPLE",
+  "physical_independent_bit": "NOT_DEMONSTRATED"
+}

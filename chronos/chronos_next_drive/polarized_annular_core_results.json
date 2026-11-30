@@ -1,0 +1,128 @@
+{
+  "annulus_poisson_normalization": {
+    "kappa": 0.4,
+    "epsilon": 0.6,
+    "minimum_angular_density": 0.4,
+    "inner_radius": 2.0,
+    "outer_radius": 2.8,
+    "S_for_lens": 7.630932670259592,
+    "max_absolute_poisson_error": 6.661338147750939e-16,
+    "radii_are_normalization_test_not_nonlinear_causal_aperture": true
+  },
+  "fixed_sign": {
+    "kappa": 0.4,
+    "spectral_samples": [
+      1.034784955724939,
+      1.0201053820378414,
+      1.0116120847659071
+    ],
+    "incident_focus_coordinate": 2.3434230971577845,
+    "both_pulses_off_at_central_focus": true,
+    "polarity_cases": [
+      {
+        "polarity": "ALIGNED",
+        "k": 2.040210764075683,
+        "kasner_exponents": [
+          0.4415326547994164,
+          -0.2904618719312086,
+          0.8489292171317923
+        ],
+        "scaled_kretschmann": 1.7419810404143556,
+        "optical_integrability_margin": 0.27050960842472893
+      },
+      {
+        "polarity": "OPPOSITE",
+        "k": 0.0,
+        "kasner_exponents": [
+          -0.3333333333333333,
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "scaled_kretschmann": 2.3703703703703702,
+        "optical_integrability_margin": 0.25
+      }
+    ]
+  },
+  "engineered_plane": {
+    "abel_plateau_start": 0.42,
+    "open_focus_strip_abs_z_below": 0.16000000000000003,
+    "exact_k_on_strip": 1,
+    "normalized_incoming_tide_at_x": [
+      {
+        "x": 0.48,
+        "h_over_W_squared": 3.5033241256558894
+      },
+      {
+        "x": 0.5,
+        "h_over_W_squared": 2.505129165139298
+      },
+      {
+        "x": 0.6,
+        "h_over_W_squared": 0.36299470252330585
+      },
+      {
+        "x": 0.75,
+        "h_over_W_squared": -1.3182627419590378
+      },
+      {
+        "x": 0.9,
+        "h_over_W_squared": -9.723737008778407
+      }
+    ],
+    "even_remainder_samples": [
+      {
+        "F": 0.01,
+        "W": 2.0988257691862833,
+        "W_minus_W0_over_F_squared": 3.1117340863007215
+      },
+      {
+        "F": 0.005,
+        "W": 2.0985923521497334,
+        "W_minus_W0_over_F_squared": 3.110254883207375
+      },
+      {
+        "F": 0.0025,
+        "W": 2.0985340325613606,
+        "W_minus_W0_over_F_squared": 3.1098853931865733
+      }
+    ],
+    "normalized_aperture_lower_bounds": [
+      {
+        "F": 0.0001,
+        "dY_lower": 4.605170185988091
+      },
+      {
+        "F": 1e-06,
+        "dY_lower": 9.210340371976184
+      },
+      {
+        "F": 1e-08,
+        "dY_lower": 13.815510557964274
+      }
+    ],
+    "detuned_aperture_power": [
+      {
+        "detuning": 0.2,
+        "delta": 0.010000000000000002,
+        "truncated_integral": 12.322881491876496,
+        "full_integral": 95.49925860214358
+      },
+      {
+        "detuning": 0.1,
+        "delta": 0.0025000000000000005,
+        "truncated_integral": 13.424203454201155,
+        "full_integral": 395.42123786277546
+      },
+      {
+        "detuning": 0.05,
+        "delta": 0.0006250000000000001,
+        "truncated_integral": 13.716499381749841,
+        "full_integral": 1595.4014508328517
+      }
+    ],
+    "finite_hollow_certificate_at_regular_limit": false
+  },
+  "finite_annular_source_stress_overlap": "NOT_EVOLVED",
+  "noncompact_plane_extension_only": true,
+  "physical_earlier_bit": "NOT_DEMONSTRATED"
+}

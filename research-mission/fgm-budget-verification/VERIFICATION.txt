@@ -1,0 +1,445 @@
+CHRONOS-X: exact classical dihole optical paths and first-order conditional FGM opening budget
+Root: .
+MODIFIED_FILE: ./chronos/chronos_next_drive/fgm_budget.py
+DIFF_FILE: ./research-mission/fgm-budget-verification/DIFF_FILE.patch
+VERIFICATION: ./research-mission/fgm-budget-verification/VERIFICATION.txt
+ROLLBACK: ./research-mission/fgm-budget-verification/ROLLBACK.sh
+BASELINE COMMAND: python -m unittest discover -s chronos/chronos_next_drive -p test_*.py
+...............................
+----------------------------------------------------------------------
+Ran 31 tests in 1.949s
+
+OK
+EXIT: 0
+MODIFIED/GENERATE COMMAND: python chronos/chronos_next_drive/fgm_budget.py --output chronos/chronos_next_drive/fgm_budget_results.json
+{
+  "scope": "exact classical dihole trial-path times, plus conditional leading round RN FGM opening; no dynamical matching or measured time travel",
+  "dimensionless_applicability": {
+    "G_times_c_over_m2": 1e-08,
+    "G_N_mu": 0.0005000000000000004,
+    "mu_times_m2": 100000.00000000009,
+    "round_kappa": 0.23437499999999994,
+    "kappa_center_separation_for_nominal_case": 46.874999999999986
+  },
+  "scales": [
+    {
+      "weyl_center_separation": 60,
+      "axis_exterior": 63.885104104103846,
+      "axis_shapiro_excess_over_chord": 11.885104104103846,
+      "matched_xmid": 38.22495229240564,
+      "log_opening": -29.568891967423273,
+      "nominal_throat": 270.800867876831,
+      "nominal_throat_over_weyl_center_separation": 4.5133477979471825
+    },
+    {
+      "weyl_center_separation": 200,
+      "axis_exterior": 208.9205939945939,
+      "axis_shapiro_excess_over_chord": 16.9205939945939,
+      "matched_xmid": 110.74269723765067,
+      "log_opening": -46.565238438965075,
+      "nominal_throat": 415.8363577673211,
+      "nominal_throat_over_weyl_center_separation": 2.0791817888366055
+    },
+    {
+      "weyl_center_separation": 600,
+      "axis_exterior": 614.0620151944934,
+      "axis_shapiro_excess_over_chord": 22.06201519449337,
+      "matched_xmid": 313.3134078376004,
+      "log_opening": -94.04274873582827,
+      "nominal_throat": 820.9777789672204,
+      "nominal_throat_over_weyl_center_separation": 1.3682962982787006
+    },
+    {
+      "weyl_center_separation": 2000,
+      "axis_exterior": 2021.6569698114286,
+      "axis_shapiro_excess_over_chord": 29.656969811428553,
+      "matched_xmid": 1017.110885146068,
+      "log_opening": -258.9952824800003,
+      "nominal_throat": 2228.5727335841557,
+      "nominal_throat_over_weyl_center_separation": 1.114286366792078
+    }
+  ],
+  "central_and_outer_conic_factors": [
+    0.998,
+    0.9978363320879551
+  ],
+  "nominal": {
+    "a": 100,
+    "m": 1,
+    "b": 0.6,
+    "rn_cut_proxy": 5,
+    "theta": 0.4,
+    "rho": 1.5400498475390876,
+    "z_abs": 96.31575602398846,
+    "clock_lapse": 0.7864166647112789,
+    "exact_classical_killing_surface_gravity": 0.2306353275905432,
+    "bow_heights": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0,
+      32.0
+    ],
+    "trial_return_times": [
+      209.7396592862692,
+      209.73594009462255,
+      209.73896726337824,
+      209.7652551709122,
+      209.89866708616796,
+      210.48716804778758,
+      212.9241818334505,
+      222.45231438342194
+    ],
+    "max_32_64_node_time_difference": 5.684341886080802e-14,
+    "shortest_examined_return": 209.73594009462255,
+    "matched_midpoint_tortoise_values": [
+      110.7661894754035,
+      110.74269723765067,
+      110.70315573577459,
+      110.66813474773633
+    ],
+    "opening_w": 5.9837562960171176e-21,
+    "nominal_throat_time": 415.8363577673211,
+    "last_feature_budget": 1.0,
+    "decode_budget": 0.25,
+    "nominal_required_clock_advance": 626.8222978619436,
+    "nominal_required_clock_advance_station_proper": 492.94350085124955
+  },
+  "positive_uniform_affine_pulse": {
+    "beta": 0.7499999999999999,
+    "critical_ratio_nominal_angle": 2.321053596088646,
+    "angles": [
+      0.25,
+      0.4,
+      1.5707963267948966,
+      3.141592653589793
+    ],
+    "critical_total_affine_I_over_string_magnitude": [
+      2.977189725919834,
+      2.321053596088646,
+      0.8009380526428804,
+      0.505129816068147
+    ],
+    "extra_throat_time_at_half_local_closure": 5.914855940778201,
+    "narrow_killing_mass_to_close_early": 1.8164538351592437e-21,
+    "narrow_killing_mass_to_close_late": 3.3999808536454766e-10,
+    "critical_early_leak_fraction_of_shell_dm": 1.8164538351592438e-19
+  },
+  "frozen_physical_anchor_control": {
+    "standalone_RN_static_shell_rate": 0.9987591507815291,
+    "R": 10,
+    "delta_m": 0.01,
+    "z_over_w": 0.5003104048874487,
+    "zero_dwell_margin": 627.0806118570626,
+    "critical_dwell": 504736.98983484606,
+    "relative_stationary_HH_chiral_mismatch": 0.0024801587301588324
+  }
+}
+EXIT: 0
+
+MODIFIED/DIFF COMMAND: git apply --check --reverse research-mission/fgm-budget-verification/DIFF_FILE.patch
+EXIT: 0
+
+MODIFIED/REPLAY COMMAND: python chronos/chronos_next_drive/fgm_budget.py --output research-mission/fgm-budget-verification/replay.json
+{
+  "scope": "exact classical dihole trial-path times, plus conditional leading round RN FGM opening; no dynamical matching or measured time travel",
+  "dimensionless_applicability": {
+    "G_times_c_over_m2": 1e-08,
+    "G_N_mu": 0.0005000000000000004,
+    "mu_times_m2": 100000.00000000009,
+    "round_kappa": 0.23437499999999994,
+    "kappa_center_separation_for_nominal_case": 46.874999999999986
+  },
+  "scales": [
+    {
+      "weyl_center_separation": 60,
+      "axis_exterior": 63.885104104103846,
+      "axis_shapiro_excess_over_chord": 11.885104104103846,
+      "matched_xmid": 38.22495229240564,
+      "log_opening": -29.568891967423273,
+      "nominal_throat": 270.800867876831,
+      "nominal_throat_over_weyl_center_separation": 4.5133477979471825
+    },
+    {
+      "weyl_center_separation": 200,
+      "axis_exterior": 208.9205939945939,
+      "axis_shapiro_excess_over_chord": 16.9205939945939,
+      "matched_xmid": 110.74269723765067,
+      "log_opening": -46.565238438965075,
+      "nominal_throat": 415.8363577673211,
+      "nominal_throat_over_weyl_center_separation": 2.0791817888366055
+    },
+    {
+      "weyl_center_separation": 600,
+      "axis_exterior": 614.0620151944934,
+      "axis_shapiro_excess_over_chord": 22.06201519449337,
+      "matched_xmid": 313.3134078376004,
+      "log_opening": -94.04274873582827,
+      "nominal_throat": 820.9777789672204,
+      "nominal_throat_over_weyl_center_separation": 1.3682962982787006
+    },
+    {
+      "weyl_center_separation": 2000,
+      "axis_exterior": 2021.6569698114286,
+      "axis_shapiro_excess_over_chord": 29.656969811428553,
+      "matched_xmid": 1017.110885146068,
+      "log_opening": -258.9952824800003,
+      "nominal_throat": 2228.5727335841557,
+      "nominal_throat_over_weyl_center_separation": 1.114286366792078
+    }
+  ],
+  "central_and_outer_conic_factors": [
+    0.998,
+    0.9978363320879551
+  ],
+  "nominal": {
+    "a": 100,
+    "m": 1,
+    "b": 0.6,
+    "rn_cut_proxy": 5,
+    "theta": 0.4,
+    "rho": 1.5400498475390876,
+    "z_abs": 96.31575602398846,
+    "clock_lapse": 0.7864166647112789,
+    "exact_classical_killing_surface_gravity": 0.2306353275905432,
+    "bow_heights": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0,
+      32.0
+    ],
+    "trial_return_times": [
+      209.7396592862692,
+      209.73594009462255,
+      209.73896726337824,
+      209.7652551709122,
+      209.89866708616796,
+      210.48716804778758,
+      212.9241818334505,
+      222.45231438342194
+    ],
+    "max_32_64_node_time_difference": 5.684341886080802e-14,
+    "shortest_examined_return": 209.73594009462255,
+    "matched_midpoint_tortoise_values": [
+      110.7661894754035,
+      110.74269723765067,
+      110.70315573577459,
+      110.66813474773633
+    ],
+    "opening_w": 5.9837562960171176e-21,
+    "nominal_throat_time": 415.8363577673211,
+    "last_feature_budget": 1.0,
+    "decode_budget": 0.25,
+    "nominal_required_clock_advance": 626.8222978619436,
+    "nominal_required_clock_advance_station_proper": 492.94350085124955
+  },
+  "positive_uniform_affine_pulse": {
+    "beta": 0.7499999999999999,
+    "critical_ratio_nominal_angle": 2.321053596088646,
+    "angles": [
+      0.25,
+      0.4,
+      1.5707963267948966,
+      3.141592653589793
+    ],
+    "critical_total_affine_I_over_string_magnitude": [
+      2.977189725919834,
+      2.321053596088646,
+      0.8009380526428804,
+      0.505129816068147
+    ],
+    "extra_throat_time_at_half_local_closure": 5.914855940778201,
+    "narrow_killing_mass_to_close_early": 1.8164538351592437e-21,
+    "narrow_killing_mass_to_close_late": 3.3999808536454766e-10,
+    "critical_early_leak_fraction_of_shell_dm": 1.8164538351592438e-19
+  },
+  "frozen_physical_anchor_control": {
+    "standalone_RN_static_shell_rate": 0.9987591507815291,
+    "R": 10,
+    "delta_m": 0.01,
+    "z_over_w": 0.5003104048874487,
+    "zero_dwell_margin": 627.0806118570626,
+    "critical_dwell": 504736.98983484606,
+    "relative_stationary_HH_chiral_mismatch": 0.0024801587301588324
+  }
+}
+EXIT: 0
+
+Replayed JSON bytes match SHA-256 CDCBE176491F2AEBC20259077DCFB78762A05BC1B7BCE7F027CAB01B6AA373A8.
+MODIFIED/SPHERICAL-ACTUATOR COMMAND: $act | python
+import re
+from pathlib import Path
+p=Path("chronos/chronos_next_drive/LOCAL_ACTUATOR_FLUX.md")
+code=re.search(chr(96)*3+"python\\n(.*?)\\n"+chr(96)*3,p.read_text(encoding="utf-8"),re.S).group(1)
+exec(compile(code,str(p),"exec"))
+400 junction_max 6.409e-14 R,m,E 12.283449805424 1.013250292596 0.205460795911 dv,dtau 0.225054855461 0.120895989073
+800 junction_max 4.968e-15 R,m,E 12.283449805424 1.013250292596 0.205460795911 dv,dtau 0.225054855471 0.120895989080
+1600 junction_max 3.081e-15 R,m,E 12.283449805424 1.013250292596 0.205460795911 dv,dtau 0.225054855472 0.120895989080
+EXIT: 0
+
+MODIFIED/RESEARCH COMMAND: python -m unittest discover -s chronos/chronos_next_drive -p test_*.py -v
+test_affine_dirichlet_equality (test_abel_clearance.ClearanceTests.test_affine_dirichlet_equality) ... ok
+test_affine_static (test_abel_clearance.ClearanceTests.test_affine_static) ... ok
+test_archive_fixed_observer_changes_interpretation (test_abel_clearance.ClearanceTests.test_archive_fixed_observer_changes_interpretation) ... ok
+test_cross_ramp_quadrature (test_abel_clearance.ClearanceTests.test_cross_ramp_quadrature) ... ok
+test_curved_nonaffine_dirichlet_identity (test_abel_clearance.ClearanceTests.test_curved_nonaffine_dirichlet_identity) ... ok
+test_fixed_exterior_asymptotic (test_abel_clearance.ClearanceTests.test_fixed_exterior_asymptotic) ... ok
+test_infeasible_inputs_do_not_turn_into_positive_bounds (test_abel_clearance.ClearanceTests.test_infeasible_inputs_do_not_turn_into_positive_bounds) ... ok
+test_peak_gate_inverts_and_is_scale_invariant (test_abel_clearance.ClearanceTests.test_peak_gate_inverts_and_is_scale_invariant) ... ok
+test_prescribed_fixed_point_has_longer_exterior_lap (test_abel_clearance.ClearanceTests.test_prescribed_fixed_point_has_longer_exterior_lap) ... ok
+test_wrong_archive_rejected (test_abel_clearance.ClearanceTests.test_wrong_archive_rejected) ... ok
+test_both_leg_kernels_against_moving_crossing (test_fermion_forcing.RetardedTests.test_both_leg_kernels_against_moving_crossing) ... ok
+test_exact_two_step_subharmonic_recurrence (test_fermion_forcing.RetardedTests.test_exact_two_step_subharmonic_recurrence) ... ok
+test_fundamental_memory_but_only_second_harmonic_grows_linearly (test_fermion_forcing.RetardedTests.test_fundamental_memory_but_only_second_harmonic_grows_linearly) ... ok
+test_linear_retarded_sum_against_nonlinear_schwarzian_transport (test_fermion_forcing.RetardedTests.test_linear_retarded_sum_against_nonlinear_schwarzian_transport) ... ok
+test_shell_local_front_and_all_time_linear_bound (test_fermion_forcing.RetardedTests.test_shell_local_front_and_all_time_linear_bound) ... ok
+test_angular_helmholtz_and_positive_pulse_closure (test_fgm_budget.FgmTests.test_angular_helmholtz_and_positive_pulse_closure) ... ok
+test_area_embedding_invariant_under_length_rescaling (test_fgm_budget.FgmTests.test_area_embedding_invariant_under_length_rescaling) ... ok
+test_exact_axial_antiderivative_against_full_metric (test_fgm_budget.FgmTests.test_exact_axial_antiderivative_against_full_metric) ... ok
+test_frozen_dwell_is_only_a_conditional_sign_control (test_fgm_budget.FgmTests.test_frozen_dwell_is_only_a_conditional_sign_control) ... ok
+test_neutral_limit_and_off_axis_optical_control (test_fgm_budget.FgmTests.test_neutral_limit_and_off_axis_optical_control) ... ok
+test_tortoise_gauge_and_cut_translation (test_fgm_budget.FgmTests.test_tortoise_gauge_and_cut_translation) ... ok
+test_check_alternate_geometry_and_continuum_limit (test_frozen_endpoint.FrozenEndpointTests.test_check_alternate_geometry_and_continuum_limit) ... ok
+test_d_rescaling (test_frozen_endpoint.FrozenEndpointTests.test_d_rescaling) ... ok
+test_disallowed_axial_branch (test_frozen_endpoint.FrozenEndpointTests.test_disallowed_axial_branch) ... ok
+test_zero_exact_and_slope (test_frozen_endpoint.FrozenEndpointTests.test_zero_exact_and_slope) ... ok
+test_harmonic_against_direct_moving_crossing (test_shell_front.ShellFrontTests.test_harmonic_against_direct_moving_crossing) ... ok
+test_harmonic_zero_frequency_limits_to_static_echo_change (test_shell_front.ShellFrontTests.test_harmonic_zero_frequency_limits_to_static_echo_change) ... ok
+test_inside_clock_is_a_sign_inversion_control_not_a_past_return (test_shell_front.ShellFrontTests.test_inside_clock_is_a_sign_inversion_control_not_a_past_return) ... ok
+test_two_physical_dust_trajectories_and_both_comparators (test_shell_front.ShellFrontTests.test_two_physical_dust_trajectories_and_both_comparators) ... ok
+test_units_and_out_of_domain (test_shell_front.ShellFrontTests.test_units_and_out_of_domain) ... ok
+test_coordinate_relabel_removes_apparent_loop_shift (test_two_mouth.TwoMouthTests.test_coordinate_relabel_removes_apparent_loop_shift) ... ok
+test_dark_receipts_before_physical_source_even_if_launch_earlier (test_two_mouth.TwoMouthTests.test_dark_receipts_before_physical_source_even_if_launch_earlier) ... ok
+test_parity_solver_satisfies_unreduced_asymmetric_rows_with_j (test_two_mouth.TwoMouthTests.test_parity_solver_satisfies_unreduced_asymmetric_rows_with_j) ... ok
+test_r1_even_against_causal_convolution (test_two_mouth.TwoMouthTests.test_r1_even_against_causal_convolution) ... ok
+test_rejected_discretization_false_growing_root (test_two_mouth.TwoMouthTests.test_rejected_discretization_false_growing_root) ... ok
+test_shell_harmonic_two_clock_norms_and_finite_receipt (test_two_mouth.TwoMouthTests.test_shell_harmonic_two_clock_norms_and_finite_receipt) ... ok
+test_trapezoid_short_run_separate_time_domain_oracle (test_two_mouth.TwoMouthTests.test_trapezoid_short_run_separate_time_domain_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 2.478s
+
+OK
+EXIT: 0
+
+MODIFIED/LEGACY COMMAND: python -m unittest discover -s chronos -p test_*.py
+...............................................................
+----------------------------------------------------------------------
+Ran 63 tests in 20.869s
+
+OK
+EXIT: 0
+
+MODIFIED/CATALOG COMMAND: npm.cmd --prefix chronos-x test
+
+> chronos-x@1.0.0 test
+> node --test tests/data.test.mjs
+
+TAP version 13
+# Subtest: catalog and generated track exactly the approved source inventory
+ok 1 - catalog and generated track exactly the approved source inventory
+  ---
+  duration_ms: 296.2939
+  type: 'test'
+  ...
+# Subtest: paper bylines, versions, primary URLs, and graph provenance remain explicit
+ok 2 - paper bylines, versions, primary URLs, and graph provenance remain explicit
+  ---
+  duration_ms: 52.3451
+  type: 'test'
+  ...
+# Subtest: raw Markdown link overlays preserve URLs and expose offline counterparts
+ok 3 - raw Markdown link overlays preserve URLs and expose offline counterparts
+  ---
+  duration_ms: 10.314
+  type: 'test'
+  ...
+# Subtest: Misner test-field probe bundles its original document and linked raw evidence
+ok 4 - Misner test-field probe bundles its original document and linked raw evidence
+  ---
+  duration_ms: 1.5928
+  type: 'test'
+  ...
+# Subtest: physical route gates and Maeda v1.0 are verified source assets
+ok 5 - physical route gates and Maeda v1.0 are verified source assets
+  ---
+  duration_ms: 2.1259
+  type: 'test'
+  ...
+# Subtest: affine replay keeps distinct clock norms and traceable analytic bounds
+ok 6 - affine replay keeps distinct clock norms and traceable analytic bounds
+  ---
+  duration_ms: 0.8958
+  type: 'test'
+  ...
+# Subtest: sync is repeatable and check is read-only
+ok 7 - sync is repeatable and check is read-only
+  ---
+  duration_ms: 1198.7864
+  type: 'test'
+  ...
+# Subtest: check rejects corrupt fixtures, keeps unexpected files, and rejects unverified source PDF
+ok 8 - check rejects corrupt fixtures, keeps unexpected files, and rejects unverified source PDF
+  ---
+  duration_ms: 136.9467
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1780.0488
+EXIT: 0
+
+MODIFIED/BASE-SHA COMMAND: python chronos-x/scripts/check-original.py
+OK: 53 classic sources/results match ZIP chronos-pre-x-20261130-141641.zip byte-for-byte
+EXIT: 0
+
+ROLLBACK/EXECUTABLE COMMAND: D:/Git/bin/bash.exe -c 'chmod +x research-mission/fgm-budget-verification/ROLLBACK.sh && test -x research-mission/fgm-budget-verification/ROLLBACK.sh'
+EXIT: 0
+
+ROLLBACK/RESTORE COMMAND: D:/Git/bin/bash.exe research-mission/fgm-budget-verification/ROLLBACK.sh restore-check-fgm
+RESTORED RESEARCH_LOG.md 041D31EFE4D6F58508809B83076AACD98E6A50E9C318109844E67D33A9F365D0
+RESTORED NEXT_EXPERIMENT.md C1EB9F11023340EEA8752699C0CF5032D2B4F5C31A7CE981884A8147701AD209
+Baseline materialized; working files were not reverted. ./research-mission\fgm-budget-verification\restore-check-fgm
+EXIT: 0
+
+ROLLBACK/TEST COMMAND: python -m unittest discover -s research-mission/fgm-budget-verification/restore-check-fgm/chronos/chronos_next_drive -p test_*.py
+...............................
+----------------------------------------------------------------------
+Ran 31 tests in 2.909s
+
+OK
+EXIT: 0
+
+MODIFIED/PAPER COMMAND: $cmd | python
+from pathlib import Path
+import pymupdf, hashlib, re, unicodedata
+path=Path("PAPER/fgm-budget")
+manifest=(path/"README.md").read_text(encoding="utf-8")
+expected={"Fu":("zicaofu","marolf","shorttransittimes"),
+          "Emparan":("emparan","teo","blackdiholes"),"Sueto":("sueto","yoshino","nonsingular")}
+assert len(list(path.glob("*.pdf")))==3
+for p in sorted(path.glob("*.pdf")):
+ b=p.read_bytes(); sha=hashlib.sha256(b).hexdigest()
+ assert b.startswith(b"%PDF-") and b.rstrip().endswith(b"%%EOF")
+ with pymupdf.open(p) as doc:
+  t=re.sub(r"\W","",unicodedata.normalize("NFKD"," ".join(doc[i].get_text() for i in range(2)).lower()))
+  assert not doc.is_repaired and all(x in t for x in expected[p.name.split("_")[0]]),p
+  assert f"{p.name}) | {doc.page_count} | {len(b)} | {sha}" in manifest,p
+  print(p.name,doc.page_count,sha)
+Emparan_Teo_2001_Black_Diholes_v3.pdf 29 b192f5d5e68f3637f7af94c6f862d5069c3de0433d2a1e97ed86953a0a9991c5
+Fu_GradoWhite_Marolf_2019_Short_Transit_v2.pdf 24 39afdb29500c8b8daf5e587ef7d806c304a97e00596d7f531c5c2f0f78e591d6
+Sueto_Yoshino_2023_Charged_Vaidya_v3.pdf 49 f1c67f9c90b5057fd310de4357770c90010b6763e919725fbe7bc1f22ce378df
+EXIT: 0

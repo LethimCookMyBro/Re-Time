@@ -1,0 +1,66 @@
+[
+  {
+    "file": "griffiths-santano-roco-gr-qc-0206075v1.pdf",
+    "source": "https://arxiv.org/pdf/gr-qc/0206075v1",
+    "doi": "10.1088/0264-9381/19/16/304",
+    "year": 2002,
+    "title": "The characteristic initial value problem for colliding plane waves: The linear case",
+    "authors": [
+      "J. B. Griffiths",
+      "M. Santano-Roco"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 14,
+    "bytes": 177597,
+    "sha256": "a3aecf6189bd8078ec0d61d3af290965d5e896ea863c952bc37c59522fcbadff"
+  },
+  {
+    "file": "griffiths-gr-qc-0501010v1.pdf",
+    "source": "https://arxiv.org/pdf/gr-qc/0501010v1",
+    "doi": "10.1007/s10714-005-0094-z",
+    "year": 2005,
+    "title": "The stability of Killing-Cauchy horizons in colliding plane wave space-times",
+    "authors": [
+      "J. B. Griffiths"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 8,
+    "bytes": 139829,
+    "sha256": "dfeb8587e52afe6c29f1ed3a3820b63ab7ca2e13658de730a6b2f881faa35ba1"
+  },
+  {
+    "file": "frolov-israel-zelnikov-hep-th-0506001v3.pdf",
+    "source": "https://arxiv.org/pdf/hep-th/0506001v3",
+    "doi": "10.1103/PhysRevD.72.084031",
+    "year": 2005,
+    "title": "Gravitational field of relativistic gyratons",
+    "authors": [
+      "Valeri P. Frolov",
+      "Werner Israel",
+      "Andrei Zelnikov"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 11,
+    "bytes": 253479,
+    "sha256": "195705769f39be0e7e4c493ad1a2291c8c6c755a1b8169bc4c0bf6cecc6c5c93"
+  },
+  {
+    "file": "bonnor-the-gravitational-field-of-light-1969.pdf",
+    "source": "https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-13/issue-3/The-gravitational-field-of-light/cmp/1103841572.pdf",
+    "doi": "10.1007/bf01645484",
+    "year": 1969,
+    "title": "The Gravitational Field of Light",
+    "authors": [
+      "W. B. Bonnor"
+    ],
+    "status": "NOT_SAVED",
+    "local_download_attempt": {
+      "source": "https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-13/issue-3/The-gravitational-field-of-light/cmp/1103841572.pdf",
+      "result": "response is not PDF"
+    },
+    "publisher_pdf_attempt": {
+      "source": "https://link.springer.com/content/pdf/10.1007/BF01645484.pdf",
+      "result": "<urlopen error timed out>"
+    }
+  }
+]

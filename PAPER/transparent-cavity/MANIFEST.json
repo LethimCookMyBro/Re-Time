@@ -1,0 +1,42 @@
+[
+  {
+    "file": "milton-hep-th-0401090v1.pdf",
+    "title": "Casimir Energies and Pressures for delta-function Potentials",
+    "authors": "Kimball A. Milton",
+    "year": 2004,
+    "doi": "10.1088/0305-4470/37/24/014",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0401090v1",
+    "pages": 16,
+    "sha256": "ab5efc0b56a7e8df57e994fcc3c8b8ae4342f1fc6bca21212cb89d84ca64e51d"
+  },
+  {
+    "file": "gilkey-kirsten-vassilevich-hep-th-0101105v1.pdf",
+    "title": "Heat trace asymptotics with transmittal boundary conditions and quantum brane-world scenario",
+    "authors": "Peter B. Gilkey; Klaus Kirsten; Dmitri V. Vassilevich",
+    "year": 2001,
+    "doi": "10.1016/S0550-3213(01)00083-9",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0101105v1",
+    "pages": 26,
+    "sha256": "939616f8e6fd63f96a023e9445c7a1111d31bea5e53cc8082ff4880cfbd81c00"
+  },
+  {
+    "file": "jaekel-reynaud-quant-ph-0101080v2.pdf",
+    "title": "Causality, stability and passivity for a mirror in vacuum",
+    "authors": "Marc-Thierry Jaekel; Serge Reynaud",
+    "year": 1992,
+    "doi": "10.1016/0375-9601(92)90195-R",
+    "pdf_url": "https://arxiv.org/pdf/quant-ph/0101080v2",
+    "pages": 5,
+    "sha256": "d2f6be6bed644b8091acbae407692617dfb5c7ea0cc7b1539532a1af11be2c6c"
+  },
+  {
+    "file": "jaekel-reynaud-quant-ph-0101069v1.pdf",
+    "title": "Motional Casimir force",
+    "authors": "Marc-Thierry Jaekel; Serge Reynaud",
+    "year": 1992,
+    "doi": "10.1051/jp1:1992130",
+    "pdf_url": "https://arxiv.org/pdf/quant-ph/0101069v1",
+    "pages": 14,
+    "sha256": "ccbb69a2bc80c13c632767bf9f13c57a6c550aae0a417942e22460431f009c32"
+  }
+]

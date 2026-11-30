@@ -1,0 +1,16 @@
+{
+  "scope": "finite-pulse linear JT/Abel; one RN-derived timing patch, J=0 proxy, no matched 4D source",
+  "grid_steps": 150842,
+  "peak_proper_lap_change": [
+    1.2715992794194363E+126,
+    1.3583294865403667E+126
+  ],
+  "proper_max_coarse_fine_disagreement": [
+    2.766241349890073E+274,
+    3.145807056926815E+274
+  ],
+  "fine_max_integrated_charge_residual": [
+    7.764393449554912E+112,
+    3.285943171283866E+126
+  ]
+}

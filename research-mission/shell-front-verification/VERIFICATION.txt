@@ -1,0 +1,228 @@
+CHRONOS-X | moving spherical shell direct front and local clock
+Root: .
+MODIFIED_FILE: ./chronos/chronos_next_drive/shell_front.py
+DIFF_FILE: ./research-mission/shell-front-verification/DIFF_FILE.patch
+VERIFICATION: ./research-mission/shell-front-verification/VERIFICATION.txt
+ROLLBACK: ./research-mission/shell-front-verification/ROLLBACK.sh
+Changed behavior: standalone moving-shell causal-front comparator and primary evidence; no CHRONOS-X UI changes.
+BASELINE COMMAND: python -m unittest discover -s chronos/chronos_next_drive -p test_*.py
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 2.311s
+
+OK
+EXIT: 0
+MODIFIED/DIFF COMMAND: git apply --check --reverse research-mission/shell-front-verification/DIFF_FILE.patch
+EXIT: 0
+
+MODIFIED/REPLAY COMMAND: python chronos/chronos_next_drive/shell_front.py --output research-mission/shell-front-verification/replay.json
+{
+  "scope": "Einstein-Maxwell electrovac joined to an ordinary spherical dust shell; fixed instantaneous relay, not a wormhole",
+  "dynamic_inputs": {
+    "m_minus": 1,
+    "Q": 1,
+    "delta_m": 0.2,
+    "rest_mass": 0.2,
+    "relay_r": 50,
+    "first_crossing_r": 100,
+    "station_r": 160,
+    "units": "G=c=1, mass length"
+  },
+  "dynamic": [
+    {
+      "direction": "collapsing",
+      "outgoing_cross_radius": 86.64256505063028,
+      "maximum_shell_radius_during_echo": 108.66581739952852,
+      "junction_front_residual": -1.0658141036401503e-13,
+      "infinity_elapsed_shell": 225.38698902337455,
+      "station_proper_light_RN": 223.33196974332546,
+      "station_proper_shell": 223.69463504107864,
+      "station_proper_heavy_RN": 224.02253622581694,
+      "shell_minus_light_proper": 0.3626652977531819,
+      "strict_lower_delay_bound": 0.18654495914043423
+    },
+    {
+      "direction": "expanding",
+      "outgoing_cross_radius": 116.71924911869829,
+      "maximum_shell_radius_during_echo": 122.56698729888711,
+      "junction_front_residual": -8.526512829121202e-14,
+      "infinity_elapsed_shell": 225.29251801037452,
+      "station_proper_light_RN": 223.33196974332546,
+      "station_proper_shell": 223.60087337867492,
+      "station_proper_heavy_RN": 224.02253622581694,
+      "shell_minus_light_proper": 0.26890363534946005,
+      "strict_lower_delay_bound": 0.12283286445104125
+    }
+  ],
+  "max_24_64_node_echo_disagreement": 1.1368683772161603e-13,
+  "weak_harmonic": {
+    "inner_clock_r": 100,
+    "R": 10000000000.0,
+    "r_B": 1000000000000.0,
+    "eta": 0.01,
+    "omega": 1.0025e-15,
+    "station_proper_echo_amplitude": 0.00039999999888472716,
+    "coordinate_clock_phase_amplitude": 9.975062348149624,
+    "frequency_times_half_inner_echo": 1.0024999936723767e-05,
+    "amplitude_over_2r_B": 1.999999994423636e-16
+  },
+  "inside_clock_fixed_adm_control": {
+    "schwarzschild_radius": 0.2,
+    "clock_r": 0.99,
+    "relay_r": 10,
+    "reference": {
+      "shell_radius": 2,
+      "infinity_elapsed": 18.80710524615647,
+      "station_proper_elapsed": 17.841986631706842
+    },
+    "test": {
+      "shell_radius": 1,
+      "infinity_elapsed": 19.024571054571293,
+      "station_proper_elapsed": 17.01609364831851
+    }
+  }
+}
+EXIT: 0
+
+Replayed JSON and source bytes match SHA-256 753FE71225666BD39081DABF78B250D90DCE46BF96DA03264FF5304BF096124C.
+MODIFIED/RESEARCH COMMAND: python -m unittest discover -s chronos/chronos_next_drive -p test_*.py -v
+test_affine_dirichlet_equality (test_abel_clearance.ClearanceTests.test_affine_dirichlet_equality) ... ok
+test_affine_static (test_abel_clearance.ClearanceTests.test_affine_static) ... ok
+test_archive_fixed_observer_changes_interpretation (test_abel_clearance.ClearanceTests.test_archive_fixed_observer_changes_interpretation) ... ok
+test_cross_ramp_quadrature (test_abel_clearance.ClearanceTests.test_cross_ramp_quadrature) ... ok
+test_curved_nonaffine_dirichlet_identity (test_abel_clearance.ClearanceTests.test_curved_nonaffine_dirichlet_identity) ... ok
+test_fixed_exterior_asymptotic (test_abel_clearance.ClearanceTests.test_fixed_exterior_asymptotic) ... ok
+test_infeasible_inputs_do_not_turn_into_positive_bounds (test_abel_clearance.ClearanceTests.test_infeasible_inputs_do_not_turn_into_positive_bounds) ... ok
+test_peak_gate_inverts_and_is_scale_invariant (test_abel_clearance.ClearanceTests.test_peak_gate_inverts_and_is_scale_invariant) ... ok
+test_prescribed_fixed_point_has_longer_exterior_lap (test_abel_clearance.ClearanceTests.test_prescribed_fixed_point_has_longer_exterior_lap) ... ok
+test_wrong_archive_rejected (test_abel_clearance.ClearanceTests.test_wrong_archive_rejected) ... ok
+test_check_alternate_geometry_and_continuum_limit (test_frozen_endpoint.FrozenEndpointTests.test_check_alternate_geometry_and_continuum_limit) ... ok
+test_d_rescaling (test_frozen_endpoint.FrozenEndpointTests.test_d_rescaling) ... ok
+test_disallowed_axial_branch (test_frozen_endpoint.FrozenEndpointTests.test_disallowed_axial_branch) ... ok
+test_zero_exact_and_slope (test_frozen_endpoint.FrozenEndpointTests.test_zero_exact_and_slope) ... ok
+test_harmonic_against_direct_moving_crossing (test_shell_front.ShellFrontTests.test_harmonic_against_direct_moving_crossing) ... ok
+test_harmonic_zero_frequency_limits_to_static_echo_change (test_shell_front.ShellFrontTests.test_harmonic_zero_frequency_limits_to_static_echo_change) ... ok
+test_inside_clock_is_a_sign_inversion_control_not_a_past_return (test_shell_front.ShellFrontTests.test_inside_clock_is_a_sign_inversion_control_not_a_past_return) ... ok
+test_two_physical_dust_trajectories_and_both_comparators (test_shell_front.ShellFrontTests.test_two_physical_dust_trajectories_and_both_comparators) ... ok
+test_units_and_out_of_domain (test_shell_front.ShellFrontTests.test_units_and_out_of_domain) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.747s
+
+OK
+EXIT: 0
+
+MODIFIED/LEGACY COMMAND: python -m unittest discover -s chronos -p test_*.py
+...............................................................
+----------------------------------------------------------------------
+Ran 63 tests in 20.635s
+
+OK
+EXIT: 0
+
+MODIFIED/CATALOG COMMAND: npm.cmd --prefix chronos-x test
+
+> chronos-x@1.0.0 test
+> node --test tests/data.test.mjs
+
+TAP version 13
+# Subtest: catalog and generated track exactly the approved source inventory
+ok 1 - catalog and generated track exactly the approved source inventory
+  ---
+  duration_ms: 63.0171
+  type: 'test'
+  ...
+# Subtest: paper bylines, versions, primary URLs, and graph provenance remain explicit
+ok 2 - paper bylines, versions, primary URLs, and graph provenance remain explicit
+  ---
+  duration_ms: 22.3376
+  type: 'test'
+  ...
+# Subtest: raw Markdown link overlays preserve URLs and expose offline counterparts
+ok 3 - raw Markdown link overlays preserve URLs and expose offline counterparts
+  ---
+  duration_ms: 4.6905
+  type: 'test'
+  ...
+# Subtest: Misner test-field probe bundles its original document and linked raw evidence
+ok 4 - Misner test-field probe bundles its original document and linked raw evidence
+  ---
+  duration_ms: 0.6838
+  type: 'test'
+  ...
+# Subtest: physical route gates and Maeda v1.0 are verified source assets
+ok 5 - physical route gates and Maeda v1.0 are verified source assets
+  ---
+  duration_ms: 0.8906
+  type: 'test'
+  ...
+# Subtest: affine replay keeps distinct clock norms and traceable analytic bounds
+ok 6 - affine replay keeps distinct clock norms and traceable analytic bounds
+  ---
+  duration_ms: 0.4168
+  type: 'test'
+  ...
+# Subtest: sync is repeatable and check is read-only
+ok 7 - sync is repeatable and check is read-only
+  ---
+  duration_ms: 287.8661
+  type: 'test'
+  ...
+# Subtest: check rejects corrupt fixtures, keeps unexpected files, and rejects unverified source PDF
+ok 8 - check rejects corrupt fixtures, keeps unexpected files, and rejects unverified source PDF
+  ---
+  duration_ms: 145.9268
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 621.8209
+EXIT: 0
+
+MODIFIED/BASE-SHA COMMAND: python chronos-x/scripts/check-original.py
+OK: 53 classic sources/results match ZIP chronos-pre-x-20261130-141641.zip byte-for-byte
+EXIT: 0
+
+ROLLBACK/EXECUTABLE COMMAND: D:/Git/bin/bash.exe -c 'test -x research-mission/shell-front-verification/ROLLBACK.sh'
+EXIT: 0
+
+ROLLBACK/RESTORE COMMAND: D:/Git/bin/bash.exe research-mission/shell-front-verification/ROLLBACK.sh restore-check-shell
+RESTORED RESEARCH_LOG.md A32247492343F4C8B9E5DCA70FCC18C0509D7A40330AA53EAE734CB6EDDF8F9D
+RESTORED NEXT_EXPERIMENT.md F4FB48D25677BD236575E16E7A13062C1A0F055AE00319F95B67BBC173E22530
+Baseline materialized; working files were not reverted. ./research-mission\shell-front-verification\restore-check-shell
+EXIT: 0
+
+ROLLBACK/TEST COMMAND: python -m unittest discover -s research-mission/shell-front-verification/restore-check-shell/chronos/chronos_next_drive -p test_*.py
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.781s
+
+OK
+EXIT: 0
+
+MODIFIED/PAPER-REOPEN COMMAND: $cmd | python 2>&1 ; $cmd is the script below
+from pathlib import Path
+import hashlib, re, pymupdf
+p=Path("PAPER/shell-front")
+manifest=(p/"README.md").read_text(encoding="utf-8")
+files=sorted(p.glob("*.pdf"))
+assert len(files)==4
+for f in files:
+    data=f.read_bytes()
+    assert data.startswith(b"%PDF-") and data.rstrip().endswith(b"%%EOF")
+    sha=hashlib.sha256(data).hexdigest()
+    with pymupdf.open(f) as pdf:
+        assert not pdf.is_repaired and pdf[0].get_text().strip()
+        assert re.search(re.escape(f.name)+r"\) \| "+str(pdf.page_count)+r" \| "+str(len(data))+r" \| "+sha,manifest)
+    print(f.name,sha)
+Cao_Li_Liu_2026_Photon_Ring_Dynamical_Shell_v2.pdf 1ea8d46671d000cbee1ced107cb28ba6bd76fdb1ad59bd824719ecccd7c24958
+Dokuchaev_Chernov_2010_Moving_RN_Dust.pdf e13fb669ca35d91aafd2a85b2c04aa3dbe0fedc81f876aabb20bcf9f53eea195
+Gao_Wald_2000_Gravitational_Time_Delay.pdf 88ad8aae4851cb4a933a1417a0fd64a0b31b54c6554fe1db1057208ca97d0e06
+Zhang_Yi_2012_Generalized_Shapiro_Delay.pdf 5583b6120314643976e91a528926ef08286de626f8709835f759fe884d17370f
+EXIT: 0

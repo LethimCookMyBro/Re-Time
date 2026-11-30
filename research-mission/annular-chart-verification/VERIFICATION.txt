@@ -1,0 +1,61 @@
+CHRONOS-X / Constant-lambda harmonic collision onset and finite-end gate
+Change: optional annular_gh.cpp chart mode sets the constant null reparametrization, analytic B and pulse jets, transformed conservative profile and clock/constraint/statistics diagnostics. H=0 prescription, admissibility guards and the existing legacy path are retained. No frozen outer values are treated as an exact collision solution or matched exterior.
+Status: PROGRESS (passed incoming controls and executed genuine overlap; strong waveform NOT_QUALIFIED, earlier bit NOT_DEMONSTRATED). Last research turn also had real progress in independent weak and exterior diagnostics. This turn did not push, deploy, or modify the website.
+Independent reviews chart_audit and finite_return addressed separate physical/analytical tests. They did not validate a time machine, claim an amplitude threshold, or supply an assembled exterior.
+
+MODIFIED_FILE: ./chronos\chronos_next_drive\annular_gh.cpp
+  original SHA256: 3802C5F9683C845A2801C27AC947437700E83286324C18780DA45E86CA800741
+  modified SHA256: 3A0B9B069CA5044AFA34558106E76F74D22E1012562074CEB10AE4EEA28395A2
+DIFF_FILE: ./research-mission\annular-chart-verification\DIFF_FILE.patch
+VERIFICATION: ./research-mission\annular-chart-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\annular-chart-verification\ROLLBACK.sh
+REPORT: ./chronos\chronos_next_drive\ANNULAR_CHART.md
+RESULTS: ./research-mission\annular-chart-verification\chart_results.json
+PAPERS: ./PAPER\annular-chart\MANIFEST.json
+LOG_ROOT: ./research-mission\annular-chart-verification
+
+Exact commands from . (v below is the workspace-relative log directory).
+BASELINE
+  $v='research-mission/annular-chart-verification'; D:\Git\bin\bash.exe -lc "chmod +x $v/ROLLBACK.sh && test -x $v/ROLLBACK.sh && bash -n $v/ROLLBACK.sh && export OPENBLAS_NUM_THREADS=1 && bash $v/ROLLBACK.sh restore-check-baseline-corrected"
+  Input: original C++ and the two prior research logs saved with original SHA-256 in before\hashes.json; other unchanged test inputs copied into the new baseline target and the prior annular_limit_results.json preserved.
+  baseline-final.log literal: Ran 213 tests in 54.383s / OK / Exit: 0.
+MODIFIED
+  $env:OPENBLAS_NUM_THREADS='1'; python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+  Input: unchanged Python suite, live C++; native implementations checked separately below.
+  modified.log literal: Ran 213 tests in 52.627s / OK / Exit: 0.
+ROLLBACK
+  $v='research-mission/annular-chart-verification'; D:\Git\bin\bash.exe -lc "chmod +x $v/ROLLBACK.sh && test -x $v/ROLLBACK.sh && bash -n $v/ROLLBACK.sh && export OPENBLAS_NUM_THREADS=1 && bash $v/ROLLBACK.sh restore-check-proof-corrected"
+  Input: same manifest, fresh separate proof target; no writes over the live source. Restored original C++ and logs match baseline SHA-256, and the previous turn's result is preserved byte-for-byte. Early disposable copies from the inherited rollback skeleton accidentally excluded the old result JSON; both final copies preserve it.
+  proof-final.log literal: PRESERVED prior annular-limit evidence b5d427e7ef508358ffff6c9449f0ad764bc9ad11918ce0f9a8838b56c6c6e684 / Ran 213 tests in 54.628s / OK / Exit: 0.
+  Internally, baseline and rollback both execute python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py' from their restored directories.
+
+NATIVE
+  $v='research-mission/annular-chart-verification'; wsl.exe -d Ubuntu --exec bash "$v/build.sh"
+  Input: verified portable Zig archive SHA-256 in build.sh, Zig 0.17.1; -O3 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl. Tests include independent series derivatives, transformed inverse and characteristic speed, and initial GH constraint.
+  build-initial.log literal: mapped profile jets, exact one-arm inverse, eikonal speed and harmonic constraint passed / Exit: 0.
+  wsl.exe -d Ubuntu --exec bash research-mission/annular-chart-verification/build.sh deps
+  Input: four dependent native geometry, Ricci, FCT and staggered tests built against this modified source. build-deps.log includes literal controls: native=0.58628610837 Fourier oracle=0.58628610837 compatible=0; staggered D-minus D-plus, reflection and Fourier oracle max error=5.68434188608e-14; Nyquist Laplacian=-348.444444444 / Exit: 0.
+  python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-chart-verification/chart-linux --wsl-distro Ubuntu --output research-mission/annular-chart-verification/replay --dx .168 --n 27 --amplitude .00075 --duration 2.86 --cfl .32 --threads 2 --stress fct --damping 0 --ricci-audit native
+  Input: legacy chart, both polarities, archived coarse-fct-0 exact geometry/damping; replay.log Exit: 0. replay-comparison.log literal: Legacy branch byte-identical files: 5/5 / Exit: 0.
+
+COUPLED EXPERIMENTS
+  $env:OPENBLAS_NUM_THREADS='1'; python -B research-mission/annular-chart-verification/run.py CASE
+  CASE input and exact native launch vector in run.py and CASE.log. The native solver exits 2 on guarded failure; separate wrapper completes a valid report from the accepted trace and the actual rejection stderr. Solver exit 0 does not imply physical convergence. The initial incoming wrapper demanded pure roundoff near onset and failed (incoming.log, native 0, wrapper 1); python -B research-mission/annular-chart-verification/run.py incoming --reopen used the original unchanged trace and an independent matched refinement rather than claiming the original roundoff criterion passed.
+  python -B research-mission/annular-chart-verification/compare.py
+  Input: 11 actual TRACE.csv/SUMMARY.json/stderr records, four exact/pre-overlap cases, one weak full endpoint and six strong numerical stops; independent inverse and rejected trial eigenspectrum; archived geom-original.csv station clock.
+  compare.log literals: incoming GH_max=3.60009e-07, incoming-fine GH_max=1.76145e-08, coarse station_clock=0.433252362, fine station_clock=0.467893291, narrow station_clock=0.481438385. Solver 2 for all six strong cases at an evolved edge and zero point seed matter. Wide trial det=+0.015661382956584695 with two negative eigenvalues; additive 4W product=.324439, so not additive signature collapse there. Proper-clock direct/transverse fine-v-coarse normalized difference [0.878416,0.145355]; aggregate Exit: 0.
+
+EXTERIOR
+  $env:OPENBLAS_NUM_THREADS='1'; python -u -B research-mission/annular-chart-verification/collar_seed.py
+  Input: earlier radial chart T=0, radii 4 and 8 in (x,y,Z/2), eps=.03/.015/.0075/.00375/1e-6, same positive reflection-symmetric annular pair. Independent leading energy per epsilon=2.5997241597741852; check both sphere coordinate fluxes against the first variation as epsilon->0, vector momentum against symmetry and exact zero stress on all sampled collar points. This is NOT nonlinear sphere data in the gluing gauge and NOT an actual outer match.
+  Outputs: collar_grid.json (raw gamma, K, spatial_Dgamma and both null expansions); collar_summary.json and collar-seed.log. Initial unsplit quadrature failed finite amplitude tolerance (collar-seed-initial.log, Exit: 1); the first split grid failed the small-amplitude limit test (collar-seed-pulse12.log, Exit: 1). Final uses the same tolerances with higher resolution on intervals split at physical phase landmarks. Flat radius-8 control independently verifies theta_+=.25, theta_-=-.25, A=256*pi and Hawking mass zero to floating point.
+  collar-seed.log literal: r=8 eps=1e-06 E_ref/eps=2.599344070669 m_H=0.000002687153 P_ref_inf=3.693e-21 / radius=8 finite-amplitude quadrature difference: 1.0062569747934513e-08 / Exit: 0.
+  Fine radius-8, eps=.03 raw sample count 10752, area 727.2463423489088, Hawking mass 11.248367342374276, sampled outgoing expansion [-1.830774681514973, 1.3090538557245437], sampled ingoing expansion [-2.7989408277603633, 2.895048852638198]. The signs exclude an everywhere-positive/negative conventional untrapped condition on this chosen surface, but do not establish a trapped surface. These are local normalizations on this sphere, not charges of the complete exterior.
+  Theorem audit: finite-return.md uses fixed weak spheres and Theorem 2.11, not the AF-input corollary, and checks the order of the charge gaps required for spacelike vacuum joining to a massive Schwarzschild end. It does not assert a threshold at .03. The compact generation/NCC veto is separately conditional; no horizon generators were constructed here.
+  Primary PDFs from arXiv versions listed in PAPER/annular-chart/MANIFEST.json; each HTTP download reopened, checked by pdfinfo and SHA-256. Journal identifiers for Aretakis et al. and Hirsch–Zhang checked against Springer; Minguzzi identifier checked against author arXiv metadata.
+
+REOPEN
+  python -B research-mission/annular-chart-verification/reopen.py
+  Input: source changes, original SHA-256 manifest, final restored copies and native and interpreted experiments. Source/evidence diff is checked in both directions; PDF bodies and raw native or collar samples are separate reproducible files, not embedded in the patch. Literal replay and hashes in patch-replay.log.
+
+Remaining: no matched finite-amplitude exterior, no evidence of strong coupled convergence, and no causal path bringing an independently selectable bit to an earlier event on the same station worldline.

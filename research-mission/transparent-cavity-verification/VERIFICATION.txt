@@ -1,0 +1,50 @@
+CHRONOS-X / Finite-transmission cavity and isolated motional falsifier
+Changed model: independent massless 2D scalar channels with two proper delta walls, fixed renormalized material EOS, polarized exteriors, forward same-station clock and separate no-recoil motional/field-only spectral diagnostics.
+Status: STATIC_MATCH at finite lambda|Q|=8. Earlier independently selected bit: NOT_DEMONSTRATED. Complete curved mechanical impedance: NOT_TESTED.
+MODIFIED_FILE: ./chronos\chronos_next_drive\transparent_cavity.py
+MODIFIED_FILE SHA256: FEC34FE73DA6DB0C85132782E88CCBF155789F055342577F90C19A330EFAADE6
+DIFF_FILE: ./research-mission\transparent-cavity-verification\DIFF_FILE.patch
+VERIFICATION: ./research-mission\transparent-cavity-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\transparent-cavity-verification\ROLLBACK.sh
+Original notes recorded as exact bytes and hashed in before/hashes.json. The live model remains added. No remote branch changed this turn.
+
+BASELINE
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: prior cavity and local ignored Maeda archive, before adding the transmitting solver; OPENBLAS_NUM_THREADS=1.
+Output: Ran 170 tests in 23.758s
+Output: OK
+Exit: 0.
+
+MODIFIED
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same fixtures, with four added transmitting-cavity regressions; OPENBLAS_NUM_THREADS=1.
+Output: Ran 174 tests in 26.571s
+Output: OK
+Exit: 0.
+
+Command: python -B chronos/chronos_next_drive/transparent_cavity.py --output chronos/chronos_next_drive/transparent_cavity_results.json
+Input: g/Q^2=.8; same EOS across opaque+7 finite trials, lambda8 with proper step .01/.005/.0025 and quadrature 96/144/216.
+Output: lambda Q=8: R/Q=1.884222653; echo/Q=66.098308648; isolated band / total rest mass >= 4.673647862; earlier bit NOT_DEMONSTRATED
+Exit: 0.
+Command: python -B chronos/chronos_next_drive/transparent_cavity.py --output research-mission/transparent-cavity-verification/replay.json
+Output: lambda Q=8: R/Q=1.884222653; echo/Q=66.098308648; isolated band / total rest mass >= 4.673647862; earlier bit NOT_DEMONSTRATED
+Output: Byte-identical replay: 7A9703B8FB473AAB6B50DE46F78CAA69D2ECA070C769BB98B527FA1E6A958FFD
+Exit: 0.
+Command: python -B research-mission/transparent-cavity-verification/field_only_double_delta.py
+Input: lambda |Q|=5 archived separation, same symmetric optical fixed background and the [Omega/2,2*Omega] band.
+Output: nodes=20 unitarity_error=4.43e-13 mu_B/Omega=0.036641059,0.036065315,0.037216803 ratio_to_static_rest_energy=9.251213,9.105848,9.396579
+Includes exact isolated band check, S-matrix unitarity, parity trace and resolved quadrature. Not actual mechanical inertia.
+Exit: 0.
+
+ROLLBACK (Git Bash, isolated restore-check-base; live stays changed)
+Set CHRONOS_ROLLBACK to ROLLBACK above and OPENBLAS_NUM_THREADS=1, then:
+& 'D:/Git/bin/bash.exe' -c 'p=$(cygpath -u "$CHRONOS_ROLLBACK"); chmod +x "$p" && test -x "$p" && "$p" restore-check-base'
+Input: copied unaffected source and ignored fixture, with exactly the two verified baseline note hashes.
+RESTORED research-mission\RESEARCH_LOG.md 7CA0D863B926E7523141DC1AF20EB0A418E6C80424B2221ACF7B09BAE3EF0503
+RESTORED research-mission\NEXT_EXPERIMENT.md 0116A6F60E33447FD77664D939988B016EE9418900E405BFDBF8D2C206485904
+
+Output: Ran 170 tests in 25.998s
+Output: OK
+Exit: 0.
+git -c core.autocrlf=false apply --check --reverse DIFF_FILE.patch on live and git -c core.autocrlf=false apply --check DIFF_FILE.patch on restored copy: both exit 0.
+Four locally archived primary PDFs and exact version/DOI/hash: PAPER/transparent-cavity/MANIFEST.json.

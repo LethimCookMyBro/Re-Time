@@ -1,0 +1,44 @@
+[
+  {
+    "file": "flores-sanchez-0211086v2.pdf",
+    "title": "Causality and conjugate points in general plane waves",
+    "authors": [
+      "José Luis Flores",
+      "Miguel Sánchez"
+    ],
+    "year": 2003,
+    "doi": "10.1088/0264-9381/20/11/322",
+    "source": "https://arxiv.org/pdf/gr-qc/0211086v2",
+    "pages": 21,
+    "bytes": 291423,
+    "sha256": "9822e05ffed0fc84e4ec6dd0916f31d49b81090175abbcc6d256e8617abca7e4"
+  },
+  {
+    "file": "candela-et-al-0211017v2.pdf",
+    "title": "On general plane fronted waves. Geodesics",
+    "authors": [
+      "Anna Maria Candela",
+      "José Luis Flores",
+      "Miguel Sánchez"
+    ],
+    "year": 2003,
+    "doi": "10.1023/A:1022962017685",
+    "source": "https://arxiv.org/pdf/gr-qc/0211017v2",
+    "pages": 19,
+    "bytes": 269580,
+    "sha256": "3d2f7a1efc80b11cb25edcb45745eca9ef49ac76ba863f2ebc7e3991f6e2350a"
+  },
+  {
+    "file": "minguzzi-0909.0890v1.pdf",
+    "title": "Time functions as utilities",
+    "authors": [
+      "Ettore Minguzzi"
+    ],
+    "year": 2010,
+    "doi": "10.1007/s00220-010-1048-1",
+    "source": "https://arxiv.org/pdf/0909.0890v1",
+    "pages": 15,
+    "bytes": 226796,
+    "sha256": "b4fa345161487644ed871258b6f9d734e14d708eac124b54eb8cf29d54b2189d"
+  }
+]

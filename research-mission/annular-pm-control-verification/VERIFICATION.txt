@@ -1,0 +1,177 @@
+CHRONOS-X: optical stress x GH damping matched experiment
+Changed branch/fields: optional prescribed optical T1+T2 bypasses FCT/optics; A/B gamma0=0|1; default FCT/gamma0=1 retained byte-for-byte. PM2 transport statistics are N/A. This is weak-field diagnostic work, NOT_QUALIFIED_FOR_STRONG_FIELD. No causal-loop or independent earlier-bit result; no Git/site state change.
+Previous goal turn: PROGRESS (FCT/observer corrections and tested evidence); this turn executed the proposed prescribed stress discriminator.
+
+MODIFIED_FILE: ./chronos\chronos_next_drive\annular_gh.cpp
+  SHA256: d39fb813ee19c45bc3366036a7e657d23501c4496c7667f2152e4075fbe7e3e4
+RUNNER: ./chronos\chronos_next_drive\annular_gh.py
+  SHA256: 268acfb6458705e4dbe604dc3891b9e20d7b7ee80c964b002fdb8b50524e87b2
+TEST: ./chronos\chronos_next_drive\test_annular_gh.py
+  SHA256: 7f42616e2cd357df8959d9c1d976f81ae9dab3c26009f30e48f8b2389ddb2706
+DIFF_FILE: ./research-mission\annular-pm-control-verification\DIFF_FILE.patch
+  SHA256: 059d7370455d775f971583d7096b2072a7377a0ac9d89cf7fd286ea04eed7012
+VERIFICATION: ./research-mission\annular-pm-control-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\annular-pm-control-verification\ROLLBACK.sh
+  SHA256: be8d71c6eaa80c39db369b8970d044285ebd66e25e17ab2524b3c62c20c7813c
+DERIVATION: ./chronos\chronos_next_drive\ANNULAR_PM_CONTROL.md
+  SHA256: 8bf3bb92c7846184f6b1a5edbd3d802adb6902fc1955f8e743ff718d48bfc03e
+RESULTS: ./chronos\chronos_next_drive\annular_pm_results.json
+  SHA256: 07b1eb38c53109d96b7e53e5609741619aaf65dad41f4065cd3de37482e92268
+ANALYSIS: ./research-mission\annular-pm-control-verification\aggregate.py
+  SHA256: 7dbf9f1e8d69cd51f9fea68967ab3cd5b50690b0b1991eeac47e347ca5a8bf8a
+TENSOR_CONTROL: ./research-mission\annular-pm-control-verification\tensor_ssp.py
+  SHA256: bb13de025aec4f68621fd528fcf3e090b175cb8825d773283e72257b51cf0827
+STRESS_HARNESS: ./research-mission\annular-pm-control-verification\stress_check.cpp
+  SHA256: a79c8ecba9ad75445791e1404f5d0a57041fdd84fa4e1c9627778ecc9b6b713c
+LINUX_ELF: ./research-mission\annular-pm-control-verification\annular-pm-linux
+  SHA256: 1454b61167048fe223a9c099a4cf5eb750a2402b6a1ccbab393453b54b99ec1f
+PAPER_MANIFEST: ./PAPER\annular-pm-control\MANIFEST.json
+  SHA256: 903f1b9eeb265f4bc8172d39df391004b84e4d047fe8d62d705b5a3ba1b95448
+
+Original and isolated restored source SHA256:
+./chronos\chronos_next_drive\annular_gh.cpp f25bb26b2e2f2f3b47fefff0804c632239fde81eb5115bff85f296472cf4e985
+./chronos\chronos_next_drive\annular_gh.py 9157348f15da074ab2a140a292a365e19c76b32b4d34cfc7e5d93a1b53958999
+./chronos\chronos_next_drive\test_annular_gh.py 0bc83e19174d18ee6a51dbf84577b9939e163ccab2731a45f741b93b1d90d701
+./research-mission\RESEARCH_LOG.md 033cb74008bbcd4004f71be9fab5fffca9a19577960457a3c4dacf1781e81619
+./research-mission\NEXT_EXPERIMENT.md 329c0551f66a9fa974fe15f2740f59592e9ca27852be4ec88ef2f498fdc00c4a
+
+BASELINE
+Command (from .): python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: live five-file state before edits and existing suite, OPENBLAS_NUM_THREADS=1 (tool session 66420).
+Literal output tail:
+Ran 212 tests in 32.748s
+
+OK
+Exit: 0
+
+MODIFIED
+Command (from .): python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: changed live source and new analytic stress-divergence test; OPENBLAS_NUM_THREADS=1.
+Literal output tail:
+Ran 213 tests in 53.774s
+
+OK
+Exit: 0
+
+MODIFIED (targeted)
+Command (from .): python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_annular_gh.py'
+Input: six GH seed/point/flux cases, including actual annulus source divergence vs finite differences.
+Literal output tail:
+Ran 6 tests in 0.417s
+
+OK
+Exit: 0
+
+ROLLBACK ON A SEPARATE COPY
+Command (PowerShell): & "D:\Git\bin\bash.exe" -lc "chmod +x research-mission/annular-pm-control-verification/ROLLBACK.sh && test -x research-mission/annular-pm-control-verification/ROLLBACK.sh && bash -n research-mission/annular-pm-control-verification/ROLLBACK.sh && research-mission/annular-pm-control-verification/ROLLBACK.sh restore-check-proof"
+Input: new isolated copy ./research-mission\annular-pm-control-verification\restore-check-proof, saved before/hashes.json, OPENBLAS_NUM_THREADS=1. The shell script executes the BASELINE test command in that copy.
+Literal output:
+RESTORED chronos\chronos_next_drive\annular_gh.cpp F25BB26B2E2F2F3B47FEFFF0804C632239FDE81EB5115BFF85F296472CF4E985
+RESTORED chronos\chronos_next_drive\annular_gh.py 9157348F15DA074AB2A140A292A365E19C76B32B4D34CFC7E5D93A1B53958999
+RESTORED chronos\chronos_next_drive\test_annular_gh.py 0BC83E19174D18EE6A51DBF84577B9939E163CCAB2731A45F741B93B1D90D701
+RESTORED research-mission\RESEARCH_LOG.md 033CB74008BBCD4004F71BE9FAB5FFFCA9A19577960457A3C4DACF1781E81619
+RESTORED research-mission\NEXT_EXPERIMENT.md 329C0551F66A9FA974FE15F2740F59592E9CA27852BE4EC88EF2F498FDC00C4A
+....................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 212 tests in 53.242s
+
+OK
+Exit: 0
+Restored behavior/status: the copy matches all five original hashes and passes 212 tests; the new PM-control result JSON is absent there. MODIFIED_FILE and the current workspace remain changed.
+
+PORTABLE BUILD AND INDEPENDENT C++ COEFFICIENT TEST
+WSL command: wsl.exe -d Ubuntu --exec sh -c <script>, verified archive annular-gh-verification/zig-local.tar.xz SHA256 3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a.
+Core script: tar -xJf "$a" -C "$d"; z=$d/zig-x86_64-linux-0.17.1/zig; export ZIG_GLOBAL_CACHE_DIR=$d/global ZIG_LOCAL_CACHE_DIR=$d/local
+  "$z" c++ -O3 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl "$r/chronos/chronos_next_drive/annular_gh.cpp" -o "$v/annular-pm-linux"
+  "$z" c++ -O3 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl "$v/stress_check.cpp" -o "$v/stress-check-linux"; "$v/stress-check-linux"
+Input for stress harness: an independently differentiated polynomial transverse metric jet, three test points, and an initial no-overlap control. The included production main is renamed by the harness but never invoked.
+Literal outputs:
+./research-mission/annular-gh-verification/zig-local.tar.xz: OK
+0.17.1
+./research-mission/annular-pm-control-verification/annular-pm-linux: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, with debug_info, not stripped
+Exit: 0
+./research-mission/annular-gh-verification/zig-local.tar.xz: OK
+In file included from ./research-mission/annular-pm-control-verification/stress_check.cpp:2:
+./research-mission/annular-pm-control-verification/../../chronos/chronos_next_drive/annular_gh.cpp:526:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  526 | }
+      | ^
+1 warning generated.
+max coefficient trace=6.93889390391e-18 max covariant divergence=6.34506804043e-09; initial T2=0, transverse T2=0, post-pulse tail nonzero
+Exit: 0
+
+CONTROLLED FLAT AND MALFORMED INPUTS
+Command: python -B - (stdin invokes annular_gh.run_pair on flat pm2 Ubuntu, threads=2, n=9, dx=.168, eps=0, duration=.4, cfl=.32, damping=1). Check both raw CSVs, zero curvature/GH/Hamiltonian, abs(t-tau)<1e-14, min_density=None.
+Then invoke the compiled executable on the archived-layout replay/plus.bin with pm2 1 (missing extended stress plane) or pm2 2 (invalid damping). Inputs n=24, dx=.168, NORM=.00702985840660968, eps=.006, duration=2.86, cfl=.32.
+Literal output:
+flat prescribed control: Ezz=GH=Hamiltonian=0, |t-tau|<1e-14, density statistics N/A
+invalid case ['pm2', '1'] invalid prescribed stress seed solver exit 2
+invalid case ['pm2', '2'] diagnostic mode and damping must be fct|pm2 and 0|1 solver exit 2
+Exit: 0
+First edge-check run passed the flat assertions but the terminal encoding rejected a Unicode minus in the status line (edge-check-initial.log, exit 1); the ASCII replay above executed both rejection cases and completed.
+
+SAME-SSPRK3 TENSOR CONTROL
+Command: python -B research-mission/annular-pm-control-verification/tensor_ssp.py
+Input: differential transverse coefficient sources on dx=.168/.112/.084, matched SSPRK3, dt/KO and three same-state projections; fixed proper-time leading stamp t=2.8.
+Literal output:
+dx=0.168 n=24 tensor_L2_Ezz=+2.078501721022e-03 tensor_L4_Ezz=-3.813865500811e-03 compatible=-5.788723314500e-03 retarded=-6.881713891674e-03
+dx=0.112 n=35 tensor_L2_Ezz=+3.249340318358e-03 tensor_L4_Ezz=-5.715550816650e-03 compatible=-7.496416764751e-03 retarded=-6.881713891674e-03
+dx=0.084 n=51 tensor_L2_Ezz=+2.599395241722e-03 tensor_L4_Ezz=-6.759797039951e-03 compatible=-7.988511310712e-03 retarded=-6.881713891674e-03
+Exit: 0
+
+ACTUAL PAIRED NONLINEAR GEOMETRY RUNS (damping/source factorial)
+Command template: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-pm-control-verification/annular-pm-linux --wsl-distro Ubuntu --output research-mission/annular-pm-control-verification/CASE --dx DX --n N --amplitude EPS --duration 2.86 --cfl .32 --threads THREADS --stress MODE --damping DAMP
+Literal parameter records: CASE DX N EPS MODE DAMP THREADS; duration=2.86, cfl=.32, OPENBLAS_NUM_THREADS=1. Full JSON in each run log.
+replay 0.168 24 0.006 fct 1 3 -> Exit: 0; ./research-mission\annular-pm-control-verification\replay.log
+weak-fct0 0.168 24 0.00075 fct 0 3 -> Exit: 0; ./research-mission\annular-pm-control-verification\weak-fct0.log
+weak-fct1 0.168 24 0.00075 fct 1 3 -> Exit: 0; ./research-mission\annular-pm-control-verification\weak-fct1.log
+weak-pm0 0.168 24 0.00075 pm2 0 3 -> Exit: 0; ./research-mission\annular-pm-control-verification\weak-pm0.log
+weak-pm1 0.168 24 0.00075 pm2 1 3 -> Exit: 0; ./research-mission\annular-pm-control-verification\weak-pm1.log
+fine-weak-pm0 0.084 51 0.00075 pm2 0 4 -> Exit: 0; ./research-mission\annular-pm-control-verification\fine-weak-pm0.log
+fine-weak-pm1 0.084 51 0.00075 pm2 1 4 -> Exit: 0; ./research-mission\annular-pm-control-verification\fine-weak-pm1.log
+fine-weak-fct1 0.084 51 0.00075 fct 1 4 -> Exit: 0; ./research-mission\annular-pm-control-verification\fine-weak-fct1.log
+fine-weak-fct0 0.084 51 0.00075 fct 0 4 -> Exit: 0; ./research-mission\annular-pm-control-verification\fine-weak-fct0.log
+coarse-pm0 0.168 24 0.006 pm2 0 3 -> Exit: 0; ./research-mission\annular-pm-control-verification\coarse-pm0.log
+coarse-pm1 0.168 24 0.006 pm2 1 3 -> Exit: 0; ./research-mission\annular-pm-control-verification\coarse-pm1.log
+coarse-fct0 0.168 24 0.006 fct 0 3 -> Exit: 0; ./research-mission\annular-pm-control-verification\coarse-fct0.log
+
+Command: python -B research-mission/annular-pm-control-verification/aggregate.py
+Input: all 12 saved paired runs, same-clock reports and logs; archived coarse replay, same-SSPRK3 tensor history, and independently manufactured discrete gauge.
+Literal output:
+replay           -0.0011666899 ref=-0.0068817139 pre=+1.616e-04 GH=8.398e-04
+weak-fct0        -0.0037843261 ref=-0.0068817139 pre=-6.848e-05 GH=3.692e-05
+weak-fct1        -0.0029319453 ref=-0.0068817139 pre=-1.680e-05 GH=9.906e-06
+weak-pm0         -0.0038202492 ref=-0.0068817139 pre=-6.891e-05 GH=3.595e-05
+weak-pm1         -0.0072806973 ref=-0.0068817139 pre=-6.848e-05 GH=9.891e-06
+fine-weak-pm0    -0.0067379851 ref=-0.0068817139 pre=+2.354e-06 GH=1.194e-06
+fine-weak-pm1    -0.0062199048 ref=-0.0068817139 pre=-2.098e-07 GH=1.026e-06
+fine-weak-fct1   -0.0027847639 ref=-0.0068817139 pre=-3.012e-06 GH=1.026e-06
+fine-weak-fct0   -0.0066498326 ref=-0.0068817139 pre=+2.342e-06 GH=1.194e-06
+coarse-pm0       -0.0038559133 ref=-0.0068817139 pre=-6.989e-05 GH=2.995e-03
+coarse-pm1       -0.0064669861 ref=-0.0068817139 pre=+9.515e-05 GH=8.389e-04
+coarse-fct0      -0.0035760523 ref=-0.0068817139 pre=-6.647e-05 GH=2.997e-03
+dx=0.168 eps=0.00075 stress difference off=+0.000035923 on=+0.004348752 interaction=+0.004312829
+dx=0.084 eps=0.00075 stress difference off=+0.000088152 on=+0.003435141 interaction=+0.003346988
+dx=0.168 eps=0.006 stress difference off=+0.000279861 on=+0.005300296 interaction=+0.005020435
+pure gauge dx=0.168 standard=-4.424257830 compatible=+0.000e+00
+pure gauge dx=0.084 standard=-0.348050739 compatible=+1.421e-13
+Default diagnostic-off path is byte-identical to archived FCT; stress/damping factorial data verified.
+Exit: 0
+
+PATCH FORWARD/REVERSE CHECK:
+git -c core.autocrlf=false apply --check --reverse DIFF_FILE.patch (live)
+Exit: 0
+git -C restore-check-proof -c core.autocrlf=false apply --check DIFF_FILE.patch
+Exit: 0
+ chronos/chronos_next_drive/annular_gh.cpp          |   72 +
+ chronos/chronos_next_drive/annular_gh.py           |   40 -
+ chronos/chronos_next_drive/test_annular_gh.py      |   13
+ research-mission/RESEARCH_LOG.md                   |    5
+ research-mission/NEXT_EXPERIMENT.md                |    5
+ chronos/chronos_next_drive/ANNULAR_PM_CONTROL.md   |   53 +
+ chronos/chronos_next_drive/annular_pm_results.json | 1487 ++++++++++++++++++++
+ .../annular-pm-control-verification/aggregate.py   |   69 +
+ .../annular-pm-control-verification/matrix.json    |    1
+ .../stress_check.cpp                               |   68 +
+ .../annular-pm-control-verification/tensor_ssp.py  |   76 +
+ PAPER/annular-pm-control/MANIFEST.json             |   34
+ 12 files changed, 1905 insertions(+), 18 deletions(-)

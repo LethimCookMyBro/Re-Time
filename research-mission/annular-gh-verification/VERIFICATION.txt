@@ -1,0 +1,120 @@
+CHRONOS-X / 3+1 annular generalized-harmonic evolution
+Changed research state: nonlinear C++ PDE and accurate Poisson-consistent incoming seeds execute in local weak-field numerical runs. Common pre-edge tidal signal improves with resolution. Differential post-edge tide fails 2PM sign and numerical positivity. Independent scalar discretization has the correct sign. NOT_QUALIFIED_FOR_STRONG_FIELD; no horizon, device, bit or exterior access claim; no Git or site change.
+
+MODIFIED_FILE: ./chronos\chronos_next_drive\annular_gh.cpp
+  SHA256: 48BDBF574E50462761786D7495F85B13BC4C681A2D0312D4A141635B9C69569C
+DIFF_FILE: ./research-mission\annular-gh-verification\DIFF_FILE.patch
+  SHA256: 01CEA594D4FB6B7DF377C96E7C4A4F3BB1F23B1B30858659ECB088B085BC02E7
+VERIFICATION: ./research-mission\annular-gh-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\annular-gh-verification\ROLLBACK.sh
+  SHA256: 429BD1028E041030DA8A6A573EFBA4385EA29ACB0655146168E9467BF2D70987
+DERIVATION: ./chronos\chronos_next_drive\ANNULAR_GH.md
+  SHA256: 75EBD05E3E3D38252785D9AE6A6767DA1B932500DE94059CEBD7D895EB14241E
+RESULTS: ./chronos\chronos_next_drive\annular_gh_results.json
+  SHA256: E0A27246210A8D64D2CF9C9A7692C5D04BFE3E4E22CDA7CF51EA9743E757A219
+RUNNER: ./chronos\chronos_next_drive\annular_gh.py
+  SHA256: 69771045D59594639D3C157D539D212BABCE35375E6925417C52C594972A5F16
+LINUX_ELF: ./research-mission\annular-gh-verification\annular_gh-linux
+  SHA256: 23E22587787ED89E5C587C07C44E108974684B32FFABA7C7BB722ADE7FD8CC31
+TEST: ./chronos\chronos_next_drive\test_annular_gh.py
+  SHA256: A84EE9E81E86A0BE63D1FF24891DB264A2C7F9564F6DC16AD93FF29609AD9689
+PRIMARY_SOURCES: ./research-mission\annular-gh-verification\PRIMARY_SOURCES.md
+  SHA256: 3D1E7891D93BCD094DD10900E3EB44C88100D743B306AA07B79BA3A88AD45686
+PAPER_MANIFEST: ./PAPER\annular-gh\MANIFEST.json
+  SHA256: B3C9D6A26C56BAA9C6BF0F4493FD9122BAF20378E0A8954B5B9261D9E7C44ED9
+SCALAR_CONTROL: ./research-mission\annular-gh-verification\paired_wave_control.py
+  SHA256: 7E56D9197F3FA9B6BF3A6E3F0A0C66FC826E39BFD89C20AD4D7F0DED42D98254
+AGGREGATION: ./research-mission\annular-gh-verification\aggregate.py
+  SHA256: 9C2E67A4CFD410B1B5AD67D00DB0B682EC6D3F7C245668DDB789790AEF563369
+
+Original notes copied byte-exact and restored in the isolated baseline:
+research-mission/RESEARCH_LOG.md: 75BCB34567BA4CBB6E78EE0CCBABB89767F3CC2E793723D1E27CD87E33DFD60D
+research-mission/NEXT_EXPERIMENT.md: ACE6C305C87827D98EEE17BB2266ADA065384E791A5CC07AB98C6CA56CAABCA8
+
+BASELINE
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: original TIME_TRA workspace before additions; OPENBLAS_NUM_THREADS=1.
+Literal output:
+Ran 207 tests in 148.710s
+OK
+Exit: 0
+
+BUILD
+Initial attempt to pass quoted VS shell commands failed (initial-build.log, exit 1). Direct VS batch command then failed on missing crtdbg.h (msvc-build.log, exit 2). No global configuration or SDK changes. WSL Ubuntu was already present, but had no C++ compiler. Portable Zig from official SHA index was checked in zig-download.json; archive kept local.
+Command: wsl.exe -d Ubuntu --exec sh -c <script> build ./
+Script: set -e; root=$1; v=$root/research-mission/annular-gh-verification; scratch=$(mktemp -d /tmp/chronos-gh-zig.XXXXXX); tar -xJf "$v/zig-local.tar.xz" -C "$scratch"; z="$scratch/zig-x86_64-linux-0.17.1/zig"; "$z" version; ZIG_GLOBAL_CACHE_DIR="$scratch/global" ZIG_LOCAL_CACHE_DIR="$scratch/local" "$z" c++ -O3 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl "$root/chronos/chronos_next_drive/annular_gh.cpp" -o "$v/annular_gh-linux"; file "$v/annular_gh-linux"
+Literal output:
+0.17.1
+./research-mission/annular-gh-verification/annular_gh-linux: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, with debug_info, not stripped
+Exit: 0
+
+MODIFIED
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_annular_gh.py'
+Input: positivity/Poisson constraints at seed, identical core/outer data, derivative control.
+Literal output:
+Ran 3 tests in 0.098s
+OK
+Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: changed workspace and three new Python seed tests, OPENBLAS_NUM_THREADS=1.
+Literal output:
+Ran 210 tests in 30.598s
+OK
+Exit: 0
+
+NONLINEAR RUNS
+Input shared across cases: matched positive annuli, smooth unit-integral pulse, disjoint precise entrance, C++ executable above; two independently evolved phases/continuity fields, central observable on common proper clock. OPENBLAS_NUM_THREADS=1.
+Command: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-gh-verification/annular_gh-linux --wsl-distro Ubuntu --threads 6 --output research-mission/annular-gh-verification/grid-coarse --dx .168 --n 24 --amplitude .006 --duration 2.86 --cfl .32
+Literal JSON result field: contrast/eps^2 at tau=2.8=0.0068224048335010735; Exit: 0. Full literal: grid-coarse.log
+Command: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-gh-verification/annular_gh-linux --wsl-distro Ubuntu --threads 6 --output research-mission/annular-gh-verification/grid-medium --dx .112 --n 35 --amplitude .006 --duration 2.86 --cfl .32
+Literal JSON result field: contrast/eps^2 at tau=2.8=0.005735967968116844; Exit: 0. Full literal: grid-medium.log
+Command: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-gh-verification/annular_gh-linux --wsl-distro Ubuntu --threads 6 --output research-mission/annular-gh-verification/amp-half --dx .112 --n 35 --amplitude .003 --duration 2.86 --cfl .32
+Literal JSON result field: contrast/eps^2 at tau=2.8=0.005533752473000332; Exit: 0. Full literal: amp-half.log
+Command: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-gh-verification/annular_gh-linux --wsl-distro Ubuntu --threads 5 --output research-mission/annular-gh-verification/box-control --dx .168 --n 28 --amplitude .006 --duration 2.86 --cfl .32
+Literal JSON result field: contrast/eps^2 at tau=2.8=0.006822085952900257; Exit: 0. Full literal: box-control.log
+Command: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-gh-verification/annular_gh-linux --wsl-distro Ubuntu --threads 3 --output research-mission/annular-gh-verification/flat-control --dx .168 --n 9 --amplitude 0 --duration .40 --cfl .32
+Literal JSON result field: flat: curvature/constraints/density columns all 0; Exit: 0. Full literal: flat-control.log
+Command: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-gh-verification/annular_gh-linux --wsl-distro Ubuntu --threads 5 --output research-mission/annular-gh-verification/time-control --dx .168 --n 24 --amplitude .006 --duration 2.86 --cfl .16
+Literal JSON result field: contrast/eps^2 at tau=2.8=0.007064174944920574; Exit: 0. Full literal: time-control.log
+Command: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-gh-verification/annular_gh-linux --wsl-distro Ubuntu --threads 8 --output research-mission/annular-gh-verification/grid-fine --dx .084 --n 51 --amplitude .003 --duration 2.86 --cfl .32
+Literal JSON result field: contrast/eps^2 at tau=2.8=0.004590947838135371; Exit: 0. Full literal: grid-fine.log
+Command: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-gh-verification/annular_gh-linux --wsl-distro Ubuntu --threads 4 --output research-mission/annular-gh-verification/replay --dx .168 --n 24 --amplitude .006 --duration 2.86 --cfl .32
+Literal JSON result field: contrast/eps^2 at tau=2.8=0.0068224048335010735; Exit: 0. Full literal: replay.log
+
+DIAGNOSTIC AND AGGREGATION
+Commands: python -B research-mission/annular-gh-verification/paired_wave_control.py ; then python -B research-mission/annular-gh-verification/aggregate.py.
+Input: independent known 2PM scalar source evaluated on same three grids; no use of the measured GH metric in scalar input; aggregation reads all completed CSV/summary inputs and checks exact replay.
+Literal output:
+dx=0.168 n=24 scalar_discrete=-5.654644075189e-03 retarded=-6.881713891674e-03
+dx=0.112 n=35 scalar_discrete=-7.140387361586e-03 retarded=-6.881713891674e-03
+dx=0.084 n=51 scalar_discrete=-7.584025615016e-03 retarded=-6.881713891674e-03
+Exit: 0
+grid-coarse common@1.25 +0.481228037 contrast@2.8 +0.006822405 ref -0.006881714 undershoot/peak 0.081587
+grid-medium common@1.25 +0.627542477 contrast@2.8 +0.005735968 ref -0.006881714 undershoot/peak 0.090181
+amp-half common@1.25 +0.627539292 contrast@2.8 +0.005533752 ref -0.006881714 undershoot/peak 0.045037
+box-control common@1.25 +0.481228031 contrast@2.8 +0.006822086 ref -0.006881714 undershoot/peak 0.081456
+time-control common@1.25 +0.480751451 contrast@2.8 +0.007064175 ref -0.006881714 undershoot/peak 0.081206
+grid-fine common@1.25 +0.638252728 contrast@2.8 +0.004590948 ref -0.006881714 undershoot/peak 0.039746
+Flat exact; coarse run replay bytes identical; qualifier: NOT_QUALIFIED_FOR_STRONG_FIELD
+Exit: 0
+
+ROLLBACK
+Command: $env:CHRONOS_ROLLBACK=(Resolve-Path 'research-mission/annular-gh-verification/ROLLBACK.sh').Path
+Command: D:/Git/bin/bash.exe -c 'p=$(cygpath -u "$CHRONOS_ROLLBACK"); chmod +x "$p" && test -x "$p" && "$p" restore-check-base'
+Input: separate baseline copy; exact original note hashes, candidate files absent, existing fixtures and OPENBLAS_NUM_THREADS=1.
+Literal output:
+RESTORED research-mission\RESEARCH_LOG.md 75BCB34567BA4CBB6E78EE0CCBABB89767F3CC2E793723D1E27CD87E33DFD60D
+RESTORED research-mission\NEXT_EXPERIMENT.md ACE6C305C87827D98EEE17BB2266ADA065384E791A5CC07AB98C6CA56CAABCA8
+Ran 207 tests in 32.009s
+OK
+Exit: 0
+
+DIFF
+Commands: git -c core.autocrlf=false apply --check --reverse "./research-mission\annular-gh-verification\DIFF_FILE.patch" ; git -C "./research-mission\annular-gh-verification\restore-check-base" -c core.autocrlf=false apply --check "./research-mission\annular-gh-verification\DIFF_FILE.patch"
+Output: commands silent, statuses checked by shell:
+Live reverse apply check: Exit 0
+Restored forward apply check: Exit 0
+Patch covers eleven text files, not compiler archive, executable, raw run logs, PDFs or restore workspace.
+
+EVIDENCE BOUNDARY
+Three independent specialists checked reduced Ricci/constraint damping, source/control design and primary literature. Published Lindblom et al. and Pretorius-East PDF versions archived and reopened. Weak-field numerical data do not qualify strong-field evolution. Matter undershoot, residuals, insufficient post-edge sensitivity and unverified caustic/boundary conditions are limitations; the scalar control does not uniquely diagnose their cause.

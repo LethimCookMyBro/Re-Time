@@ -37,6 +37,21 @@ python -B -m unittest discover -s chronos/chronos_next_drive -p test_semiclassic
 
 This is a static forward-propagation benchmark in a reduced model with ideal mirrors. It does not demonstrate travel or signaling into the past.
 
+## Reproduce the chronology-gate benchmarks
+
+From the checkout root, with Python 3 and NumPy:
+
+```sh
+python -B research-mission/helical-vacuum-verification/run.py
+python -B -m unittest discover -s chronos/chronos_next_drive -p test_helical_vacuum.py
+```
+
+- [Helical quotient](chronos/chronos_next_drive/HELICAL_VACUUM.md) and [numerical results](research-mission/helical-vacuum-verification/helical_results.json): tuned mean stress on the spacelike family does not restore a locally Hadamard state on the exact null quotient.
+- [Untrapped annular collar](chronos/chronos_next_drive/ANNULAR_SPHERE.md) and [classical causal gate](research-mission/annular-sphere-verification/CLASSICAL_CAUSAL_GATE.md): a local collar is not a constructed earlier return. The no-go result is conditional on its stated hypotheses.
+- [Same-state junction analysis](research-mission/fgm-state-junction-verification/STATE_FIT.md) and [anomaly audit](research-mission/fgm-state-junction-verification/ANOMALY_AUDIT.md) are in-progress analytical notes, not a coupled semiclassical solver or a physical time-travel result.
+
+Public copies of verification notes use repository-relative paths where appropriate. Full local run logs, native binaries, large work arrays, and rollback workspaces are not part of this checkpoint.
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

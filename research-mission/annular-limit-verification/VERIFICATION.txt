@@ -1,0 +1,74 @@
+CHRONOS-X / Coupled weak-limit qualification, exact incoming slice and same-clock phase gate
+Changed branch/fields: annular_gh.cpp writes pivot/determinant/time-normal/optical-norm/mass rejection diagnostics and complete stage metric. Its acceptance arithmetic and guards are unchanged. Add separate analysis and analytic incoming initial data; no new strong-field evolution law.
+Classification: PROGRESS toward a qualified solver, not an earlier-bit demonstration or proof against all geometries.
+No website, deployment, or additional push.
+
+Independent review passes: geom_guard classified and replayed the rejected native stages; limit_design derived the same-grid second-order comparator and challenged single-channel convergence; physical_loop tested the exterior legs and derived the independent phase budget. These roles tested different failure modes; they did not vote that physical time reversal was demonstrated.
+
+MODIFIED_FILE: ./chronos\chronos_next_drive\annular_gh.cpp
+  original SHA256: 4B10E64245452E8DDDF40175AD3F1DC6D9546E54B4C2309F90620C59E0549DBE
+  modified SHA256: 3802C5F9683C845A2801C27AC947437700E83286324C18780DA45E86CA800741
+DIFF_FILE: ./research-mission\annular-limit-verification\DIFF_FILE.patch
+VERIFICATION: ./research-mission\annular-limit-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\annular-limit-verification\ROLLBACK.sh
+REPORT: ./chronos\chronos_next_drive\ANNULAR_LIMIT.md
+RESULTS: ./chronos\chronos_next_drive\annular_limit_results.json
+PAPERS: ./PAPER\annular-limit\MANIFEST.json
+LOG_ROOT: ./research-mission\annular-limit-verification
+
+Commands below are relative to . unless shown otherwise.
+BASELINE
+  D:\Git\bin\bash.exe -lc "export OPENBLAS_NUM_THREADS=1; bash research-mission/annular-limit-verification/ROLLBACK.sh restore-check-baseline"
+  Input: original bytes and SHA256 manifest under LOG_ROOT\before; fresh target restore-check-baseline; tests discovered by python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'.
+  baseline.log literal: Ran 213 tests in 113.863s / OK / Exit: 0.
+MODIFIED
+  $env:OPENBLAS_NUM_THREADS='1'; python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+  Input: live workspace, pinned installed Python environment; no dependency installs.
+  modified.log literal: Ran 213 tests in 117.002s / OK / Exit: 0.
+ROLLBACK
+  D:\Git\bin\bash.exe -lc "export OPENBLAS_NUM_THREADS=1; bash research-mission/annular-limit-verification/ROLLBACK.sh restore-check-proof"
+  Input: same manifest, separate fresh restore-check-proof. Never restores over the live workspace. The restored copy omits the newly generated coupled weak-limit JSON and uses the same discovered suite.
+  rollback.log literal: Ran 213 tests in 111.578s / OK / Exit: 0.
+  Restored original hashes match before\hashes.json, including the pre-diagnostic C++ and both prior narrative logs. Accepted baseline behavior is back on the copy; modified C++ retained live.
+  D:\Git\bin\bash.exe -lc "test -x research-mission/annular-limit-verification/ROLLBACK.sh && bash -n research-mission/annular-limit-verification/ROLLBACK.sh"
+  Input: delivered ROLLBACK.sh. Successful file/executable and syntax predicates: Exit: 0.
+
+NATIVE REJECTION AND REPLAY
+  wsl.exe -d Ubuntu --exec bash research-mission/annular-limit-verification/geom-build.sh
+  Input: SHA256-pinned Zig x86_64 archive, compiled -O3 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl.
+  geom-build.log literal: Geometry branch controls passed: flat, zero/nonfinite pivot, determinant, time normal, optical norm, negative/NaN mass.
+  Exit: 0.
+  python -B research-mission/annular-limit-verification/geom-run.py original weak-plus weak-minus flat half-cfl box28 fine45 --threads 4
+  python -B research-mission/annular-limit-verification/geom-report.py
+  Inputs, original actual WSL launch command, and literal stdout/stderr and solver statuses: geom-CASE.log; accepted trace and independent inertia in geom-CASE.csv/.json. Seven original/control cases form geom-summary.json. Two early run-wrapper attempts failed after raw execution on count-token parsing; those raw runs were reopened after fixing the parser. Reports geom-report.log and geom-reopen-all.log: Exit: 0.
+  original: first reject step=35 stage=2 ts=0.48338028169014086 node=21,21,1 reason=time_normal value=2.4288814490354627; Exit: 2. Independent full inertia (1-,3+). Half timestep: same time/node, value about +5.12210; Exit: 2. Enlarged or refined-box trial stages: determinant guard, independently (2-,2+); Exit: 2. Flat and weak/polarity original-control traces: solver Exit: 0; accepted prefixes reproduce prior archive byte-for-byte where comparable.
+  python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-limit-verification/geom-linux --wsl-distro Ubuntu --output research-mission/annular-limit-verification/replay-final --dx .168 --n 27 --amplitude .00075 --duration 2.86 --cfl .32 --threads 2 --stress fct --damping 0 --ricci-audit native
+  replay-final.log: Exit: 0. replay-comparison.log literal: final instrumented executable vs archived optical executable: 5 files byte-identical / Exit: 0.
+
+EXACT INCOMING AND CLOCK CALIBRATION
+  python -B research-mission/annular-limit-verification/incoming_slice.py
+  Input: eps=.03, both incoming directions and polarities, sampling to r~10^4 and square FD constraint steps .012/.006/.003. Keep the active eikonal covector only where its beam is active, with chart-consistent H_a=-Gamma_a.
+  incoming-slice.log literal: exact incoming chart tests: 24 old t fails at 12 / max new g^TT: -5.872890521228687 min spatial eigenvalue: 0.008324939786876413 / Exit: 0.
+  Constraint check max at step .003 = 7.601313901673385e-09; analytic metric derivative and gauge-source discrepancies <= 1.1506670182653833e-10 and 3.528304037825336e-11. The analytic bound -3.75 holds before overlap with the stated pulse and potential assumptions, independently of these samples. Two early launches with absent SciPy or overstated vacuum FD convergence left failure logs; final uses a bracketed standard algorithm and numerical floor documented in code.
+  python -B research-mission/annular-limit-verification/causal_phase_radar.py
+  Input: exact single positive pp arm, eps=0/.006/.03; station x=3.20, relay x=3.52; same unwrapped exterior phase; eps .03 target hypothetical receipt 0.05 proper units early, compared to actual forward echo. 64/128 RK substeps.
+  causal_phase_radar.log literal: eps=0.03 echo proper=0.629109540801 echo phase=0.605248918442 phase regression required=0.675712891425 refinement=8.486e-12 / JSON replay byte-identical: True / Exit: 0.
+  Earliest calibrated hypothetical receive is not the actual echo. No connector identified or integrated. No bound on all possible connectors.
+
+CROSSED WEAK LIMIT
+  live cases from LOG_ROOT\weak-matrix.json: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-balance-verification/optical-linux --wsl-distro Ubuntu --output research-mission/annular-limit-verification/CASE --dx H --n N --amplitude EPS --duration 2.86 --cfl .32 --threads THREADS --stress MODE --damping 0 --ricci-audit native
+  raw controls from LOG_ROOT\raw-matrix.json: python -B chronos/chronos_next_drive/annular_balance.py --exe research-mission/annular-balance-verification/annular-stagger-linux --wsl-distro Ubuntu --output research-mission/annular-limit-verification/CASE --dx H --n N --duration 2.86 --cfl .32 --threads THREADS --mode raw --stencil native --ko .012
+  H/N/EPS/THREADS/MODE and archive identities are bound by the matrix JSON. Each printed exact solver result and exit are in CASE.log (fine-fct-0/fine-pm2-0 use the named archived log); per-case inputs and trace identifiers are corroborated by SUMMARY.json and recorded plot/export arrays. The archived executable and final instrumented build matched exactly in the paired replay above.
+  $env:OPENBLAS_NUM_THREADS='1'; python -B research-mission/annular-limit-verification/weak_limit.py
+  Input: 20 accepted pairs (40 polarity integrations, of which 4 archived), 4 raw same-mesh coefficient runs, independent retarded reference (quadrature order 112), 281 uniform interpolation samples up to 2.8; additionally compare proper-time parameterization.
+  Literal outputs, including all endpoint guards and status: weak-limit.log.
+  Finest results literal: finer-fct-0    exact L2%=63.919/34.779  raw matched gap %=71.4842/3.3072  proper-clock change %=0.00051/0.00092
+  Finest results literal: finer-pm2-0    exact L2%=83.332/35.599  raw matched gap %=94.5497/2.0645  proper-clock change %=0.00053/0.00094
+  n=75 fixed eps=.00075 FCT-PM2 L2% [28.523  1.784] / Exit: 0.
+  At n=51, lowest eps, literal: n=51 lowest eps FCT-PM2 L2% [118.011   0.362]. The common reference is longitudinal retarded 2PM; percentages are relative to its L2 norm, including for the transverse comparison. Do not infer continuum convergence or use similar transverse values to suppress the longitudinal mismatch.
+
+REOPEN
+  python -B research-mission/annular-limit-verification/reopen.py
+  Input: original manifest, live deliverables, two restored copies, downloaded PDFs, and logged results. Reopen each output, verify document SHA256/header/page count and binary build markers; check source diff in reverse against the live files and in forward direction against restored originals. Literal output and actual statuses: patch-replay.log.
+
+Remaining: no constraint-preserving matched exterior, no evolved overlap in the new chart, no strong-field waveform qualified, no reference-compatible physical loop, no independently selectable bit on an earlier event of the same station clock.

@@ -1,0 +1,145 @@
+{
+  "length_unit": "incoming coordinate pulse width ell; proper times in ell/c",
+  "vacuum_tail_cases": [
+    {
+      "kappa": 0.4,
+      "a_at_pulse_end": 0.8047496417534431,
+      "beta": 0.3874858373319222,
+      "focusing_coordinate": 1.2519907856225834,
+      "proper_time_from_first_contact": 1.3565299811393317,
+      "vacuum_proper_time": 0.34455510666853084,
+      "max_round_trip_mirror_coordinate": 0.9511728173566103,
+      "kretschmann_at_vacuum_start": 168.18274859259975,
+      "aperture_upper_using_numerics": 6.600608197643327,
+      "aperture_upper_from_analytic_bounds": 7.627268774260351,
+      "example_flat_top_radius": 8,
+      "minimum_S_over_pulse_width_for_example_core": 25.6,
+      "local_preparation_bound_at_t_minus_one": 11.704094734966548,
+      "example_local_preparation_core_radius": 12,
+      "compact_strict_trapped_sphere": {
+        "area_factor": 0.0001,
+        "remaining_time": 0.0008602464947584613,
+        "physical_radius": 0.006021725463309229,
+        "min_both_coordinates": 1.2510481855633255,
+        "max_both_coordinates": 1.252751301758887,
+        "expansion_upper_times_remaining_time": -0.047619047619047616,
+        "spacelike_preparation_radius_upper": 12.449232082693436,
+        "example_local_preparation_core_radius": 13
+      },
+      "mirror_scan": [
+        {
+          "mirror_fraction": 0.25,
+          "mirror_x": 0.23779320433915258,
+          "status": "FORWARD_RETURN",
+          "receive_coordinate": 1.1686571039598985,
+          "same_clock_elapsed": 0.1991959210427444,
+          "proper_time_left_at_return": 0.14535918562578648
+        },
+        {
+          "mirror_fraction": 0.75,
+          "mirror_x": 0.7133796130174578,
+          "status": "FORWARD_RETURN",
+          "receive_coordinate": 1.250938787213123,
+          "same_clock_elapsed": 0.339171433126835,
+          "proper_time_left_at_return": 0.005383673541695794
+        },
+        {
+          "mirror_fraction": 1.0,
+          "mirror_x": 0.9511728173566103,
+          "status": "NO_RETURN_BEFORE_FOCUS",
+          "same_clock_elapsed": null,
+          "proper_time_left_at_return": null
+        },
+        {
+          "mirror_fraction": 1.1,
+          "mirror_x": 1.0462900990922714,
+          "status": "NO_RETURN_BEFORE_FOCUS",
+          "same_clock_elapsed": null,
+          "proper_time_left_at_return": null
+        }
+      ],
+      "regular_region_past_return": false,
+      "terminal_surface": "LOCAL_SCALAR_CURVATURE_SINGULARITY",
+      "global_event_horizon": "NOT_COMPUTED",
+      "finite_annulus_collision": "NOT_COMPUTED",
+      "physical_independent_bit": "NOT_DEMONSTRATED"
+    },
+    {
+      "kappa": 0.45,
+      "a_at_pulse_end": 0.7810044632969407,
+      "beta": 0.43418243688259683,
+      "focusing_coordinate": 1.170199611575664,
+      "proper_time_from_first_contact": 1.2635647560756633,
+      "vacuum_proper_time": 0.24656342335096734,
+      "max_round_trip_mirror_coordinate": 0.7886272965491266,
+      "kretschmann_at_vacuum_start": 641.3596073798604,
+      "aperture_upper_using_numerics": 7.241998927639302,
+      "aperture_upper_from_analytic_bounds": 8.591875331339754,
+      "example_flat_top_radius": 9,
+      "minimum_S_over_pulse_width_for_example_core": 36.45,
+      "local_preparation_bound_at_t_minus_one": 12.541715380718395,
+      "example_local_preparation_core_radius": 13,
+      "compact_strict_trapped_sphere": {
+        "area_factor": 0.0001,
+        "remaining_time": 0.0007677264325260278,
+        "physical_radius": 0.005374085027682195,
+        "min_both_coordinates": 1.1693583887573182,
+        "max_both_coordinates": 1.1708783337137494,
+        "expansion_upper_times_remaining_time": -0.047619047619047616,
+        "spacelike_preparation_radius_upper": 13.23538867789023,
+        "example_local_preparation_core_radius": 14
+      },
+      "mirror_scan": [
+        {
+          "mirror_fraction": 0.25,
+          "mirror_x": 0.19715682413728164,
+          "status": "FORWARD_RETURN",
+          "receive_coordinate": 1.1144863793429025,
+          "same_clock_elapsed": 0.14254447912477797,
+          "proper_time_left_at_return": 0.10401894422618935
+        },
+        {
+          "mirror_fraction": 0.75,
+          "mirror_x": 0.5914704724118449,
+          "status": "FORWARD_RETURN",
+          "receive_coordinate": 1.169500179167355,
+          "same_clock_elapsed": 0.24271086986110849,
+          "proper_time_left_at_return": 0.0038525534898588647
+        },
+        {
+          "mirror_fraction": 1.0,
+          "mirror_x": 0.7886272965491266,
+          "status": "NO_RETURN_BEFORE_FOCUS",
+          "same_clock_elapsed": null,
+          "proper_time_left_at_return": null
+        },
+        {
+          "mirror_fraction": 1.1,
+          "mirror_x": 0.8674900262040393,
+          "status": "NO_RETURN_BEFORE_FOCUS",
+          "same_clock_elapsed": null,
+          "proper_time_left_at_return": null
+        }
+      ],
+      "regular_region_past_return": false,
+      "terminal_surface": "LOCAL_SCALAR_CURVATURE_SINGULARITY",
+      "global_event_horizon": "NOT_COMPUTED",
+      "finite_annulus_collision": "NOT_COMPUTED",
+      "physical_independent_bit": "NOT_DEMONSTRATED"
+    }
+  ],
+  "during_pulse_case": {
+    "kappa": 0.85,
+    "focusing_coordinate": 0.8603782128186188,
+    "proper_time_from_first_contact": 0.9123137752944898,
+    "both_incident_profiles_nonzero_at_focus": true,
+    "kappa_times_profile_at_focus": 0.029322042295983366,
+    "limit_kretschmann_times_area_cubed": 76.2441491017683,
+    "aperture_upper_from_analytic_bounds": 7.9608701379772135,
+    "example_flat_top_radius": 8,
+    "local_preparation_bound_at_t_minus_one": 11.410359880760392,
+    "example_local_preparation_core_radius": 12,
+    "regular_region_past_return": false,
+    "terminal_surface": "LOCAL_SCALAR_CURVATURE_SINGULARITY"
+  }
+}

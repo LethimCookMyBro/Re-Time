@@ -1,0 +1,31 @@
+[
+  {
+    "file": "flores-sanchez-gr-qc-0211086v2.pdf",
+    "source": "https://arxiv.org/pdf/gr-qc/0211086v2",
+    "doi": "10.1088/0264-9381/20/11/322",
+    "year": 2003,
+    "title": "Causality and Conjugate Points in General Plane Waves",
+    "authors": [
+      "J. L. Flores",
+      "M. Sanchez"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 21,
+    "bytes": 291423,
+    "sha256": "9822e05ffed0fc84e4ec6dd0916f31d49b81090175abbcc6d256e8617abca7e4"
+  },
+  {
+    "file": "sloan-1601.00348v2.pdf",
+    "source": "https://arxiv.org/pdf/1601.00348v2",
+    "doi": "10.1088/0264-9381/33/10/105011",
+    "year": 2016,
+    "title": "Anisotropic Matter in Cosmology: Locally Rotationally Symmetric Bianchi I and VII_o Models",
+    "authors": [
+      "David Sloan"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 19,
+    "bytes": 228573,
+    "sha256": "daf084fc510dd33d080d6fff2981ae87672fb7195f757bc467111b29f05911db"
+  }
+]

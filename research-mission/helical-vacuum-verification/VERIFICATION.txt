@@ -1,0 +1,48 @@
+CHRONOS-X / Exact helical quotient, mean cancellation, local Hadamard gate and retarded clock read
+Change: new helical_vacuum.py derives and evaluates rest/lab mean, Gaussian canonical energy variance, one-sided two-point poles, and winding-only retarded pulse in a single prescribed chronal geometry at a time. Earlier work untouched.
+Status: PROGRESS; prior turn verified a genuine incoming vacuum collar but no matched classical return. This turn tests and rules out smooth locally Hadamard continuation through the exact null-translation endpoint of a mean-flat semiclassical family. No matched source/metric, earlier bit, push, deployment or UI update.
+Two independent research checks investigated prior literature and operator/sampling conventions. They did not supply a dynamical formation solution, an Einstein-Langevin noise response, or a general time-travel impossibility theorem.
+
+MODIFIED_FILE: ./chronos\chronos_next_drive\helical_vacuum.py
+  originally absent; delivered SHA256 8EA3BD1353E05DB08E8037D81F86EFB5EBD199ED9CB9D692AB12EFB5912F1500
+  source snapshots and original hashes of the two edited existing logs: before\hashes.json.
+DIFF_FILE: ./research-mission\helical-vacuum-verification\DIFF_FILE.patch
+VERIFICATION: ./research-mission\helical-vacuum-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\helical-vacuum-verification\ROLLBACK.sh
+REPORT: ./chronos\chronos_next_drive\HELICAL_VACUUM.md
+RESULTS: ./research-mission\helical-vacuum-verification\helical_results.json
+PAPERS: ./PAPER\helical-vacuum\MANIFEST.json
+
+BASELINE (from .)
+  $v='research-mission/helical-vacuum-verification'; D:\Git\bin\bash.exe -lc "chmod +x $v/ROLLBACK.sh && test -x $v/ROLLBACK.sh && bash -n $v/ROLLBACK.sh && export OPENBLAS_NUM_THREADS=1 && bash $v/ROLLBACK.sh restore-check-baseline"
+  Input: verified original narrative snapshots and unchanged source/test inputs copied into a fresh baseline target; both helical module and tests excluded.
+  baseline.log literal: Ran 218 tests in 41.118s / OK / Exit: 0.
+MODIFIED
+  $env:OPENBLAS_NUM_THREADS='1'; python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+  Input: live code with five new observer, spectrum, simplex, mass/residual and two-point controls.
+  modified-final.log literal: Ran 223 tests in 39.491s / OK / Exit: 0.
+  $env:OPENBLAS_NUM_THREADS='1'; python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_helical_vacuum.py'
+  targeted-final.log literal: Ran 5 tests in 0.131s / OK / Exit: 0.
+ROLLBACK
+  D:\Git\bin\bash.exe -lc "test -x research-mission/helical-vacuum-verification/ROLLBACK.sh && bash -n research-mission/helical-vacuum-verification/ROLLBACK.sh && export OPENBLAS_NUM_THREADS=1 && bash research-mission/helical-vacuum-verification/ROLLBACK.sh restore-check-proof"
+  Input: same manifest, distinct fresh proof target. Baseline and rollback both use python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py' inside the copies. Original hashes match in both copies; prior GH/annular evidence and module preserved. Helical files remain changed/live in the workspace.
+  rollback.log literal: Ran 218 tests in 48.100s / OK / Exit: 0.
+
+EXPERIMENT
+  $env:OPENBLAS_NUM_THREADS='1'; python -u -B research-mission/helical-vacuum-verification/run.py
+  Inputs: length L=1, spacelike gap range 1..1e-6 (plus zero formal limit of station observables, not a null state); 7 independent periodic and 8 anti fields, Gaussian same station proper window sigma=.25/1 or sigma/gap=.25/.5/1, distinct co-moving controls, exact massless and massive m=.12 across selected gaps, smooth image-only pulse width .6 and physical station times .3/.8. No D-CTC or postselection in the calculation.
+  experiment-final.log literals:
+    fixed lab sigma 0.25 one-sided ratio 2.1885716573380445 gap 1e-5 ratio 2.188537957332417
+    fixed lab sigma 1.0 one-sided ratio 21.49912323070751 gap 1e-5 ratio 21.498692899791436
+    tail-bounded relative excess at sigma/L=1e-9 <= 5.167840825618676e-08
+    common mass detuning at gap=1e-6 ratio to m^2/(16 gap^2) 0.999873961092883
+    periodic echo coefficient per log(1/gap) 0.07957747153327557 antiperiodic peak limit -0.055158900037278705 first return always +gap
+    extra one-sided poles {'eta': 0.0002, 'periodic_extra_pole': 0.03979290243966971, 'antiperiodic_transverse_extra': 0.02083333328125, 'periodic_finite_gap': 4.629626888781786e-05} / Exit: 0.
+  First experiment refinement failed after computing a small massive Casimir difference by subtracting separately large terms (experiment-cancellation-failure.log, Exit: 1). Evaluate a log-ratio relative to the exactly cancelled massless reference under the integral and retest without relaxing precision checks. Both runs retained.
+  Independent sigma/L=1 replay: python -B - (stdin loads spectrum variance and pair_oracle, L=1, gap=0 at 32-point cutoff 10 versus gap=1e-12 with finite 8-simplex and both twists). high-sigma-replay.log literal: ratios 21.499123230706566 and 21.499123230663457 / Exit: 0. The independent note's low-precision value 21.499123290819 differs by 6.01e-8; use the converged value here rather than claim agreement in all displayed digits.
+  Literature: Visser 1993 §III.A supplies the same time-shift background and mean. Langlois §4.1.1 supplies the moving linear-detector comparator, not the quadratic stress operator. Phillips–Hu, Sushkov, Cramer–Kay and the other primary sources are scoped in PRIOR_ART.md. Existing Visser and KRW PDFs preserved; seven additional full author e-prints verified by page count, byte size and hash. No comprehensive novelty claim.
+  Endpoint obstruction refers to a distributional homogeneous KG bisolution with local Hadamard wavefront form on the exact null quotient. Gaussian station variance, mean cancellation, local mass detuning and retarded echo pile-up are separate diagnostics, not a substitute for metric backreaction, formation or a negative causal return.
+
+REOPEN
+  python -B research-mission/helical-vacuum-verification/reopen.py
+  Inputs: delivered source and text results, logs, two restored copies, PDF manifest. Check source diff in both directions without modifying live original files, and reopen/hash delivered data and papers. Exact verification commands and statuses are also captured in patch-replay.log.

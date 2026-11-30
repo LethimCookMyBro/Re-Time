@@ -1,0 +1,305 @@
+{
+  "reference_energy_first_variation": 2.599724159774185,
+  "flat": {
+    "radius": 8.0,
+    "eps": 0.0,
+    "z_quadrature_per_interval": 8,
+    "angles": 12,
+    "euclidean_reference_E": 0.0,
+    "euclidean_reference_P": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "area": 804.2477193189962,
+    "hawking_mass": -4.618527782440678e-14,
+    "sampled_theta_out": [
+      0.24999999999999994,
+      0.25000000000000006
+    ],
+    "sampled_theta_in": [
+      -0.25000000000000006,
+      -0.24999999999999994
+    ],
+    "max_metric_variation": 0.0,
+    "max_K": 0.0
+  },
+  "rows": [
+    {
+      "radius": 4.0,
+      "eps": 0.03,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 0.025191380189800147,
+      "euclidean_reference_P": [
+        4.6583635725434315e-18,
+        1.0875479526271589e-17,
+        4.618701254788249e-17
+      ],
+      "area": 181.29984153609914,
+      "hawking_mass": 1.686171447492841,
+      "sampled_theta_out": [
+        -1.1315240461474012,
+        1.1760934568186836
+      ],
+      "sampled_theta_in": [
+        -2.73570382306878,
+        2.099292000060251
+      ],
+      "max_metric_variation": 0.7275431426413573,
+      "max_K": 1.3752325828022316,
+      "energy_per_eps": 0.8397126729933383
+    },
+    {
+      "radius": 4.0,
+      "eps": 0.015,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 0.018668794329984785,
+      "euclidean_reference_P": [
+        9.709962190849672e-18,
+        1.6966069933503636e-18,
+        1.2983321015513916e-17
+      ],
+      "area": 191.2346362970208,
+      "hawking_mass": 0.8958471582239201,
+      "sampled_theta_out": [
+        -0.5376613497630256,
+        1.1773733118736542
+      ],
+      "sampled_theta_in": [
+        -1.9439060564474178,
+        1.0814264672764602
+      ],
+      "max_metric_variation": 0.5721328019145716,
+      "max_K": 0.9524041313654193,
+      "energy_per_eps": 1.2445862886656525
+    },
+    {
+      "radius": 4.0,
+      "eps": 0.0075,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 0.012540096690655284,
+      "euclidean_reference_P": [
+        -3.6422416731934915e-19,
+        -2.4541720855509284e-18,
+        3.4897757426877174e-18
+      ],
+      "area": 196.25917114463587,
+      "hawking_mass": 0.3544283906126532,
+      "sampled_theta_out": [
+        -0.11877492873973661,
+        0.9952457176364093
+      ],
+      "sampled_theta_in": [
+        -1.366199249203766,
+        0.404096396803635
+      ],
+      "max_metric_variation": 0.39974039850611554,
+      "max_K": 0.6182153674972642,
+      "energy_per_eps": 1.6720128920873711
+    },
+    {
+      "radius": 4.0,
+      "eps": 0.00375,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 0.007616023727184473,
+      "euclidean_reference_P": [
+        1.6876072682857866e-18,
+        -2.100112313598631e-19,
+        2.4462311516704194e-18
+      ],
+      "area": 198.7057937626747,
+      "hawking_mass": 0.1177531310450151,
+      "sampled_theta_out": [
+        0.15266918193840184,
+        0.8048186374788016
+      ],
+      "sampled_theta_in": [
+        -0.9860379313762163,
+        -0.007260955295854132
+      ],
+      "max_metric_variation": 0.24897831391339842,
+      "max_K": 0.37197279623672186,
+      "energy_per_eps": 2.030939660582526
+    },
+    {
+      "radius": 4.0,
+      "eps": 1e-06,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 2.5995282203552665e-06,
+      "euclidean_reference_P": [
+        4.489264280690135e-22,
+        -6.077451056791948e-22,
+        3.3087224502121107e-22
+      ],
+      "area": 201.06131767528163,
+      "hawking_mass": 2.6099650730514783e-06,
+      "sampled_theta_out": [
+        0.49989296933426397,
+        0.5001022096082111
+      ],
+      "sampled_theta_in": [
+        -0.5001494761619449,
+        -0.4998531824582877
+      ],
+      "max_metric_variation": 8.776363979545732e-05,
+      "max_K": 0.00012852097674359607,
+      "energy_per_eps": 2.5995282203552668
+    },
+    {
+      "radius": 8.0,
+      "eps": 0.03,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 0.013106091300295697,
+      "euclidean_reference_P": [
+        7.374268838795939e-17,
+        3.98274891798972e-18,
+        2.2041830166630305e-16
+      ],
+      "area": 727.2463423648871,
+      "hawking_mass": 11.248367390252396,
+      "sampled_theta_out": [
+        -1.831959176407278,
+        1.3089776444491337
+      ],
+      "sampled_theta_in": [
+        -2.7962716010630784,
+        2.8950921661307665
+      ],
+      "max_metric_variation": 0.824976819463752,
+      "max_K": 1.4880738601641186,
+      "energy_per_eps": 0.4368697100098566
+    },
+    {
+      "radius": 8.0,
+      "eps": 0.015,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 0.011464168536555457,
+      "euclidean_reference_P": [
+        2.001962370835539e-18,
+        1.9907391842844194e-18,
+        3.745918505937418e-17
+      ],
+      "area": 766.737976620474,
+      "hawking_mass": 6.19641211343216,
+      "sampled_theta_out": [
+        -1.119783173627791,
+        1.264851438161323
+      ],
+      "sampled_theta_in": [
+        -1.9495555657836483,
+        1.6781557082899652
+      ],
+      "max_metric_variation": 0.6999870211627592,
+      "max_K": 1.0685752531822634,
+      "energy_per_eps": 0.7642779024370304
+    },
+    {
+      "radius": 8.0,
+      "eps": 0.0075,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 0.009001653397858578,
+      "euclidean_reference_P": [
+        -6.177411284325612e-18,
+        9.879368780300532e-18,
+        4.1470733097570545e-18
+      ],
+      "area": 786.0935321016669,
+      "hawking_mass": 2.5468820883123264,
+      "sampled_theta_out": [
+        -0.5950809952077138,
+        0.9839432629500087
+      ],
+      "sampled_theta_in": [
+        -1.3042454564161963,
+        0.8739106804611961
+      ],
+      "max_metric_variation": 0.5351208083489493,
+      "max_K": 0.7257068557213832,
+      "energy_per_eps": 1.2002204530478104
+    },
+    {
+      "radius": 8.0,
+      "eps": 0.00375,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 0.006209830682689968,
+      "euclidean_reference_P": [
+        -2.0570195124070684e-18,
+        -5.700108218547814e-18,
+        4.30970363562988e-18
+      ],
+      "area": 795.3897524533847,
+      "hawking_mass": 0.8636604199706113,
+      "sampled_theta_out": [
+        -0.23692210783808293,
+        0.7049349464566844
+      ],
+      "sampled_theta_in": [
+        -0.8595044611580702,
+        0.37710712069950336
+      ],
+      "max_metric_variation": 0.3624849864262897,
+      "max_K": 0.4582149584828373,
+      "energy_per_eps": 1.655954848717325
+    },
+    {
+      "radius": 8.0,
+      "eps": 1e-06,
+      "z_quadrature_per_interval": 24,
+      "angles": 16,
+      "euclidean_reference_E": 2.5993440706694222e-06,
+      "euclidean_reference_P": [
+        3.689845917445918e-21,
+        3.9652970614260764e-23,
+        3.6925342544367155e-21
+      ],
+      "area": 804.2454336627058,
+      "hawking_mass": 2.687152554101627e-06,
+      "sampled_theta_out": [
+        0.24984283357426038,
+        0.2501566543979117
+      ],
+      "sampled_theta_in": [
+        -0.25019677230960896,
+        -0.24980534437031693
+      ],
+      "max_metric_variation": 0.00014853599018349595,
+      "max_K": 0.0001768498575674158,
+      "energy_per_eps": 2.599344070669422
+    }
+  ],
+  "fine": {
+    "radius": 8.0,
+    "eps": 0.03,
+    "z_quadrature_per_interval": 32,
+    "angles": 24,
+    "euclidean_reference_E": 0.013106081237725949,
+    "euclidean_reference_P": [
+      -1.402601857358396e-17,
+      -3.1915566177831596e-17,
+      -1.0842021724855044e-17
+    ],
+    "area": 727.2463423489088,
+    "hawking_mass": 11.248367342374276,
+    "sampled_theta_out": [
+      -1.830774681514973,
+      1.3090538557245437
+    ],
+    "sampled_theta_in": [
+      -2.7989408277603633,
+      2.895048852638198
+    ],
+    "max_metric_variation": 0.8249760184569611,
+    "max_K": 1.489175011941042
+  },
+  "fixed_sphere_quadrature_delta": 1.0062569747934513e-08,
+  "semantics": "COORDINATE_REFERENCE_FLUX_NOT_NONLINEAR_NULL_GLUING_CHARGES"
+}

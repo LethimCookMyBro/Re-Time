@@ -1,0 +1,68 @@
+{
+  "polarized_edge_arrival": {
+    "certificate": {
+      "F0": 0.01,
+      "minimum_kernel_gap": 0.07,
+      "L1_measure_bound": 1.2880114001633298,
+      "angular_penalty_C_times_F0_fourth": 0.031013041809909877
+    },
+    "specified_edge_at_X_and_z_zero": true,
+    "rows": [
+      {
+        "edge_rapidity": 0.5,
+        "F_hit": 0.006065306628863833,
+        "remaining_proper_clock_fraction": 0.6065505418547675,
+        "elapsed_proper_clock_fraction": 0.39344945814523247,
+        "relative_correction_to_flat": 3.278011064357299e-05
+      },
+      {
+        "edge_rapidity": 1.0,
+        "F_hit": 0.0036787944335673222,
+        "remaining_proper_clock_fraction": 0.3678959352366344,
+        "elapsed_proper_clock_fraction": 0.6321040647633656,
+        "relative_correction_to_flat": 4.483551768895362e-05
+      },
+      {
+        "edge_rapidity": 2.0,
+        "F_hit": 0.0013533528405524572,
+        "remaining_proper_clock_fraction": 0.1353421719675472,
+        "elapsed_proper_clock_fraction": 0.8646578280324528,
+        "relative_correction_to_flat": 5.09012193254977e-05
+      },
+      {
+        "edge_rapidity": 4.0,
+        "F_hit": 0.00018315638999561227,
+        "remaining_proper_clock_fraction": 0.01831658824645145,
+        "elapsed_proper_clock_fraction": 0.9816834117535486,
+        "relative_correction_to_flat": 5.183317508274065e-05
+      }
+    ]
+  },
+  "matched_incoming_annuli": {
+    "analytic_density_floor_relative_to_taper": 1.0,
+    "numeric_density_floor_relative_to_taper": 1.67024119803123,
+    "same_inner_lens": 0.4,
+    "numeric_monopole_difference": -4.4669129506402786e-18,
+    "incoming_Ruu_difference_at_shell_center": 0.03354626279025118,
+    "shell_center_density_plus": 0.281399221694166,
+    "shell_center_density_minus": 0.2800644583078339,
+    "laplacian_fd_error": 6.338309280207177e-09,
+    "outside_hollow_and_shell_metric_difference_zero": true,
+    "nonlinear_annular_overlap": "NOT_EVOLVED"
+  },
+  "milne_side_control": {
+    "common_prepared_bore_rapidity": 2.0,
+    "actual_front_rapidity": 2.2231435513142097,
+    "pulse_contact_elapsed": 0.8917317734107099,
+    "pulse_width": 0.08661458127143214,
+    "one_stream_regular_at_reference_clock": 1.0,
+    "two_stream_terminal_elapsed": 0.9707514490460015,
+    "two_stream_terminal_margin_before_reference": 0.029248550953998476,
+    "both_streams_nonzero_at_terminal": true,
+    "two_stream_limit_K_times_area_cubed": 1354697.9739076882,
+    "preparation_aperture_upper": 4.5146371280252975,
+    "witness_flat_top_radius": 5.0,
+    "background": "UNQUOTIENTED_FLAT_MILNE_CONTROL_NOT_ANNULAR_COLLISION"
+  },
+  "physical_earlier_bit": "NOT_DEMONSTRATED"
+}

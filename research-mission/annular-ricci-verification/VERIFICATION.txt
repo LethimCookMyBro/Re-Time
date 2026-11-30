@@ -1,0 +1,220 @@
+CHRONOS-X / Axial Ricci closure, continuum retarded control, coupled occupied-screen test
+Changed branch/fields: optional Ricci audit adds E_jet/R_jet/R_grid/R_identity_error. Optional composed spatial derivative trial is diagnostic, default unchanged. Measured no qualified 2PM waveform pair among tested finite-grid cases and no earlier communication.
+Previous goal turn: PROGRESS (stagewise transverse attribution and exact one-arm optical gate); this turn independently derives longitudinal benchmark, partitions discrete Ricci gap, tests compatible derivatives/source defect and follows occupied rays in the coupled model.
+No push, deployment, or website change. Coupled solver remains NOT_QUALIFIED_FOR_STRONG_FIELD. The .03 run stop is numerical and not a physical onset.
+
+MODIFIED_FILE: ./chronos\chronos_next_drive\annular_gh.cpp
+  SHA256: 5a8abe2a42218dd0bf73bdb114492b4f72b57d8a90c3372c934e375276db8a6b
+RUNNER: ./chronos\chronos_next_drive\annular_gh.py
+  SHA256: bd39bccbbd134452ef9a1b95729ff58e878617fd086c41f4eaa8f6c6843ea731
+DIFF_FILE: ./research-mission\annular-ricci-verification\DIFF_FILE.patch
+  SHA256: 883ae9bd5031e63357972522d044db3639ea87f3e8c57de9dfd7111abd863f59
+VERIFICATION: ./research-mission\annular-ricci-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\annular-ricci-verification\ROLLBACK.sh
+  SHA256: 854c9601bf8852f15c8ccae2951527adac16cf1fe5da7a3bb27e3371f0faf9d2
+REPORT: ./chronos\chronos_next_drive\ANNULAR_RICCI.md
+  SHA256: 8e0b047ac54631ef3fe6c06474b40e9cc0eb6887418a90194b00aac659a6d9bd
+RESULTS: ./chronos\chronos_next_drive\annular_ricci_results.json
+  SHA256: fcfbf8f4aa857ba877bd67102ee28c533968c700e8f4d27f091d80326bbd8d07
+LONGITUDINAL_REFERENCE: ./research-mission\annular-ricci-verification\direct_ref.json
+  SHA256: a030276d4e6636279415d79675c184e38e77d0ecb8487dc6153b5cdadd868cc1
+LONGITUDINAL_DERIVATION: ./research-mission\annular-ricci-verification\direct_ref.md
+  SHA256: 598034b5dcc40abd7c3d7a9c9aed165b52a9a33481c058dc54175176a47e8bee
+SOURCE_DEFECT: ./research-mission\annular-ricci-verification\source_defect.json
+  SHA256: 09ce0d5b4c5773614c58fbc6c8a29d51a43f55006a38c8bee4d9c5f054d0891c
+OPTICAL_SCREEN: ./research-mission\annular-ricci-verification\screen-summary.json
+  SHA256: 44cf4fe3213d86b1b1c59c5fe900902fa6910d8e2266e29ab2862cb15315882c
+SCREEN_PROTOCOL: ./research-mission\annular-ricci-verification\screen-notes.md
+  SHA256: de8d3f049c829a1c2df4459ee8725f2bf8010e0fabe53aff7e943e09128ea0c9
+PAPER_MANIFEST: ./PAPER\annular-ricci\MANIFEST.json
+  SHA256: 4552080d68fc2a899668c133f103004bf13ca1585b0b79d8c24b044c47107976
+
+Original and restored source hashes:
+  ./chronos\chronos_next_drive\annular_gh.cpp: bce05ccc510ea8f9ea958b33a25d3be8c1198e75fe090e40e6e2cf7ccc414dba
+  ./chronos\chronos_next_drive\annular_gh.py: 0a5240bea33b90bb15ffa23c7989fb38c77cb25b094a45012f753cf43c70b325
+  ./chronos\chronos_next_drive\test_annular_gh.py: 7f42616e2cd357df8959d9c1d976f81ae9dab3c26009f30e48f8b2389ddb2706
+  ./research-mission\RESEARCH_LOG.md: 41dc9023010c27576276fed99926ac7934787c39e7835526e44818b69f5ec143
+  ./research-mission\NEXT_EXPERIMENT.md: f1094f1bc6d1594945f0163d30d7a540f087947282c52bc3b1c80f494dc1bd7e
+
+BASELINE
+Command (from .): python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: audited-feedback code before current edits; OPENBLAS_NUM_THREADS=1.
+Literal output tail:
+Ran 213 tests in 29.338s
+
+OK
+Exit: 0
+
+MODIFIED
+Command (from .): python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: current C++ Ricci audit and runner, unchanged Python tests; OPENBLAS_NUM_THREADS=1. Dedicated numerical/optical tests below.
+Literal output tail:
+Ran 213 tests in 79.247s
+
+OK
+Exit: 0
+
+ROLLBACK
+PowerShell: & "D:\Git\bin\bash.exe" -lc "chmod +x research-mission/annular-ricci-verification/ROLLBACK.sh && test -x research-mission/annular-ricci-verification/ROLLBACK.sh && bash -n research-mission/annular-ricci-verification/ROLLBACK.sh && research-mission/annular-ricci-verification/ROLLBACK.sh restore-check-proof"
+Input: fresh isolated ./research-mission\annular-ricci-verification\restore-check-proof, saved five-file manifest, OPENBLAS_NUM_THREADS=1; reruns the baseline command in the copy.
+Literal output:
+RESTORED chronos\chronos_next_drive\annular_gh.cpp BCE05CCC510EA8F9EA958B33A25D3BE8C1198E75FE090E40E6E2CF7CCC414DBA
+RESTORED chronos\chronos_next_drive\annular_gh.py 0A5240BEA33B90BB15FFA23C7989FB38C77CB25B094A45012F753CF43C70B325
+RESTORED chronos\chronos_next_drive\test_annular_gh.py 7F42616E2CD357DF8959D9C1D976F81AE9DAB3C26009F30E48F8B2389DDB2706
+RESTORED research-mission\RESEARCH_LOG.md 41DC9023010C27576276FED99926AC7934787C39E7835526E44818B69F5EC143
+RESTORED research-mission\NEXT_EXPERIMENT.md F1094F1BC6D1594945F0163D30D7A540F087947282C52BC3B1C80F494DC1BD7E
+.....................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 213 tests in 64.845s
+
+OK
+Exit: 0
+Restored: all saved original hashes match the isolated copy, 213 tests pass, new Ricci result absent. Live modified file retained.
+
+C++ BUILD AND MANUFACTURED LINEAR GAUGE TEST
+wsl.exe -d Ubuntu --exec sh -c <script>. Verify annular-gh-verification/zig-local.tar.xz SHA256 3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a, extract to a fresh /tmp/chronos-ricci.XXXXXX and use cache dirs inside it.
+zig c++ -O3 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl "$r/chronos/chronos_next_drive/annular_gh.cpp" -o "$v/annular-ricci-linux"
+zig c++ -O3 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl "$v/check.cpp" -o "$v/check-linux"; "$v/check-linux"
+Input: flat linear pure-gauge time one-form, centered Fourier k*h=.75, dx=.125, independent exact sine-symbol oracle.
+Literal output:
+./research-mission/annular-gh-verification/zig-local.tar.xz: OK
+0.17.1
+linear pure-gauge repair: native=0.58628610837 Fourier oracle=0.58628610837 compatible=0
+./research-mission/annular-ricci-verification/annular-ricci-linux: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, with debug_info, not stripped
+Exit: 0
+
+INDEPENDENT 2PM RETARDED LONGITUDINAL REFERENCE
+Command: python -B research-mission/annular-ricci-verification/direct_ref.py (OPENBLAS_NUM_THREADS=1; replay compares JSON by bytes).
+Input: analytic matched annuli T2; 3 unsimplified terms, Gauss quadrature 64 and 112 points, 8/16 azimuth samples, 187 clock stamps from 0 to 5.
+Literal output:
+t=2.800 direct=-6.881713891662e-03 transverse=-6.881713891674e-03
+waveform points=187; source terms at 2.8: [-0.21151526464214088, 0.40612318124395375, -0.201489630493475]
+max_abs_vs_transverse=1.619260281416e-13
+rel_l2_vs_transverse=7.960323192272e-12
+max_abs_quadrature_change=1.579860964274e-09
+max_abs_azimuth_change=1.172395514004e-13
+relative_velocity_memory_vs_transverse=2.389093697180e-15
+JSON replay byte-identical: True
+Exit: 0
+
+INTERIOR SAMPLED DISCRETE SOURCE DEFECT
+Command: python -B research-mission/annular-ricci-verification/source_defect.py
+Input: analytic matched annuli at 4 shell points × both polarities; fixed time derivative scale .0005, spatial .168/.112/.084/.042/.021 and near-continuum .0005 control; no numerical metric evolution, KO, damping or boundary.
+Literal output:
+infinitesimal interior source balance residual=8.995577e-10
+dx=0.168 native discrete-source residual=5.335528e-01 composed=4.072786e-01
+dx=0.112 native discrete-source residual=3.308321e-01 composed=2.248453e-01
+dx=0.084 native discrete-source residual=1.491551e-01 composed=9.580357e-02
+dx=0.042 native discrete-source residual=1.803213e-02 composed=2.788458e-02
+dx=0.021 native discrete-source residual=2.499729e-03 composed=8.630731e-04
+Exit: 0
+
+COUPLED OPTICAL SCREEN
+Build: wsl -d Ubuntu -- bash research-mission/annular-ricci-verification/screen-build.sh from ./; link same canonical source hash with portable Zig, -O2 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl.
+Run: screen-run.sh; screen-run-amplitudes.sh (same workspace under bash; seed, steps, cases, environment and all exact args in scripts and screen-notes.md).
+For half CFL: screen-run-cfl.sh, same n=24 dx=.168 norm=.00702985840660968 eps=.03 duration=2.86 delta=.01, CFL=.16, 24 occupied initial labels; no .08 run because .16 advances beyond t=0. Literal solver outputs:
+3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a  research-mission/annular-gh-verification/zig-local.tar.xz
+5a8abe2a42218dd0bf73bdb114492b4f72b57d8a90c3372c934e375276db8a6b  chronos/chronos_next_drive/annular_gh.cpp
+0.17.1
+PASS: SSP transport with stream swap, linear transverse compression, manufactured rank loss/orientation
+Exit: 0
+PASS: SSP transport with stream swap, linear transverse compression, manufactured rank loss/orientation
+positivity baseline failed its outgoing CFL or mass test
+Exit: 2
+PASS: SSP transport with stream swap, linear transverse compression, manufactured rank loss/orientation
+positivity baseline failed its outgoing CFL or mass test
+Exit: 2
+Command: python -B research-mission/annular-ricci-verification/screen-report.py (reopens 9 paired CSV/log records, only full accepted snapshots).
+Literal per-case output:
+coarse-weak {"exit": 0, "outcome": "COMPLETED", "last_coordinate_time": 2.86, "rank_test": "NO_FOLD_RESOLVED", "rows": 1320, "snapshots": 55, "discarded_tail_rows": 0, "min_rho": 2.510894846447036e-05, "min_sigma": 0.9690365006625838, "min_sigma_location": [2.86, 0], "min_area": 0.965163938159583, "min_oriented": 0.965163938159583, "brackets": 0, "mirror_abs": 0.0}
+coarse-moderate {"exit": 0, "outcome": "COMPLETED", "last_coordinate_time": 2.86, "rank_test": "NO_FOLD_RESOLVED", "rows": 1320, "snapshots": 55, "discarded_tail_rows": 0, "min_rho": 0.0001955311592563943, "min_sigma": 0.7720121063612988, "min_sigma_location": [2.86, 0], "min_area": 0.7472855478024206, "min_oriented": 0.7472855478024206, "brackets": 0, "mirror_abs": 0.0}
+coarse-moderate-small {"exit": 0, "outcome": "COMPLETED", "last_coordinate_time": 2.86, "rank_test": "NO_FOLD_RESOLVED", "rows": 1320, "snapshots": 55, "discarded_tail_rows": 0, "min_rho": 0.0001955311592563943, "min_sigma": 0.7720121057248648, "min_sigma_location": [2.86, 0], "min_area": 0.7472844729022929, "min_oriented": 0.7472844729022929, "brackets": 0, "mirror_abs": 0.0}
+coarse-minus {"exit": 0, "outcome": "COMPLETED", "last_coordinate_time": 2.86, "rank_test": "NO_FOLD_RESOLVED", "rows": 1320, "snapshots": 55, "discarded_tail_rows": 0, "min_rho": 0.0001905680206210484, "min_sigma": 0.7721699013064832, "min_sigma_location": [2.86, 0], "min_area": 0.7474358380234025, "min_oriented": 0.7474358380234025, "brackets": 0, "mirror_abs": 0.0}
+fine-moderate {"exit": 0, "outcome": "COMPLETED", "last_coordinate_time": 2.86, "rank_test": "NO_FOLD_RESOLVED", "rows": 2592, "snapshots": 108, "discarded_tail_rows": 0, "min_rho": 0.0002257957591006511, "min_sigma": 0.6851572270760139, "min_sigma_location": [2.86, 0], "min_area": 0.6624347408920638, "min_oriented": 0.6624347408920638, "brackets": 0, "mirror_abs": 0.0}
+amp.012 {"exit": 0, "outcome": "COMPLETED", "last_coordinate_time": 2.86, "rank_test": "NO_FOLD_RESOLVED", "rows": 1320, "snapshots": 55, "discarded_tail_rows": 0, "min_rho": 0.000375304012680614, "min_sigma": 0.5783198745684371, "min_sigma_location": [2.86, 1], "min_area": 0.5459885587988781, "min_oriented": 0.5459885587988781, "brackets": 0, "mirror_abs": 0.0}
+amp.018 {"exit": 0, "outcome": "COMPLETED", "last_coordinate_time": 2.86, "rank_test": "NO_FOLD_RESOLVED", "rows": 1320, "snapshots": 55, "discarded_tail_rows": 0, "min_rho": 0.0004762603328298315, "min_sigma": 0.420890619849311, "min_sigma_location": [2.86, 1], "min_area": 0.3858463430957614, "min_oriented": 0.3858463430957614, "brackets": 0, "mirror_abs": 0.0}
+amp.03 {"exit": 2, "outcome": "positivity baseline failed its outgoing CFL or mass test", "last_coordinate_time": 0.0, "rank_test": "NO_FOLD_RESOLVED", "rows": 24, "snapshots": 1, "discarded_tail_rows": 0, "min_rho": 0.001107477665011061, "min_sigma": 0.9999999999999786, "min_sigma_location": [0.0, 1], "min_area": 0.9999999999999787, "min_oriented": 0.9999999999999787, "brackets": 0, "mirror_abs": 0.0}
+amp.03-cfl.16 {"exit": 2, "outcome": "positivity baseline failed its outgoing CFL or mass test", "last_coordinate_time": 0.4543925233644859, "rank_test": "NO_FOLD_RESOLVED", "rows": 432, "snapshots": 18, "discarded_tail_rows": 0, "min_rho": 0.000927251942708767, "min_sigma": 0.9708231074851953, "min_sigma_location": [0.4543925233644859, 1], "min_area": 0.9678720049212535, "min_oriented": 0.9678720049212535, "brackets": 0, "mirror_abs": 0.0}
+offset-halving absolute sigma discrepancy=6.70319947e-08; coarse/fine endpoint discrepancy=0.0868548793
+Exit: 0
+Screen audit context: original .03 fixture path attempt failed with wrong seed file (separate archive); the corrected-input .32 and .16 solver failures are reported above. Neither resolved a fold.
+
+METRIC EXPERIMENT MATRIX
+Command template: python -B chronos/chronos_next_drive/annular_gh.py --exe research-mission/annular-ricci-verification/annular-ricci-linux --wsl-distro Ubuntu --output research-mission/annular-ricci-verification/CASE --dx H --n N --amplitude EPS --duration DURATION --cfl .32 --threads THREADS --stress MODE --damping DAMP [--ricci-audit METHOD]
+Rows: case dx n eps mode damping threads method duration. OPENBLAS_NUM_THREADS=1. Dash = no audit. Full literal per-case JSON in indicated log.
+replay 0.168 24 0.006 fct 1 3 - 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\replay.log
+flat 0.168 9 0 pm2 1 2 compatible 0.4 -> Exit: 0; ./research-mission\annular-ricci-verification\flat.log
+fine-fct0-native 0.084 51 0.00075 fct 0 4 native 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\fine-fct0-native.log
+fine-fct0-compatible 0.084 51 0.00075 fct 0 4 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\fine-fct0-compatible.log
+fine-fct1-native 0.084 51 0.00075 fct 1 4 native 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\fine-fct1-native.log
+fine-fct1-compatible 0.084 51 0.00075 fct 1 4 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\fine-fct1-compatible.log
+fine-pm20-native 0.084 51 0.00075 pm2 0 4 native 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\fine-pm20-native.log
+fine-pm20-compatible 0.084 51 0.00075 pm2 0 4 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\fine-pm20-compatible.log
+fine-pm21-native 0.084 51 0.00075 pm2 1 4 native 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\fine-pm21-native.log
+fine-pm21-compatible 0.084 51 0.00075 pm2 1 4 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\fine-pm21-compatible.log
+coarse-fct0-native 0.168 24 0.00075 fct 0 2 native 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\coarse-fct0-native.log
+coarse-fct0-compatible 0.168 24 0.00075 fct 0 2 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\coarse-fct0-compatible.log
+coarse-fct1-native 0.168 24 0.00075 fct 1 2 native 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\coarse-fct1-native.log
+coarse-fct1-compatible 0.168 24 0.00075 fct 1 2 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\coarse-fct1-compatible.log
+coarse-pm20-native 0.168 24 0.00075 pm2 0 2 native 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\coarse-pm20-native.log
+coarse-pm20-compatible 0.168 24 0.00075 pm2 0 2 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\coarse-pm20-compatible.log
+coarse-pm21-native 0.168 24 0.00075 pm2 1 2 native 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\coarse-pm21-native.log
+coarse-pm21-compatible 0.168 24 0.00075 pm2 1 2 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\coarse-pm21-compatible.log
+mid-pm20-compatible 0.112 39 0.00075 pm2 0 3 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\mid-pm20-compatible.log
+box-pm20-compatible 0.168 30 0.00075 pm2 0 2 compatible 2.86 -> Exit: 0; ./research-mission\annular-ricci-verification\box-pm20-compatible.log
+
+Command: python -B research-mission/annular-ricci-verification/aggregate.py
+Inputs: flat and default replay, 18 weak audit cases, paired CSVs, native archived controls, independent retarded reference at actual t samples. 5% L2 per waveform diagnostic threshold.
+Literal output:
+fine-fct0-native          direct=+0.00124900 gauss=-0.00664986 L2_D=83.191% L2_G=41.537% budget grid=+0.01030017 jet-grid=-0.00244415 KO=+0.00004284 identity=2.199e-19
+fine-fct0-compatible      direct=-0.00180059 gauss=-0.00614818 L2_D=65.224% L2_G=48.959% budget grid=+0.00439967 jet-grid=+0.00008734 KO=-0.00013942 identity=2.185e-19
+fine-fct1-native          direct=-0.00278158 gauss=-0.00278481 L2_D=68.293% L2_G=44.840% budget grid=+0.00246598 jet-grid=-0.00249731 KO=+0.00003455 identity=2.875e-19
+fine-fct1-compatible      direct=-0.00328438 gauss=-0.00473288 L2_D=62.903% L2_G=44.638% budget grid=+0.00152648 jet-grid=+0.00000383 KO=-0.00008182 identity=3.372e-19
+fine-pm20-native          direct=-0.00271196 gauss=-0.00673802 L2_D=47.155% L2_G=41.331% budget grid=+0.00632967 jet-grid=-0.00224714 KO=-0.00005647 identity=2.199e-19
+fine-pm20-compatible      direct=-0.00352927 gauss=-0.00620581 L2_D=56.410% L2_G=48.726% budget grid=+0.00312045 jet-grid=+0.00112031 KO=-0.00156422 identity=3.522e-19
+fine-pm21-native          direct=-0.00307786 gauss=-0.00621996 L2_D=66.454% L2_G=16.136% budget grid=+0.00555874 jet-grid=-0.00244341 KO=+0.00002678 identity=2.875e-19
+fine-pm21-compatible      direct=-0.00350007 gauss=-0.00604710 L2_D=65.243% L2_G=40.398% budget grid=+0.00312706 jet-grid=+0.00014032 KO=-0.00072035 identity=2.711e-19
+coarse-fct0-native        direct=+0.00201438 gauss=-0.00378434 L2_D=141.006% L2_G=79.942% budget grid=+0.00582759 jet-grid=-0.00033253 KO=+0.00030366 identity=2.939e-19
+coarse-fct0-compatible    direct=-0.00440529 gauss=-0.00363745 L2_D=110.451% L2_G=81.034% budget grid=+0.00135201 jet-grid=+0.00082520 KO=-0.00294505 identity=3.079e-19
+coarse-fct1-native        direct=+0.00147290 gauss=-0.00293197 L2_D=144.608% L2_G=74.330% budget grid=+0.00464302 jet-grid=-0.00061827 KO=+0.00038012 identity=2.040e-19
+coarse-fct1-compatible    direct=-0.00396395 gauss=-0.00421686 L2_D=103.325% L2_G=75.169% budget grid=+0.00159974 jet-grid=+0.00033751 KO=-0.00168434 identity=3.339e-19
+coarse-pm20-native        direct=-0.00745026 gauss=-0.00382026 L2_D=172.283% L2_G=79.813% budget grid=-0.00352340 jet-grid=-0.00014375 KO=+0.00003715 identity=2.254e-19
+coarse-pm20-compatible    direct=+0.00521850 gauss=-0.00365469 L2_D=504.559% L2_G=80.953% budget grid=-0.00178575 jet-grid=-0.02318114 KO=+0.03384009 identity=2.839e-19
+coarse-pm21-native        direct=-0.00392668 gauss=-0.00728070 L2_D=152.450% L2_G=95.534% budget grid=+0.00360838 jet-grid=-0.00046633 KO=+0.00021197 identity=2.316e-19
+coarse-pm21-compatible    direct=+0.00401363 gauss=+0.00101724 L2_D=291.897% L2_G=281.454% budget grid=-0.00804246 jet-grid=-0.00332144 KO=+0.01436029 identity=2.758e-19
+mid-pm20-compatible       direct=-0.00453131 gauss=-0.00537569 L2_D=184.580% L2_G=64.915% budget grid=+0.00556824 jet-grid=+0.01002330 KO=-0.01474717 identity=2.995e-19
+box-pm20-compatible       direct=+0.00511888 gauss=-0.00365256 L2_D=504.343% L2_G=80.964% budget grid=-0.00190508 jet-grid=-0.02321021 KO=+0.03388673 identity=3.205e-19
+Flat state exact; 8 archived native observable histories unchanged; default replay byte-identical.
+Weak waveform threshold (both within 5% L2): []
+Exit: 0
+
+PATCH: forward and reverse git apply --check
+git -c core.autocrlf=false apply --check --reverse DIFF_FILE.patch (live)
+Exit: 0
+git -C restore-check-proof -c core.autocrlf=false apply --check DIFF_FILE.patch
+Exit: 0
+ chronos/chronos_next_drive/annular_gh.cpp          |   67
+ chronos/chronos_next_drive/annular_gh.py           |   16
+ research-mission/RESEARCH_LOG.md                   |    5
+ research-mission/NEXT_EXPERIMENT.md                |    5
+ chronos/chronos_next_drive/ANNULAR_RICCI.md        |   72
+ .../chronos_next_drive/annular_ricci_results.json  |12485 ++++++++++++++++++++
+ PAPER/annular-ricci/MANIFEST.json                  |   45
+ .../annular-ricci-verification/aggregate.py        |   80
+ .../annular-ricci-verification/matrix.json         |    1
+ .../annular-ricci-verification/check.cpp           |   26
+ .../annular-ricci-verification/source_defect.py    |   83
+ .../annular-ricci-verification/source_defect.json  |   57
+ .../annular-ricci-verification/direct_ref.py       |   86
+ .../annular-ricci-verification/direct_ref.md       |   39
+ .../annular-ricci-verification/direct_ref.json     | 1893 +++
+ .../annular-ricci-verification/screen.cpp          |  183
+ .../annular-ricci-verification/screen-build.sh     |    9
+ .../annular-ricci-verification/screen-run.sh       |   25
+ .../screen-run-amplitudes.sh                       |   26
+ .../annular-ricci-verification/screen-run-cfl.sh   |   21
+ .../annular-ricci-verification/screen-report.py    |   75
+ .../annular-ricci-verification/screen-notes.md     |   60
+ .../annular-ricci-verification/screen-summary.json |  178
+ 23 files changed, 15531 insertions(+), 6 deletions(-)
+First reverse-check failed on an isolated CR representing a TeX command in direct_ref.md; corrected the reference derivation text and regeneration now makes both apply checks pass (initial log retained).

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "pati-will-gr-qc-0007087v1.pdf",
+    "source": "https://arxiv.org/pdf/gr-qc/0007087v1",
+    "doi": "10.1103/PhysRevD.62.124015",
+    "year": 2000,
+    "title": "Post-Newtonian Gravitational Radiation and Equations of Motion via Direct Integration of the Relaxed Einstein Equations. I. Foundations",
+    "authors": [
+      "Michael E. Pati",
+      "Clifford M. Will"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 43,
+    "bytes": 425574,
+    "sha256": "d21c7694342d7420248b0606689c167eb543613c10425606b84742a469ab57f0"
+  },
+  {
+    "file": "spirin-tomaras-1512.08012v1.pdf",
+    "source": "https://arxiv.org/pdf/1512.08012v1",
+    "doi": "10.48550/arXiv.1512.08012",
+    "year": 2015,
+    "title": "Gravitational Bremsstrahlung from Massless-particle Collisions",
+    "authors": [
+      "Pavel Spirin",
+      "Theodore N. Tomaras"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 6,
+    "bytes": 179886,
+    "sha256": "f29cca8bd6a5360ee8871382cfd1116d0296ec84004531be37c7562535812521"
+  },
+  {
+    "file": "touati-2402.17530v2.pdf",
+    "source": "https://arxiv.org/pdf/2402.17530v2",
+    "doi": "10.48550/arXiv.2402.17530",
+    "year": 2025,
+    "title": "The reverse Burnett conjecture for null dusts",
+    "authors": [
+      "Arthur Touati"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 68,
+    "bytes": 996679,
+    "sha256": "f91e4969277dd884a6e2e2a63957dd3953fb6f350ab1b6c9f57db5bce9505a37"
+  }
+]

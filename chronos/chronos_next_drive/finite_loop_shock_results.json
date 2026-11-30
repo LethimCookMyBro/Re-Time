@@ -1,0 +1,87 @@
+{
+  "thresholds": {
+    "best_disjoint_a": 0.5436890126920764,
+    "max_full_disjoint_Rout_over_S": 0.3947542921053105,
+    "disjoint_S_over_Rout_threshold": 2.533221348061303,
+    "disjoint_b_over_S_at_limit": 0.789508584210621,
+    "point_impact_max_over_S": 0.8047423425494118,
+    "point_impact_max_a": 0.6152920480187752
+  },
+  "head_on_smooth_annulus": [
+    {
+      "half_width": 0.02,
+      "S_over_R": 2.0,
+      "threshold_for_circular_incoming_seam": 1.017919766531179,
+      "threshold_radius_over_R": 1.0171825682705191,
+      "outer_seam_over_R": 2.0
+    },
+    {
+      "half_width": 0.1,
+      "S_over_R": 2.0,
+      "threshold_for_circular_incoming_seam": 1.0817485453186113,
+      "threshold_radius_over_R": 1.0749097816777997,
+      "outer_seam_over_R": 2.0
+    },
+    {
+      "half_width": 0.25,
+      "S_over_R": 2.0,
+      "threshold_for_circular_incoming_seam": 1.187374605674435,
+      "threshold_radius_over_R": 1.1625189017609845,
+      "outer_seam_over_R": 2.0
+    }
+  ],
+  "local_hyperbolic_witness": {
+    "S_over_R": 2.25,
+    "b_over_R": 2.2,
+    "support_gap_over_R": 0.16000000000000014,
+    "ribbon_inner_over_R": 0.95,
+    "ribbon_outer_over_R": 1.05,
+    "kick_magnitude": 2.142857142857143,
+    "lorentz_trace_2plus1": 5.717617659308619,
+    "lorentz_metric_error": 4.440892098500626e-15,
+    "hyperbolic": true,
+    "full_support_disk_excluded_by_point_impact_cap": true
+  },
+  "disjoint_trapped_surface_refinement": [
+    {
+      "S_over_R": 2.75,
+      "a": 0.5436890126920764,
+      "b_over_R": 2.171148606579208,
+      "support_gap_over_R": 0.1311486065792078,
+      "min_clearance_over_R": 1.085574303289604,
+      "containment_margin_over_R": 0.0655743032896039,
+      "max_source_disk_preimage_radius": 0.975837901324705,
+      "azimuth_samples": 128,
+      "max_normal_product_minus_four": 0.00023147751370267144,
+      "two_piece_surface_area_over_R2": 24.302015826440563
+    },
+    {
+      "S_over_R": 2.75,
+      "a": 0.5436890126920764,
+      "b_over_R": 2.171148606579208,
+      "support_gap_over_R": 0.1311486065792078,
+      "min_clearance_over_R": 1.085574303289604,
+      "containment_margin_over_R": 0.0655743032896039,
+      "max_source_disk_preimage_radius": 0.975837901324705,
+      "azimuth_samples": 256,
+      "max_normal_product_minus_four": 1.6204293018518e-08,
+      "two_piece_surface_area_over_R2": 24.302015826440563
+    },
+    {
+      "S_over_R": 2.75,
+      "a": 0.5436890126920764,
+      "b_over_R": 2.171148606579208,
+      "support_gap_over_R": 0.1311486065792078,
+      "min_clearance_over_R": 1.085574303289604,
+      "containment_margin_over_R": 0.0655743032896039,
+      "max_source_disk_preimage_radius": 0.975837901324705,
+      "azimuth_samples": 512,
+      "max_normal_product_minus_four": 1.2434497875801753e-14,
+      "two_piece_surface_area_over_R2": 24.302015826440563
+    }
+  ],
+  "infinite_Gott_limit_S_over_R": 2.0,
+  "incoming_regular_patch_time_function": true,
+  "post_collision_clock_order": "NOT_CALCULATED",
+  "physical_independent_bit": "NOT_DEMONSTRATED"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fewster-kontou-1907.13604v1.pdf",
+    "title": "A new derivation of singularity theorems with weakened energy hypotheses",
+    "authors": [
+      "Christopher J. Fewster",
+      "Eleni-Alexandra Kontou"
+    ],
+    "year": 2020,
+    "doi": "10.1088/1361-6382/ab685b",
+    "source": "https://arxiv.org/pdf/1907.13604v1",
+    "pages": 27,
+    "bytes": 341776,
+    "sha256": "7559ccfe8c2096ffa9f6415b2d0a48aa53ea3d2d0bbc46c23361c158a2f1b9ac"
+  },
+  {
+    "file": "minguzzi-1406.5909v2.pdf",
+    "title": "Completeness of Cauchy horizon generators",
+    "authors": [
+      "Ettore Minguzzi"
+    ],
+    "year": 2014,
+    "doi": "10.1063/1.4893877",
+    "source": "https://arxiv.org/pdf/1406.5909v2",
+    "pages": 14,
+    "bytes": 182077,
+    "sha256": "d0b0e6bf2123e63f6ec3d0dcf382c1a989c8a5f0789a45ad6176e60b38c4a75c"
+  },
+  {
+    "file": "krasnikov-1405.2277v2.pdf",
+    "title": "Time machines with the compactly determined Cauchy horizon",
+    "authors": [
+      "Serguei Krasnikov"
+    ],
+    "year": 2014,
+    "doi": "10.1103/PhysRevD.90.024067",
+    "source": "https://arxiv.org/pdf/1405.2277v2",
+    "pages": 19,
+    "bytes": 430512,
+    "sha256": "ac6fdb1509507b88e936e2107649c03ec9695a276eb7775011d1fc64e3a30393"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "czimek-rodnianski-2210.09663v1.pdf",
+    "title": "Obstruction-free gluing for the Einstein equations",
+    "authors": ["Stefan Czimek", "Igor Rodnianski"],
+    "year": 2022,
+    "record": "arXiv preprint v1; no matching journal DOI confirmed in Crossref",
+    "doi": "10.48550/arXiv.2210.09663",
+    "source": "https://arxiv.org/pdf/2210.09663v1",
+    "pages": 81,
+    "bytes": 1871138,
+    "sha256": "4F050D1417A9C4FCDAF3E2F4E3DA9019E81F0437908545C84A764D065B2542FD"
+  },
+  {
+    "file": "aretakis-et-al-2107.02456v1.pdf",
+    "title": "Characteristic Gluing to the Kerr Family and Application to Spacelike Gluing",
+    "authors": ["Stefanos Aretakis", "Stefan Czimek", "Igor Rodnianski"],
+    "year": 2023,
+    "record": "Communications in Mathematical Physics 403, 275-327; downloaded 2021 arXiv v1 from same authors",
+    "doi": "10.1007/s00220-023-04800-y",
+    "source": "https://arxiv.org/pdf/2107.02456v1",
+    "pages": 88,
+    "bytes": 1997286,
+    "sha256": "4954784FB8D3E1034A95B427642E0CF4A2B23E0625BA11B7073C281960CB0236"
+  },
+  {
+    "file": "minguzzi-1406.5919v2.pdf",
+    "title": "Area theorem and smoothness of compact Cauchy horizons",
+    "authors": ["Ettore Minguzzi"],
+    "year": 2015,
+    "record": "Communications in Mathematical Physics 339, 57-98; downloaded author arXiv v2",
+    "doi": "10.1007/s00220-015-2415-8",
+    "source": "https://arxiv.org/pdf/1406.5919v2",
+    "pages": 44,
+    "bytes": 682806,
+    "sha256": "B5EE39D0155BD07CE058668324DE12160BD0B0D7764364D47A7B3DC44FC8A463"
+  },
+  {
+    "file": "hirsch-zhang-2203.01984v3.pdf",
+    "title": "The Case of Equality for the Spacetime Positive Mass Theorem",
+    "authors": ["Sven Hirsch", "Yiyue Zhang"],
+    "year": 2023,
+    "record": "The Journal of Geometric Analysis 33, article 30; online 2022-11-15; downloaded author arXiv v3",
+    "doi": "10.1007/s12220-022-01060-5",
+    "source": "https://arxiv.org/pdf/2203.01984v3",
+    "pages": 10,
+    "bytes": 186313,
+    "sha256": "7475020CADAE921211316E6C35946741311E4B2FAAA7863CE95DF59224127DB8"
+  }
+]

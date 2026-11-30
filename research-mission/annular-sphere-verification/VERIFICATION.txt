@@ -1,0 +1,48 @@
+CHRONOS-X / Exact incoming vacuum collar, nonlinear corner projections and classical locality gate
+Change: new annular_sphere.py exact inactive-null-coordinate shift, vacuum expansion bound, CR Definition 1.5 charges, partial high-regularity witness and Weyl corner data; annular_gh.cpp and earlier evidence untouched.
+Status: PROGRESS; previous turn executed coupled overlap but did not qualify the strong waveform. This turn replaced the failed sign screen by a new embedded vacuum collar, measured a separate quantitative weak-gluing obstruction, and narrowed the actual goal using a conditional compact classical no-go. No matched seam, earlier bit, website change or new push.
+Independent checks: collar_gauge derived projections, signs and Schwarzschild calibration; local_time_gate checked the localized causal proof and deleted-event counterexample. These are two independent reviews of different questions, not a five-review consensus or an evidence substitute.
+
+MODIFIED_FILE: ./chronos\chronos_next_drive\annular_sphere.py
+  originally absent; delivered SHA256 3CAED0BD09524A820DDD2E73F3CC1B9C526AC4A53BCD7E588E7E6C333B95F975
+  original SHA256 values for the two modified existing logs are in before\hashes.json
+DIFF_FILE: ./research-mission\annular-sphere-verification\DIFF_FILE.patch
+VERIFICATION: ./research-mission\annular-sphere-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\annular-sphere-verification\ROLLBACK.sh
+REPORT: ./chronos\chronos_next_drive\ANNULAR_SPHERE.md
+RESULTS: ./research-mission\annular-sphere-verification\sphere_results.json
+CORNER: ./research-mission\annular-sphere-verification\S8_CORNER.npz
+PAPERS: ./PAPER\annular-sphere\MANIFEST.json
+
+BASELINE (commands run from .)
+  $v='research-mission/annular-sphere-verification'; D:\Git\bin\bash.exe -lc "chmod +x $v/ROLLBACK.sh && test -x $v/ROLLBACK.sh && bash -n $v/ROLLBACK.sh && export OPENBLAS_NUM_THREADS=1 && bash $v/ROLLBACK.sh restore-check-baseline"
+  Inputs: original narrative files verified against the manifest; canonical Python/JSON/C++ inputs copied to a fresh target with both newly added sphere module and its tests absent. The prior annular_gh.cpp and annular_limit_results.json are copied byte-for-byte.
+  baseline.log literal: Ran 213 tests in 39.433s / OK / Exit: 0.
+MODIFIED
+  $env:OPENBLAS_NUM_THREADS='1'; python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+  Input: live code and five new tests covering normalization, electric-dipole sign, exact vacuum geometry and Weyl traces, invalid cases and the spectral witness.
+  modified-final.log literal: Ran 218 tests in 48.354s / OK / Exit: 0.
+  $env:OPENBLAS_NUM_THREADS='1'; python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_annular_sphere.py'
+  targeted-final.log literal: Ran 5 tests in 1.368s / OK / Exit: 0. An initial negative control at a=8 without reference shift did not actually reject (targeted-initial.log, Exit: 1); replaced by a=10 where the old slice truly fails. The original numerical guard was not changed.
+ROLLBACK
+  D:\Git\bin\bash.exe -lc "test -x research-mission/annular-sphere-verification/ROLLBACK.sh && bash -n research-mission/annular-sphere-verification/ROLLBACK.sh && export OPENBLAS_NUM_THREADS=1 && bash research-mission/annular-sphere-verification/ROLLBACK.sh restore-check-proof"
+  Inputs: same verified original files; separate restore-check-proof target only. Both restore runs execute python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py' inside their copies.
+  rollback.log literal: Ran 213 tests in 53.731s / OK / Exit: 0. Both restored hashes match the manifest; the old GH solver and its evidence are preserved; new source and test remain live only.
+
+EXPERIMENT
+  $env:OPENBLAS_NUM_THREADS='1'; python -u -B research-mission/annular-sphere-verification/run.py
+  Inputs: same reflected positive null dust seeds, vacua exactly before overlap; constant equatorial reference at a=8; eps=.03, reference collar 7.75..8.25; 3 quadratures and finite-difference steps, 7 amplitudes, 16 sampled radius/depth combinations valid under the analytic spacelike pre-screen; literal Schwarzschild-normalization and exterior timing controls. The previous accepted reference sphere is read from annular-chart-verification/collar_summary.json.
+  experiment-final.log literals:
+    selected reference -12.508930848835014 whole collar expansion margin 0.016637981220934545
+    centered sphere theta_out [0.1734729314743056, 0.27361646856053784] theta_in [-0.2667744772960974, -0.18477617347373385]
+    H6 outgoing trace bound 10366366418.217741 H4 boost-invariant product bound 5200295.910835659
+    refinement deltas E absolute / H6 relative / H4 relative: 1.032218754914993e-11 4.440892098500626e-16 2.220446049250313e-16
+    certified candidates 9 of 16 least tested H6 4.5 0.0 2454980486.2387853
+    hypothetical Schwarzschild charge gap (rescaled) / minimum Killing regression 0.02443149072508953 4.110123456822694
+    reopened corner jet: 19968 samples / Exit: 0.
+  Rechecked mathematical literature: CR Definitions 1.5 and 2.4, Theorem 2.11; ACR corner gauge; Minguzzi 2015 Theorems 18–19 and Minguzzi 2019 Prop. 3.16/Cor. 3.25, 3.26 and 3.36/Theorem 3.46. Three additional PDF bodies in PAPER; direct publisher network timeout for Minguzzi PDF, reopened the same open published content from its INSPIRE/CERN archive. Paper URLs and identifiers listed in the manifest.
+  Boundaries: the finite spectral projection is a lower bound on one term in the proposed gauge with numerical integration, not the full X norm, a collation of a new horizon or a proof against all gluing. Corner NPZ stores unit-round angular-frame components (physical radius unrescaled), does not store null lapse jets. The compact-operation theorem is conditional on regular exterior comparison, compactness in spacetime and NCC throughout the full extension; none of those is asserted about an unknown connector.
+
+REOPEN
+  python -B research-mission/annular-sphere-verification/reopen.py
+  Reads every delivered text artifact, verified original SHA256 copies, three PDF page counts and hashes, and the numeric corner with allow_pickle=False, then checks patch application both forward and reverse. Binary output and PDFs are separate from the reproducible source/evidence diff. See patch-replay.log for exact commands and return codes.

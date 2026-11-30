@@ -1,0 +1,44 @@
+CHRONOS-X / Finite circular source elliptic exclusion
+Changed model: null-cone angle reduction in a nondegenerate stationary circular 4D Killing block with z dependence; regular ordinary boundary plus NEC excludes same-clock earlier arrival. Inferred soft Bonnor stress, singular IWP control, and noncircular twist budget are separate.
+Status: regular isolated circular NEC branch EXCLUDED under stated hypotheses; no noncircular finite-source solution, formation or independent earlier bit demonstrated. No UI or remote changes.
+MODIFIED_FILE: ./chronos\chronos_next_drive\finite_cone_gate.py
+MODIFIED_FILE SHA256: 47E9EDF22B2AAAF25C147412ADBC72A03EE3DD4C3037F3E13147DACA91B032FE
+DIFF_FILE: ./research-mission\finite-cone-verification\DIFF_FILE.patch
+DIFF_FILE SHA256: 0447530F31D0A549B014A0E2D3A3E63F6931A171574B82CC7FEBDC33AD4BD81E
+VERIFICATION: ./research-mission\finite-cone-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\finite-cone-verification\ROLLBACK.sh
+Original research notes copied exactly, with SHA-256 values in before/hashes.json. New live source remains added.
+
+BASELINE
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: existing workspace and local Maeda fixture, without new regressions, OPENBLAS_NUM_THREADS=1.
+Output: Ran 178 tests in 26.566s; OK; exit 0.
+
+MODIFIED
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same environment plus five finite-cone regressions.
+Output: Ran 183 tests in 26.482s; OK; exit 0.
+Initial narrow trial over-specified finite-difference refinement near the second-derivative roundoff floor; .008 to .001 tests the truncation regime, with an independent vacuum absolute-error check still in force.
+Command: python -B chronos/chronos_next_drive/finite_cone_gate.py --output chronos/chronos_next_drive/finite_cone_gate_results.json
+Input: Kerr ergoregion, Class III ring at r=4R, exact Bonnor dust, epsilon-softened core, noncircular local connection (a=.37). Distinct block/angle curvature jets.
+Output: Regular isolated circular+NEC gate: EXCLUDED; soft-core null Ricci (eps=.5, base-scaled) -7.257747386; Class III angle excess 0.029826280 rad; physical independent bit NOT_DEMONSTRATED
+Exit: 0.
+Command: python -B chronos/chronos_next_drive/finite_cone_gate.py --output research-mission/finite-cone-verification/replay.json
+Output: Regular isolated circular+NEC gate: EXCLUDED; soft-core null Ricci (eps=.5, base-scaled) -7.257747386; Class III angle excess 0.029826280 rad; physical independent bit NOT_DEMONSTRATED
+Output: Byte-identical replay: 61CAC223DC8368076F6CF4FB08FB816FABA2D77F1F2E76CBE6A070D262681087
+Exit: 0.
+Command: python -B research-mission/finite-cone-verification/iwp_singular_control.py
+Input: unequal torsion-line-free Bonnor-Ward point-singular solution; station rho=100 and ring rho=12 at z=-.1, ten timelike turns.
+Output: same_station_delta_tau=-48.664043653400 analytic_delta_tau=[-61.594613107914, -6.867232770969]
+Exit: 0. Not a regular completion.
+
+ROLLBACK (isolated Git Bash destination; no removal of live code)
+Set CHRONOS_ROLLBACK to the ROLLBACK path above and OPENBLAS_NUM_THREADS=1.
+Command: & 'D:/Git/bin/bash.exe' -c 'p=$(cygpath -u "$CHRONOS_ROLLBACK"); chmod +x "$p" && test -x "$p" && "$p" restore-check-base'
+Input: unaffected sources and fixture, checked exact before-note hashes; no finite_cone_gate module, tests or data.
+RESTORED research-mission\RESEARCH_LOG.md BBDF17DF6037D0B0014DF3058CD0F4F116712BDF134235779646E79BCE72E18C
+RESTORED research-mission\NEXT_EXPERIMENT.md 7289493CF2AF62BE1B5E1A6679B3318784632F17330A21849B1EFB4081559FC4
+
+Output: Ran 178 tests in 26.217s; OK; exit 0.
+Patch reverse --check against live and forward --check against restored directory: both exit 0.
+PDF archive: PAPER/finite-cone/MANIFEST.json; verify all PDF bytes/pages and primary metadata.

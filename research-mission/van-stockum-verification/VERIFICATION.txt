@@ -1,0 +1,39 @@
+CHRONOS-X / Exact cylindrical exterior return witness
+Changed model: van Stockum Class III finite radial annulus, DEC Rindler × circle × line junction, a future-directed earlier path on the same exterior proper clock, and an exact radial NEC obstruction for ordinary conical ends.
+Scope: eternal classical GR geometry, not physically independent bit transmission, isolated finite source or a stability calculation. No remote or UI changes.
+MODIFIED_FILE: ./chronos\chronos_next_drive\van_stockum_return.py
+MODIFIED_FILE SHA256: 77EA0FCBF9D03455D73DE05D03171BAB904C9E9D6759A28F39C90EA1CEF49F1A
+DIFF_FILE: ./research-mission\van-stockum-verification\DIFF_FILE.patch
+DIFF_FILE SHA256: 747949D76B6AF07E327F5B1D8D87E45CA6D12E224C3083D3AED280FFFED23B9D
+VERIFICATION: ./research-mission\van-stockum-verification\VERIFICATION.txt
+ROLLBACK: ./research-mission\van-stockum-verification\ROLLBACK.sh
+The two edited research notes were copied exactly and hashed in before/hashes.json before appending. New module remains present. Four legally accessible primary PDFs are in PAPER/van-stockum/MANIFEST.json; the Tipler scan header was also visually reopened.
+
+BASELINE
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: workspace before the four new regressions, with the existing Maeda fixture, OPENBLAS_NUM_THREADS=1.
+Output: Ran 174 tests in 25.846s; OK; exit 0.
+
+MODIFIED
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: baseline plus four regressions for Darmois, transported flux, timelike junction and exact return orientation/phase; same fixture and environment.
+Output: Ran 178 tests in 27.619s; OK; exit 0.
+Command: python -B chronos/chronos_next_drive/van_stockum_return.py --output chronos/chronos_next_drive/van_stockum_return_results.json
+Input: w=.65, cap gap=.02, scaled acceleration=.07, station x/R=1, annular r/R=4, radial slowness=1.01, angular closure, refinement 4/16/64.
+Output: Rindler DEC margin 8piG*V=0.085000000; same exterior clock delta_tau/R=-293.017800163; independent physical bit NOT_DEMONSTRATED
+Exit: 0.
+Command: python -B chronos/chronos_next_drive/van_stockum_return.py --output research-mission/van-stockum-verification/replay.json
+Output: Rindler DEC margin 8piG*V=0.085000000; same exterior clock delta_tau/R=-293.017800163; independent physical bit NOT_DEMONSTRATED
+Output: Byte-identical replay: 97AC183E06843BF4CE41E248397E465ADE8B5EECE5D64C13467734C2CBAAF84B
+Exit: 0.
+Independent agent Simpson cross-check: 8192 panels, delta_tau/R=-293.017800162736, DeltaPhi=-34*2*pi. No independently chosen bit or formation tested.
+
+ROLLBACK (only in isolated local directory, live additions retained)
+Set CHRONOS_ROLLBACK to the ROLLBACK path above and OPENBLAS_NUM_THREADS=1.
+Command: & 'D:/Git/bin/bash.exe' -c 'p=$(cygpath -u "$CHRONOS_ROLLBACK"); chmod +x "$p" && test -x "$p" && "$p" restore-check-base'
+Input: no added rotating module, copied unaffected sources/fixture and exact original notes.
+RESTORED research-mission\RESEARCH_LOG.md 334275208755DBCDC0A8C66B4D5E1B5A66895690C6BE00C3DB572F32B24B5449
+RESTORED research-mission\NEXT_EXPERIMENT.md 57E72A414DA4EE91F6C7F5573CED3CE01B36C87524B19053B0EA1B5A38EEDFFA
+
+Output: Ran 174 tests in 26.576s; OK; exit 0.
+Reverse git apply --check in live workspace and forward git apply --check in restored copy: both passed, exit 0.

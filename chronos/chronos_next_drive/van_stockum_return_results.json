@@ -1,0 +1,82 @@
+{
+  "spin_aR": 0.65,
+  "chronology_band": [
+    3.5917290373180943,
+    157.69563730316437
+  ],
+  "stationary_dust_chart_ergo_radius": 2.3035846841848944,
+  "conical_cap_flux_at_dust": -0.30000000000000004,
+  "vacuum_flux_checks": [
+    -0.30000000000000004,
+    -0.30000000000000004,
+    -0.3,
+    -0.2999999999999998
+  ],
+  "rindler_cap": {
+    "radius": 161.5385800141427,
+    "M": -160.90345781202984,
+    "L": 2.1361061160546986,
+    "future_t_sign": -1.0,
+    "post_annulus_phase": 0.02,
+    "scaled_acceleration": 0.07,
+    "proper_acceleration": 0.004587364069154124,
+    "V": 15.259307729832633,
+    "strict_DEC_scaled_acceleration_window": [
+      0.04719600339872947,
+      0.15499999999999992
+    ],
+    "scaled_rest_density": 1.174838443054256,
+    "scaled_axial_pressure": -0.9300000000000033,
+    "scaled_azimuthal_pressure": 1.0898384430542516,
+    "scaled_DEC_margin": 0.0850000000000044,
+    "scaled_normal_balance": 3.3584246494910985e-14,
+    "induced_frame_error": 2.220446049250313e-16,
+    "scaled_cone_cap_NEC_upper_bound": -0.2999999999999998
+  },
+  "outer_station_refinement": [
+    {
+      "station_proper_offset": 1.0,
+      "annular_radius": 4.0,
+      "guide_slowness": 1.01,
+      "radial_t": 2.618144755636441,
+      "radial_phi": -10.848388196958457,
+      "outer_radial_T": 2.0153808832831293,
+      "annular_dtdangle": 0.014917563951431742,
+      "annular_angle": 2.621215709363661,
+      "station_phase_error": -1.4210854715202004e-14,
+      "annular_tangent_norm": -0.352473633241978,
+      "annular_future_dot": -1.9479958794414904,
+      "station_proper_return": -293.01780016273494
+    },
+    {
+      "station_proper_offset": 1.0,
+      "annular_radius": 4.0,
+      "guide_slowness": 1.01,
+      "radial_t": 2.6181447556364406,
+      "radial_phi": -10.848388196958457,
+      "outer_radial_T": 2.0153808832831293,
+      "annular_dtdangle": 0.014917563951431742,
+      "annular_angle": 2.6212157093636743,
+      "station_phase_error": -1.4210854715202004e-14,
+      "annular_tangent_norm": -0.352473633241978,
+      "annular_future_dot": -1.9479958794414904,
+      "station_proper_return": -293.01780016273494
+    },
+    {
+      "station_proper_offset": 1.0,
+      "annular_radius": 4.0,
+      "guide_slowness": 1.01,
+      "radial_t": 2.6181447556364414,
+      "radial_phi": -10.848388196958455,
+      "outer_radial_T": 2.0153808832831293,
+      "annular_dtdangle": 0.014917563951431742,
+      "annular_angle": 2.6212157093636477,
+      "station_phase_error": -1.4210854715202004e-14,
+      "annular_tangent_norm": -0.352473633241978,
+      "annular_future_dot": -1.9479958794414904,
+      "station_proper_return": -293.017800162735
+    }
+  ],
+  "local_end_is_causal": true,
+  "physical_independent_bit": "NOT_DEMONSTRATED"
+}

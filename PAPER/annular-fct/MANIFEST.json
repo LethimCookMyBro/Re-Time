@@ -1,0 +1,33 @@
+[
+  {
+    "file": "east-pretorius-1303.1540v2.pdf",
+    "source": "https://arxiv.org/pdf/1303.1540v2",
+    "doi": "10.1103/PhysRevD.87.101502",
+    "year": 2013,
+    "title": "Simulating extreme-mass-ratio systems in full general relativity",
+    "authors": [
+      "William E. East",
+      "Frans Pretorius"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 6,
+    "bytes": 304100,
+    "sha256": "24af3bed32e86521ff31b1ac4df5c793005c908340946a4178164bd84d4d6e39"
+  },
+  {
+    "file": "hu-adams-shu-1203.1540v5.pdf",
+    "source": "https://arxiv.org/pdf/1203.1540v5",
+    "doi": "10.1016/j.jcp.2013.01.024",
+    "year": 2013,
+    "title": "Positivity-preserving flux limiters for high-order conservative schemes",
+    "authors": [
+      "X. Y. Hu",
+      "N. A. Adams",
+      "C.-W. Shu"
+    ],
+    "status": "SAVED_AND_REOPENED",
+    "pages": 27,
+    "bytes": 1128207,
+    "sha256": "a98a252994e4f787ef07641f2cdf37c2ce0775ddecd8d4c96e7942a745570ac5"
+  }
+]

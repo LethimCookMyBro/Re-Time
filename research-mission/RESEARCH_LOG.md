@@ -186,3 +186,134 @@ The early areal band shrinks as Gc/r+ for the aperture-scaled family; a neutral 
 [Two-ended semiclassical cavity](../chronos/chronos_next_drive/SEMICLASSICAL_CAVITY.md) replaces the receiving-side horizon proxy with a different, self-consistent static reduced model: Einstein–Maxwell in spherical symmetry plus genuine 2D conformal matter in an ideal Dirichlet strip. The strip Casimir coefficient is tied to the optical distance of its two walls. A common RN mass outside each wall is allowed with a positive total Israel layer and P/sigma=.939014 at g/Q^2=.8. Normal force and the complete radial ANE, including the two positive layers and the electrovac exteriors, pass independent normalization checks. A minimally interacting transparent test ray makes a forward round trip of 56.7697634 |Q| on the station clock at R=3|Q|.
 
 There is an exact material obstruction for regular symmetric profiles whose full half-collar remains r≤2|Q|/sqrt(3): the radial combination r a−2b enters the positive branch, excluding a neutral static DEC layer. This includes the fixed-k weak near-extremal limit. The positive witness requires strong mean-field backreaction, ideal mirrors and a stipulated renormalized total surface tensor; neither material reflectivity/stability nor a shared exterior or time-shift actuator is solved. It is forward traversability of this reduced two-ended model, not an earlier-bit mechanism.
+
+## Finite-transmission cavity: the static match survives, the isolated-mirror identification does not
+
+[Transmitting cavity](../chronos/chronos_next_drive/TRANSPARENT_CAVITY.md) uses one reduced theory with two covariant delta defects, the whole optical line, and the same static Killing vacuum. The Casimir pressure fixes the optical wall equation; the wall energy also contains a finite (negative) interaction contribution after subtracting the isolated mirrors. Exterior Polyakov polarization is solved rather than discarded. A stipulated renormalized pressure-bearing material EOS calibrated once at the opaque witness gives static matches at five finite couplings. At lambda |Q|=8, both total and material DEC margins are positive, and the forward same-clock echo is 66.098308648 |Q|. Junction constraints rule out a nonnegative pressureless wall in the outward positive-mean-lapse-gradient branch. Two weaker trials are not bracketed, not excluded.
+
+The isolated flat no-recoil passivity test fails **if** the radial response mass is identified with the total Israel rest energy: at lambda |Q|=8, even the conservative band lower bound is 4.67 times that budget, with an analytic exact flat-band ratio 15.81. This does not compute the actual coupled radial inertia or stability and is distinct from static self-energy renormalization. The global static time is strictly increasing on future causal curves. No earlier bit or physically shared exterior is demonstrated.
+
+## A rotating GR route with earlier geometric arrival, and a nonconical end cost
+
+The preceding goal turn made progress: it found a transmissive static cavity and isolated-wall inertia constraint but no common return. [Class III return](../chronos/chronos_next_drive/VAN_STOCKUM_RETURN.md) tests a different source in GR. A 4D radially parallel angular null flux excludes matching supercritical van Stockum dust to a growing conical end with NEC in the stationary z-orthogonal symmetry class. A locally flat nonconical Rindler times circle end has the other sign of extrinsic curvature and admits an open Israel DEC window. At w=.65 and post-band phase .02, scaled acceleration .07 gives margin .085. The matched exterior station at x=R has a future-directed path via the vacuum annulus giving -293.017800163 R/c on its own clock. Both angular phase and time orientation were checked independently. This is the geometric sign, not independently selectable information, and not an isolated finite or preparable source. The path uses timelike test carriers/guides and no apparatus stress; the shell is not a dynamical material.
+
+## An orbit-space exclusion for finite rotating matter with ordinary boundaries
+
+The previous turn was progress: the exact Class III/Rindler DEC junction gave a geometric earlier same-clock path, but not a finite source. [Finite cone gate](../chronos/chronos_next_drive/FINITE_CONE_GATE.md) now allows both meridional coordinates. The null directions of a stationary circular 4D Killing block satisfy signed elliptic equations. With NEC, a causal enclosing orbit boundary, regular connected axis and ordinary asymptotic end, the maximum principle makes the common t temporal. Thus no regular stationary circular NEC completion of that kind can retain the earlier return, even with axial variation and allowed regular NEC shells. This is a restricted classical theorem, not a statement about all GR formation or Hawking's conjecture.
+
+Kerr's ergoregion, the infinite Class III vacuum and the singular Bonnor dust independently test the curvature normalization and boundary assumptions. A softened Bonnor core has a negative null contraction even when its axial circles are all spacelike. A separate torsion-line-free Bonnor–Ward control reaches the same AF clock earlier, with analytic as well as numerical sign, but keeps two point singularities. Genuine noncircular orbital twist adds a positive term to Ricci that NEC alone does not bound in the cone equation; the weighted clearance gate specifies what a conserved meridional source would have to supply.
+
+## Source the noncircular twist: real positive timing, not a past-return margin
+
+The previous turn was progress: exact circular finite-source obstruction and a source budget for noncircular motion. [Meridional circulation](../chronos/chronos_next_drive/MERIDIONAL_TWIST.md) converts Birkl's published energy stream exactly to Q_t=16*pi*psi (reference amplitude .00373537945 in geometric units); it is not the baryon stream. A coupled leading-order Euler/mixed-Einstein mode on a calibrated Gamma=2 TOV star is independently reproduced in the transfield eigenvalue and constant-drive controls. It is not an exact GRNS replication: the published velocity mean is not reproduced and second-order matter/geometry is omitted. Maximum sampled twist/matter source ratio is 5.069e-5; even a global envelope on the represented profile is .002353, with temporal t for the reconstructed metric. An explicit meridional same-clock optical contour has a nonzero .369070283 us direction difference and a +151.636547560 us faster return. Exact axial and nonaxial guards distinguish a time ordering change from directional timing.
+
+
+## Finite counter-moving null annuli: separate holonomy, trapping and chronology
+
+[Derivation and parameter scan](../chronos/chronos_next_drive/FINITE_LOOP_SHOCK.md): starting from positive-energy incoming pp shocks, the exact Eardley–Giddings matching extends to radial annuli that are wholly inside the seam. In the simply connected full-support disk class, strictly disjoint rings admit such a seam for some offset iff S/R_out > 2.533221348061303, where S=4GE/c^4 for either equal wave. Extended-source independent quadrature gives normal-product residual 1.24e-14 in an explicit disjoint case. A separate test yields hyperbolic based ribbon trace 5.717617659 even beyond the full-support point impact cap; the regular incoming chart nevertheless has a temporal function. Neither local holonomy nor the absence of this selected surface is a positive chronology result. The interaction region and the same-clock return remain uncalculated. This is an exact incoming characteristic model, not a boosted Einstein–Abelian–Higgs convergence result.
+
+
+## Finite smooth overlap: genuine curvature blowup and a sharp same-clock echo cutoff
+
+[Smooth two-stream overlap](../chronos/chronos_next_drive/SMOOTH_NULL_OVERLAP.md) is an exact nonlinear, separately conserved positive null-dust control after intersection, with smooth longitudinal pulses and a finite flat-top transverse preparation patch. Analytic past-cone aperture bounds include the incoming arms to a local spacelike slice, not just characteristic axes. At kappa=.40, .45 the Kasner vacuum tail ends at proper times 1.356529981 and 1.263564756 in pulse-width units; at .85 curvature diverges while both pulses are on (0.912313775 proper units). Compact strict trapped spheres before the vacuum-tail singularity fit within the causal patch of a 14-width flat-top preparation. At .40, a transverse mirror at 75% of the exact cutoff gives +0.339171433 on the same clock, and no return at or beyond the cutoff within this causal region. Classical local geometry is temporal throughout the regular patch. No global AF initial-data completion, finite annulus/vortex collision, event horizon or earlier bit is established.
+
+
+## Polarized vacuum inside finite annular hollows: regularity versus causal aperture
+
+[Polarized annular core](../chronos/chronos_next_drive/POLARIZED_ANNULAR_CORE.md) embeds exact vacuum quadrupolar incoming data in positive finite annular sources. For smooth fixed-sign tides, an integrated Rosen inequality gives Abel density >1 before the individual fold and aligned two-stream k>2; the opposite symmetric center k=0 has divergent Kasner curvature as well. The causal past aperture remains bounded at these nonflat Kasner centers, conditional on matched initial data. A different smooth signed tidal profile constructed by inverse Abel plus the vacuum constraint gives an exact open k=1 plateau and analytic Milne extension in the ideal infinite plane solution. An actual shrinking-axis null ray needs transverse aperture at least J log(F0/epsilon), so no fixed finite bore guarantees that extension from its core data. Detuning k=1+eta makes the full transverse power integral finite but scales as 4/eta^2. No off-axis collision, global exterior, chronology violation or earlier bit was demonstrated. This is a discrimination between local regularity and finite-data predictability, not a finite-beam no-go theorem.
+
+
+## Same-core, same-exterior annuli and the first causal influence of the edge
+
+[Edge causal gate](../chronos/chronos_next_drive/EDGE_CAUSAL_GATE.md) gives exact positive incoming pairs H±=H0±eta b(u)g(r) with compact support of their metric difference in the matter shell, unchanged core, net energy and exterior field, and different normalized incoming Ruu. In the actual nonflat polarized plane comparator, an analytic off-axis penalty (C F0^4=0.031013 < 4) proves the diagonal ray is earliest from the specified edge. For F0=.01 and Y/J=2 it reaches the center when 0.135342171968 of the ideal clock duration remains; it is not a forecast of post-edge evolution or an arrival from an unspecified annular location. In an explicitly separate unquotiented flat Milne control, two positive side pulses with finite core radius 5 produce curvature blowup at elapsed 0.970751449 while a single pulse is regular at the common reference reading 1. The histories share their prepared central data, not their entire Cauchy data, so this is not independently chosen past information. Full nonlinear annular overlap and exterior clock access remain open.
+
+
+## Retarded 2PM dynamics of the actual positive matched annular pair
+
+[Annular 2PM](../chronos/chronos_next_drive/ANNULAR_2PM.md) computes coupled post-collision dynamics at second post-Minkowskian order (not a Milne substitute and not the full nonlinear solution). The all-transverse sectional curvature coefficient C=Rxyxy(2) obeys Box C=-2[(Delta H)(Delta K)-Hess H:Hess K]. Optical transport of both streams is required for conservation but only the vanishing transverse T(2)_ij enters this projection. In the vacuum bore Ezz=-epsilon^2 C. Equal inner/outer incoming fields give zero paired contrast up to t=2; the contrast is nonzero inside (2,3.8), e.g. delta Ezz/epsilon^2=-.006881713892 at t=2.8, and vanishes after 3.8 at this order. The contrast leaves a nonzero longitudinal Jacobi velocity memory +.0002518635898*epsilon^2, checked by independent integral coordinates. These are weak-field results for symmetric smooth bumps on the matched shapes, not the engineered k=1 waveform, a solved horizon, or earlier receipt.
+
+
+## First 3+1 GH runs with optical matter on the actual annular pair
+
+[Annular GH](../chronos/chronos_next_drive/ANNULAR_GH.md) evolves ten metric components with the nonlinear generalized-harmonic reduced equations, two eikonal phases and two densitized continuity equations, starting with the exact disjoint incoming annuli and an analytically differentiated reference. The reference is not the evolved metric. The local code executes on the real pair and measures Ezz through the Gauss relation and integrated center proper time. This is not a qualified strong-field solution: signed numerical density undershoots, constraint residuals and the small paired contrast are audited separately from the much larger common tidal signal. The determination of qualification uses the actual run table, not existence of code or passing seed tests.
+
+The tested hierarchy improves the common pre-edge tide: Ezz+/eps^2 at tau=1.25 is .481228, .627542, .638253 versus .64. The paired-tide sign at tau=2.8 remains opposite the 2PM reference on every nonlinear run, including the largest tested box and the finest grid; density undershoots remain. On the same three grids an independent scalar wave step driven by the known paired 2PM source retains the correct negative sign. This rules out blaming scalar propagation alone, not identifies a unique numerical cause.
+
+
+## Identify a curvature-stencil sign error and transport nonnegative annular mass
+
+[Annular FCT](../chronos/chronos_next_drive/ANNULAR_FCT.md) separates two previous failures. A tensor 2PM control using the previous metric evolution/discrete grid reverses the late paired tide with the second-order mixed curvature stencil; changing only the readout to fourth order gives the expected negative sign at all three tested resolutions. The nonlinear solver now advances cell-averaged densitized matter with a shared conservative outgoing limiter and exact moving-reference face fluxes in SSPRK stages; point stress retains the exact single-wave reference. Independent harnesses check a backwards reference interval in Shu-Osher stage two and prevent a synthetic donor from overdraw without clipping mass. Actual reports compare old and new curvature readouts on the same nonlinear trajectory. This is qualification work at weak field, not an extension across a horizon or the receipt of an earlier bit.
+
+
+### Measured FCT outcome
+
+The flat control and thread-count byte replay passed. Finite-volume transport had no observed negative density; the maximum boundary-accounted stage mass defect was 2.628e-20 in solver units. At tau=2.8 the same finest nonlinear states give L2 +0.006590969 and L4 -0.002908518, vs retarded 2PM -0.006881714. The 57.7% L4 amplitude error grows to 69.5% at half the perturbation on the same grid. The computation is NOT_QUALIFIED_FOR_STRONG_FIELD and does not test earlier reception.
+
+
+## Prescribed-stress / damping factorial separates the weak-field error
+
+[Annular PM control](../chronos/chronos_next_drive/ANNULAR_PM_CONTROL.md) prescribes the derived optical stress through second order on the same geometry solver and compares it with conservative FCT for GH damping 0 and 1. On the finest weak grid the normalized late FCT-minus-prescribed difference goes from +0.000088152 without damping to +0.003435141 with damping; same-SSPRK3 transverse tensor control is within 1.77% of the late retarded value. A manufactured pure-gauge observer error is also measured, but the exactly cancelling alternative stencil does worse on the actual tensor benchmark at that resolution. Default replay remains byte-identical. The data justify isolating the spatially resolved constraint feedback, not disabling damping as a production fix or interpreting the evolution as an earlier receipt.
+
+
+## Retarded constraint feedback and direct-axis qualification failure
+
+[Annular feedback](../chronos/chronos_next_drive/ANNULAR_FEEDBACK.md) integrates a passive scalar with the true stagewise C_t at every active mesh node. At fine weak amplitude its transverse projection reproduces the factorial with 0.3233% full-wave relative L2 residual. A mathematically separate central tetrad reading now rules out qualifying the apparent undamped result: at tau 2.8 the FCT undamped direct reading is +0.001249026, vs Gauss -0.006649833, retarded -0.006881714. A one-arm null-ray Jacobi control has rank loss in an exactly flat post-pulse region and a proved lower screen bound for weaker amplitudes, not a coupled fold. The receiver must already leave the domain of dependence of the acausal preparation for a same-station earlier bit, even if a candidate route leaves and re-enters the numerical chart.
+
+
+## Independent axial 2PM benchmark, on-grid Ricci budget, and optical test
+
+[Annular Ricci](../chronos/chronos_next_drive/ANNULAR_RICCI.md) gets the same retarded axial waveform from the longitudinal metric sources without a receiver-side Einstein/Ricci substitution; maximum 187-sample disagreement is 1.62e-13. The finest native undamped FCT late gap +0.007898867 is dominated by measured grid constraint +0.010300173, not the KO readout +0.000042842. Composed derivatives pass a manufactured pure-gauge check but neither stencil qualifies both weak waveforms. The interior PM2 source-compatibility residual is independently measured before wave evolution. Actual occupied-ray tracing resolves no fold for its 24 labels through t=2.86 at eps=.006 across two meshes or through eps=.018 on the coarse mesh. At .03 and half CFL the FCT positivity baseline stops at last complete t=.45439 with no rank-loss bracket. This is a numerical stop; not a physical horizon or earlier bit.
+
+
+## Source-balanced staggered 2PM passes the weak-field waveform test
+
+[Annular balance](../chronos/chronos_next_drive/ANNULAR_BALANCE.md) keeps the analytic spatial reduced source and reconstructs temporal momentum from the metric at every SSP stage. Collocated square matched both curvature reads but remained wrong by 53.77% at h=.056; true staggered sampling removes the Nyquist zero and reaches 2.868% in both independent waveform comparisons at h=.042, CFL=.32. Source correction is still 13.02% at its source-active snapshot, and nonlinear accuracy is not established. The separate .03 coupled test localizes outgoing CFL failures and one vacuum-tail low-order negative mass; CFL=.08 passes that gate until a distinct geometry/optical guard with no resolved fold. The new null-index screen excludes specific too-focused candidate generators in exact one-arm controls, including a vacuum direction with zero Ricci trace; it does not test a physical extension or earlier receipt.
+
+Fixed mesh follow-up: CFL=.16 at h=.042 also passes both waveforms (2.723% L2); common-grid waveform change 0.990799% of reference norm.
+
+
+## 2026-12-01 — Annular weak limit and genuine return gate (PROGRESS)
+
+[Derivation and results](../chronos/chronos_next_drive/ANNULAR_LIMIT.md) ·
+[Verification](annular-limit-verification/VERIFICATION.txt) ·
+[Primary PDF manifest](../PAPER/annular-limit/MANIFEST.json).
+
+- In a crossed mesh/amplitude comparison, prescribed PM2 approaches the same-grid raw coefficient while direct FCT need not follow the same amplitude scaling. At h=.084 and eps=.0001875, the direct FCT–PM2 gap is 118.011% of the retarded L2 reference versus .362% transverse; almost all of the direct discrepancy is in the measured grid GH constraint-curvature term. This separates a local numerical limitation from a physical strong-field conclusion.
+- At eps=.03 the original rejected stage remains Lorentzian but g^tt>0. Enlarged/refined cases reject a trial metric at vacuum corners. Neither result is a continuum singularity, loss of traversability or event chronology. An exact alternative incoming embedding gives g^{-1}(dT,dT)<=-3.75 for T<=0, and sampled metric derivatives and constraints support its use as initial input only.
+- A calibrated exterior echo at eps=.03 arrives +.629109540801 station units after send. A genuinely earlier receipt by .05 units would require calibrated connector phase regression .675712891425 in this exterior test, and no such connector was constructed. Matching instead of removing the positive-source log tail remains necessary.
+
+No physical earlier bit or completed absolute goal; no new push or deployment.
+
+
+## 2026-12-01 — Harmonic collision onset and finite-end gate (PROGRESS)
+
+[Derivation and experiment](../chronos/chronos_next_drive/ANNULAR_CHART.md) ·
+[Reproducible native evidence](annular-chart-verification/VERIFICATION.txt) ·
+[Finite exterior hypothesis audit](annular-chart-verification/finite-return.md).
+
+- Constant-lambda null maps make the exact incoming slice harmonic on a finite box, with g^TT<=-1, and leave H=0 prescribed independently of the evolved metric. The generalized harmonic + null dust solver passed a flat gauge wave and separated incoming controls; near onset the GH constraint refined from 3.60009e-7 to 1.76145e-8.
+- At amplitude .03 the coupled metric and FCT transport ran into overlap, but all six strong configurations rejected at the outer evolved corners. Lowering the step, changing the box or enabling damping did not qualify the solve. At fixed evolved radius the fine-to-coarse raw differences in two tidal channels over common proper clock [.275,.40] were .878416/.145355. The strong local result and the earlier-bit result remain NOT_QUALIFIED / NOT_DEMONSTRATED.
+- Outside the computational box: symmetric positive two-arm initial data have positive first-order enclosed energy 2.59972415977*eps and cancelling vector charges. Bifurcate characteristic gluing gives a weak initial-data existence route to a Schwarzschild end; this does not supply finite-amplitude glued data, a calibrated post-collision exterior, or a horizon that escapes the noncompact-surface/NCC compact-generation obstruction.
+
+This was an additional local research iteration; no push, website or deployment change.
+
+
+## 2026-12-01 — Untrapped annular collar and localized classical no-go (PROGRESS)
+
+[Derivation and data](../chronos/chronos_next_drive/ANNULAR_SPHERE.md) ·
+[Independent causal gate](annular-sphere-verification/CLASSICAL_CAUSAL_GATE.md) ·
+[Verification](annular-sphere-verification/VERIFICATION.txt).
+
+- A constant subtraction from the active Brinkmann potential is implemented as an exact shift of the inactive null coordinate, not a change of curvature or stress. At eps=.03, changing the physical sphere embedding gives an entire incoming collar [7.75,8.25] with theta_out>=.01663798 and theta_in<=-.01663798, evaluated from analytic inequalities rather than sample signs alone. The incoming ball remains spacelike.
+- Nonlinear corner projections in the CR normalization give E_raw=.69077499965, centered dipoles consistent with zero and a positive raw energy-gap screen for a hypothetical .125 Schwarzschild end. But the finite m=0 spectral projection alone lower-bounds the X outgoing H6 term by 1.0366e10 (unit-round reference, specified gauge); best analytically untrapped sampled alternative is still 2.4550e9. Do not infer smallness or a constructed seam from ten moments. The exported corner contains both vacuum tidal polarizations and leaves null lapse jets unspecified.
+- A smooth compact spacetime operation with a protected globally hyperbolic exterior and NCC cannot realize an earlier same-clock bit under the stated regularity and preparation assumptions. The causal slab argument supplies compact generation without inferring it from a finite matter or numerical box. This is not a theorem against noncompact or NCC-violating extensions. No earlier-bit connector or external publication/push.
+
+
+## 2026-12-01 — Null-translation test of mean-stress cancellation (PROGRESS)
+
+[Helical vacuum](../chronos/chronos_next_drive/HELICAL_VACUUM.md) ·
+[Verification](helical-vacuum-verification/VERIFICATION.txt).
+
+- A chronal family on the exact spacelike translational quotient cancels the entire renormalized mean stress with seven periodic and eight antiperiodic real massless fields. It assumes the quotient rather than forming it. Adding common mass gives a residual lab energy density asymptotic to m^2/(16 gap^2); this is not an invariant metric-failure threshold.
+- Fixed-lab Gaussian canonical energy variance has a finite one-sided endpoint (ratio 2.18857165734 at sigma/L=.25). If sigma tracks gap, the variance ratio to the identical Minkowski reader tends to one, with a proved BV-grid envelope; the raw sigma^-8 growth alone is not a chronology signal. A changing comoving rest observer has a different limit.
+- The null quotient itself has no locally Hadamard homogeneous KG bisolution under the stated assumptions: a local spacelike pair can be connected by a winding null line, and propagation gives a contradictory wavefront. Both sectors also give extra singular terms in the one-sided station two-point restrictions. The retarded winding front is strictly +gap in every tested spacelike case; periodic self-return piles up logarithmically during switching-on, without yielding an earlier bit. No metric-noise solve or external publish/push.

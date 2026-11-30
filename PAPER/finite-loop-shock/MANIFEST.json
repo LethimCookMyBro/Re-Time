@@ -1,0 +1,64 @@
+[
+  {
+    "file": "eardley-giddings-gr-qc-0201034v2.pdf",
+    "authors": [
+      "Douglas M. Eardley",
+      "Steven B. Giddings"
+    ],
+    "year": 2002,
+    "title": "Classical Black Hole Production in High-Energy Collisions",
+    "doi": "10.1103/PhysRevD.66.044011",
+    "arxiv": "https://arxiv.org/abs/gr-qc/0201034v2",
+    "source": "https://arxiv.org/pdf/gr-qc/0201034v2",
+    "pages": 17,
+    "bytes": 193001,
+    "sha256": "f4524f89d67f760cca1d99e43ab0bb5d05029140dc32f32388b9f9c6a577ea71"
+  },
+  {
+    "file": "kohlprath-veneziano-gr-qc-0203093v2.pdf",
+    "authors": [
+      "Emmanuel Kohlprath",
+      "Gabriele Veneziano"
+    ],
+    "year": 2002,
+    "title": "Black holes from high-energy beam\u2013beam collisions",
+    "doi": "10.1088/1126-6708/2002/06/057",
+    "arxiv": "https://arxiv.org/abs/gr-qc/0203093v2",
+    "source": "https://arxiv.org/pdf/gr-qc/0203093v2",
+    "pages": 17,
+    "bytes": 168707,
+    "sha256": "5d23d80f426d4664f626a5644d3c3986d800b4121e42b0170e7d9cb5434b190c"
+  },
+  {
+    "file": "van-de-meent-1211.4365v2.pdf",
+    "authors": [
+      "Maarten van de Meent"
+    ],
+    "year": 2013,
+    "title": "The Geometry of Massless Cosmic Strings",
+    "doi": "10.1103/PhysRevD.87.025020",
+    "arxiv": "https://arxiv.org/abs/1211.4365v2",
+    "source": "https://arxiv.org/pdf/1211.4365v2",
+    "pages": 13,
+    "bytes": 507448,
+    "sha256": "6188238e31bcf9bfea262d76d0e6ae8a2047dab32cc041bc7a62b502f800a219"
+  },
+  {
+    "file": "alvarez-gaume-et-al-0811.3969v1.pdf",
+    "authors": [
+      "Luis Alvarez-Gaume",
+      "Cesar Gomez",
+      "Agustin Sabio Vera",
+      "Alireza Tavanfar",
+      "Miguel A. Vazquez-Mozo"
+    ],
+    "year": 2009,
+    "title": "Critical formation of trapped surfaces in the collision of gravitational shock waves",
+    "doi": "10.1088/1126-6708/2009/02/009",
+    "arxiv": "https://arxiv.org/abs/0811.3969v1",
+    "source": "https://arxiv.org/pdf/0811.3969v1",
+    "pages": 16,
+    "bytes": 203202,
+    "sha256": "6557318c8a772ddf0d6e6da74eebdec46379cdc1ad4df5a7d127e70d77ec5d2d"
+  }
+]
