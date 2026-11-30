@@ -1,0 +1,76 @@
+{
+  "status": "distributional Einstein-Maxwell comparator; two different ends; exotic throat",
+  "parameters": {
+    "Q_over_M": 0.99999,
+    "radius_over_M": 1.15,
+    "pressure_slope": 0.85,
+    "pulse_mass_over_M": 0.0006
+  },
+  "static": {
+    "sigma_times_M": -0.018043575673663974,
+    "p_times_M": 0.06922857628695077,
+    "Vpp_times_M2": 0.04933247565554433,
+    "round_trip_proper_over_M": 14.973088003905783
+  },
+  "driven": {
+    "first_marginal_seam_event": null,
+    "max_v": 222.14203946805233,
+    "max_u": 206.34403847345308,
+    "mass_b_final": 0.9993999725108522,
+    "minimum_radius": 1.115611519021506,
+    "min_f_a_at_seam": 0.009647593716100768,
+    "min_f_b_at_seam": 0.011798929496857586,
+    "max_energy_residual": 3.770276868486633e-10,
+    "max_normal_residual": 1.734723475976807e-18
+  },
+  "echoes": [
+    {
+      "v_send": -150.0,
+      "s_inward_cross": -19.55651984940161,
+      "s_return_cross": -17.619788682411794,
+      "v_received": -116.3100255829941,
+      "elapsed_station_proper": 14.973088004300042,
+      "excess_vs_undriven": 3.942588477912068e-10
+    },
+    {
+      "v_send": 0.0,
+      "s_inward_cross": 0.0,
+      "s_return_cross": 1.938029027763552,
+      "v_received": 34.283671615404636,
+      "elapsed_station_proper": 15.220973494416995,
+      "excess_vs_undriven": 0.24788549051121223
+    },
+    {
+      "v_send": 8.0,
+      "s_inward_cross": 1.043014391962959,
+      "s_return_cross": 2.9933653892557457,
+      "v_received": 43.08742970733113,
+      "elapsed_station_proper": 15.571585228830777,
+      "excess_vs_undriven": 0.5984972249249942
+    },
+    {
+      "v_send": 13.0,
+      "s_inward_cross": 1.694544563448863,
+      "s_return_cross": 3.6539932872290004,
+      "v_received": 48.7283645328115,
+      "elapsed_station_proper": 15.852792455943916,
+      "excess_vs_undriven": 0.8797044520381334
+    },
+    {
+      "v_send": 18.0,
+      "s_inward_cross": 2.341089207390488,
+      "s_return_cross": 4.310904292412052,
+      "v_received": 54.438921670188826,
+      "elapsed_station_proper": 16.167470531720273,
+      "excess_vs_undriven": 1.19438252781449
+    },
+    {
+      "v_send": 26.0,
+      "s_inward_cross": 3.35510933790622,
+      "s_return_cross": 5.341669129957414,
+      "v_received": 63.604993472465985,
+      "elapsed_station_proper": 16.68484126161784,
+      "excess_vs_undriven": 1.7117532577120578
+    }
+  ]
+}

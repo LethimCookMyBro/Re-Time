@@ -1,0 +1,22 @@
+[
+  {
+    "file": "lombardo-mazzitelli-russo-gr-qc-9808048v2.pdf",
+    "title": "Energy-momentum tensor for scalar fields coupled to the dilaton in two dimensions",
+    "authors": "Fernando C. Lombardo; Francisco D. Mazzitelli; Jorge G. Russo",
+    "year": 1999,
+    "doi": "10.1103/PhysRevD.59.064007",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/9808048v2",
+    "pages": 18,
+    "sha256": "945e599652f0edbd34185cda19752dbf8ca5e5c4a49fbd065be7ae4e6869706c"
+  },
+  {
+    "file": "dora-pollmann-1410.5954v2.pdf",
+    "title": "Absence of orthogonality catastrophe after a spatially inhomogeneous interaction quench in Luttinger liquids",
+    "authors": "Balázs Dóra; Frank Pollmann",
+    "year": 2015,
+    "doi": "10.1103/PhysRevLett.115.096403",
+    "pdf_url": "https://arxiv.org/pdf/1410.5954v2",
+    "pages": 5,
+    "sha256": "d7fcad74241b4e3e886608532eb41c91a4a4b75666ba93ce2be790e727ce5769"
+  }
+]

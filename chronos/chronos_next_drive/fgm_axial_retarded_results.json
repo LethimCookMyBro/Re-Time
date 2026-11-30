@@ -1,0 +1,197 @@
+[
+  {
+    "steps": 200,
+    "h": 0.4,
+    "pad": 0.0,
+    "dt": 0.12,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_amplitude": 0.001,
+    "station_proper_rate": 0.8490080757544416,
+    "chord_optical_time": 17.44700037464512,
+    "sampled_min_optical_index": 1.208119060210133,
+    "guided_ribbon": {
+      "separation_in_launch_time": 3.0,
+      "axial_holonomy": 7.401866330072153e-08,
+      "common_base_arrival_t": 20.44700037464512
+    },
+    "net_torque_shape_residual": 2.220446049250313e-16,
+    "peak_reduced_energy": 1.5013581740588555e-10,
+    "energy_work_error_relative": 3.443467999697823e-16,
+    "receiver_twist": {
+      "peak_abs": 3.889175311042246e-08,
+      "peak_signed": -3.889175311042246e-08,
+      "peak_t": 20.759999999999998,
+      "one_percent_t": 15.6
+    },
+    "receiver_em": {
+      "peak_abs": 1.3283156251485518e-09,
+      "peak_signed": -1.3283156251485518e-09,
+      "peak_t": 21.84,
+      "one_percent_t": 16.08
+    },
+    "max_abs_twist_before_t10": 8.88711507240159e-19,
+    "max_abs_em_before_t10": 1.8232014967009563e-21,
+    "status": "classical exterior axial linear response only; no throat or clock-offset matching"
+  },
+  {
+    "steps": 400,
+    "h": 0.2,
+    "pad": 0.0,
+    "dt": 0.06,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_amplitude": 0.001,
+    "station_proper_rate": 0.8490080757544416,
+    "chord_optical_time": 17.44700037464512,
+    "sampled_min_optical_index": 1.208119060210133,
+    "guided_ribbon": {
+      "separation_in_launch_time": 3.0,
+      "axial_holonomy": 5.6585880826648606e-08,
+      "common_base_arrival_t": 20.44700037464512
+    },
+    "net_torque_shape_residual": 4.440892098500626e-16,
+    "peak_reduced_energy": 1.3924858376100373e-10,
+    "energy_work_error_relative": 5.569046401214714e-16,
+    "receiver_twist": {
+      "peak_abs": 6.076258450070058e-08,
+      "peak_signed": -6.076258450070058e-08,
+      "peak_t": 20.099999999999998,
+      "one_percent_t": 16.38
+    },
+    "receiver_em": {
+      "peak_abs": 1.6118865896258056e-09,
+      "peak_signed": 1.6118865896258056e-09,
+      "peak_t": 19.32,
+      "one_percent_t": 16.86
+    },
+    "max_abs_twist_before_t10": 1.5412244782870371e-27,
+    "max_abs_em_before_t10": 1.0654945986174793e-29,
+    "status": "classical exterior axial linear response only; no throat or clock-offset matching"
+  },
+  {
+    "steps": 800,
+    "h": 0.1,
+    "pad": 0.0,
+    "dt": 0.03,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_amplitude": 0.001,
+    "station_proper_rate": 0.8490080757544416,
+    "chord_optical_time": 17.44700037464512,
+    "sampled_min_optical_index": 1.208119060210133,
+    "guided_ribbon": {
+      "separation_in_launch_time": 3.0,
+      "axial_holonomy": 5.40548882622323e-08,
+      "common_base_arrival_t": 20.44700037464512
+    },
+    "net_torque_shape_residual": 4.440892098500626e-16,
+    "peak_reduced_energy": 1.3728897485938693e-10,
+    "energy_work_error_relative": 1.1297073564176898e-15,
+    "receiver_twist": {
+      "peak_abs": 6.268348087144914e-08,
+      "peak_signed": -6.268348087144914e-08,
+      "peak_t": 19.83,
+      "one_percent_t": 16.71
+    },
+    "receiver_em": {
+      "peak_abs": 1.8540053459255387e-09,
+      "peak_signed": 1.8540053459255387e-09,
+      "peak_t": 19.11,
+      "one_percent_t": 17.31
+    },
+    "max_abs_twist_before_t10": 2.0737432557814105e-43,
+    "max_abs_em_before_t10": 2.19375254983063e-45,
+    "status": "classical exterior axial linear response only; no throat or clock-offset matching"
+  },
+  {
+    "steps": 400,
+    "h": 0.2,
+    "pad": 1.6,
+    "dt": 0.06,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_amplitude": 0.001,
+    "station_proper_rate": 0.8490080757544416,
+    "chord_optical_time": 17.44700037464512,
+    "sampled_min_optical_index": 1.1957927265568307,
+    "guided_ribbon": {
+      "separation_in_launch_time": 3.0,
+      "axial_holonomy": 5.658588082664805e-08,
+      "common_base_arrival_t": 20.44700037464512
+    },
+    "net_torque_shape_residual": 4.440892098500626e-16,
+    "peak_reduced_energy": 1.3924858376100311e-10,
+    "energy_work_error_relative": 3.7126976008098255e-16,
+    "receiver_twist": {
+      "peak_abs": 6.07625845007005e-08,
+      "peak_signed": -6.07625845007005e-08,
+      "peak_t": 20.099999999999998,
+      "one_percent_t": 16.38
+    },
+    "receiver_em": {
+      "peak_abs": 1.6118865896316722e-09,
+      "peak_signed": 1.6118865896316722e-09,
+      "peak_t": 19.32,
+      "one_percent_t": 16.86
+    },
+    "max_abs_twist_before_t10": 1.5412244782871082e-27,
+    "max_abs_em_before_t10": 1.0654945986508597e-29,
+    "status": "classical exterior axial linear response only; no throat or clock-offset matching"
+  },
+  {
+    "steps": 400,
+    "h": 0.2,
+    "pad": 0.0,
+    "dt": 0.06,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_amplitude": 0.0,
+    "station_proper_rate": 0.8490080757544416,
+    "chord_optical_time": 17.44700037464512,
+    "sampled_min_optical_index": 1.208119060210133,
+    "guided_ribbon": {
+      "separation_in_launch_time": 3.0,
+      "axial_holonomy": 0.0,
+      "common_base_arrival_t": 20.44700037464512
+    },
+    "net_torque_shape_residual": 4.440892098500626e-16,
+    "peak_reduced_energy": 0.0,
+    "energy_work_error_relative": 0.0,
+    "receiver_twist": {
+      "peak_abs": 0.0,
+      "peak_signed": 0.0,
+      "peak_t": null,
+      "one_percent_t": null
+    },
+    "receiver_em": {
+      "peak_abs": 0.0,
+      "peak_signed": 0.0,
+      "peak_t": null,
+      "one_percent_t": null
+    },
+    "max_abs_twist_before_t10": 0.0,
+    "max_abs_em_before_t10": 0.0,
+    "status": "classical exterior axial linear response only; no throat or clock-offset matching"
+  }
+]

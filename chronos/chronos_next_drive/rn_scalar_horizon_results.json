@@ -1,0 +1,562 @@
+[
+  {
+    "h": 0.05,
+    "outer_radius": 30.0,
+    "signal_center": 8.0,
+    "amplitude_scale": 0.003,
+    "horizon_radius": 1.5999999999999999,
+    "horizon_kappa": 0.23437499999999997,
+    "initial_pointwise_energy_density_difference": 0.0,
+    "max_branch_flux_difference_before_t2": 8.008209472344738e-17,
+    "cut_mass_flux_relative_residual": 0.2562255856776678,
+    "cut_phase_mass_flux_residual": 4.862160781540217e-08,
+    "outer_energy_relative_residual": 0.27116333800797326,
+    "relative_field_gradient_residual": 0.28222345943219357,
+    "seed_radar_elapsed": 8.836760210355925,
+    "branches": {
+      "plus": {
+        "initial_energy": 0.0002541501760762507,
+        "absorbed_mass": 0.0001204138593210626,
+        "remaining_exterior_energy": 6.482010665466987e-05,
+        "outer_energy_loss": 3.6796767718304877e-16,
+        "affine_loading": 2.7478605553361778e-05,
+        "local_marginal_radius_shift": 0.000321103624856167,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.001343904538073258,
+            "clock_term": -0.00038733457244394823,
+            "proper_shift": 0.0009565699656293098,
+            "proper_elapsed": 8.837716780321554
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.001416819013524514,
+            "clock_term": -0.0003961350754790048,
+            "proper_shift": 0.001020683938045509,
+            "proper_elapsed": 8.83778089429397
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.0013100188767205506,
+            "clock_term": -0.00037335841646373325,
+            "proper_shift": 0.0009366604602568173,
+            "proper_elapsed": 8.837696870816181
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0011988476922600386,
+            "clock_term": -0.00034671720776632175,
+            "proper_shift": 0.0008521304844937168,
+            "proper_elapsed": 8.837612340840419
+          }
+        ]
+      },
+      "minus": {
+        "initial_energy": 0.0002541501760762507,
+        "absorbed_mass": 0.00012066854716757097,
+        "remaining_exterior_energy": 6.456549018885328e-05,
+        "outer_energy_loss": 3.6796767740001446e-16,
+        "affine_loading": 2.771711372323074e-05,
+        "local_marginal_radius_shift": 0.00032178279244685597,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.001343873030862475,
+            "clock_term": -0.00038736042881216563,
+            "proper_shift": 0.0009565126020503094,
+            "proper_elapsed": 8.837716722957975
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.0014152677401589903,
+            "clock_term": -0.00039591871464519685,
+            "proper_shift": 0.0010193490255137935,
+            "proper_elapsed": 8.837779559381438
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.0013054514298635551,
+            "clock_term": -0.00037261295687226244,
+            "proper_shift": 0.0009328384729912927,
+            "proper_elapsed": 8.837693048828916
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0011950893809964816,
+            "clock_term": -0.00034590479697670746,
+            "proper_shift": 0.0008491845840197742,
+            "proper_elapsed": 8.837609394939944
+          }
+        ]
+      },
+      "reference": {
+        "initial_energy": 0.00012707508803812536,
+        "absorbed_mass": 1.8084813436321018e-07,
+        "remaining_exterior_energy": 6.466451707934945e-05,
+        "outer_energy_loss": 1.457871885143026e-35,
+        "affine_loading": 6.131155486231854e-08,
+        "local_marginal_radius_shift": 4.822616916352272e-07,
+        "radar": []
+      },
+      "signal": {
+        "initial_energy": 0.00012707508803812533,
+        "absorbed_mass": 0.00012036035510995329,
+        "remaining_exterior_energy": 2.8281342412134452e-08,
+        "outer_energy_loss": 3.679676772915317e-16,
+        "affine_loading": 2.753654808343394e-05,
+        "local_marginal_radius_shift": 0.0003209609469598755,
+        "radar": []
+      }
+    },
+    "status": "prepared scalar phase states on RN; leading spherical response, no FGM/late choice"
+  },
+  {
+    "h": 0.025,
+    "outer_radius": 30.0,
+    "signal_center": 8.0,
+    "amplitude_scale": 0.003,
+    "horizon_radius": 1.5999999999999999,
+    "horizon_kappa": 0.23437499999999997,
+    "initial_pointwise_energy_density_difference": 0.0,
+    "max_branch_flux_difference_before_t2": 0.0,
+    "cut_mass_flux_relative_residual": 0.0771649395835038,
+    "cut_phase_mass_flux_residual": 1.6786225455218268e-08,
+    "outer_energy_relative_residual": 0.07967331477976981,
+    "relative_field_gradient_residual": 0.11019272810812691,
+    "seed_radar_elapsed": 8.836760210355925,
+    "branches": {
+      "plus": {
+        "initial_energy": 0.0002543099391989537,
+        "absorbed_mass": 0.0001259474002241284,
+        "remaining_exterior_energy": 0.00010810082313740004,
+        "outer_energy_loss": 2.9310947360344684e-18,
+        "affine_loading": 2.8178502613455474e-05,
+        "local_marginal_radius_shift": 0.0003358597339310091,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.0017017525411513901,
+            "clock_term": -0.00048335569109486795,
+            "proper_shift": 0.0012183968500565222,
+            "proper_elapsed": 8.837978607205981
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.0018100196993280978,
+            "clock_term": -0.0004996297266242538,
+            "proper_shift": 0.001310389972703844,
+            "proper_elapsed": 8.838070600328628
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.0016376849136472027,
+            "clock_term": -0.0004681670571823833,
+            "proper_shift": 0.0011695178564648193,
+            "proper_elapsed": 8.837929728212389
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0014403136339785618,
+            "clock_term": -0.0004253050268355361,
+            "proper_shift": 0.0010150086071430257,
+            "proper_elapsed": 8.837775218963067
+          }
+        ]
+      },
+      "minus": {
+        "initial_energy": 0.0002543099391989537,
+        "absorbed_mass": 0.00012621284804113913,
+        "remaining_exterior_energy": 0.00010783538996469351,
+        "outer_energy_loss": 2.9310947360344684e-18,
+        "affine_loading": 2.8417404242705193e-05,
+        "local_marginal_radius_shift": 0.0003365675947763711,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.0017017551441268644,
+            "clock_term": -0.00048335292368032867,
+            "proper_shift": 0.0012184022204465357,
+            "proper_elapsed": 8.837978612576372
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.0018089893485532436,
+            "clock_term": -0.0004994898875299644,
+            "proper_shift": 0.001309499461023279,
+            "proper_elapsed": 8.83806970981695
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.0016326762046493886,
+            "clock_term": -0.0004673693342138004,
+            "proper_shift": 0.0011653068704355883,
+            "proper_elapsed": 8.83792551722636
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0014364841524277037,
+            "clock_term": -0.00042447144784315947,
+            "proper_shift": 0.0010120127045845442,
+            "proper_elapsed": 8.83777222306051
+          }
+        ]
+      },
+      "reference": {
+        "initial_energy": 0.00012715496959947686,
+        "absorbed_mass": 1.7751064658822896e-07,
+        "remaining_exterior_energy": 0.0001079399857009725,
+        "outer_energy_loss": 1.0533837230727823e-63,
+        "affine_loading": 6.122265407897404e-08,
+        "local_marginal_radius_shift": 4.733617242352773e-07,
+        "radar": []
+      },
+      "signal": {
+        "initial_energy": 0.00012715496959947686,
+        "absorbed_mass": 0.00012590261348604506,
+        "remaining_exterior_energy": 2.8120850074278552e-08,
+        "outer_energy_loss": 2.9310947360344684e-18,
+        "affine_loading": 2.823673077400136e-05,
+        "local_marginal_radius_shift": 0.00033574030262945357,
+        "radar": []
+      }
+    },
+    "status": "prepared scalar phase states on RN; leading spherical response, no FGM/late choice"
+  },
+  {
+    "h": 0.0125,
+    "outer_radius": 30.0,
+    "signal_center": 8.0,
+    "amplitude_scale": 0.003,
+    "horizon_radius": 1.5999999999999999,
+    "horizon_kappa": 0.23437499999999997,
+    "initial_pointwise_energy_density_difference": 0.0,
+    "max_branch_flux_difference_before_t2": 0.0,
+    "cut_mass_flux_relative_residual": 0.01313078750880031,
+    "cut_phase_mass_flux_residual": 4.622641565810593e-09,
+    "outer_energy_relative_residual": 0.013444297512295995,
+    "relative_field_gradient_residual": 0.03192375586212505,
+    "seed_radar_elapsed": 8.836760210355925,
+    "branches": {
+      "plus": {
+        "initial_energy": 0.0002543107312140553,
+        "absorbed_mass": 0.00012693695571246757,
+        "remaining_exterior_energy": 0.00012395474637057639,
+        "outer_energy_loss": 2.743135876404739e-20,
+        "affine_loading": 2.8246480104560603e-05,
+        "local_marginal_radius_shift": 0.00033849854856658025,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.0018223419117786997,
+            "clock_term": -0.0005148528304350075,
+            "proper_shift": 0.0013074890813436922,
+            "proper_elapsed": 8.83806769943727
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.001955320799718497,
+            "clock_term": -0.0005363687455917998,
+            "proper_shift": 0.0014189520541266973,
+            "proper_elapsed": 8.83817916241005
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.0017725400677161584,
+            "clock_term": -0.0005046246147892967,
+            "proper_shift": 0.0012679154529268617,
+            "proper_elapsed": 8.83802812580885
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0015395207150524196,
+            "clock_term": -0.00045618722372677955,
+            "proper_shift": 0.00108333349132564,
+            "proper_elapsed": 8.837843543847251
+          }
+        ]
+      },
+      "minus": {
+        "initial_energy": 0.0002543107312140553,
+        "absorbed_mass": 0.0001272057036508702,
+        "remaining_exterior_energy": 0.00012368600118733844,
+        "outer_energy_loss": 2.743135876404739e-20,
+        "affine_loading": 2.848556387953894e-05,
+        "local_marginal_radius_shift": 0.00033921520973565394,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.0018223414423508115,
+            "clock_term": -0.0005148527339013406,
+            "proper_shift": 0.0013074887084494708,
+            "proper_elapsed": 8.838067699064373
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.0019544972661978614,
+            "clock_term": -0.0005362567709260196,
+            "proper_shift": 0.0014182404952718418,
+            "proper_elapsed": 8.838178450851196
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.001767344109346383,
+            "clock_term": -0.0005038048555929197,
+            "proper_shift": 0.0012635392537534633,
+            "proper_elapsed": 8.838023749609679
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.00153567414210237,
+            "clock_term": -0.0004553472494839522,
+            "proper_shift": 0.0010803268926184177,
+            "proper_elapsed": 8.837840537248542
+          }
+        ]
+      },
+      "reference": {
+        "initial_energy": 0.00012715536560702767,
+        "absorbed_mass": 1.7663276153318577e-07,
+        "remaining_exterior_energy": 0.00012379234160029277,
+        "outer_energy_loss": 3.1074819933419458e-118,
+        "affine_loading": 6.121241122448381e-08,
+        "local_marginal_radius_shift": 4.710206974218288e-07,
+        "radar": []
+      },
+      "signal": {
+        "initial_energy": 0.00012715536560702762,
+        "absorbed_mass": 0.0001268946969201361,
+        "remaining_exterior_energy": 2.803217866465751e-08,
+        "outer_energy_loss": 2.743135876404739e-20,
+        "affine_loading": 2.8304809580825286e-05,
+        "local_marginal_radius_shift": 0.00033838585845369633,
+        "radar": []
+      }
+    },
+    "status": "prepared scalar phase states on RN; leading spherical response, no FGM/late choice"
+  },
+  {
+    "h": 0.00625,
+    "outer_radius": 30.0,
+    "signal_center": 8.0,
+    "amplitude_scale": 0.003,
+    "horizon_radius": 1.5999999999999999,
+    "horizon_kappa": 0.23437499999999997,
+    "initial_pointwise_energy_density_difference": 0.0,
+    "max_branch_flux_difference_before_t2": 0.0,
+    "cut_mass_flux_relative_residual": 0.001842442999444531,
+    "cut_phase_mass_flux_residual": 1.1880669388824455e-09,
+    "outer_energy_relative_residual": 0.0018783005399304734,
+    "relative_field_gradient_residual": 0.012801341028102006,
+    "seed_radar_elapsed": 8.836760210355925,
+    "branches": {
+      "plus": {
+        "initial_energy": 0.00025431073448017687,
+        "absorbed_mass": 0.00012712060354935626,
+        "remaining_exterior_energy": 0.00012671245894093638,
+        "outer_energy_loss": 2.505515778986418e-22,
+        "affine_loading": 2.824829055022858e-05,
+        "local_marginal_radius_shift": 0.00033898827613161673,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.0018428679145457876,
+            "clock_term": -0.0005202091630921752,
+            "proper_shift": 0.0013226587514536124,
+            "proper_elapsed": 8.838082869107378
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.001982992740873186,
+            "clock_term": -0.0005430877439862831,
+            "proper_shift": 0.001439904996886903,
+            "proper_elapsed": 8.83820011535281
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.0018027750316222733,
+            "clock_term": -0.0005121733991835785,
+            "proper_shift": 0.0012906016324386949,
+            "proper_elapsed": 8.838050811988364
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0015627612475886104,
+            "clock_term": -0.00046292632537075183,
+            "proper_shift": 0.0010998349222178586,
+            "proper_elapsed": 8.837860045278143
+          }
+        ]
+      },
+      "minus": {
+        "initial_energy": 0.00025431073448017687,
+        "absorbed_mass": 0.00012739025888851098,
+        "remaining_exterior_energy": 0.00012644280420683133,
+        "outer_energy_loss": 2.505515778986418e-22,
+        "affine_loading": 2.848743122324181e-05,
+        "local_marginal_radius_shift": 0.00033970735703602934,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.0018428679248934958,
+            "clock_term": -0.0005202091692202109,
+            "proper_shift": 0.0013226587556732848,
+            "proper_elapsed": 8.838082869111597
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.001982213657661805,
+            "clock_term": -0.0005429814444800172,
+            "proper_shift": 0.0014392322131817877,
+            "proper_elapsed": 8.838199442569106
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.0017975279439395493,
+            "clock_term": -0.000511347884847203,
+            "proper_shift": 0.0012861800590923463,
+            "proper_elapsed": 8.838046390415016
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0015589110342290888,
+            "clock_term": -0.0004620846371923559,
+            "proper_shift": 0.0010968263970367329,
+            "proper_elapsed": 8.837857036752961
+          }
+        ]
+      },
+      "reference": {
+        "initial_energy": 0.00012715536724008843,
+        "absorbed_mass": 1.7638323044960717e-07,
+        "remaining_exterior_energy": 0.0001265496344222686,
+        "outer_energy_loss": 5.099384774472353e-225,
+        "affine_loading": 6.120915833131926e-08,
+        "local_marginal_radius_shift": 4.703552811989525e-07,
+        "radar": []
+      },
+      "signal": {
+        "initial_energy": 0.00012715536724008843,
+        "absorbed_mass": 0.00012707904798848476,
+        "remaining_exterior_energy": 2.7997151615311372e-08,
+        "outer_energy_loss": 2.505515778986418e-22,
+        "affine_loading": 2.8306651728403876e-05,
+        "local_marginal_radius_shift": 0.0003388774613026261,
+        "radar": []
+      }
+    },
+    "status": "prepared scalar phase states on RN; leading spherical response, no FGM/late choice"
+  },
+  {
+    "h": 0.025,
+    "outer_radius": 36.0,
+    "signal_center": 8.0,
+    "amplitude_scale": 0.003,
+    "horizon_radius": 1.5999999999999999,
+    "horizon_kappa": 0.23437499999999997,
+    "initial_pointwise_energy_density_difference": 0.0,
+    "max_branch_flux_difference_before_t2": 0.0,
+    "cut_mass_flux_relative_residual": 0.07716493958350394,
+    "cut_phase_mass_flux_residual": 1.6786225455136953e-08,
+    "outer_energy_relative_residual": 0.07967331477976874,
+    "relative_field_gradient_residual": 0.11019272810812697,
+    "seed_radar_elapsed": 8.836760210355925,
+    "branches": {
+      "plus": {
+        "initial_energy": 0.00025430993919895394,
+        "absorbed_mass": 0.00012594740022412856,
+        "remaining_exterior_energy": 0.00010810082313740328,
+        "outer_energy_loss": 3.1280329166108826e-36,
+        "affine_loading": 2.8178502613455508e-05,
+        "local_marginal_radius_shift": 0.00033585973393100954,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.0017017525411513923,
+            "clock_term": -0.00048335569109486844,
+            "proper_shift": 0.001218396850056524,
+            "proper_elapsed": 8.837978607205981
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.0018100196993281002,
+            "clock_term": -0.0004996297266242546,
+            "proper_shift": 0.0013103899727038455,
+            "proper_elapsed": 8.838070600328628
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.001637684913647205,
+            "clock_term": -0.00046816705718238385,
+            "proper_shift": 0.001169517856464821,
+            "proper_elapsed": 8.837929728212389
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0014403136339785636,
+            "clock_term": -0.0004253050268355366,
+            "proper_shift": 0.001015008607143027,
+            "proper_elapsed": 8.837775218963067
+          }
+        ]
+      },
+      "minus": {
+        "initial_energy": 0.00025430993919895394,
+        "absorbed_mass": 0.00012621284804113938,
+        "remaining_exterior_energy": 0.00010783538996469671,
+        "outer_energy_loss": 3.1280329166108826e-36,
+        "affine_loading": 2.8417404242705223e-05,
+        "local_marginal_radius_shift": 0.00033656759477637173,
+        "radar": [
+          {
+            "v_emit": 7.0,
+            "null_term": 0.001701755144126867,
+            "clock_term": -0.00048335292368032937,
+            "proper_shift": 0.0012184022204465377,
+            "proper_elapsed": 8.837978612576372
+          },
+          {
+            "v_emit": 9.0,
+            "null_term": 0.0018089893485532464,
+            "clock_term": -0.0004994898875299652,
+            "proper_shift": 0.0013094994610232812,
+            "proper_elapsed": 8.83806970981695
+          },
+          {
+            "v_emit": 11.0,
+            "null_term": 0.0016326762046493914,
+            "clock_term": -0.0004673693342138011,
+            "proper_shift": 0.0011653068704355904,
+            "proper_elapsed": 8.83792551722636
+          },
+          {
+            "v_emit": 13.0,
+            "null_term": 0.0014364841524277061,
+            "clock_term": -0.0004244714478431602,
+            "proper_shift": 0.001012012704584546,
+            "proper_elapsed": 8.83777222306051
+          }
+        ]
+      },
+      "reference": {
+        "initial_energy": 0.000127154969599477,
+        "absorbed_mass": 1.7751064658822904e-07,
+        "remaining_exterior_energy": 0.00010793998570097267,
+        "outer_energy_loss": 1.4455969206984267e-110,
+        "affine_loading": 6.122265407897425e-08,
+        "local_marginal_radius_shift": 4.733617242352775e-07,
+        "radar": []
+      },
+      "signal": {
+        "initial_energy": 0.00012715496959947697,
+        "absorbed_mass": 0.00012590261348604525,
+        "remaining_exterior_energy": 2.812085007733868e-08,
+        "outer_energy_loss": 3.1280329166108826e-36,
+        "affine_loading": 2.8236730774001393e-05,
+        "local_marginal_radius_shift": 0.00033574030262945406,
+        "radar": []
+      }
+    },
+    "status": "prepared scalar phase states on RN; leading spherical response, no FGM/late choice"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "file": "burko-ori-1997-gr-qc-9703067v2.pdf",
+    "title": "Late-time evolution of nonlinear gravitational collapse",
+    "authors": "Lior M. Burko; Amos Ori",
+    "year": 1997,
+    "doi": "10.1103/PhysRevD.56.7820",
+    "abstract_url": "https://arxiv.org/abs/gr-qc/9703067v2",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/9703067v2",
+    "pages": 14,
+    "sha256": "9185f038261a5daecca8361b539f05af7193cfc698aa5eb3232b26156b222154"
+  },
+  {
+    "file": "madler-gannouji-gallo-2025-2503.24162v3.pdf",
+    "title": "Characteristic initial value problems for the Einstein-Maxwell-scalar field equations in spherical symmetry",
+    "authors": "Thomas Mädler; Radouane Gannouji; Emanuel Gallo",
+    "year": 2025,
+    "doi": "10.1103/f5fc-zpld",
+    "abstract_url": "https://arxiv.org/abs/2503.24162v3",
+    "pdf_url": "https://arxiv.org/pdf/2503.24162v3",
+    "pages": 24,
+    "sha256": "dd4f0242da0140b7dfcf102d60cbefce0927e0980c4cc5a6975c1379fc683b66"
+  }
+]

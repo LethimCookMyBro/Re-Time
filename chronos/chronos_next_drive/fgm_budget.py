@@ -37,6 +37,10 @@ class Dihole:
         return self.alpha*b*(a-m)**2/(a*(a-b)*(m+b)**2)
 
     def field(self,rho,z):
+        f,n,_=self.potentials(rho,z)
+        return f,n
+
+    def potentials(self,rho,z):
         """Emparan–Teo static single exterior; positive-string normalization."""
         m,a,b=self.m,self.a,self.b
         Rp,Rm=np.hypot(rho,z+a+b),np.hypot(rho,z-a-b)
@@ -56,7 +60,7 @@ class Dihole:
             raise ValueError("optical evaluation outside the regular static domain")
         f=numerator/(A+B)**2
         n=np.sqrt(numerator/(Rp*Rm*rp*rm))/self.gamma_den/f
-        return f,n
+        return f,n,-C/(A+B)
 
     def axis_f(self,z):
         a,b,m=self.a,self.b,self.m

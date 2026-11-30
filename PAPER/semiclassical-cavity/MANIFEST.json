@@ -1,0 +1,32 @@
+[
+  {
+    "file": "arrechea-et-al-2102.03544v1.pdf",
+    "title": "Reissner-Nordstrom geometry counterpart in semiclassical gravity",
+    "authors": "Julio Arrechea; Carlos Barcelo; Raul Carballo-Rubio; Luis J. Garay",
+    "year": 2021,
+    "doi": "10.1088/1361-6382/abf628",
+    "pdf_url": "https://arxiv.org/pdf/2102.03544v1",
+    "pages": 36,
+    "sha256": "e0473a20927106e6d69829499de6d067cfb93839ca1593cda288218f70aa7b01"
+  },
+  {
+    "file": "herzog-huang-jensen-1510.00021v3.pdf",
+    "title": "Universal Entanglement and Boundary Geometry in Conformal Field Theory",
+    "authors": "Christopher P. Herzog; Kuo-Wei Huang; Kristan Jensen",
+    "year": 2016,
+    "doi": "10.1007/JHEP01(2016)162",
+    "pdf_url": "https://arxiv.org/pdf/1510.00021v3",
+    "pages": 52,
+    "sha256": "1be51a4aae37048672d86764616aebdf838d6d65f5b25d294e545ddf6bfcf096"
+  },
+  {
+    "file": "jaekel-reynaud-quant-ph-0101067v1.pdf",
+    "title": "Casimir force between partially transmitting mirrors",
+    "authors": "Marc-Thierry Jaekel; Serge Reynaud",
+    "year": 1991,
+    "doi": "10.1051/jp1:1991216",
+    "pdf_url": "https://arxiv.org/pdf/quant-ph/0101067v1",
+    "pages": 12,
+    "sha256": "c952191b91cdd28eb41c68ed2447f320dbb49675a64cb2ed8df81b6eb435f032"
+  }
+]

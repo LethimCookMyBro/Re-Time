@@ -1,0 +1,22 @@
+[
+  {
+    "bytes": 353590,
+    "doi": "10.1103/6q7d-jz26",
+    "file": "Lee_Zurek_2025_Proper_Time_Observables.pdf",
+    "id": "2408.03363v2",
+    "lastname": "Zurek",
+    "pages": 8,
+    "sha256": "9d315b9be66907130a067b82ddfe5ae17b08e235852fc3dbae970e9f7539a71e",
+    "url": "https://arxiv.org/pdf/2408.03363v2"
+  },
+  {
+    "bytes": 491987,
+    "doi": "10.1088/1361-6382/abccde",
+    "file": "Gratus_Pinto_Talaganis_2021_Stress_Energy_Quadrupole.pdf",
+    "id": "2005.02688v2",
+    "lastname": "Talaganis",
+    "pages": 42,
+    "sha256": "be8c76fab5e017645ec799914c06d4f531e5d9019324cecad2b44d23378d50c3",
+    "url": "https://arxiv.org/pdf/2005.02688v2"
+  }
+]

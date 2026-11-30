@@ -1,0 +1,199 @@
+[
+  {
+    "h": 0.3,
+    "box": 12.0,
+    "mass": 0.04,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_shape": "neutral dust at rest, one quotient collar and mandatory deck image",
+    "linear": {
+      "min_u": 2.312109010037329e-06,
+      "max_u": 0.24611334999281154,
+      "far_collar_u_sample": 0.013987526892932891,
+      "mean_marked_throat_u": 0.05172868830204569,
+      "mean_delta_H_north": 0.06805514534423929,
+      "mean_delta_H_south": -0.06805514534423929,
+      "lapse_outer_flux": 4.258950950801726,
+      "lapse_rhs_plus_rod_flux": 4.260887974778356,
+      "lapse_balance_relative_error": -0.0004548124641504113
+    },
+    "nonlinear": {
+      "min_u": 9.18039837453229e-08,
+      "max_u": 0.009760852675865983,
+      "far_collar_u_sample": 0.0005556037527077237,
+      "mean_marked_throat_u": 0.002054457992301036,
+      "mean_delta_H_north": 0.002685127893242326,
+      "mean_delta_H_south": -0.002685127893242326,
+      "lapse_outer_flux": 0.1690044328462728,
+      "lapse_rhs_plus_rod_flux": 0.16908142921425823,
+      "lapse_balance_relative_error": -0.00045558786055903286
+    },
+    "positive_reservoir_redistribution": null,
+    "equal_rest_mass_reservoir_redistribution": null,
+    "marked_throat_area_fraction": 0.008243504837766258,
+    "newton_residual_relative": 3.4401295482943974e-15,
+    "linear_iterations": 244,
+    "newton_updates": 2
+  },
+  {
+    "h": 0.15,
+    "box": 12.0,
+    "mass": 0.04,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_shape": "neutral dust at rest, one quotient collar and mandatory deck image",
+    "linear": {
+      "min_u": 5.75557921937121e-07,
+      "max_u": 0.24159427868673225,
+      "far_collar_u_sample": 0.01395972062542973,
+      "mean_marked_throat_u": 0.05102948309083112,
+      "mean_delta_H_north": 0.06854851036969006,
+      "mean_delta_H_south": -0.06854851036969006,
+      "lapse_outer_flux": 4.2574403971248636,
+      "lapse_rhs_plus_rod_flux": 4.258559191756126,
+      "lapse_balance_relative_error": -0.000262785741408685
+    },
+    "nonlinear": {
+      "min_u": 2.2858224828800815e-08,
+      "max_u": 0.009584040980079533,
+      "far_collar_u_sample": 0.0005546301234825715,
+      "mean_marked_throat_u": 0.002027189835679659,
+      "mean_delta_H_north": 0.002705360177072373,
+      "mean_delta_H_south": -0.002705360177072373,
+      "lapse_outer_flux": 0.1689817656612434,
+      "lapse_rhs_plus_rod_flux": 0.169026198635946,
+      "lapse_balance_relative_error": -0.0002629453806967864
+    },
+    "positive_reservoir_redistribution": {
+      "max_abs_compact_delta_u": 5.7518674494276076e-06,
+      "min_proper_mass_cell_change": -1.3741043328708115e-05,
+      "max_proper_mass_cell_change": 3.778850069720927e-05,
+      "total_proper_mass_change": 9.121429515025173e-08,
+      "min_density_cell_weight": 9.543993041145872e-32,
+      "max_seam_delta_u": 0.0,
+      "max_outer_delta_u": 0.0,
+      "residual_relative": 1.0126639010505511e-14
+    },
+    "equal_rest_mass_reservoir_redistribution": null,
+    "marked_throat_area_fraction": 0.008133752758566981,
+    "newton_residual_relative": 1.0019275313628344e-14,
+    "linear_iterations": 491,
+    "newton_updates": 2
+  },
+  {
+    "h": 0.1,
+    "box": 12.0,
+    "mass": 0.04,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_shape": "neutral dust at rest, one quotient collar and mandatory deck image",
+    "linear": {
+      "min_u": 2.555648134688552e-07,
+      "max_u": 0.24044924488186817,
+      "far_collar_u_sample": 0.013951847803319702,
+      "mean_marked_throat_u": 0.05087285477576952,
+      "mean_delta_H_north": 0.06866748353833342,
+      "mean_delta_H_south": -0.06866748353833342,
+      "lapse_outer_flux": 4.25690738666659,
+      "lapse_rhs_plus_rod_flux": 4.2575717215726065,
+      "lapse_balance_relative_error": -0.00015606045555449261
+    },
+    "nonlinear": {
+      "min_u": 1.0149866765570416e-08,
+      "max_u": 0.009538726771539954,
+      "far_collar_u_sample": 0.0005543255905863235,
+      "mean_marked_throat_u": 0.0020210039179689573,
+      "mean_delta_H_north": 0.0027101227414105984,
+      "mean_delta_H_south": -0.0027101227414105984,
+      "lapse_outer_flux": 0.16896268411109108,
+      "lapse_rhs_plus_rod_flux": 0.16898906343041795,
+      "lapse_balance_relative_error": -0.00015612511996745333
+    },
+    "positive_reservoir_redistribution": {
+      "max_abs_compact_delta_u": 6.465133117694347e-06,
+      "min_proper_mass_cell_change": -1.1135365909320353e-05,
+      "max_proper_mass_cell_change": 2.735276598644849e-05,
+      "total_proper_mass_change": 9.091235558976647e-08,
+      "min_density_cell_weight": 4.625221623415109e-25,
+      "max_seam_delta_u": 0.0,
+      "max_outer_delta_u": 0.0,
+      "residual_relative": 2.2065249155242413e-14
+    },
+    "equal_rest_mass_reservoir_redistribution": {
+      "max_abs_compact_delta_u": 8.273852522703675e-06,
+      "min_proper_mass_cell_change": -5.112086802161789e-05,
+      "max_proper_mass_cell_change": 4.3154359275387415e-05,
+      "total_proper_mass_change": 7.623296525288703e-21,
+      "min_density_cell_weight": 4.625221623415109e-25,
+      "max_seam_delta_u": 0.0,
+      "max_outer_delta_u": 0.0,
+      "residual_relative": 2.2044678680764908e-14,
+      "second_bump_multiplier": 1.2480147471869714
+    },
+    "marked_throat_area_fraction": 0.008108852787227505,
+    "newton_residual_relative": 2.185956202973928e-14,
+    "linear_iterations": 741,
+    "newton_updates": 2
+  },
+  {
+    "h": 0.15,
+    "box": 18.0,
+    "mass": 0.04,
+    "seed": {
+      "m": 1.0,
+      "a": 6.0,
+      "b": 0.6,
+      "alpha": 0.998
+    },
+    "source_shape": "neutral dust at rest, one quotient collar and mandatory deck image",
+    "linear": {
+      "min_u": 2.4382148970628966e-07,
+      "max_u": 0.25482781208065425,
+      "far_collar_u_sample": 0.018999413754560043,
+      "mean_marked_throat_u": 0.057322109764434456,
+      "mean_delta_H_north": 0.07254862007402288,
+      "mean_delta_H_south": -0.07254862007402288,
+      "lapse_outer_flux": 4.352062303124653,
+      "lapse_rhs_plus_rod_flux": 4.3534497664580885,
+      "lapse_balance_relative_error": -0.00031880594458400376
+    },
+    "nonlinear": {
+      "min_u": 9.678682279069073e-09,
+      "max_u": 0.010104828661175928,
+      "far_collar_u_sample": 0.0007546244808758621,
+      "mean_marked_throat_u": 0.002276619715063786,
+      "mean_delta_H_north": 0.0028601079197741307,
+      "mean_delta_H_south": -0.0028601079197741307,
+      "lapse_outer_flux": 0.1726819867367871,
+      "lapse_rhs_plus_rod_flux": 0.1727370706827776,
+      "lapse_balance_relative_error": -0.00031899068936743267
+    },
+    "positive_reservoir_redistribution": {
+      "max_abs_compact_delta_u": 5.7518674494276076e-06,
+      "min_proper_mass_cell_change": -1.37483347345716e-05,
+      "max_proper_mass_cell_change": 3.780824516630056e-05,
+      "total_proper_mass_change": 9.11489535373059e-08,
+      "min_density_cell_weight": 9.543993041145873e-32,
+      "max_seam_delta_u": 0.0,
+      "max_outer_delta_u": 0.0,
+      "residual_relative": 1.6888515654432965e-14
+    },
+    "equal_rest_mass_reservoir_redistribution": null,
+    "marked_throat_area_fraction": 0.009137942528974596,
+    "newton_residual_relative": 1.6766884152791042e-14,
+    "linear_iterations": 762,
+    "newton_updates": 2
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "jiang-et-al-1811.08878v1.pdf",
+    "title": "Complete One-Loop Matching for a Singlet Scalar in the Standard Model EFT",
+    "authors": "Minyuan Jiang; Nathaniel Craig; Ying-Ying Li; Dave Sutherland",
+    "year": 2019,
+    "doi": "10.1007/JHEP02(2019)031",
+    "pdf_url": "https://arxiv.org/pdf/1811.08878v1",
+    "pages": 21,
+    "sha256": "2dac74e150d370bbb28030ad22ec12dbfa6535cbe6a5b3d38f489e6c842165e1"
+  },
+  {
+    "file": "anderson-molina-paris-mottola-gr-qc-0209075v1.pdf",
+    "title": "Linear Response, Validity of Semi-Classical Gravity, and the Stability of Flat Space",
+    "authors": "Paul R. Anderson; Carmen Molina-Paris; Emil Mottola",
+    "year": 2003,
+    "doi": "10.1103/PhysRevD.67.024026",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/0209075v1",
+    "pages": 22,
+    "sha256": "4e26dc86db024faff92108bf732c33fe4877a7cd4238a320e51a792234cf2a78"
+  },
+  {
+    "file": "friedan-konechny-1206.1749v2.pdf",
+    "title": "Curvature formula for the space of 2-d conformal field theories",
+    "authors": "Daniel Friedan; Anatoly Konechny",
+    "year": 2012,
+    "doi": "10.1007/JHEP09(2012)113",
+    "pdf_url": "https://arxiv.org/pdf/1206.1749v2",
+    "pages": 37,
+    "sha256": "e9ae529cfcf3a1e40c8fecc21d8fce9683ebd49dc24119f2c2732a3b3c806b26"
+  }
+]

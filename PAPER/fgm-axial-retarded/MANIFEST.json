@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Moncrief_Gudapati_2021_Axial_Einstein_Maxwell_v1.pdf",
+    "url": "https://arxiv.org/pdf/2105.12632v1",
+    "doi": "10.48550/arXiv.2105.12632",
+    "bytes": 1092293,
+    "pages": 131,
+    "sha256": "8984d21fc0460165206f514493f97aeadd8e1dae31c07db86671f68d53826b36",
+    "lastname": "Moncrief"
+  },
+  {
+    "file": "Dubeibe_Sanabria_Gomez_2016_Stationary_Dihole_Geodesics.pdf",
+    "url": "https://arxiv.org/pdf/1605.06390v1",
+    "doi": "10.1103/PhysRevD.94.044058",
+    "bytes": 1369958,
+    "pages": 10,
+    "sha256": "644e542c3e4fcd3dbf2b08cb1414a120cfd91c96f4e5c2fe6e54af7cab1eb2db",
+    "lastname": "Dubeibe"
+  }
+]

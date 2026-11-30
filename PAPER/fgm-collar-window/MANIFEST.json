@@ -1,0 +1,32 @@
+[
+  {
+    "file": "chatterjee-ganguli-virmani-1512.02422v2.pdf",
+    "title": "Charged Vaidya Solution Satisfies Weak Energy Condition",
+    "authors": "Soumyabrata Chatterjee; Suman Ganguli; Amitabh Virmani",
+    "year": 2016,
+    "doi": "10.1007/s10714-016-2089-3",
+    "pdf_url": "https://arxiv.org/pdf/1512.02422v2",
+    "pages": 22,
+    "sha256": "a7003337ddcbee7d0c3d28396f1e8d66008420df54612f23945ede99221eacee"
+  },
+  {
+    "file": "brown-1207.3342v1.pdf",
+    "title": "Tensile Strength and the Mining of Black Holes",
+    "authors": "Adam R. Brown",
+    "year": 2013,
+    "doi": "10.1103/PhysRevLett.111.211301",
+    "pdf_url": "https://arxiv.org/pdf/1207.3342v1",
+    "pages": 23,
+    "sha256": "99dee5d484d4eecb76ab391802ff15f8fdbee3d049c20e93985028dc9807c496"
+  },
+  {
+    "file": "../shell-front/Dokuchaev_Chernov_2010_Moving_RN_Dust.pdf",
+    "title": "Dynamics of a thin shell in the Reissner-Nordstrom metric",
+    "authors": "V. I. Dokuchaev; S. V. Chernov",
+    "year": 2010,
+    "doi": "10.1134/S1063776110010024",
+    "pdf_url": "https://arxiv.org/pdf/1002.4602v1",
+    "pages": 17,
+    "sha256": "e13fb669ca35d91aafd2a85b2c04aa3dbe0fedc81f876aabb20bcf9f53eea195"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "bytes": 130146,
+    "doi": "10.1023/B:GERG.0000016916.79221.24",
+    "file": "Eiroa_Romero_2004_Charged_Thin_Shell.pdf",
+    "id": "gr-qc/0303093",
+    "lastname": "Eiroa",
+    "pages": 8,
+    "sha256": "8f435804665c6916c15a0e08b43ed1d7903a494fa9026bc94233971bf92b9585",
+    "url": "https://arxiv.org/pdf/gr-qc/0303093"
+  },
+  {
+    "bytes": 223953,
+    "doi": "10.1103/PhysRevD.65.044011",
+    "file": "Ishak_Lake_2002_Transparent_Shells.pdf",
+    "id": "gr-qc/0108058v2",
+    "lastname": "Ishak",
+    "pages": 13,
+    "sha256": "f42e8146b004ef13bd64c688d4ebf7ba35c9ac8f44c6d49e75a57986e56943b6",
+    "url": "https://arxiv.org/pdf/gr-qc/0108058v2"
+  },
+  {
+    "bytes": 382974,
+    "doi": "10.1103/PhysRevD.88.044036",
+    "file": "Nakao_Uno_Kinoshita_2013_Massive_Dust_Passage.pdf",
+    "id": "1306.6917",
+    "lastname": "Nakao",
+    "pages": 23,
+    "sha256": "96557c9bb611ec60e4bb377f51f2a80b8b077a1dea318356d8a8bd66b0ffd5c6",
+    "url": "https://arxiv.org/pdf/1306.6917"
+  },
+  {
+    "bytes": 2454617,
+    "doi": "10.1103/mtcj-13wm",
+    "file": "Koga_et_al_2026_Charged_Wormhole_Formation.pdf",
+    "id": "2505.20040v4",
+    "lastname": "Koga",
+    "pages": 37,
+    "sha256": "60cc520ee9352af1ef023dbd097c01d3bbec5843dee3149f7731cf0f5767cb34",
+    "url": "https://arxiv.org/pdf/2505.20040v4"
+  }
+]

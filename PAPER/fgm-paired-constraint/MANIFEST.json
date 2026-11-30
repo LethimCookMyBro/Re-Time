@@ -1,0 +1,22 @@
+[
+  {
+    "bytes": 641756,
+    "doi": "10.4310/jdg/1500084023",
+    "file": "Khuri_Weinstein_Yamada_2017_Charged_Penrose.pdf",
+    "id": "1409.3271v2",
+    "lastname": "Khuri",
+    "pages": 37,
+    "sha256": "f32c4fd9ab2eacd1947a2e5564f7648d290b97e3ac8b4aa0e8dee2133c6d598c",
+    "url": "https://arxiv.org/pdf/1409.3271v2"
+  },
+  {
+    "bytes": 232033,
+    "doi": "10.1103/PhysRevD.52.2133",
+    "file": "Fursaev_Solodukhin_1995_Conical_Defects.pdf",
+    "id": "hep-th/9501127",
+    "lastname": "Fursaev",
+    "pages": 26,
+    "sha256": "1504488733f0dd91f8d650fc0b8cfc31d3b8409a8eeffe75747145d02155462e",
+    "url": "https://arxiv.org/pdf/hep-th/9501127"
+  }
+]

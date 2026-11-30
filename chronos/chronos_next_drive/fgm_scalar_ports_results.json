@@ -1,0 +1,290 @@
+[
+  {
+    "h": 0.4,
+    "pad": 0.0,
+    "amplitude": 0.001,
+    "dt": 0.16,
+    "stability_bound": 0.9338412940250903,
+    "port_half_width": 0.8,
+    "port_duration": 3.2,
+    "earliest_cross_port_stencil_time_lower_bound": 4.0,
+    "killing_work": {
+      "even": 6.844315334194213e-05,
+      "odd": 6.844315334194213e-05,
+      "reference": 3.422157667097106e-05
+    },
+    "peak_energy": {
+      "even": 6.847526199251413e-05,
+      "odd": 6.847526199251413e-05,
+      "reference": 3.423763099625707e-05
+    },
+    "relative_energy_work_error": {
+      "even": 5.937557635434998e-16,
+      "odd": 3.958371756956665e-16,
+      "reference": 5.937557635434998e-16
+    },
+    "ray_start_t": 8.0,
+    "ray_arrival_t": 13.606855278818397,
+    "affine_null_integral": {
+      "even": 7.416472071169885e-08,
+      "odd": 0.0,
+      "reference": 1.854118017792471e-08
+    },
+    "local_energy_gate": {
+      "even": 8.748659184624568e-08,
+      "odd": 5.6043459167639876e-08,
+      "reference": 3.588251275347139e-08
+    },
+    "local_energy_before_t1p5": {
+      "even": 0.0,
+      "odd": 0.0,
+      "reference": 0.0
+    },
+    "after_drive_port_force_proxy": {
+      "even": 0.008903752406977807,
+      "odd": 0.008903752406977807,
+      "reference": 0.008903752406977807
+    },
+    "status": "neutral scalar exterior, fixed boundary supports; no metric or horizon evolution"
+  },
+  {
+    "h": 0.2,
+    "pad": 0.0,
+    "amplitude": 0.001,
+    "dt": 0.08,
+    "stability_bound": 0.9351688943546762,
+    "port_half_width": 0.8,
+    "port_duration": 3.2,
+    "earliest_cross_port_stencil_time_lower_bound": 4.08,
+    "killing_work": {
+      "even": 9.422523431209127e-05,
+      "odd": 9.422523431209127e-05,
+      "reference": 4.711261715604562e-05
+    },
+    "peak_energy": {
+      "even": 9.483937973261997e-05,
+      "odd": 9.483937973261997e-05,
+      "reference": 4.741968986630999e-05
+    },
+    "relative_energy_work_error": {
+      "even": 5.715991477075179e-16,
+      "odd": 5.715991477075179e-16,
+      "reference": 5.715991477075178e-16
+    },
+    "ray_start_t": 8.0,
+    "ray_arrival_t": 13.606715844162755,
+    "affine_null_integral": {
+      "even": 1.968236855270164e-07,
+      "odd": 0.0,
+      "reference": 4.92059213817541e-08
+    },
+    "local_energy_gate": {
+      "even": 1.7057170541451076e-07,
+      "odd": 1.4307401207747992e-07,
+      "reference": 7.841142937299768e-08
+    },
+    "local_energy_before_t1p5": {
+      "even": 0.0,
+      "odd": 0.0,
+      "reference": 0.0
+    },
+    "after_drive_port_force_proxy": {
+      "even": 0.03325122538826764,
+      "odd": 0.03332345131244801,
+      "reference": 0.033287338350357826
+    },
+    "status": "neutral scalar exterior, fixed boundary supports; no metric or horizon evolution"
+  },
+  {
+    "h": 0.1,
+    "pad": 0.0,
+    "amplitude": 0.001,
+    "dt": 0.04,
+    "stability_bound": 0.9358238370312943,
+    "port_half_width": 0.8,
+    "port_duration": 3.2,
+    "earliest_cross_port_stencil_time_lower_bound": 4.12,
+    "killing_work": {
+      "even": 9.939979904749768e-05,
+      "odd": 9.939979904749768e-05,
+      "reference": 4.969989952374883e-05
+    },
+    "peak_energy": {
+      "even": 0.00010094464465487401,
+      "odd": 0.00010094464465487401,
+      "reference": 5.047232232743699e-05
+    },
+    "relative_energy_work_error": {
+      "even": 1.074056158394882e-15,
+      "odd": 1.074056158394882e-15,
+      "reference": 8.055421187961618e-16
+    },
+    "ray_start_t": 8.0,
+    "ray_arrival_t": 13.606680983171536,
+    "affine_null_integral": {
+      "even": 2.5501624841819897e-07,
+      "odd": 0.0,
+      "reference": 6.375406210454974e-08
+    },
+    "local_energy_gate": {
+      "even": 1.8443301287448106e-07,
+      "odd": 1.752007627293942e-07,
+      "reference": 8.99084439009689e-08
+    },
+    "local_energy_before_t1p5": {
+      "even": 0.0,
+      "odd": 0.0,
+      "reference": 0.0
+    },
+    "after_drive_port_force_proxy": {
+      "even": 0.10199099554811521,
+      "odd": 0.10216591890910222,
+      "reference": 0.10207845722860871
+    },
+    "status": "neutral scalar exterior, fixed boundary supports; no metric or horizon evolution"
+  },
+  {
+    "h": 0.05,
+    "pad": 0.0,
+    "amplitude": 0.001,
+    "dt": 0.02,
+    "stability_bound": 0.9361491268126085,
+    "port_half_width": 0.8,
+    "port_duration": 3.2,
+    "earliest_cross_port_stencil_time_lower_bound": 4.14,
+    "killing_work": {
+      "even": 0.00010066366092114788,
+      "odd": 0.00010066366092114788,
+      "reference": 5.033183046057395e-05
+    },
+    "peak_energy": {
+      "even": 0.00010314262239745363,
+      "odd": 0.00010314262239745363,
+      "reference": 5.157131119872681e-05
+    },
+    "relative_energy_work_error": {
+      "even": 2.496523842229402e-15,
+      "odd": 2.7593158256219707e-15,
+      "reference": 2.496523842229402e-15
+    },
+    "ray_start_t": 8.0,
+    "ray_arrival_t": 13.606672267778356,
+    "affine_null_integral": {
+      "even": 2.710322946388721e-07,
+      "odd": 0.0,
+      "reference": 6.775807365971802e-08
+    },
+    "local_energy_gate": {
+      "even": 1.875244332056577e-07,
+      "odd": 1.8358123932302507e-07,
+      "reference": 9.277641813217063e-08
+    },
+    "local_energy_before_t1p5": {
+      "even": 0.0,
+      "odd": 0.0,
+      "reference": 0.0
+    },
+    "after_drive_port_force_proxy": {
+      "even": 0.25035297951133845,
+      "odd": 0.2507972141694352,
+      "reference": 0.2505750968403868
+    },
+    "status": "neutral scalar exterior, fixed boundary supports; no metric or horizon evolution"
+  },
+  {
+    "h": 0.2,
+    "pad": 1.6,
+    "amplitude": 0.001,
+    "dt": 0.08,
+    "stability_bound": 0.9449904556163222,
+    "port_half_width": 0.8,
+    "port_duration": 3.2,
+    "earliest_cross_port_stencil_time_lower_bound": 4.08,
+    "killing_work": {
+      "even": 9.422523431209124e-05,
+      "odd": 9.422523431209124e-05,
+      "reference": 4.7112617156045614e-05
+    },
+    "peak_energy": {
+      "even": 9.483937973261995e-05,
+      "odd": 9.483937973261995e-05,
+      "reference": 4.741968986630997e-05
+    },
+    "relative_energy_work_error": {
+      "even": 4.286993607806385e-16,
+      "odd": 4.286993607806385e-16,
+      "reference": 5.715991477075181e-16
+    },
+    "ray_start_t": 8.0,
+    "ray_arrival_t": 13.606715844162755,
+    "affine_null_integral": {
+      "even": 1.9682368552701658e-07,
+      "odd": 0.0,
+      "reference": 4.9205921381754145e-08
+    },
+    "local_energy_gate": {
+      "even": 1.7057170541451083e-07,
+      "odd": 1.4307401207747997e-07,
+      "reference": 7.841142937299774e-08
+    },
+    "local_energy_before_t1p5": {
+      "even": 0.0,
+      "odd": 0.0,
+      "reference": 0.0
+    },
+    "after_drive_port_force_proxy": {
+      "even": 0.03325122538826767,
+      "odd": 0.03332345131244801,
+      "reference": 0.03328733835035784
+    },
+    "status": "neutral scalar exterior, fixed boundary supports; no metric or horizon evolution"
+  },
+  {
+    "h": 0.2,
+    "pad": 0.0,
+    "amplitude": 0.001,
+    "dt": 0.08,
+    "stability_bound": 0.9351688943546762,
+    "port_half_width": 0.8,
+    "port_duration": 3.2,
+    "earliest_cross_port_stencil_time_lower_bound": 4.08,
+    "killing_work": {
+      "even": 9.422523431209128e-05,
+      "odd": 9.422523431209128e-05,
+      "reference": 4.711261715604562e-05
+    },
+    "peak_energy": {
+      "even": 9.483937973261999e-05,
+      "odd": 9.483937973261999e-05,
+      "reference": 4.741968986630999e-05
+    },
+    "relative_energy_work_error": {
+      "even": 5.715991477075178e-16,
+      "odd": 5.715991477075178e-16,
+      "reference": 5.715991477075178e-16
+    },
+    "ray_start_t": 8.0,
+    "ray_arrival_t": 13.606715844162755,
+    "affine_null_integral": {
+      "even": 1.9682368552701645e-07,
+      "odd": 1.0313946332481133e-37,
+      "reference": 4.92059213817541e-08
+    },
+    "local_energy_gate": {
+      "even": 1.705717054145108e-07,
+      "odd": 1.430740120774799e-07,
+      "reference": 7.841142937299768e-08
+    },
+    "local_energy_before_t1p5": {
+      "even": 0.0,
+      "odd": 0.0,
+      "reference": 0.0
+    },
+    "after_drive_port_force_proxy": {
+      "even": 0.033251225388267684,
+      "odd": 0.03332345131244803,
+      "reference": 0.033287338350357826
+    },
+    "status": "neutral scalar exterior, fixed boundary supports; no metric or horizon evolution"
+  }
+]

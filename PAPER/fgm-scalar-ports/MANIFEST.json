@@ -1,0 +1,22 @@
+[
+  {
+    "bytes": 402265,
+    "doi": "10.1002/cpa.20281",
+    "file": "Dafermos_Rodnianski_Redshift_Wave_Decay.pdf",
+    "id": "gr-qc/0512119v1",
+    "lastname": "Dafermos",
+    "pages": 43,
+    "sha256": "4a9ff5c41eb6c2867ecd7ef026ef65a47dc40ab819658680b988a68c9cf6788f",
+    "url": "https://arxiv.org/pdf/gr-qc/0512119v1"
+  },
+  {
+    "bytes": 1120632,
+    "doi": "10.1103/PhysRevD.75.064005",
+    "file": "Palenzuela_et_al_2007_Boson_Star_Phase.pdf",
+    "id": "gr-qc/0612067v1",
+    "lastname": "Palenzuela",
+    "pages": 18,
+    "sha256": "c597297508e1ee7760100cdf31a914c2fe28f8e51b8c98986554887429776b2d",
+    "url": "https://arxiv.org/pdf/gr-qc/0612067v1"
+  }
+]
