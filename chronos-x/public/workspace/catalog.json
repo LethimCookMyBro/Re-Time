@@ -1,0 +1,3419 @@
+{
+  "schemaVersion": 1,
+  "sourceRoots": [
+    "chronos",
+    "PAPER"
+  ],
+  "topics": [
+    {
+      "id": "ctc",
+      "label": "Closed Timelike Curves"
+    },
+    {
+      "id": "wormhole",
+      "label": "Traversable Wormholes"
+    },
+    {
+      "id": "thin-shell",
+      "label": "Thin Shells & Junctions"
+    },
+    {
+      "id": "energy-conditions",
+      "label": "Energy Conditions & QEIs"
+    },
+    {
+      "id": "quantum-fields",
+      "label": "Quantum Fields"
+    },
+    {
+      "id": "chronology-protection",
+      "label": "Chronology Protection"
+    },
+    {
+      "id": "backreaction",
+      "label": "Backreaction"
+    },
+    {
+      "id": "warp-drive",
+      "label": "Warp Drives"
+    },
+    {
+      "id": "quantum-time-travel",
+      "label": "Quantum Time Travel"
+    },
+    {
+      "id": "modified-gravity",
+      "label": "Modified Gravity"
+    },
+    {
+      "id": "stability",
+      "label": "Stability & Evolution"
+    },
+    {
+      "id": "holography",
+      "label": "Holography"
+    }
+  ],
+  "relationshipKinds": {
+    "comparison": "Explicitly compared in a CHRONOS source document; not a citation edge.",
+    "co-topic": "Grouped in a CHRONOS source document by a shared topic; not a citation edge."
+  },
+  "papers": [
+    {
+      "id": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+      "title": "Wormholes, Time Machines, and the Weak Energy Condition",
+      "authors": [
+        "Michael S. Morris",
+        "Kip S. Thorne",
+        "Ulvi Yurtsever"
+      ],
+      "year": 1988,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevLett.61.1446",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevLett.61.1446",
+      "source": "https://authors.library.caltech.edu/records/m644f-tbz27/files/MORprl88.pdf?download=1",
+      "version": "Published PDF hosted by university",
+      "pages": 4,
+      "path": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf",
+      "bytes": 693612,
+      "sha256": "91b89ce751282da914aa97f02b472f307afd862c11f5ba9b9a4fd2582fa080b9",
+      "topics": [
+        "ctc",
+        "wormhole",
+        "energy-conditions"
+      ],
+      "relationships": [
+        {
+          "paperId": "16_novikov_1989_accelerated_wormhole_mouth",
+          "kind": "comparison",
+          "evidence": "Clock offsets and acceleration (RESEARCH.md, L149)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 149
+        },
+        {
+          "paperId": "22_shoshany_wogan_2023_wormhole_time_machines_and_multiple_histories",
+          "kind": "co-topic",
+          "evidence": "Clock identification and causal routes (GAP_MATRIX.md, L85)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 85
+        }
+      ]
+    },
+    {
+      "id": "03_hawking_1992_chronology_protection",
+      "title": "Chronology protection conjecture",
+      "authors": [
+        "S. W. Hawking"
+      ],
+      "year": 1992,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.46.603",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.46.603",
+      "source": "https://lweb.cfa.harvard.edu/~loeb/Hawking_C.pdf",
+      "version": "Published PDF hosted by university",
+      "pages": 9,
+      "path": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf",
+      "bytes": 363069,
+      "sha256": "c496367a14cb6b912d95c0ba73b10b5bd5afb20aed33c7c93f91027c5f4dd58a",
+      "topics": [
+        "ctc",
+        "chronology-protection",
+        "quantum-fields",
+        "backreaction"
+      ],
+      "relationships": [
+        {
+          "paperId": "07_visser_1994_van_vleck_wormholes",
+          "kind": "comparison",
+          "evidence": "Loop blueshift and van Vleck control (RESEARCH.md, L149)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 149
+        },
+        {
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "kind": "co-topic",
+          "evidence": "Chronology horizon research chain (RESEARCH.md, L171)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 171
+        }
+      ]
+    },
+    {
+      "id": "04_poisson_visser_1995_thin_shell_stability",
+      "title": "Thin-shell wormholes: Linearization stability",
+      "authors": [
+        "Eric Poisson",
+        "Matt Visser"
+      ],
+      "year": 1995,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.52.7318",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.52.7318",
+      "source": "https://arxiv.org/pdf/gr-qc/9506083",
+      "version": "author arXiv manuscript; gr-qc/9506083v1",
+      "pages": 4,
+      "path": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf",
+      "bytes": 101796,
+      "sha256": "6d143be2ca99db3be37f5e81b7ccbc127f7c267308c4f25267497d8e114362eb",
+      "topics": [
+        "wormhole",
+        "thin-shell",
+        "stability"
+      ],
+      "relationships": [
+        {
+          "paperId": "10_garcia_lobo_visser_2012_dynamic_thin_shells",
+          "kind": "co-topic",
+          "evidence": "Thin-shell stability research chain (RESEARCH.md, L171)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 171
+        }
+      ]
+    },
+    {
+      "id": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+      "title": "Quantum Field Theory on Spacetimes with a Compactly Generated Cauchy Horizon",
+      "authors": [
+        "Bernard S. Kay",
+        "Marek J. Radzikowski",
+        "Robert M. Wald"
+      ],
+      "year": 1997,
+      "yearKind": "publication",
+      "doi": "10.1007/s002200050042",
+      "referenceUrl": "https://doi.org/10.1007/s002200050042",
+      "source": "https://arxiv.org/pdf/gr-qc/9603012v2",
+      "version": "author arXiv manuscript; gr-qc/9603012v2",
+      "pages": 37,
+      "path": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf",
+      "bytes": 338425,
+      "sha256": "c792b86e657f495288127559714ca62167a01ed47bf4b308e84ecc6b1dd74788",
+      "topics": [
+        "quantum-fields",
+        "chronology-protection",
+        "ctc"
+      ],
+      "relationships": [
+        {
+          "paperId": "03_hawking_1992_chronology_protection",
+          "kind": "co-topic",
+          "evidence": "Chronology horizon research chain (RESEARCH.md, L171)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 171
+        },
+        {
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "kind": "co-topic",
+          "evidence": "Quantum validity at chronology horizons (GAP_MATRIX.md, L87)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 87
+        }
+      ]
+    },
+    {
+      "id": "06_ford_roman_1996_wormhole_quantum_inequality",
+      "title": "Quantum Field Theory Constrains Traversable Wormhole Geometries",
+      "authors": [
+        "L. H. Ford",
+        "Thomas A. Roman"
+      ],
+      "year": 1996,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.53.5496",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.53.5496",
+      "source": "https://arxiv.org/pdf/gr-qc/9510071v1",
+      "version": "author arXiv manuscript; gr-qc/9510071v1",
+      "pages": 26,
+      "path": "/workspace/papers/06_Ford_Roman_1996_Wormhole_Quantum_Inequality.pdf",
+      "bytes": 235754,
+      "sha256": "55783db46ea07fe87e0b1ade1826596f332c2de6aed40d36b3dc8a689da6a3e8",
+      "topics": [
+        "wormhole",
+        "quantum-fields",
+        "energy-conditions"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "07_visser_1994_van_vleck_wormholes",
+      "title": "van Vleck determinants: traversable wormhole spacetimes",
+      "authors": [
+        "Matt Visser"
+      ],
+      "year": 1994,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.49.3963",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.49.3963",
+      "source": "https://arxiv.org/pdf/gr-qc/9311026",
+      "version": "author arXiv manuscript; gr-qc/9311026v1",
+      "pages": 42,
+      "path": "/workspace/papers/07_Visser_1994_van_Vleck_Wormholes.pdf",
+      "bytes": 275260,
+      "sha256": "d1313fcd45c6d3786a1e8bedb367d360d02163311876dc7d667d9c359d5279fb",
+      "topics": [
+        "wormhole",
+        "chronology-protection",
+        "quantum-fields"
+      ],
+      "relationships": [
+        {
+          "paperId": "03_hawking_1992_chronology_protection",
+          "kind": "comparison",
+          "evidence": "Loop blueshift and van Vleck control (RESEARCH.md, L149)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 149
+        },
+        {
+          "paperId": "20_visser_1994_chronology_protection_stress_energy",
+          "kind": "co-topic",
+          "evidence": "Visser stress-energy and van Vleck analyses (GAP_MATRIX.md, L21)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 21
+        }
+      ]
+    },
+    {
+      "id": "08_visser_kar_dadhich_2003_small_exotic_matter",
+      "title": "Traversable wormholes with arbitrarily small energy condition violations",
+      "authors": [
+        "Matt Visser",
+        "Sayan Kar",
+        "Naresh Dadhich"
+      ],
+      "year": 2003,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevLett.90.201102",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevLett.90.201102",
+      "source": "https://arxiv.org/pdf/gr-qc/0301003v2",
+      "version": "author arXiv manuscript; gr-qc/0301003v2",
+      "pages": 4,
+      "path": "/workspace/papers/08_Visser_Kar_Dadhich_2003_Small_Exotic_Matter.pdf",
+      "bytes": 121772,
+      "sha256": "0f351cbc271ddaf20dfbbb0c5b4adff423b45f50866eac8677e328a68633e296",
+      "topics": [
+        "wormhole",
+        "energy-conditions"
+      ],
+      "relationships": [
+        {
+          "paperId": "09_fewster_roman_2005_small_exotic_matter_qei_critique",
+          "kind": "comparison",
+          "evidence": "Small-exotic-matter result versus QEI restriction (RESEARCH.md, L114)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 114
+        }
+      ]
+    },
+    {
+      "id": "09_fewster_roman_2005_small_exotic_matter_qei_critique",
+      "title": "On wormholes with arbitrarily small quantities of exotic matter",
+      "authors": [
+        "Christopher J. Fewster",
+        "Thomas A. Roman"
+      ],
+      "year": 2005,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.72.044023",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.72.044023",
+      "source": "https://arxiv.org/pdf/gr-qc/0507013v1",
+      "version": "author arXiv manuscript; gr-qc/0507013v1",
+      "pages": 30,
+      "path": "/workspace/papers/09_Fewster_Roman_2005_Small_Exotic_Matter_QEI_Critique.pdf",
+      "bytes": 333744,
+      "sha256": "183395b573af337b7cfdd5357e777fc69f003bc38556c8e2ca7a8c58050dae92",
+      "topics": [
+        "wormhole",
+        "quantum-fields",
+        "energy-conditions"
+      ],
+      "relationships": [
+        {
+          "paperId": "08_visser_kar_dadhich_2003_small_exotic_matter",
+          "kind": "comparison",
+          "evidence": "Small-exotic-matter result versus QEI restriction (RESEARCH.md, L114)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 114
+        }
+      ]
+    },
+    {
+      "id": "10_garcia_lobo_visser_2012_dynamic_thin_shells",
+      "title": "Generic spherically symmetric dynamic thin-shell traversable wormholes in standard general relativity",
+      "authors": [
+        "Nadiezhda Montelongo Garcia",
+        "Francisco S. N. Lobo",
+        "Matt Visser"
+      ],
+      "year": 2012,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.86.044026",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.86.044026",
+      "source": "https://arxiv.org/pdf/1112.2057v3",
+      "version": "author arXiv manuscript; 1112.2057v3",
+      "pages": 26,
+      "path": "/workspace/papers/10_Garcia_Lobo_Visser_2012_Dynamic_Thin_Shells.pdf",
+      "bytes": 512013,
+      "sha256": "bd697222d822e68ee4c97866d3cbb46171ff25cf5f6e0dfc8c45562c0491309e",
+      "topics": [
+        "wormhole",
+        "thin-shell",
+        "stability"
+      ],
+      "relationships": [
+        {
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "kind": "co-topic",
+          "evidence": "Thin-shell stability research chain (RESEARCH.md, L171)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 171
+        }
+      ]
+    },
+    {
+      "id": "11_gao_jafferis_wall_2017_traversable_ads_wormholes",
+      "title": "Traversable Wormholes via a Double Trace Deformation",
+      "authors": [
+        "Ping Gao",
+        "Daniel Louis Jafferis",
+        "Aron C. Wall"
+      ],
+      "year": 2017,
+      "yearKind": "publication",
+      "doi": "10.1007/JHEP12(2017)151",
+      "referenceUrl": "https://doi.org/10.1007/JHEP12%282017%29151",
+      "source": "https://arxiv.org/pdf/1608.05687v3",
+      "version": "author arXiv manuscript; 1608.05687v3",
+      "pages": 20,
+      "path": "/workspace/papers/11_Gao_Jafferis_Wall_2017_Traversable_AdS_Wormholes.pdf",
+      "bytes": 598437,
+      "sha256": "8cdcbc9c4774185d928c475ae56b3d9cdfa44993bc1681e1119655810d15793b",
+      "topics": [
+        "wormhole",
+        "quantum-fields",
+        "backreaction",
+        "holography",
+        "energy-conditions"
+      ],
+      "relationships": [
+        {
+          "paperId": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+          "kind": "comparison",
+          "evidence": "Traversability in AdS versus a four-dimensional long throat (RESEARCH.md, L143)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 143
+        }
+      ]
+    },
+    {
+      "id": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+      "title": "Traversable wormholes in four dimensions",
+      "authors": [
+        "Juan Maldacena",
+        "Alexey Milekhin",
+        "Fedor Popov"
+      ],
+      "year": 2023,
+      "yearKind": "publication",
+      "doi": "10.1088/1361-6382/acde30",
+      "referenceUrl": "https://doi.org/10.1088/1361-6382/acde30",
+      "source": "https://arxiv.org/pdf/1807.04726v3",
+      "version": "author arXiv manuscript; 1807.04726v3",
+      "pages": 40,
+      "path": "/workspace/papers/12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+      "bytes": 1145190,
+      "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53",
+      "topics": [
+        "wormhole",
+        "quantum-fields",
+        "energy-conditions"
+      ],
+      "relationships": [
+        {
+          "paperId": "11_gao_jafferis_wall_2017_traversable_ads_wormholes",
+          "kind": "comparison",
+          "evidence": "Traversability in AdS versus a four-dimensional long throat (RESEARCH.md, L143)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 143
+        },
+        {
+          "paperId": "23_kontou_2024_wormhole_restrictions_from_quantum_energy_inequalities",
+          "kind": "comparison",
+          "evidence": "DSNEC applied to the long MMP model (GAP_MATRIX.md, L28)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 28
+        }
+      ]
+    },
+    {
+      "id": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+      "title": "Quantum Backreaction on Chronology Horizons",
+      "authors": [
+        "Roberto Emparan",
+        "Marija Tomašević"
+      ],
+      "year": 2022,
+      "yearKind": "publication",
+      "doi": "10.1007/JHEP02(2022)182",
+      "referenceUrl": "https://doi.org/10.1007/JHEP02%282022%29182",
+      "source": "https://arxiv.org/pdf/2109.03611v2",
+      "version": "author arXiv manuscript; 2109.03611v2",
+      "pages": 22,
+      "path": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf",
+      "bytes": 791997,
+      "sha256": "7cab6bc199d9214a750da06191336ed90a000539d9fb28349d434d5d0d80a868",
+      "topics": [
+        "ctc",
+        "chronology-protection",
+        "quantum-fields",
+        "backreaction",
+        "holography"
+      ],
+      "relationships": [
+        {
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "kind": "co-topic",
+          "evidence": "Quantum validity at chronology horizons (GAP_MATRIX.md, L87)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 87
+        }
+      ]
+    },
+    {
+      "id": "14_alcubierre_1994_warp_drive",
+      "title": "The warp drive: hyper-fast travel within general relativity",
+      "authors": [
+        "Miguel Alcubierre"
+      ],
+      "year": 1994,
+      "yearKind": "publication",
+      "doi": "10.1088/0264-9381/11/5/001",
+      "referenceUrl": "https://doi.org/10.1088/0264-9381/11/5/001",
+      "source": "https://arxiv.org/pdf/gr-qc/0009013v1",
+      "version": "author arXiv manuscript; gr-qc/0009013v1",
+      "pages": 10,
+      "path": "/workspace/papers/14_Alcubierre_1994_Warp_Drive.pdf",
+      "bytes": 95375,
+      "sha256": "9702624fb1696893a175a142fd4960dc67ff787cf6291310a3277fad5f271099",
+      "topics": [
+        "warp-drive",
+        "energy-conditions"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "15_lloyd_et_al_2011_quantum_postselected_teleportation",
+      "title": "The quantum mechanics of time travel through post-selected teleportation",
+      "authors": [
+        "Seth Lloyd",
+        "Lorenzo Maccone",
+        "Raul Garcia-Patron",
+        "Vittorio Giovannetti",
+        "Yutaka Shikano"
+      ],
+      "year": 2011,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.84.025007",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.84.025007",
+      "source": "https://arxiv.org/pdf/1007.2615v2",
+      "version": "author arXiv manuscript; 1007.2615v2",
+      "pages": 9,
+      "path": "/workspace/papers/15_Lloyd_et_al_2011_Quantum_Postselected_Teleportation.pdf",
+      "bytes": 190039,
+      "sha256": "bf00d21f57b226d42e15d47f1f0944f6d0bc03fe8f1c87a2cc22e139171645fa",
+      "topics": [
+        "ctc",
+        "quantum-time-travel"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "16_novikov_1989_accelerated_wormhole_mouth",
+      "title": "An analysis of the operation of a time machine",
+      "authors": [
+        "I. D. Novikov"
+      ],
+      "year": 1989,
+      "yearKind": "publication",
+      "doi": null,
+      "referenceUrl": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+      "source": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+      "version": "Publisher PDF",
+      "pages": 5,
+      "path": "/workspace/papers/16_Novikov_1989_Accelerated_Wormhole_Mouth.pdf",
+      "bytes": 215955,
+      "sha256": "2e80c8dd8a430fd0dde17bd491dbeaa9163e3c4f3069c9880ade9c837164930e",
+      "topics": [
+        "ctc",
+        "wormhole"
+      ],
+      "relationships": [
+        {
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "kind": "comparison",
+          "evidence": "Clock offsets and acceleration (RESEARCH.md, L149)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 149
+        },
+        {
+          "paperId": "17_frolov_krtous_zelnikov_2023_ring_wormholes_time_machines",
+          "kind": "comparison",
+          "evidence": "Acceleration versus ring lapse (RESEARCH.md, L149)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 149
+        }
+      ]
+    },
+    {
+      "id": "17_frolov_krtous_zelnikov_2023_ring_wormholes_time_machines",
+      "title": "Ring wormholes and time machines",
+      "authors": [
+        "Valeri P. Frolov",
+        "Pavel Krtouš",
+        "Andrei Zelnikov"
+      ],
+      "year": 2023,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.108.024034",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.108.024034",
+      "source": "https://utf.mff.cuni.cz/~krtous/papers/RingHole-PhysRevD108%282023%29024034.pdf",
+      "version": "Author deposit of published PDF (CC BY)",
+      "pages": 25,
+      "path": "/workspace/papers/17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf",
+      "bytes": 1767597,
+      "sha256": "d1f21761bcdee8a948447541b014606a83542ff5ec7f8c030e43020d73cd2e56",
+      "topics": [
+        "ctc",
+        "wormhole",
+        "energy-conditions"
+      ],
+      "relationships": [
+        {
+          "paperId": "16_novikov_1989_accelerated_wormhole_mouth",
+          "kind": "comparison",
+          "evidence": "Acceleration versus ring lapse (RESEARCH.md, L149)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 149
+        },
+        {
+          "paperId": "26_tomasevic_2023_on_the_inaccessibility_of_time_machines",
+          "kind": "comparison",
+          "evidence": "Finite transit and lapse mismatch (RESEARCH.md, L149)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 149
+        }
+      ]
+    },
+    {
+      "id": "18_kain_2023_einstein_dirac_maxwell_wormhole_evolution",
+      "title": "Are Einstein-Dirac-Maxwell wormholes traversable?",
+      "authors": [
+        "Ben Kain"
+      ],
+      "year": 2023,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.108.044019",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.108.044019",
+      "source": "https://arxiv.org/pdf/2305.11217v2",
+      "version": "Author arXiv manuscript 2305.11217v2",
+      "pages": 17,
+      "path": "/workspace/papers/18_Kain_2023_Einstein_Dirac_Maxwell_Wormhole_Evolution.pdf",
+      "bytes": 2052678,
+      "sha256": "75ebd8ccf8a5b30968bda6094214d8fc50fcf9b7b211b4937e7297b10186ee08",
+      "topics": [
+        "wormhole",
+        "stability",
+        "energy-conditions"
+      ],
+      "relationships": [
+        {
+          "paperId": "21_shinkai_hayward_2002_fate_of_the_first_traversible_wormhole",
+          "kind": "comparison",
+          "evidence": "Dynamical throat and horizon benchmarks (GAP_MATRIX.md, L86)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 86
+        }
+      ]
+    },
+    {
+      "id": "19_visser_1993_from_wormhole_to_time_machine",
+      "title": "From wormhole to time machine: Remarks on Hawking’s chronology protection conjecture",
+      "authors": [
+        "Matt Visser"
+      ],
+      "year": 1993,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.47.554",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.47.554",
+      "source": "https://arxiv.org/pdf/hep-th/9202090v2",
+      "version": "Author arXiv hep-th/9202090v2 (title variant: Comments vs. Remarks)",
+      "pages": 37,
+      "path": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf",
+      "bytes": 249022,
+      "sha256": "93a243977b97a2f38436e86355228cf8223a3aad6006459d25b428cd80c1c4ea",
+      "topics": [
+        "ctc",
+        "wormhole",
+        "chronology-protection",
+        "backreaction"
+      ],
+      "relationships": [
+        {
+          "paperId": "20_visser_1994_chronology_protection_stress_energy",
+          "kind": "co-topic",
+          "evidence": "Visser chronology protection series (GAP_MATRIX.md, L21)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 21
+        }
+      ]
+    },
+    {
+      "id": "20_visser_1994_chronology_protection_stress_energy",
+      "title": "Hawking’s chronology protection conjecture: Singularity structure of the quantum stress-energy tensor",
+      "authors": [
+        "Matt Visser"
+      ],
+      "year": 1994,
+      "yearKind": "publication",
+      "doi": "10.1016/0550-3213(94)90560-6",
+      "referenceUrl": "https://doi.org/10.1016/0550-3213%2894%2990560-6",
+      "source": "https://arxiv.org/pdf/hep-th/9303023v1",
+      "version": "Author arXiv hep-th/9303023v1",
+      "pages": 13,
+      "path": "/workspace/papers/20_Visser_1994_Chronology_Protection_Stress_Energy.pdf",
+      "bytes": 143651,
+      "sha256": "45e2216f46b6b5fc0607293d386bb5e4c0da4cce5353b1aa95b0aeb3b11f30ff",
+      "topics": [
+        "wormhole",
+        "chronology-protection",
+        "quantum-fields",
+        "backreaction"
+      ],
+      "relationships": [
+        {
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "kind": "co-topic",
+          "evidence": "Visser chronology protection series (GAP_MATRIX.md, L21)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 21
+        },
+        {
+          "paperId": "07_visser_1994_van_vleck_wormholes",
+          "kind": "co-topic",
+          "evidence": "Visser stress-energy and van Vleck analyses (GAP_MATRIX.md, L21)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 21
+        }
+      ]
+    },
+    {
+      "id": "21_shinkai_hayward_2002_fate_of_the_first_traversible_wormhole",
+      "title": "Fate of the first traversible wormhole: Black-hole collapse or inflationary expansion",
+      "authors": [
+        "Hisa-aki Shinkai",
+        "Sean A. Hayward"
+      ],
+      "year": 2002,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.66.044005",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.66.044005",
+      "source": "https://www.oit.ac.jp/labs/is/system/shinkai/Papers/wh.pdf",
+      "version": "Author-hosted version of record",
+      "pages": 9,
+      "path": "/workspace/papers/21_Shinkai_Hayward_2002_Fate_of_the_First_Traversible_Wormhole.pdf",
+      "bytes": 733869,
+      "sha256": "c34268c344ef197ae39c34dd09bd3b3e000399c775532267796c22b4a471f029",
+      "topics": [
+        "wormhole",
+        "stability",
+        "backreaction"
+      ],
+      "relationships": [
+        {
+          "paperId": "18_kain_2023_einstein_dirac_maxwell_wormhole_evolution",
+          "kind": "comparison",
+          "evidence": "Dynamical throat and horizon benchmarks (GAP_MATRIX.md, L86)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 86
+        },
+        {
+          "paperId": "27_sarbach_zannias_2012_propagation_of_particles_and_fields_in_wormhole_geometries",
+          "kind": "comparison",
+          "evidence": "Fixed test-field versus coupled collapse (GAP_MATRIX.md, L68)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 68
+        }
+      ]
+    },
+    {
+      "id": "22_shoshany_wogan_2023_wormhole_time_machines_and_multiple_histories",
+      "title": "Wormhole Time Machines and Multiple Histories",
+      "authors": [
+        "Barak Shoshany",
+        "Jared Wogan"
+      ],
+      "year": 2023,
+      "yearKind": "publication",
+      "doi": "10.1007/s10714-023-03094-8",
+      "referenceUrl": "https://doi.org/10.1007/s10714-023-03094-8",
+      "source": "https://arxiv.org/pdf/2110.02448v3",
+      "version": "Author arXiv 2110.02448v3",
+      "pages": 28,
+      "path": "/workspace/papers/22_Shoshany_Wogan_2023_Wormhole_Time_Machines_and_Multiple_Histories.pdf",
+      "bytes": 884973,
+      "sha256": "86532319154da6882823c0b4e9e17896fecf277be6c9a12305a5733a8e2b54c3",
+      "topics": [
+        "ctc",
+        "wormhole"
+      ],
+      "relationships": [
+        {
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "kind": "co-topic",
+          "evidence": "Clock identification and causal routes (GAP_MATRIX.md, L85)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 85
+        }
+      ]
+    },
+    {
+      "id": "23_kontou_2024_wormhole_restrictions_from_quantum_energy_inequalities",
+      "title": "Wormhole Restrictions from Quantum Energy Inequalities",
+      "authors": [
+        "Eleni-Alexandra Kontou"
+      ],
+      "year": 2024,
+      "yearKind": "publication",
+      "doi": "10.3390/universe10070291",
+      "referenceUrl": "https://doi.org/10.3390/universe10070291",
+      "source": "https://kclpure.kcl.ac.uk/ws/files/357576705/Wormhole_Restrictions_from_Quantum_Energy_Inequalities_Version_of_Record.pdf",
+      "version": "OA version of record via King’s College London",
+      "pages": 29,
+      "path": "/workspace/papers/23_Kontou_2024_Wormhole_Restrictions_from_Quantum_Energy_Inequalities.pdf",
+      "bytes": 673781,
+      "sha256": "236f8fb82eb91b2cd66404fd1ab2056f16af227c580198e02b16e6a545bb2ce3",
+      "topics": [
+        "wormhole",
+        "quantum-fields",
+        "energy-conditions",
+        "chronology-protection"
+      ],
+      "relationships": [
+        {
+          "paperId": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+          "kind": "comparison",
+          "evidence": "DSNEC applied to the long MMP model (GAP_MATRIX.md, L28)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 28
+        }
+      ]
+    },
+    {
+      "id": "24_mehulic_prokopec_2026_quantum_backreaction_of_topological_wormholes",
+      "title": "Quantum backreaction and stability of topological wormholes",
+      "authors": [
+        "Haris Mehulić",
+        "Tomislav Prokopec"
+      ],
+      "year": 2026,
+      "yearKind": "publication",
+      "doi": "10.1103/rqr3-6w4j",
+      "referenceUrl": "https://doi.org/10.1103/rqr3-6w4j",
+      "source": "https://harvest.aps.org/v2/journals/articles/10.1103/rqr3-6w4j/fulltext",
+      "version": "APS OA version of record CC BY",
+      "pages": 28,
+      "path": "/workspace/papers/24_Mehulic_Prokopec_2026_Quantum_Backreaction_of_Topological_Wormholes.pdf",
+      "bytes": 553565,
+      "sha256": "47a30ee914c8ea8988eab9038618eee235fdf3b93a867b48babb27c83db5bda8",
+      "topics": [
+        "wormhole",
+        "quantum-fields",
+        "backreaction",
+        "stability"
+      ],
+      "relationships": [
+        {
+          "paperId": "25_senjaya_2026_chronology_protection_via_scalar_quasiresonance",
+          "kind": "comparison",
+          "evidence": "Quantum response versus scalar test-field (GAP_MATRIX.md, L89)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 89
+        }
+      ]
+    },
+    {
+      "id": "25_senjaya_2026_chronology_protection_via_scalar_quasiresonance",
+      "title": "Probing the chronology protection conjecture via scalar quasiresonance",
+      "authors": [
+        "David Senjaya"
+      ],
+      "year": 2026,
+      "yearKind": "publication",
+      "doi": "10.1140/epjc/s10052-026-15299-7",
+      "referenceUrl": "https://doi.org/10.1140/epjc/s10052-026-15299-7",
+      "source": "https://inspirehep.net/files/83edbe2c44595f5fb99df75de9ec999e",
+      "version": "SCOAP3 version of record via INSPIRE",
+      "pages": 9,
+      "path": "/workspace/papers/25_Senjaya_2026_Chronology_Protection_via_Scalar_Quasiresonance.pdf",
+      "bytes": 315716,
+      "sha256": "1f08cc1a5ee8c2c5e6b5e576c73074a23d2241c2a4070d4f3ff5f43d57baae00",
+      "topics": [
+        "wormhole",
+        "chronology-protection",
+        "quantum-fields",
+        "stability"
+      ],
+      "relationships": [
+        {
+          "paperId": "24_mehulic_prokopec_2026_quantum_backreaction_of_topological_wormholes",
+          "kind": "comparison",
+          "evidence": "Quantum response versus scalar test-field (GAP_MATRIX.md, L89)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 89
+        },
+        {
+          "paperId": "27_sarbach_zannias_2012_propagation_of_particles_and_fields_in_wormhole_geometries",
+          "kind": "comparison",
+          "evidence": "Scalar quasiresonance benchmark versus test-field spectrum (GAP_MATRIX.md, L89)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 89
+        }
+      ]
+    },
+    {
+      "id": "26_tomasevic_2023_on_the_inaccessibility_of_time_machines",
+      "title": "On the Inaccessibility of Time Machines",
+      "authors": [
+        "Marija Tomašević"
+      ],
+      "year": 2023,
+      "yearKind": "publication",
+      "doi": "10.3390/universe9040159",
+      "referenceUrl": "https://doi.org/10.3390/universe9040159",
+      "source": "https://inspirehep.net/files/831ad8fac6e502ac6acffe5b571dab7c",
+      "version": "OA published issue reprint via INSPIRE",
+      "pages": 17,
+      "path": "/workspace/papers/26_Tomasevic_2023_On_the_Inaccessibility_of_Time_Machines.pdf",
+      "bytes": 389886,
+      "sha256": "6ccece88d473d03e444ea0f9581395c62af29ca2faefcc91b47313cb42b0b4dd",
+      "topics": [
+        "ctc",
+        "wormhole",
+        "energy-conditions",
+        "chronology-protection"
+      ],
+      "relationships": [
+        {
+          "paperId": "17_frolov_krtous_zelnikov_2023_ring_wormholes_time_machines",
+          "kind": "comparison",
+          "evidence": "Finite transit and lapse mismatch (RESEARCH.md, L149)",
+          "evidencePath": "/workspace/docs/RESEARCH.md",
+          "evidenceLine": 149
+        }
+      ]
+    },
+    {
+      "id": "27_sarbach_zannias_2012_propagation_of_particles_and_fields_in_wormhole_geometries",
+      "title": "The propagation of particles and fields in wormhole geometries",
+      "authors": [
+        "Olivier Sarbach",
+        "Thomas Zannias"
+      ],
+      "year": 2012,
+      "yearKind": "preprint",
+      "doi": null,
+      "referenceUrl": "https://arxiv.org/abs/1204.3977v1",
+      "source": "https://arxiv.org/pdf/1204.3977v1",
+      "version": "Author arXiv 1204.3977v1",
+      "pages": 10,
+      "path": "/workspace/papers/27_Sarbach_Zannias_2012_Propagation_of_Particles_and_Fields_in_Wormhole_Geometries.pdf",
+      "bytes": 171928,
+      "sha256": "70870b5c8a3c9fcade4de29ef29efa601f97445afe2e72b2958083ca2d8eede6",
+      "topics": [
+        "wormhole",
+        "stability"
+      ],
+      "relationships": [
+        {
+          "paperId": "21_shinkai_hayward_2002_fate_of_the_first_traversible_wormhole",
+          "kind": "comparison",
+          "evidence": "Fixed test-field versus coupled collapse (GAP_MATRIX.md, L68)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 68
+        },
+        {
+          "paperId": "25_senjaya_2026_chronology_protection_via_scalar_quasiresonance",
+          "kind": "comparison",
+          "evidence": "Scalar quasiresonance benchmark versus test-field spectrum (GAP_MATRIX.md, L89)",
+          "evidencePath": "/workspace/docs/GAP_MATRIX.md",
+          "evidenceLine": 89
+        }
+      ]
+    },
+    {
+      "id": "28_ismail_mattingly_2026_metric_affine_dynamical_chronology_protection",
+      "title": "Metric-affine gravity with dynamical chronology protection",
+      "authors": [
+        "Moustafa Ismail",
+        "David Mattingly"
+      ],
+      "year": 2026,
+      "yearKind": "publication",
+      "doi": "10.1103/gjpb-rhzd",
+      "referenceUrl": "https://doi.org/10.1103/gjpb-rhzd",
+      "source": "https://arxiv.org/pdf/2604.08511v3",
+      "version": "Author arXiv 2604.08511v3",
+      "pages": 22,
+      "path": "/workspace/papers/28_Ismail_Mattingly_2026_Metric_Affine_Dynamical_Chronology_Protection.pdf",
+      "bytes": 569446,
+      "sha256": "20ac020d97f9e5e24dbc69478772be1eab0bfa48ba74f4915de63a518c66a319",
+      "topics": [
+        "ctc",
+        "chronology-protection",
+        "modified-gravity",
+        "stability"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "29_terno_2022_inaccessibility_of_traversable_wormholes",
+      "title": "Inaccessibility of traversable wormholes",
+      "authors": [
+        "Daniel R. Terno"
+      ],
+      "year": 2022,
+      "yearKind": "publication",
+      "doi": "10.1103/PhysRevD.106.044035",
+      "referenceUrl": "https://doi.org/10.1103/PhysRevD.106.044035",
+      "source": "https://arxiv.org/pdf/2203.03770v2",
+      "version": "Author arXiv 2203.03770v2",
+      "pages": 6,
+      "path": "/workspace/papers/29_Terno_2022_Inaccessibility_of_Traversable_Wormholes.pdf",
+      "bytes": 176703,
+      "sha256": "bc22eff3bfb388caec68757993ca4273aeab04407a1c4a28f76d1e8964835594",
+      "topics": [
+        "wormhole",
+        "stability",
+        "energy-conditions"
+      ],
+      "relationships": []
+    },
+    {
+      "id": "30_maeda_2026_driven_quantum_wormhole_preprint",
+      "title": "Response of a quantum-supported traversable wormhole to a driven time shift between its mouths",
+      "authors": [
+        "Yukie Maeda"
+      ],
+      "year": 2026,
+      "yearKind": "preprint",
+      "doi": "10.5281/zenodo.23917339",
+      "referenceUrl": "https://doi.org/10.5281/zenodo.23917339",
+      "source": "https://zenodo.org/records/23917339/files/tokimori-v1.0.pdf?download=1",
+      "version": "Author Zenodo preprint v1.0 (CC BY 4.0)",
+      "pages": 14,
+      "path": "/workspace/papers/30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf",
+      "bytes": 547190,
+      "sha256": "05c186fccc3c2502a528dc42fde426012c5624a1d53bbcb04cf557a70b208691",
+      "topics": [
+        "wormhole",
+        "backreaction",
+        "quantum-fields",
+        "chronology-protection"
+      ],
+      "relationships": []
+    }
+  ],
+  "docs": [
+    {
+      "id": "readme",
+      "title": "CHRONOS · Causality Lab",
+      "path": "/workspace/docs/README.md",
+      "bytes": 6015,
+      "sha256": "106ea67b4e064667786b1d25f8c46ba8c6be6ea520cee5af4d2d544bbc3397f7",
+      "links": [
+        {
+          "source": "index.html",
+          "target": null,
+          "kind": "not-copied"
+        },
+        {
+          "source": "APERTURE.md",
+          "target": "/workspace/docs/APERTURE.md",
+          "kind": "local"
+        },
+        {
+          "source": "RESEARCH.md",
+          "target": "/workspace/docs/RESEARCH.md",
+          "kind": "local"
+        },
+        {
+          "source": "GAP_MATRIX.md",
+          "target": "/workspace/docs/GAP_MATRIX.md",
+          "kind": "local"
+        },
+        {
+          "source": "EXPERIMENTS.md",
+          "target": "/workspace/docs/EXPERIMENTS.md",
+          "kind": "local"
+        },
+        {
+          "source": "PHASE_PROTOCOL.md",
+          "target": "/workspace/docs/PHASE_PROTOCOL.md",
+          "kind": "local"
+        },
+        {
+          "source": "ELLIS_KG_AUDIT.md",
+          "target": "/workspace/docs/ELLIS_KG_AUDIT.md",
+          "kind": "local"
+        },
+        {
+          "source": "MISNER_PHASE.md",
+          "target": "/workspace/docs/MISNER_PHASE.md",
+          "kind": "local"
+        },
+        {
+          "source": "COUNCIL.md",
+          "target": "/workspace/docs/COUNCIL.md",
+          "kind": "local"
+        },
+        {
+          "source": "PAPER_DRAFT.md",
+          "target": "/workspace/docs/PAPER_DRAFT.md",
+          "kind": "local"
+        },
+        {
+          "source": "../PAPER/CHRONOS_PDF_MANIFEST.md",
+          "target": "/workspace/docs/CHRONOS_PDF_MANIFEST.md",
+          "kind": "local"
+        },
+        {
+          "source": "results/verification.txt",
+          "target": "/workspace/results/verification.txt",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "CHRONOS — หลักฐานต้นฉบับ กรอบคณิตศาสตร์ และการตรวจความใหม่",
+      "path": "/workspace/docs/RESEARCH.md",
+      "bytes": 53339,
+      "sha256": "ed2ee75d8f675aa9c2a68ae3816751d00a58b32a78007bd8291c3c5f4e4f391d",
+      "links": [
+        {
+          "source": "../literature_review_time_travel.md",
+          "target": null,
+          "kind": "not-copied"
+        },
+        {
+          "source": "../PAPER/CHRONOS_PDF_MANIFEST.md",
+          "target": "/workspace/docs/CHRONOS_PDF_MANIFEST.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://arxiv.org/html/gr-qc/9506083",
+          "target": "https://arxiv.org/html/gr-qc/9506083",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "https://authors.library.caltech.edu/records/m644f-tbz27",
+          "target": "https://authors.library.caltech.edu/records/m644f-tbz27",
+          "kind": "external"
+        },
+        {
+          "source": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+          "target": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+          "kind": "external",
+          "paperId": "16_novikov_1989_accelerated_wormhole_mouth",
+          "localTarget": "/workspace/papers/16_Novikov_1989_Accelerated_Wormhole_Mouth.pdf"
+        },
+        {
+          "source": "EXPERIMENTS.md",
+          "target": "/workspace/docs/EXPERIMENTS.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://pubmed.ncbi.nlm.nih.gov/17779918/",
+          "target": "https://pubmed.ncbi.nlm.nih.gov/17779918/",
+          "kind": "external"
+        },
+        {
+          "source": "https://www.nature.com/articles/s41586-021-04349-7",
+          "target": "https://www.nature.com/articles/s41586-021-04349-7",
+          "kind": "external"
+        },
+        {
+          "source": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.108.024034",
+          "target": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.108.024034",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0007021",
+          "target": "https://arxiv.org/abs/gr-qc/0007021",
+          "kind": "external"
+        },
+        {
+          "source": "https://lweb.cfa.harvard.edu/~loeb/Hawking_C.pdf",
+          "target": "https://lweb.cfa.harvard.edu/~loeb/Hawking_C.pdf",
+          "kind": "external",
+          "paperId": "03_hawking_1992_chronology_protection",
+          "localTarget": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1119/1.15620",
+          "target": "https://doi.org/10.1119/1.15620",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9802048",
+          "target": "https://arxiv.org/abs/gr-qc/9802048",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9305017",
+          "target": "https://arxiv.org/abs/gr-qc/9305017",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9603012",
+          "target": "https://arxiv.org/abs/gr-qc/9603012",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0702056",
+          "target": "https://arxiv.org/abs/gr-qc/0702056",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2109.03611",
+          "target": "https://arxiv.org/abs/2109.03611",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "https://link.springer.com/article/10.1007/BF02710419",
+          "target": "https://link.springer.com/article/10.1007/BF02710419",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/1112.2057",
+          "target": "https://arxiv.org/abs/1112.2057",
+          "kind": "external",
+          "paperId": "10_garcia_lobo_visser_2012_dynamic_thin_shells",
+          "localTarget": "/workspace/papers/10_Garcia_Lobo_Visser_2012_Dynamic_Thin_Shells.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.92.044002",
+          "target": "https://doi.org/10.1103/PhysRevD.92.044002",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0303093",
+          "target": "https://arxiv.org/abs/gr-qc/0303093",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0301003",
+          "target": "https://arxiv.org/abs/gr-qc/0301003",
+          "kind": "external",
+          "paperId": "08_visser_kar_dadhich_2003_small_exotic_matter",
+          "localTarget": "/workspace/papers/08_Visser_Kar_Dadhich_2003_Small_Exotic_Matter.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0507013",
+          "target": "https://arxiv.org/abs/gr-qc/0507013",
+          "kind": "external",
+          "paperId": "09_fewster_roman_2005_small_exotic_matter_qei_critique",
+          "localTarget": "/workspace/papers/09_Fewster_Roman_2005_Small_Exotic_Matter_QEI_Critique.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRev.184.1272",
+          "target": "https://doi.org/10.1103/PhysRev.184.1272",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.78.5",
+          "target": "https://doi.org/10.1103/PhysRevLett.78.5",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/hep-th/0506136",
+          "target": "https://arxiv.org/abs/hep-th/0506136",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9510071",
+          "target": "https://arxiv.org/abs/gr-qc/9510071",
+          "kind": "external",
+          "paperId": "06_ford_roman_1996_wormhole_quantum_inequality",
+          "localTarget": "/workspace/papers/06_Ford_Roman_1996_Wormhole_Quantum_Inequality.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0209036",
+          "target": "https://arxiv.org/abs/gr-qc/0209036",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/0705.3193",
+          "target": "https://arxiv.org/abs/0705.3193",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.46.603",
+          "target": "https://doi.org/10.1103/PhysRevD.46.603",
+          "kind": "external",
+          "paperId": "03_hawking_1992_chronology_protection",
+          "localTarget": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9802008",
+          "target": "https://arxiv.org/abs/gr-qc/9802008",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.80.2980",
+          "target": "https://doi.org/10.1103/PhysRevLett.80.2980",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/1608.05687",
+          "target": "https://arxiv.org/abs/1608.05687",
+          "kind": "external",
+          "paperId": "11_gao_jafferis_wall_2017_traversable_ads_wormholes",
+          "localTarget": "/workspace/papers/11_Gao_Jafferis_Wall_2017_Traversable_AdS_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/1807.04726",
+          "target": "https://arxiv.org/abs/1807.04726",
+          "kind": "external",
+          "paperId": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+          "localTarget": "/workspace/papers/12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf"
+        },
+        {
+          "source": "https://journals.aps.org/prresearch/accepted/10.1103/f5rz-q343",
+          "target": "https://journals.aps.org/prresearch/accepted/10.1103/f5rz-q343",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.44.3197",
+          "target": "https://doi.org/10.1103/PhysRevD.44.3197",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/1007.2615",
+          "target": "https://arxiv.org/abs/1007.2615",
+          "kind": "external",
+          "paperId": "15_lloyd_et_al_2011_quantum_postselected_teleportation",
+          "localTarget": "/workspace/papers/15_Lloyd_et_al_2011_Quantum_Postselected_Teleportation.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.106.040403",
+          "target": "https://doi.org/10.1103/PhysRevLett.106.040403",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0009013",
+          "target": "https://arxiv.org/abs/gr-qc/0009013",
+          "kind": "external",
+          "paperId": "14_alcubierre_1994_warp_drive",
+          "localTarget": "/workspace/papers/14_Alcubierre_1994_Warp_Drive.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.53.7365",
+          "target": "https://doi.org/10.1103/PhysRevD.53.7365",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2309.10072",
+          "target": "https://arxiv.org/abs/2309.10072",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2105.03079",
+          "target": "https://arxiv.org/abs/2105.03079",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2405.02709",
+          "target": "https://arxiv.org/abs/2405.02709",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2511.18251",
+          "target": "https://arxiv.org/abs/2511.18251",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/0904.0141",
+          "target": "https://arxiv.org/abs/0904.0141",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2207.06458",
+          "target": "https://arxiv.org/abs/2207.06458",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "target": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "kind": "external",
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "localTarget": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf"
+        },
+        {
+          "source": "https://doi.org/10.3390/universe9040159",
+          "target": "https://doi.org/10.3390/universe9040159",
+          "kind": "external",
+          "paperId": "26_tomasevic_2023_on_the_inaccessibility_of_time_machines",
+          "localTarget": "/workspace/papers/26_Tomasevic_2023_On_the_Inaccessibility_of_Time_Machines.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.108.024034",
+          "target": "https://doi.org/10.1103/PhysRevD.108.024034",
+          "kind": "external",
+          "paperId": "17_frolov_krtous_zelnikov_2023_ring_wormholes_time_machines",
+          "localTarget": "/workspace/papers/17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.52.7318",
+          "target": "https://doi.org/10.1103/PhysRevD.52.7318",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.72.044023",
+          "target": "https://doi.org/10.1103/PhysRevD.72.044023",
+          "kind": "external",
+          "paperId": "09_fewster_roman_2005_small_exotic_matter_qei_critique",
+          "localTarget": "/workspace/papers/09_Fewster_Roman_2005_Small_Exotic_Matter_QEI_Critique.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.49.3963",
+          "target": "https://doi.org/10.1103/PhysRevD.49.3963",
+          "kind": "external",
+          "paperId": "07_visser_1994_van_vleck_wormholes",
+          "localTarget": "/workspace/papers/07_Visser_1994_van_Vleck_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0111054",
+          "target": "https://arxiv.org/abs/gr-qc/0111054",
+          "kind": "external"
+        },
+        {
+          "source": "https://sites.socsci.uci.edu/~jmanchak/nngarotm.pdf",
+          "target": "https://sites.socsci.uci.edu/~jmanchak/nngarotm.pdf",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/html/hep-th/9202090",
+          "target": "https://arxiv.org/html/hep-th/9202090",
+          "kind": "external",
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "localTarget": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/gr-qc/9311026",
+          "target": "https://arxiv.org/html/gr-qc/9311026",
+          "kind": "external",
+          "paperId": "07_visser_1994_van_vleck_wormholes",
+          "localTarget": "/workspace/papers/07_Visser_1994_van_Vleck_Wormholes.pdf"
+        },
+        {
+          "source": "APERTURE.md",
+          "target": "/workspace/docs/APERTURE.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.128.091104",
+          "target": "https://doi.org/10.1103/PhysRevLett.128.091104",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2108.13361",
+          "target": "https://arxiv.org/abs/2108.13361",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2305.11217",
+          "target": "https://arxiv.org/abs/2305.11217",
+          "kind": "external",
+          "paperId": "18_kain_2023_einstein_dirac_maxwell_wormhole_evolution",
+          "localTarget": "/workspace/papers/18_Kain_2023_Einstein_Dirac_Maxwell_Wormhole_Evolution.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/g89c-gqyf",
+          "target": "https://doi.org/10.1103/g89c-gqyf",
+          "kind": "external"
+        },
+        {
+          "source": "https://api.openalex.org/works",
+          "target": "https://api.openalex.org/works",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "gap_matrix",
+      "title": "CHRONOS — Literature Gap Matrix: การปิดวงเทียบกับการเสียสภาพของรูหนอน",
+      "path": "/workspace/docs/GAP_MATRIX.md",
+      "bytes": 40965,
+      "sha256": "a427770f086800f62c8746a23c9b47b43586395e33c0ecb9c993f89e6bdf4739",
+      "links": [
+        {
+          "source": "RESEARCH.md",
+          "target": "/workspace/docs/RESEARCH.md",
+          "kind": "local"
+        },
+        {
+          "source": "../PAPER/CHRONOS_PDF_MANIFEST.md",
+          "target": "/workspace/docs/CHRONOS_PDF_MANIFEST.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "target": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "kind": "external",
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "localTarget": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf"
+        },
+        {
+          "source": "https://authors.library.caltech.edu/records/m644f-tbz27",
+          "target": "https://authors.library.caltech.edu/records/m644f-tbz27",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.46.603",
+          "target": "https://doi.org/10.1103/PhysRevD.46.603",
+          "kind": "external",
+          "paperId": "03_hawking_1992_chronology_protection",
+          "localTarget": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://lweb.cfa.harvard.edu/~loeb/Hawking_C.pdf",
+          "target": "https://lweb.cfa.harvard.edu/~loeb/Hawking_C.pdf",
+          "kind": "external",
+          "paperId": "03_hawking_1992_chronology_protection",
+          "localTarget": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.47.554",
+          "target": "https://doi.org/10.1103/PhysRevD.47.554",
+          "kind": "external",
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "localTarget": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/hep-th/9202090",
+          "target": "https://arxiv.org/html/hep-th/9202090",
+          "kind": "external",
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "localTarget": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/hep-th/9303023",
+          "target": "https://arxiv.org/abs/hep-th/9303023",
+          "kind": "external",
+          "paperId": "20_visser_1994_chronology_protection_stress_energy",
+          "localTarget": "/workspace/papers/20_Visser_1994_Chronology_Protection_Stress_Energy.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1016/0550-3213%2894%2990560-6",
+          "target": "https://doi.org/10.1016/0550-3213%2894%2990560-6",
+          "kind": "external",
+          "paperId": "20_visser_1994_chronology_protection_stress_energy",
+          "localTarget": "/workspace/papers/20_Visser_1994_Chronology_Protection_Stress_Energy.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.49.3963",
+          "target": "https://doi.org/10.1103/PhysRevD.49.3963",
+          "kind": "external",
+          "paperId": "07_visser_1994_van_vleck_wormholes",
+          "localTarget": "/workspace/papers/07_Visser_1994_van_Vleck_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/gr-qc/9311026",
+          "target": "https://arxiv.org/html/gr-qc/9311026",
+          "kind": "external",
+          "paperId": "07_visser_1994_van_vleck_wormholes",
+          "localTarget": "/workspace/papers/07_Visser_1994_van_Vleck_Wormholes.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.52.7318",
+          "target": "https://doi.org/10.1103/PhysRevD.52.7318",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/gr-qc/9506083",
+          "target": "https://arxiv.org/html/gr-qc/9506083",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1007/s002200050042",
+          "target": "https://doi.org/10.1007/s002200050042",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9603012",
+          "target": "https://arxiv.org/abs/gr-qc/9603012",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.66.044005",
+          "target": "https://doi.org/10.1103/PhysRevD.66.044005",
+          "kind": "external",
+          "paperId": "21_shinkai_hayward_2002_fate_of_the_first_traversible_wormhole",
+          "localTarget": "/workspace/papers/21_Shinkai_Hayward_2002_Fate_of_the_First_Traversible_Wormhole.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/gr-qc/0205041",
+          "target": "https://arxiv.org/html/gr-qc/0205041",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1007/JHEP02%282022%29182",
+          "target": "https://doi.org/10.1007/JHEP02%282022%29182",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/2109.03611",
+          "target": "https://arxiv.org/html/2109.03611",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.108.024034",
+          "target": "https://doi.org/10.1103/PhysRevD.108.024034",
+          "kind": "external",
+          "paperId": "17_frolov_krtous_zelnikov_2023_ring_wormholes_time_machines",
+          "localTarget": "/workspace/papers/17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/2305.03887",
+          "target": "https://arxiv.org/html/2305.03887",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1007/s10714-023-03094-8",
+          "target": "https://doi.org/10.1007/s10714-023-03094-8",
+          "kind": "external",
+          "paperId": "22_shoshany_wogan_2023_wormhole_time_machines_and_multiple_histories",
+          "localTarget": "/workspace/papers/22_Shoshany_Wogan_2023_Wormhole_Time_Machines_and_Multiple_Histories.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/2110.02448",
+          "target": "https://arxiv.org/html/2110.02448",
+          "kind": "external",
+          "paperId": "22_shoshany_wogan_2023_wormhole_time_machines_and_multiple_histories",
+          "localTarget": "/workspace/papers/22_Shoshany_Wogan_2023_Wormhole_Time_Machines_and_Multiple_Histories.pdf"
+        },
+        {
+          "source": "https://github.com/bshoshany/WormholeParadoxSimulation",
+          "target": "https://github.com/bshoshany/WormholeParadoxSimulation",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.3390/universe10070291",
+          "target": "https://doi.org/10.3390/universe10070291",
+          "kind": "external",
+          "paperId": "23_kontou_2024_wormhole_restrictions_from_quantum_energy_inequalities",
+          "localTarget": "/workspace/papers/23_Kontou_2024_Wormhole_Restrictions_from_Quantum_Energy_Inequalities.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/2405.05963",
+          "target": "https://arxiv.org/html/2405.05963",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/rqr3-6w4j",
+          "target": "https://doi.org/10.1103/rqr3-6w4j",
+          "kind": "external",
+          "paperId": "24_mehulic_prokopec_2026_quantum_backreaction_of_topological_wormholes",
+          "localTarget": "/workspace/papers/24_Mehulic_Prokopec_2026_Quantum_Backreaction_of_Topological_Wormholes.pdf"
+        },
+        {
+          "source": "https://journals.aps.org/prd/pdf/10.1103/rqr3-6w4j",
+          "target": "https://journals.aps.org/prd/pdf/10.1103/rqr3-6w4j",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2603.11724",
+          "target": "https://arxiv.org/abs/2603.11724",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1140/epjc/s10052-026-15299-7",
+          "target": "https://doi.org/10.1140/epjc/s10052-026-15299-7",
+          "kind": "external",
+          "paperId": "25_senjaya_2026_chronology_protection_via_scalar_quasiresonance",
+          "localTarget": "/workspace/papers/25_Senjaya_2026_Chronology_Protection_via_Scalar_Quasiresonance.pdf"
+        },
+        {
+          "source": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-026-15299-7.pdf",
+          "target": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-026-15299-7.pdf",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.3390/universe9040159",
+          "target": "https://doi.org/10.3390/universe9040159",
+          "kind": "external",
+          "paperId": "26_tomasevic_2023_on_the_inaccessibility_of_time_machines",
+          "localTarget": "/workspace/papers/26_Tomasevic_2023_On_the_Inaccessibility_of_Time_Machines.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/gjpb-rhzd",
+          "target": "https://doi.org/10.1103/gjpb-rhzd",
+          "kind": "external",
+          "paperId": "28_ismail_mattingly_2026_metric_affine_dynamical_chronology_protection",
+          "localTarget": "/workspace/papers/28_Ismail_Mattingly_2026_Metric_Affine_Dynamical_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/2604.08511v3",
+          "target": "https://arxiv.org/html/2604.08511v3",
+          "kind": "external",
+          "paperId": "28_ismail_mattingly_2026_metric_affine_dynamical_chronology_protection",
+          "localTarget": "/workspace/papers/28_Ismail_Mattingly_2026_Metric_Affine_Dynamical_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.106.044035",
+          "target": "https://doi.org/10.1103/PhysRevD.106.044035",
+          "kind": "external",
+          "paperId": "29_terno_2022_inaccessibility_of_traversable_wormholes",
+          "localTarget": "/workspace/papers/29_Terno_2022_Inaccessibility_of_Traversable_Wormholes.pdf"
+        },
+        {
+          "source": "https://research-management.mq.edu.au/ws/portalfiles/portal/209791327/209404972.pdf",
+          "target": "https://research-management.mq.edu.au/ws/portalfiles/portal/209791327/209404972.pdf",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/html/2203.03770v2",
+          "target": "https://arxiv.org/html/2203.03770v2",
+          "kind": "external",
+          "paperId": "29_terno_2022_inaccessibility_of_traversable_wormholes",
+          "localTarget": "/workspace/papers/29_Terno_2022_Inaccessibility_of_Traversable_Wormholes.pdf"
+        },
+        {
+          "source": "https://link.springer.com/article/10.1140/epjc/s10052-026-15299-7",
+          "target": "https://link.springer.com/article/10.1140/epjc/s10052-026-15299-7",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/1204.3977",
+          "target": "https://arxiv.org/abs/1204.3977",
+          "kind": "external",
+          "paperId": "27_sarbach_zannias_2012_propagation_of_particles_and_fields_in_wormhole_geometries",
+          "localTarget": "/workspace/papers/27_Sarbach_Zannias_2012_Propagation_of_Particles_and_Fields_in_Wormhole_Geometries.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/0806.0608",
+          "target": "https://arxiv.org/abs/0806.0608",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.43.3929",
+          "target": "https://doi.org/10.1103/PhysRevD.43.3929",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/html/gr-qc/0701024",
+          "target": "https://arxiv.org/html/gr-qc/0701024",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2305.11217",
+          "target": "https://arxiv.org/abs/2305.11217",
+          "kind": "external",
+          "paperId": "18_kain_2023_einstein_dirac_maxwell_wormhole_evolution",
+          "localTarget": "/workspace/papers/18_Kain_2023_Einstein_Dirac_Maxwell_Wormhole_Evolution.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/g89c-gqyf",
+          "target": "https://doi.org/10.1103/g89c-gqyf",
+          "kind": "external"
+        },
+        {
+          "source": "https://journals.aps.org/prresearch/accepted/10.1103/f5rz-q343",
+          "target": "https://journals.aps.org/prresearch/accepted/10.1103/f5rz-q343",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "experiments",
+      "title": "CHRONOS — ผลการทดลองเชิงคำนวณ",
+      "path": "/workspace/docs/EXPERIMENTS.md",
+      "bytes": 26478,
+      "sha256": "47089c819938ca0ea3d78562f944b590d84177d0678d84f32a40b1bcb4262e83",
+      "links": [
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9506083",
+          "target": "https://arxiv.org/abs/gr-qc/9506083",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+          "target": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+          "kind": "external",
+          "paperId": "16_novikov_1989_accelerated_wormhole_mouth",
+          "localTarget": "/workspace/papers/16_Novikov_1989_Accelerated_Wormhole_Mouth.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/1105.5235",
+          "target": "https://arxiv.org/abs/1105.5235",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "target": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "kind": "external",
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "localTarget": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/gr-qc/9506083",
+          "target": "https://arxiv.org/pdf/gr-qc/9506083",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9608029",
+          "target": "https://arxiv.org/abs/gr-qc/9608029",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0301003",
+          "target": "https://arxiv.org/abs/gr-qc/0301003",
+          "kind": "external",
+          "paperId": "08_visser_kar_dadhich_2003_small_exotic_matter",
+          "localTarget": "/workspace/papers/08_Visser_Kar_Dadhich_2003_Small_Exotic_Matter.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0507013",
+          "target": "https://arxiv.org/abs/gr-qc/0507013",
+          "kind": "external",
+          "paperId": "09_fewster_roman_2005_small_exotic_matter_qei_critique",
+          "localTarget": "/workspace/papers/09_Fewster_Roman_2005_Small_Exotic_Matter_QEI_Critique.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9510071",
+          "target": "https://arxiv.org/abs/gr-qc/9510071",
+          "kind": "external",
+          "paperId": "06_ford_roman_1996_wormhole_quantum_inequality",
+          "localTarget": "/workspace/papers/06_Ford_Roman_1996_Wormhole_Quantum_Inequality.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9603012",
+          "target": "https://arxiv.org/abs/gr-qc/9603012",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "fixed_pareto.csv",
+          "target": "/workspace/results/fixed_pareto.csv",
+          "kind": "local"
+        },
+        {
+          "source": "exploratory_pareto.csv",
+          "target": "/workspace/results/exploratory_pareto.csv",
+          "kind": "local"
+        },
+        {
+          "source": "shell_latency_pareto.csv",
+          "target": "/workspace/results/shell_latency_pareto.csv",
+          "kind": "local"
+        },
+        {
+          "source": "results/summary.json",
+          "target": "/workspace/results/summary.json",
+          "kind": "local"
+        },
+        {
+          "source": "sweep.csv",
+          "target": "/workspace/results/sweep.csv",
+          "kind": "local"
+        },
+        {
+          "source": "lhs.csv",
+          "target": "/workspace/results/lhs.csv",
+          "kind": "local"
+        },
+        {
+          "source": "local_lhs.csv",
+          "target": "/workspace/results/local_lhs.csv",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "phase_protocol",
+      "title": "CHRONOS · นิยามลำดับเหตุการณ์แบบผู้สังเกต",
+      "path": "/workspace/docs/PHASE_PROTOCOL.md",
+      "bytes": 7408,
+      "sha256": "8470e9162663572b3c8534e8c78f60e4c70d73b4d17507be68f1c6fbdd12b428",
+      "links": [
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9603012",
+          "target": "https://arxiv.org/abs/gr-qc/9603012",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.46.603",
+          "target": "https://doi.org/10.1103/PhysRevD.46.603",
+          "kind": "external",
+          "paperId": "03_hawking_1992_chronology_protection",
+          "localTarget": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/hep-th/9202090",
+          "target": "https://arxiv.org/abs/hep-th/9202090",
+          "kind": "external",
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "localTarget": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf"
+        },
+        {
+          "source": "https://www.mdpi.com/2218-1997/9/4/159",
+          "target": "https://www.mdpi.com/2218-1997/9/4/159",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.66.044005",
+          "target": "https://doi.org/10.1103/PhysRevD.66.044005",
+          "kind": "external",
+          "paperId": "21_shinkai_hayward_2002_fate_of_the_first_traversible_wormhole",
+          "localTarget": "/workspace/papers/21_Shinkai_Hayward_2002_Fate_of_the_First_Traversible_Wormhole.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/2109.03611",
+          "target": "https://arxiv.org/abs/2109.03611",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paper_draft",
+      "title": "CHRONOS: Observer-Clock Event Ordering and Falsification Benchmarks for Chronology-Violation Models",
+      "path": "/workspace/docs/PAPER_DRAFT.md",
+      "bytes": 10915,
+      "sha256": "01a2033ba378011b2ec2b642c5017c2bdbcaac74c71f00314fe1dea204ca6bc0",
+      "links": [
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "target": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "kind": "external",
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "localTarget": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.46.603",
+          "target": "https://doi.org/10.1103/PhysRevD.46.603",
+          "kind": "external",
+          "paperId": "03_hawking_1992_chronology_protection",
+          "localTarget": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/hep-th/9202090",
+          "target": "https://arxiv.org/abs/hep-th/9202090",
+          "kind": "external",
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "localTarget": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/2109.03611",
+          "target": "https://arxiv.org/abs/2109.03611",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "https://www.mdpi.com/2218-1997/9/4/159",
+          "target": "https://www.mdpi.com/2218-1997/9/4/159",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.66.044005",
+          "target": "https://doi.org/10.1103/PhysRevD.66.044005",
+          "kind": "external",
+          "paperId": "21_shinkai_hayward_2002_fate_of_the_first_traversible_wormhole",
+          "localTarget": "/workspace/papers/21_Shinkai_Hayward_2002_Fate_of_the_First_Traversible_Wormhole.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/2110.02448",
+          "target": "https://arxiv.org/abs/2110.02448",
+          "kind": "external",
+          "paperId": "22_shoshany_wogan_2023_wormhole_time_machines_and_multiple_histories",
+          "localTarget": "/workspace/papers/22_Shoshany_Wogan_2023_Wormhole_Time_Machines_and_Multiple_Histories.pdf"
+        },
+        {
+          "source": "GAP_MATRIX.md",
+          "target": "/workspace/docs/GAP_MATRIX.md",
+          "kind": "local"
+        },
+        {
+          "source": "PHASE_PROTOCOL.md",
+          "target": "/workspace/docs/PHASE_PROTOCOL.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+          "target": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+          "kind": "external",
+          "paperId": "16_novikov_1989_accelerated_wormhole_mouth",
+          "localTarget": "/workspace/papers/16_Novikov_1989_Accelerated_Wormhole_Mouth.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.52.7318",
+          "target": "https://doi.org/10.1103/PhysRevD.52.7318",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9510071",
+          "target": "https://arxiv.org/abs/gr-qc/9510071",
+          "kind": "external",
+          "paperId": "06_ford_roman_1996_wormhole_quantum_inequality",
+          "localTarget": "/workspace/papers/06_Ford_Roman_1996_Wormhole_Quantum_Inequality.pdf"
+        },
+        {
+          "source": "https://doi.org/10.3390/universe10070291",
+          "target": "https://doi.org/10.3390/universe10070291",
+          "kind": "external",
+          "paperId": "23_kontou_2024_wormhole_restrictions_from_quantum_energy_inequalities",
+          "localTarget": "/workspace/papers/23_Kontou_2024_Wormhole_Restrictions_from_Quantum_Energy_Inequalities.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9603012",
+          "target": "https://arxiv.org/abs/gr-qc/9603012",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1140/epjc/s10052-026-15299-7",
+          "target": "https://doi.org/10.1140/epjc/s10052-026-15299-7",
+          "kind": "external",
+          "paperId": "25_senjaya_2026_chronology_protection_via_scalar_quasiresonance",
+          "localTarget": "/workspace/papers/25_Senjaya_2026_Chronology_Protection_via_Scalar_Quasiresonance.pdf"
+        },
+        {
+          "source": "MISNER_PHASE.md",
+          "target": "/workspace/docs/MISNER_PHASE.md",
+          "kind": "local"
+        },
+        {
+          "source": "MISNER_SCALING.md",
+          "target": "/workspace/docs/MISNER_SCALING.md",
+          "kind": "local"
+        },
+        {
+          "source": "README.md",
+          "target": "/workspace/docs/README.md",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "aperture",
+      "title": "CHRONOS · finite-aperture benchmark",
+      "path": "/workspace/docs/APERTURE.md",
+      "bytes": 6886,
+      "sha256": "a0680d181d99b70d578e506a6b38edc50e81341634f92e143d0202c2ae16b42d",
+      "links": [
+        {
+          "source": "results/aperture.csv",
+          "target": "/workspace/results/aperture.csv",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "target": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "kind": "external",
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "localTarget": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/hep-th/9202090",
+          "target": "https://arxiv.org/abs/hep-th/9202090",
+          "kind": "external",
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "localTarget": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/2305.03887",
+          "target": "https://arxiv.org/abs/2305.03887",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "ellis_kg_audit",
+      "title": "ตรวจอิสระ Eq. (53) ของ Senjaya (2026): Ellis test-field",
+      "path": "/workspace/docs/ELLIS_KG_AUDIT.md",
+      "bytes": 7359,
+      "sha256": "e504ffb7e98e033af52495db9748798314679eab99dfd9d07adf3e294bf7bd1c",
+      "links": [
+        {
+          "source": "https://link.springer.com/article/10.1140/epjc/s10052-026-15299-7",
+          "target": "https://link.springer.com/article/10.1140/epjc/s10052-026-15299-7",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/0806.0608",
+          "target": "https://arxiv.org/abs/0806.0608",
+          "kind": "external"
+        },
+        {
+          "source": "ellis_kg.py",
+          "target": null,
+          "kind": "not-copied"
+        },
+        {
+          "source": "results/ellis_kg.json",
+          "target": "/workspace/results/ellis_kg.json",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "misner_phase",
+      "title": "Misner–AdS₃: แผนที่เฟสของสัญญาณวนบนเรขาคณิตเดียว",
+      "path": "/workspace/docs/MISNER_PHASE.md",
+      "bytes": 17218,
+      "sha256": "a94144e21f336d11aea01a7c24d6285467769d06d728b2e75d54570c6d879b17",
+      "links": [
+        {
+          "source": "https://arxiv.org/pdf/2109.03611",
+          "target": "https://arxiv.org/pdf/2109.03611",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/2109.03611",
+          "target": "https://arxiv.org/abs/2109.03611",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/2107.14200",
+          "target": "https://arxiv.org/abs/2107.14200",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.46.3388",
+          "target": "https://doi.org/10.1103/PhysRevD.46.3388",
+          "kind": "external"
+        },
+        {
+          "source": "results/misner_phase.csv",
+          "target": "/workspace/results/misner_phase.csv",
+          "kind": "local"
+        },
+        {
+          "source": "results/misner_thresholds.csv",
+          "target": "/workspace/results/misner_thresholds.csv",
+          "kind": "local"
+        },
+        {
+          "source": "results/misner_summary.json",
+          "target": "/workspace/results/misner_summary.json",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "misner_scaling",
+      "title": "Near-boundary scaling of received null windings",
+      "path": "/workspace/docs/MISNER_SCALING.md",
+      "bytes": 4145,
+      "sha256": "c5a3083f43a98f476561214b9a4601513c17ccbefd306bb6d161bc45db483d24",
+      "links": [
+        {
+          "source": "https://arxiv.org/abs/2109.03611",
+          "target": "https://arxiv.org/abs/2109.03611",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "MISNER_PHASE.md",
+          "target": "/workspace/docs/MISNER_PHASE.md",
+          "kind": "local"
+        },
+        {
+          "source": "misner_scaling_check.py",
+          "target": null,
+          "kind": "not-copied"
+        },
+        {
+          "source": "results/misner_scaling.csv",
+          "target": "/workspace/results/misner_scaling.csv",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "council",
+      "title": "CHRONOS · Scientific Council and peer review",
+      "path": "/workspace/docs/COUNCIL.md",
+      "bytes": 11066,
+      "sha256": "a5eb93e7ce72032f7398394167e6f506e63fa21ec0f343b789c2235ba6f69d2e",
+      "links": [
+        {
+          "source": "APERTURE.md",
+          "target": "/workspace/docs/APERTURE.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://arxiv.org/abs/1204.3977",
+          "target": "https://arxiv.org/abs/1204.3977",
+          "kind": "external",
+          "paperId": "27_sarbach_zannias_2012_propagation_of_particles_and_fields_in_wormhole_geometries",
+          "localTarget": "/workspace/papers/27_Sarbach_Zannias_2012_Propagation_of_Particles_and_Fields_in_Wormhole_Geometries.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.109.104009",
+          "target": "https://doi.org/10.1103/PhysRevD.109.104009",
+          "kind": "external"
+        },
+        {
+          "source": "MISNER_PHASE.md",
+          "target": "/workspace/docs/MISNER_PHASE.md",
+          "kind": "local"
+        },
+        {
+          "source": "MISNER_SCALING.md",
+          "target": "/workspace/docs/MISNER_SCALING.md",
+          "kind": "local"
+        },
+        {
+          "source": "ELLIS_KG_AUDIT.md",
+          "target": "/workspace/docs/ELLIS_KG_AUDIT.md",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "research_log",
+      "title": "CHRONOS · research log (2026-11-30 JST)",
+      "path": "/workspace/docs/RESEARCH_LOG.md",
+      "bytes": 4910,
+      "sha256": "3c452ecb77759220fdf211a4dfc814651a801ec2be48238b904a8fbbd7b22118",
+      "links": [
+        {
+          "source": "RESEARCH.md",
+          "target": "/workspace/docs/RESEARCH.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://openalex.org/W4283812418",
+          "target": "https://openalex.org/W4283812418",
+          "kind": "external"
+        },
+        {
+          "source": "https://openalex.org/W7220866246",
+          "target": "https://openalex.org/W7220866246",
+          "kind": "external"
+        },
+        {
+          "source": "https://openalex.org/W7124729066",
+          "target": "https://openalex.org/W7124729066",
+          "kind": "external"
+        },
+        {
+          "source": "https://openalex.org/W3196498889",
+          "target": "https://openalex.org/W3196498889",
+          "kind": "external"
+        },
+        {
+          "source": "https://scispace.com/papers/quantum-backreaction-on-chronology-horizons-3v2i9cubhj",
+          "target": "https://scispace.com/papers/quantum-backreaction-on-chronology-horizons-3v2i9cubhj",
+          "kind": "external"
+        },
+        {
+          "source": "https://scispace.com/papers/quantum-backreaction-on-chronology-horizons-yjkhco2i",
+          "target": "https://scispace.com/papers/quantum-backreaction-on-chronology-horizons-yjkhco2i",
+          "kind": "external"
+        },
+        {
+          "source": "https://link.springer.com/article/10.1007/JHEP02(2022)182",
+          "target": "https://link.springer.com/article/10.1007/JHEP02(2022)182",
+          "kind": "external"
+        },
+        {
+          "source": "GAP_MATRIX.md",
+          "target": "/workspace/docs/GAP_MATRIX.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://arxiv.org/abs/2611.00646",
+          "target": "https://arxiv.org/abs/2611.00646",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "chronos_pdf_manifest",
+      "title": "CHRONOS paper library",
+      "path": "/workspace/docs/CHRONOS_PDF_MANIFEST.md",
+      "bytes": 13794,
+      "sha256": "8880cf8c4df301d17e198924aff630c63cc521d298a3fc08435ddf7fefeedef7",
+      "links": [
+        {
+          "source": "02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf",
+          "target": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "target": "https://doi.org/10.1103/PhysRevLett.61.1446",
+          "kind": "external",
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "localTarget": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf"
+        },
+        {
+          "source": "https://authors.library.caltech.edu/records/m644f-tbz27/files/MORprl88.pdf?download=1",
+          "target": "https://authors.library.caltech.edu/records/m644f-tbz27/files/MORprl88.pdf?download=1",
+          "kind": "external",
+          "paperId": "02_morris_thorne_yurtsever_1988_wormhole_time_machine",
+          "localTarget": "/workspace/papers/02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf"
+        },
+        {
+          "source": "03_Hawking_1992_Chronology_Protection.pdf",
+          "target": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.46.603",
+          "target": "https://doi.org/10.1103/PhysRevD.46.603",
+          "kind": "external",
+          "paperId": "03_hawking_1992_chronology_protection",
+          "localTarget": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://lweb.cfa.harvard.edu/~loeb/Hawking_C.pdf",
+          "target": "https://lweb.cfa.harvard.edu/~loeb/Hawking_C.pdf",
+          "kind": "external",
+          "paperId": "03_hawking_1992_chronology_protection",
+          "localTarget": "/workspace/papers/03_Hawking_1992_Chronology_Protection.pdf"
+        },
+        {
+          "source": "04_Poisson_Visser_1995_Thin_Shell_Stability.pdf",
+          "target": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.52.7318",
+          "target": "https://doi.org/10.1103/PhysRevD.52.7318",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/gr-qc/9506083",
+          "target": "https://arxiv.org/pdf/gr-qc/9506083",
+          "kind": "external",
+          "paperId": "04_poisson_visser_1995_thin_shell_stability",
+          "localTarget": "/workspace/papers/04_Poisson_Visser_1995_Thin_Shell_Stability.pdf"
+        },
+        {
+          "source": "05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf",
+          "target": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1007/s002200050042",
+          "target": "https://doi.org/10.1007/s002200050042",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/gr-qc/9603012v2",
+          "target": "https://arxiv.org/pdf/gr-qc/9603012v2",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "06_Ford_Roman_1996_Wormhole_Quantum_Inequality.pdf",
+          "target": "/workspace/papers/06_Ford_Roman_1996_Wormhole_Quantum_Inequality.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.53.5496",
+          "target": "https://doi.org/10.1103/PhysRevD.53.5496",
+          "kind": "external",
+          "paperId": "06_ford_roman_1996_wormhole_quantum_inequality",
+          "localTarget": "/workspace/papers/06_Ford_Roman_1996_Wormhole_Quantum_Inequality.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/gr-qc/9510071v1",
+          "target": "https://arxiv.org/pdf/gr-qc/9510071v1",
+          "kind": "external",
+          "paperId": "06_ford_roman_1996_wormhole_quantum_inequality",
+          "localTarget": "/workspace/papers/06_Ford_Roman_1996_Wormhole_Quantum_Inequality.pdf"
+        },
+        {
+          "source": "07_Visser_1994_van_Vleck_Wormholes.pdf",
+          "target": "/workspace/papers/07_Visser_1994_van_Vleck_Wormholes.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.49.3963",
+          "target": "https://doi.org/10.1103/PhysRevD.49.3963",
+          "kind": "external",
+          "paperId": "07_visser_1994_van_vleck_wormholes",
+          "localTarget": "/workspace/papers/07_Visser_1994_van_Vleck_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/gr-qc/9311026",
+          "target": "https://arxiv.org/pdf/gr-qc/9311026",
+          "kind": "external",
+          "paperId": "07_visser_1994_van_vleck_wormholes",
+          "localTarget": "/workspace/papers/07_Visser_1994_van_Vleck_Wormholes.pdf"
+        },
+        {
+          "source": "08_Visser_Kar_Dadhich_2003_Small_Exotic_Matter.pdf",
+          "target": "/workspace/papers/08_Visser_Kar_Dadhich_2003_Small_Exotic_Matter.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevLett.90.201102",
+          "target": "https://doi.org/10.1103/PhysRevLett.90.201102",
+          "kind": "external",
+          "paperId": "08_visser_kar_dadhich_2003_small_exotic_matter",
+          "localTarget": "/workspace/papers/08_Visser_Kar_Dadhich_2003_Small_Exotic_Matter.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/gr-qc/0301003v2",
+          "target": "https://arxiv.org/pdf/gr-qc/0301003v2",
+          "kind": "external",
+          "paperId": "08_visser_kar_dadhich_2003_small_exotic_matter",
+          "localTarget": "/workspace/papers/08_Visser_Kar_Dadhich_2003_Small_Exotic_Matter.pdf"
+        },
+        {
+          "source": "09_Fewster_Roman_2005_Small_Exotic_Matter_QEI_Critique.pdf",
+          "target": "/workspace/papers/09_Fewster_Roman_2005_Small_Exotic_Matter_QEI_Critique.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.72.044023",
+          "target": "https://doi.org/10.1103/PhysRevD.72.044023",
+          "kind": "external",
+          "paperId": "09_fewster_roman_2005_small_exotic_matter_qei_critique",
+          "localTarget": "/workspace/papers/09_Fewster_Roman_2005_Small_Exotic_Matter_QEI_Critique.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/gr-qc/0507013v1",
+          "target": "https://arxiv.org/pdf/gr-qc/0507013v1",
+          "kind": "external",
+          "paperId": "09_fewster_roman_2005_small_exotic_matter_qei_critique",
+          "localTarget": "/workspace/papers/09_Fewster_Roman_2005_Small_Exotic_Matter_QEI_Critique.pdf"
+        },
+        {
+          "source": "10_Garcia_Lobo_Visser_2012_Dynamic_Thin_Shells.pdf",
+          "target": "/workspace/papers/10_Garcia_Lobo_Visser_2012_Dynamic_Thin_Shells.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.86.044026",
+          "target": "https://doi.org/10.1103/PhysRevD.86.044026",
+          "kind": "external",
+          "paperId": "10_garcia_lobo_visser_2012_dynamic_thin_shells",
+          "localTarget": "/workspace/papers/10_Garcia_Lobo_Visser_2012_Dynamic_Thin_Shells.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/1112.2057v3",
+          "target": "https://arxiv.org/pdf/1112.2057v3",
+          "kind": "external",
+          "paperId": "10_garcia_lobo_visser_2012_dynamic_thin_shells",
+          "localTarget": "/workspace/papers/10_Garcia_Lobo_Visser_2012_Dynamic_Thin_Shells.pdf"
+        },
+        {
+          "source": "11_Gao_Jafferis_Wall_2017_Traversable_AdS_Wormholes.pdf",
+          "target": "/workspace/papers/11_Gao_Jafferis_Wall_2017_Traversable_AdS_Wormholes.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1007/JHEP12%282017%29151",
+          "target": "https://doi.org/10.1007/JHEP12%282017%29151",
+          "kind": "external",
+          "paperId": "11_gao_jafferis_wall_2017_traversable_ads_wormholes",
+          "localTarget": "/workspace/papers/11_Gao_Jafferis_Wall_2017_Traversable_AdS_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/1608.05687v3",
+          "target": "https://arxiv.org/pdf/1608.05687v3",
+          "kind": "external",
+          "paperId": "11_gao_jafferis_wall_2017_traversable_ads_wormholes",
+          "localTarget": "/workspace/papers/11_Gao_Jafferis_Wall_2017_Traversable_AdS_Wormholes.pdf"
+        },
+        {
+          "source": "12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+          "target": "/workspace/papers/12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1088/1361-6382/acde30",
+          "target": "https://doi.org/10.1088/1361-6382/acde30",
+          "kind": "external",
+          "paperId": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+          "localTarget": "/workspace/papers/12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/1807.04726v3",
+          "target": "https://arxiv.org/pdf/1807.04726v3",
+          "kind": "external",
+          "paperId": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+          "localTarget": "/workspace/papers/12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf"
+        },
+        {
+          "source": "13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf",
+          "target": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1007/JHEP02%282022%29182",
+          "target": "https://doi.org/10.1007/JHEP02%282022%29182",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/2109.03611v2",
+          "target": "https://arxiv.org/pdf/2109.03611v2",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "14_Alcubierre_1994_Warp_Drive.pdf",
+          "target": "/workspace/papers/14_Alcubierre_1994_Warp_Drive.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1088/0264-9381/11/5/001",
+          "target": "https://doi.org/10.1088/0264-9381/11/5/001",
+          "kind": "external",
+          "paperId": "14_alcubierre_1994_warp_drive",
+          "localTarget": "/workspace/papers/14_Alcubierre_1994_Warp_Drive.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/gr-qc/0009013v1",
+          "target": "https://arxiv.org/pdf/gr-qc/0009013v1",
+          "kind": "external",
+          "paperId": "14_alcubierre_1994_warp_drive",
+          "localTarget": "/workspace/papers/14_Alcubierre_1994_Warp_Drive.pdf"
+        },
+        {
+          "source": "15_Lloyd_et_al_2011_Quantum_Postselected_Teleportation.pdf",
+          "target": "/workspace/papers/15_Lloyd_et_al_2011_Quantum_Postselected_Teleportation.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.84.025007",
+          "target": "https://doi.org/10.1103/PhysRevD.84.025007",
+          "kind": "external",
+          "paperId": "15_lloyd_et_al_2011_quantum_postselected_teleportation",
+          "localTarget": "/workspace/papers/15_Lloyd_et_al_2011_Quantum_Postselected_Teleportation.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/1007.2615v2",
+          "target": "https://arxiv.org/pdf/1007.2615v2",
+          "kind": "external",
+          "paperId": "15_lloyd_et_al_2011_quantum_postselected_teleportation",
+          "localTarget": "/workspace/papers/15_Lloyd_et_al_2011_Quantum_Postselected_Teleportation.pdf"
+        },
+        {
+          "source": "16_Novikov_1989_Accelerated_Wormhole_Mouth.pdf",
+          "target": "/workspace/papers/16_Novikov_1989_Accelerated_Wormhole_Mouth.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+          "target": "https://www.jetp.ras.ru/cgi-bin/dn/e_068_03_0439.pdf",
+          "kind": "external",
+          "paperId": "16_novikov_1989_accelerated_wormhole_mouth",
+          "localTarget": "/workspace/papers/16_Novikov_1989_Accelerated_Wormhole_Mouth.pdf"
+        },
+        {
+          "source": "17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf",
+          "target": "/workspace/papers/17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.108.024034",
+          "target": "https://doi.org/10.1103/PhysRevD.108.024034",
+          "kind": "external",
+          "paperId": "17_frolov_krtous_zelnikov_2023_ring_wormholes_time_machines",
+          "localTarget": "/workspace/papers/17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf"
+        },
+        {
+          "source": "https://utf.mff.cuni.cz/~krtous/papers/RingHole-PhysRevD108%282023%29024034.pdf",
+          "target": "https://utf.mff.cuni.cz/~krtous/papers/RingHole-PhysRevD108%282023%29024034.pdf",
+          "kind": "external",
+          "paperId": "17_frolov_krtous_zelnikov_2023_ring_wormholes_time_machines",
+          "localTarget": "/workspace/papers/17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf"
+        },
+        {
+          "source": "18_Kain_2023_Einstein_Dirac_Maxwell_Wormhole_Evolution.pdf",
+          "target": "/workspace/papers/18_Kain_2023_Einstein_Dirac_Maxwell_Wormhole_Evolution.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.108.044019",
+          "target": "https://doi.org/10.1103/PhysRevD.108.044019",
+          "kind": "external",
+          "paperId": "18_kain_2023_einstein_dirac_maxwell_wormhole_evolution",
+          "localTarget": "/workspace/papers/18_Kain_2023_Einstein_Dirac_Maxwell_Wormhole_Evolution.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/2305.11217v2",
+          "target": "https://arxiv.org/pdf/2305.11217v2",
+          "kind": "external",
+          "paperId": "18_kain_2023_einstein_dirac_maxwell_wormhole_evolution",
+          "localTarget": "/workspace/papers/18_Kain_2023_Einstein_Dirac_Maxwell_Wormhole_Evolution.pdf"
+        },
+        {
+          "source": "19_Visser_1993_From_Wormhole_to_Time_Machine.pdf",
+          "target": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.47.554",
+          "target": "https://doi.org/10.1103/PhysRevD.47.554",
+          "kind": "external",
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "localTarget": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/hep-th/9202090v2",
+          "target": "https://arxiv.org/pdf/hep-th/9202090v2",
+          "kind": "external",
+          "paperId": "19_visser_1993_from_wormhole_to_time_machine",
+          "localTarget": "/workspace/papers/19_Visser_1993_From_Wormhole_to_Time_Machine.pdf"
+        },
+        {
+          "source": "20_Visser_1994_Chronology_Protection_Stress_Energy.pdf",
+          "target": "/workspace/papers/20_Visser_1994_Chronology_Protection_Stress_Energy.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1016/0550-3213%2894%2990560-6",
+          "target": "https://doi.org/10.1016/0550-3213%2894%2990560-6",
+          "kind": "external",
+          "paperId": "20_visser_1994_chronology_protection_stress_energy",
+          "localTarget": "/workspace/papers/20_Visser_1994_Chronology_Protection_Stress_Energy.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/hep-th/9303023v1",
+          "target": "https://arxiv.org/pdf/hep-th/9303023v1",
+          "kind": "external",
+          "paperId": "20_visser_1994_chronology_protection_stress_energy",
+          "localTarget": "/workspace/papers/20_Visser_1994_Chronology_Protection_Stress_Energy.pdf"
+        },
+        {
+          "source": "21_Shinkai_Hayward_2002_Fate_of_the_First_Traversible_Wormhole.pdf",
+          "target": "/workspace/papers/21_Shinkai_Hayward_2002_Fate_of_the_First_Traversible_Wormhole.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.66.044005",
+          "target": "https://doi.org/10.1103/PhysRevD.66.044005",
+          "kind": "external",
+          "paperId": "21_shinkai_hayward_2002_fate_of_the_first_traversible_wormhole",
+          "localTarget": "/workspace/papers/21_Shinkai_Hayward_2002_Fate_of_the_First_Traversible_Wormhole.pdf"
+        },
+        {
+          "source": "https://www.oit.ac.jp/labs/is/system/shinkai/Papers/wh.pdf",
+          "target": "https://www.oit.ac.jp/labs/is/system/shinkai/Papers/wh.pdf",
+          "kind": "external",
+          "paperId": "21_shinkai_hayward_2002_fate_of_the_first_traversible_wormhole",
+          "localTarget": "/workspace/papers/21_Shinkai_Hayward_2002_Fate_of_the_First_Traversible_Wormhole.pdf"
+        },
+        {
+          "source": "22_Shoshany_Wogan_2023_Wormhole_Time_Machines_and_Multiple_Histories.pdf",
+          "target": "/workspace/papers/22_Shoshany_Wogan_2023_Wormhole_Time_Machines_and_Multiple_Histories.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1007/s10714-023-03094-8",
+          "target": "https://doi.org/10.1007/s10714-023-03094-8",
+          "kind": "external",
+          "paperId": "22_shoshany_wogan_2023_wormhole_time_machines_and_multiple_histories",
+          "localTarget": "/workspace/papers/22_Shoshany_Wogan_2023_Wormhole_Time_Machines_and_Multiple_Histories.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/2110.02448v3",
+          "target": "https://arxiv.org/pdf/2110.02448v3",
+          "kind": "external",
+          "paperId": "22_shoshany_wogan_2023_wormhole_time_machines_and_multiple_histories",
+          "localTarget": "/workspace/papers/22_Shoshany_Wogan_2023_Wormhole_Time_Machines_and_Multiple_Histories.pdf"
+        },
+        {
+          "source": "23_Kontou_2024_Wormhole_Restrictions_from_Quantum_Energy_Inequalities.pdf",
+          "target": "/workspace/papers/23_Kontou_2024_Wormhole_Restrictions_from_Quantum_Energy_Inequalities.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.3390/universe10070291",
+          "target": "https://doi.org/10.3390/universe10070291",
+          "kind": "external",
+          "paperId": "23_kontou_2024_wormhole_restrictions_from_quantum_energy_inequalities",
+          "localTarget": "/workspace/papers/23_Kontou_2024_Wormhole_Restrictions_from_Quantum_Energy_Inequalities.pdf"
+        },
+        {
+          "source": "https://kclpure.kcl.ac.uk/ws/files/357576705/Wormhole_Restrictions_from_Quantum_Energy_Inequalities_Version_of_Record.pdf",
+          "target": "https://kclpure.kcl.ac.uk/ws/files/357576705/Wormhole_Restrictions_from_Quantum_Energy_Inequalities_Version_of_Record.pdf",
+          "kind": "external",
+          "paperId": "23_kontou_2024_wormhole_restrictions_from_quantum_energy_inequalities",
+          "localTarget": "/workspace/papers/23_Kontou_2024_Wormhole_Restrictions_from_Quantum_Energy_Inequalities.pdf"
+        },
+        {
+          "source": "24_Mehulic_Prokopec_2026_Quantum_Backreaction_of_Topological_Wormholes.pdf",
+          "target": "/workspace/papers/24_Mehulic_Prokopec_2026_Quantum_Backreaction_of_Topological_Wormholes.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/rqr3-6w4j",
+          "target": "https://doi.org/10.1103/rqr3-6w4j",
+          "kind": "external",
+          "paperId": "24_mehulic_prokopec_2026_quantum_backreaction_of_topological_wormholes",
+          "localTarget": "/workspace/papers/24_Mehulic_Prokopec_2026_Quantum_Backreaction_of_Topological_Wormholes.pdf"
+        },
+        {
+          "source": "https://harvest.aps.org/v2/journals/articles/10.1103/rqr3-6w4j/fulltext",
+          "target": "https://harvest.aps.org/v2/journals/articles/10.1103/rqr3-6w4j/fulltext",
+          "kind": "external",
+          "paperId": "24_mehulic_prokopec_2026_quantum_backreaction_of_topological_wormholes",
+          "localTarget": "/workspace/papers/24_Mehulic_Prokopec_2026_Quantum_Backreaction_of_Topological_Wormholes.pdf"
+        },
+        {
+          "source": "25_Senjaya_2026_Chronology_Protection_via_Scalar_Quasiresonance.pdf",
+          "target": "/workspace/papers/25_Senjaya_2026_Chronology_Protection_via_Scalar_Quasiresonance.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1140/epjc/s10052-026-15299-7",
+          "target": "https://doi.org/10.1140/epjc/s10052-026-15299-7",
+          "kind": "external",
+          "paperId": "25_senjaya_2026_chronology_protection_via_scalar_quasiresonance",
+          "localTarget": "/workspace/papers/25_Senjaya_2026_Chronology_Protection_via_Scalar_Quasiresonance.pdf"
+        },
+        {
+          "source": "https://inspirehep.net/files/83edbe2c44595f5fb99df75de9ec999e",
+          "target": "https://inspirehep.net/files/83edbe2c44595f5fb99df75de9ec999e",
+          "kind": "external",
+          "paperId": "25_senjaya_2026_chronology_protection_via_scalar_quasiresonance",
+          "localTarget": "/workspace/papers/25_Senjaya_2026_Chronology_Protection_via_Scalar_Quasiresonance.pdf"
+        },
+        {
+          "source": "26_Tomasevic_2023_On_the_Inaccessibility_of_Time_Machines.pdf",
+          "target": "/workspace/papers/26_Tomasevic_2023_On_the_Inaccessibility_of_Time_Machines.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.3390/universe9040159",
+          "target": "https://doi.org/10.3390/universe9040159",
+          "kind": "external",
+          "paperId": "26_tomasevic_2023_on_the_inaccessibility_of_time_machines",
+          "localTarget": "/workspace/papers/26_Tomasevic_2023_On_the_Inaccessibility_of_Time_Machines.pdf"
+        },
+        {
+          "source": "https://inspirehep.net/files/831ad8fac6e502ac6acffe5b571dab7c",
+          "target": "https://inspirehep.net/files/831ad8fac6e502ac6acffe5b571dab7c",
+          "kind": "external",
+          "paperId": "26_tomasevic_2023_on_the_inaccessibility_of_time_machines",
+          "localTarget": "/workspace/papers/26_Tomasevic_2023_On_the_Inaccessibility_of_Time_Machines.pdf"
+        },
+        {
+          "source": "27_Sarbach_Zannias_2012_Propagation_of_Particles_and_Fields_in_Wormhole_Geometries.pdf",
+          "target": "/workspace/papers/27_Sarbach_Zannias_2012_Propagation_of_Particles_and_Fields_in_Wormhole_Geometries.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://arxiv.org/abs/1204.3977v1",
+          "target": "https://arxiv.org/abs/1204.3977v1",
+          "kind": "external",
+          "paperId": "27_sarbach_zannias_2012_propagation_of_particles_and_fields_in_wormhole_geometries",
+          "localTarget": "/workspace/papers/27_Sarbach_Zannias_2012_Propagation_of_Particles_and_Fields_in_Wormhole_Geometries.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/1204.3977v1",
+          "target": "https://arxiv.org/pdf/1204.3977v1",
+          "kind": "external",
+          "paperId": "27_sarbach_zannias_2012_propagation_of_particles_and_fields_in_wormhole_geometries",
+          "localTarget": "/workspace/papers/27_Sarbach_Zannias_2012_Propagation_of_Particles_and_Fields_in_Wormhole_Geometries.pdf"
+        },
+        {
+          "source": "28_Ismail_Mattingly_2026_Metric_Affine_Dynamical_Chronology_Protection.pdf",
+          "target": "/workspace/papers/28_Ismail_Mattingly_2026_Metric_Affine_Dynamical_Chronology_Protection.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/gjpb-rhzd",
+          "target": "https://doi.org/10.1103/gjpb-rhzd",
+          "kind": "external",
+          "paperId": "28_ismail_mattingly_2026_metric_affine_dynamical_chronology_protection",
+          "localTarget": "/workspace/papers/28_Ismail_Mattingly_2026_Metric_Affine_Dynamical_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/2604.08511v3",
+          "target": "https://arxiv.org/pdf/2604.08511v3",
+          "kind": "external",
+          "paperId": "28_ismail_mattingly_2026_metric_affine_dynamical_chronology_protection",
+          "localTarget": "/workspace/papers/28_Ismail_Mattingly_2026_Metric_Affine_Dynamical_Chronology_Protection.pdf"
+        },
+        {
+          "source": "29_Terno_2022_Inaccessibility_of_Traversable_Wormholes.pdf",
+          "target": "/workspace/papers/29_Terno_2022_Inaccessibility_of_Traversable_Wormholes.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.106.044035",
+          "target": "https://doi.org/10.1103/PhysRevD.106.044035",
+          "kind": "external",
+          "paperId": "29_terno_2022_inaccessibility_of_traversable_wormholes",
+          "localTarget": "/workspace/papers/29_Terno_2022_Inaccessibility_of_Traversable_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/pdf/2203.03770v2",
+          "target": "https://arxiv.org/pdf/2203.03770v2",
+          "kind": "external",
+          "paperId": "29_terno_2022_inaccessibility_of_traversable_wormholes",
+          "localTarget": "/workspace/papers/29_Terno_2022_Inaccessibility_of_Traversable_Wormholes.pdf"
+        },
+        {
+          "source": "30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf",
+          "target": "/workspace/papers/30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "https://doi.org/10.5281/zenodo.23917339",
+          "target": "https://doi.org/10.5281/zenodo.23917339",
+          "kind": "external",
+          "paperId": "30_maeda_2026_driven_quantum_wormhole_preprint",
+          "localTarget": "/workspace/papers/30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf"
+        },
+        {
+          "source": "https://zenodo.org/records/23917339/files/tokimori-v1.0.pdf?download=1",
+          "target": "https://zenodo.org/records/23917339/files/tokimori-v1.0.pdf?download=1",
+          "kind": "external",
+          "paperId": "30_maeda_2026_driven_quantum_wormhole_preprint",
+          "localTarget": "/workspace/papers/30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1119/1.15620",
+          "target": "https://doi.org/10.1119/1.15620",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "misner_probe",
+      "title": "CHRONOS-X — จากเส้นรังสีถึงสนามทดสอบใน Misner–AdS₃",
+      "path": "/workspace/docs/MISNER_PROBE.md",
+      "bytes": 14039,
+      "sha256": "4abbbf915251679891f33b559fd22b2888572f860f5041912393ab2144f38b3d",
+      "links": [
+        {
+          "source": "https://arxiv.org/html/2109.03611v2",
+          "target": "https://arxiv.org/html/2109.03611v2",
+          "kind": "external",
+          "paperId": "13_emparan_tomasevic_2022_quantum_chronology_backreaction",
+          "localTarget": "/workspace/papers/13_Emparan_Tomasevic_2022_Quantum_Chronology_Backreaction.pdf"
+        },
+        {
+          "source": "MISNER_PHASE.md",
+          "target": "/workspace/docs/MISNER_PHASE.md",
+          "kind": "local"
+        },
+        {
+          "source": "MISNER_SCALING.md",
+          "target": "/workspace/docs/MISNER_SCALING.md",
+          "kind": "local"
+        },
+        {
+          "source": "results/misner_probe_summary.json",
+          "target": "/workspace/results/misner_probe_summary.json",
+          "kind": "local"
+        },
+        {
+          "source": "results/misner_probe_packet.csv",
+          "target": "/workspace/results/misner_probe_packet.csv",
+          "kind": "local"
+        },
+        {
+          "source": "https://arxiv.org/abs/1806.08617",
+          "target": "https://arxiv.org/abs/1806.08617",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2408.08010",
+          "target": "https://arxiv.org/abs/2408.08010",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "physical_route_gates",
+      "title": "CHRONOS-X · เกณฑ์คัดเส้นทางที่อาจส่งข้อมูลย้อนสู่อดีตได้จริง",
+      "path": "/workspace/docs/PHYSICAL_ROUTE_GATES.md",
+      "bytes": 22579,
+      "sha256": "e31ad524c282963b03d107c0648e5ec14c35404c7ecf8fda26f3e37f169b2542",
+      "links": [
+        {
+          "source": "https://arxiv.org/html/2305.03887",
+          "target": "https://arxiv.org/html/2305.03887",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1016/j.physletb.2016.07.012",
+          "target": "https://doi.org/10.1016/j.physletb.2016.07.012",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1016/0550-3213(88)90370-7",
+          "target": "https://doi.org/10.1016/0550-3213(88)90370-7",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9806090",
+          "target": "https://arxiv.org/abs/gr-qc/9806090",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.39.1084",
+          "target": "https://doi.org/10.1103/PhysRevD.39.1084",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.37.2086",
+          "target": "https://doi.org/10.1103/PhysRevD.37.2086",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/html/1807.04726v3#S5.SS5",
+          "target": "https://arxiv.org/html/1807.04726v3#S5.SS5",
+          "kind": "external",
+          "paperId": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+          "localTarget": "/workspace/papers/12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf"
+        },
+        {
+          "source": "https://doi.org/10.5281/zenodo.23917339",
+          "target": "https://doi.org/10.5281/zenodo.23917339",
+          "kind": "external",
+          "paperId": "30_maeda_2026_driven_quantum_wormhole_preprint",
+          "localTarget": "/workspace/papers/30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf"
+        },
+        {
+          "source": "../PAPER/30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf",
+          "target": "/workspace/papers/30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf",
+          "kind": "local"
+        },
+        {
+          "source": "results/maeda_round_trip_replay.json",
+          "target": "/workspace/results/maeda_round_trip_replay.json",
+          "kind": "local"
+        },
+        {
+          "source": "https://arxiv.org/html/1807.04726v3",
+          "target": "https://arxiv.org/html/1807.04726v3",
+          "kind": "external",
+          "paperId": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+          "localTarget": "/workspace/papers/12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/html/1908.03273",
+          "target": "https://arxiv.org/html/1908.03273",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/RevModPhys.21.447",
+          "target": "https://doi.org/10.1103/RevModPhys.21.447",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.9.2203",
+          "target": "https://doi.org/10.1103/PhysRevD.9.2203",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9404065",
+          "target": "https://arxiv.org/abs/gr-qc/9404065",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2610.29941",
+          "target": "https://arxiv.org/abs/2610.29941",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/1gmk-3zdq",
+          "target": "https://doi.org/10.1103/1gmk-3zdq",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2105.03079",
+          "target": "https://arxiv.org/abs/2105.03079",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2405.02709",
+          "target": "https://arxiv.org/abs/2405.02709",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1007/JHEP12(2017)151",
+          "target": "https://doi.org/10.1007/JHEP12(2017)151",
+          "kind": "external",
+          "paperId": "11_gao_jafferis_wall_2017_traversable_ads_wormholes",
+          "localTarget": "/workspace/papers/11_Gao_Jafferis_Wall_2017_Traversable_AdS_Wormholes.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.84.025007",
+          "target": "https://doi.org/10.1103/PhysRevD.84.025007",
+          "kind": "external",
+          "paperId": "15_lloyd_et_al_2011_quantum_postselected_teleportation",
+          "localTarget": "/workspace/papers/15_Lloyd_et_al_2011_Quantum_Postselected_Teleportation.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1103/tm83-sxpm",
+          "target": "https://doi.org/10.1103/tm83-sxpm",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1038/s41586-022-05424-3",
+          "target": "https://doi.org/10.1038/s41586-022-05424-3",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1038/s41586-025-08939-7",
+          "target": "https://doi.org/10.1038/s41586-025-08939-7",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9305017",
+          "target": "https://arxiv.org/abs/gr-qc/9305017",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/0705.3193",
+          "target": "https://arxiv.org/abs/0705.3193",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9603012",
+          "target": "https://arxiv.org/abs/gr-qc/9603012",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/2604.08511",
+          "target": "https://arxiv.org/abs/2604.08511",
+          "kind": "external",
+          "paperId": "28_ismail_mattingly_2026_metric_affine_dynamical_chronology_protection",
+          "localTarget": "/workspace/papers/28_Ismail_Mattingly_2026_Metric_Affine_Dynamical_Chronology_Protection.pdf"
+        },
+        {
+          "source": "https://doi.org/10.1038/s41566-020-0619-8",
+          "target": "https://doi.org/10.1038/s41566-020-0619-8",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevApplied.21.L061001",
+          "target": "https://doi.org/10.1103/PhysRevApplied.21.L061001",
+          "kind": "external"
+        },
+        {
+          "source": "results/ring_core_gate.json",
+          "target": "/workspace/results/ring_core_gate.json",
+          "kind": "local"
+        },
+        {
+          "source": "results/ring_core_gate_mesh.csv",
+          "target": "/workspace/results/ring_core_gate_mesh.csv",
+          "kind": "local"
+        },
+        {
+          "source": "results/mmp_static_gate.json",
+          "target": "/workspace/results/mmp_static_gate.json",
+          "kind": "local"
+        },
+        {
+          "source": "RESEARCH.md",
+          "target": "/workspace/docs/RESEARCH.md",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "driven_clock_gate",
+      "title": "CHRONOS-X · เวลาวนกลับบนนาฬิกาภายนอกและขอบความเค้นของสนาม",
+      "path": "/workspace/docs/DRIVEN_CLOCK_GATE.md",
+      "bytes": 14163,
+      "sha256": "c2711d155ef679b0ca497fe57a47834cf7fa7f1e70dda17fbffc14df20e8f800",
+      "links": [
+        {
+          "source": "https://doi.org/10.5281/zenodo.23917339",
+          "target": "https://doi.org/10.5281/zenodo.23917339",
+          "kind": "external",
+          "paperId": "30_maeda_2026_driven_quantum_wormhole_preprint",
+          "localTarget": "/workspace/papers/30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf"
+        },
+        {
+          "source": "chronos_next_drive/UND_DRIVE_SPECTRUM.md",
+          "target": null,
+          "kind": "not-copied"
+        },
+        {
+          "source": "https://arxiv.org/abs/math-ph/0412028",
+          "target": "https://arxiv.org/abs/math-ph/0412028",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/hep-th/9703045",
+          "target": "https://arxiv.org/abs/hep-th/9703045",
+          "kind": "external"
+        },
+        {
+          "source": "chronos_next_drive/PRIMARY_DRIVE_RESEARCH.md",
+          "target": null,
+          "kind": "not-copied"
+        },
+        {
+          "source": "https://doi.org/10.1088/1361-6382/ab56e4",
+          "target": "https://doi.org/10.1088/1361-6382/ab56e4",
+          "kind": "external"
+        },
+        {
+          "source": "chronos_next_drive/FINITE_SIGNAL_FGM.md",
+          "target": null,
+          "kind": "not-copied"
+        },
+        {
+          "source": "results/abel_clearance.json",
+          "target": "/workspace/results/abel_clearance.json",
+          "kind": "local"
+        }
+      ]
+    },
+    {
+      "id": "fkz_finite_core",
+      "title": "FKZ finite core: ข้อจำกัดของแหล่งกำเนิดและการทดสอบพัลส์",
+      "path": "/workspace/docs/FKZ_FINITE_CORE.md",
+      "bytes": 19318,
+      "sha256": "197355200657a7b423bb7c7ba1c5a0932fd7843852467b8c2203948f1252d766",
+      "links": [
+        {
+          "source": "https://doi.org/10.1063/1.530850",
+          "target": "https://doi.org/10.1063/1.530850",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9910060",
+          "target": "https://arxiv.org/abs/gr-qc/9910060",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/math-ph/0602042",
+          "target": "https://arxiv.org/abs/math-ph/0602042",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/0702056",
+          "target": "https://arxiv.org/abs/gr-qc/0702056",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1016/j.physletb.2016.07.012",
+          "target": "https://doi.org/10.1016/j.physletb.2016.07.012",
+          "kind": "external"
+        },
+        {
+          "source": "https://doi.org/10.1103/PhysRevD.108.024034",
+          "target": "https://doi.org/10.1103/PhysRevD.108.024034",
+          "kind": "external",
+          "paperId": "17_frolov_krtous_zelnikov_2023_ring_wormholes_time_machines",
+          "localTarget": "/workspace/papers/17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf"
+        },
+        {
+          "source": "PHYSICAL_ROUTE_GATES.md",
+          "target": "/workspace/docs/PHYSICAL_ROUTE_GATES.md",
+          "kind": "local"
+        },
+        {
+          "source": "https://arxiv.org/html/2605.27600v3#S4",
+          "target": "https://arxiv.org/html/2605.27600v3#S4",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/html/2602.19975v2",
+          "target": "https://arxiv.org/html/2602.19975v2",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/abs/2609.26901",
+          "target": "https://arxiv.org/abs/2609.26901",
+          "kind": "external"
+        },
+        {
+          "source": "https://arxiv.org/html/1807.04726v3",
+          "target": "https://arxiv.org/html/1807.04726v3",
+          "kind": "external",
+          "paperId": "12_maldacena_milekhin_popov_2023_four_dimensional_wormholes",
+          "localTarget": "/workspace/papers/12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf"
+        },
+        {
+          "source": "https://arxiv.org/abs/gr-qc/9603012",
+          "target": "https://arxiv.org/abs/gr-qc/9603012",
+          "kind": "external",
+          "paperId": "05_kay_radzikowski_wald_1997_compact_cauchy_horizon",
+          "localTarget": "/workspace/papers/05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf"
+        },
+        {
+          "source": "results/fkz_finite_core.json",
+          "target": "/workspace/results/fkz_finite_core.json",
+          "kind": "local"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "summary",
+      "title": "Experiment summary",
+      "format": "json",
+      "path": "/workspace/results/summary.json",
+      "bytes": 16635,
+      "sha256": "099794091f7cdcb1dad89ead463e894cc6301765cc06a8cb0dca62bdb62869da"
+    },
+    {
+      "id": "event_order",
+      "title": "Observer-clock event ordering",
+      "format": "json",
+      "path": "/workspace/results/event_order.json",
+      "bytes": 2200,
+      "sha256": "4f5c32916c335fceb91c945043162e30b58bc58457939fc8fb2dc3720b0c59ec"
+    },
+    {
+      "id": "ellis_kg",
+      "title": "Ellis test-field audit",
+      "format": "json",
+      "path": "/workspace/results/ellis_kg.json",
+      "bytes": 4772,
+      "sha256": "8949cfa1ed5e06177f87785fcc2a18574fda9d96e837f5cf10acc85b2ac14c86"
+    },
+    {
+      "id": "misner_summary",
+      "title": "Misner phase summary",
+      "format": "json",
+      "path": "/workspace/results/misner_summary.json",
+      "bytes": 14979,
+      "sha256": "380bddb252182a0e1ba603de9b629743e15460f724190883d7879fd7846d1fec"
+    },
+    {
+      "id": "aperture",
+      "title": "Finite-aperture sweep",
+      "format": "csv",
+      "path": "/workspace/results/aperture.csv",
+      "bytes": 3809,
+      "sha256": "214c72d913c0f3f5a8254568ef1265e071b262db71a0d8f02862a6e60ffb547f"
+    },
+    {
+      "id": "exploratory_pareto",
+      "title": "Exploratory Pareto sweep",
+      "format": "csv",
+      "path": "/workspace/results/exploratory_pareto.csv",
+      "bytes": 205987,
+      "sha256": "9083a0a39d91efeb4e992123b45807c1efb2cd8f0c83130cc2732798720fb0e9"
+    },
+    {
+      "id": "fixed_pareto",
+      "title": "Fixed-parameter Pareto sweep",
+      "format": "csv",
+      "path": "/workspace/results/fixed_pareto.csv",
+      "bytes": 39676,
+      "sha256": "cf501b77f8d6564138365395be14c786975c1ebf3b52e47799360096df5da564"
+    },
+    {
+      "id": "lhs",
+      "title": "Latin hypercube sweep",
+      "format": "csv",
+      "path": "/workspace/results/lhs.csv",
+      "bytes": 2662067,
+      "sha256": "6530b78a6d7683c17f83829cfcae941dddb97f4238328a3bcfe72397696b3681"
+    },
+    {
+      "id": "local_lhs",
+      "title": "Local Latin hypercube sweep",
+      "format": "csv",
+      "path": "/workspace/results/local_lhs.csv",
+      "bytes": 2585291,
+      "sha256": "7a293220bde606d34bcd895d7a204d4db75aa50708afb4f69dbd4d182f6141fa"
+    },
+    {
+      "id": "misner_phase",
+      "title": "Misner phase sweep",
+      "format": "csv",
+      "path": "/workspace/results/misner_phase.csv",
+      "bytes": 47686,
+      "sha256": "3f5308bb29024ec7803180d183cd0bc70770e6413f75426259e2cab0410dcebc"
+    },
+    {
+      "id": "misner_scaling",
+      "title": "Misner near-boundary scaling",
+      "format": "csv",
+      "path": "/workspace/results/misner_scaling.csv",
+      "bytes": 7415,
+      "sha256": "7e39cf74949d265f1fc5df03c14aa7ba0463e1531fedb2d4ff40d0f0ac7aa62e"
+    },
+    {
+      "id": "misner_thresholds",
+      "title": "Misner phase thresholds",
+      "format": "csv",
+      "path": "/workspace/results/misner_thresholds.csv",
+      "bytes": 3260,
+      "sha256": "d039426a1ffdd2b62cfde3c6ad09465db4c90af25c71fc540eb2c14f665aed0e"
+    },
+    {
+      "id": "shell_latency_pareto",
+      "title": "Shell-latency Pareto sweep",
+      "format": "csv",
+      "path": "/workspace/results/shell_latency_pareto.csv",
+      "bytes": 52390,
+      "sha256": "e587f9df2524257d874fcb4eb386631045ef0bf0df5fb8608833709243369f5f"
+    },
+    {
+      "id": "sweep",
+      "title": "Baseline parameter sweep",
+      "format": "csv",
+      "path": "/workspace/results/sweep.csv",
+      "bytes": 3487686,
+      "sha256": "5ede83686883ccdba3024d93d540076608f9f6c3fbf2ccb8f188e5cc0fe72b91"
+    },
+    {
+      "id": "dashboard",
+      "title": "Experiment dashboard",
+      "format": "png",
+      "path": "/workspace/results/dashboard.png",
+      "bytes": 451540,
+      "sha256": "172301ce831133f40421c54e84638072d4c8051ba5fe80405a4d4f36ce75b181"
+    },
+    {
+      "id": "phase-dashboard",
+      "title": "Phase dashboard",
+      "format": "png",
+      "path": "/workspace/results/phase-dashboard.png",
+      "bytes": 264502,
+      "sha256": "459887cff1ec0b40c309801739e46679990e3521964f4af5e85f6c0bf51895a2"
+    },
+    {
+      "id": "verification",
+      "title": "Original verification log",
+      "format": "txt",
+      "path": "/workspace/results/verification.txt",
+      "bytes": 12244,
+      "sha256": "0b523e368c942454c5350ba9f1d8730f46969551c2673ca447ded873d84fbd0a"
+    },
+    {
+      "id": "misner_probe_summary",
+      "title": "Misner test-field probe summary",
+      "format": "json",
+      "path": "/workspace/results/misner_probe_summary.json",
+      "bytes": 5812,
+      "sha256": "c6563061392674972a4b5786311eae8af6119af2f1023c71e0d85bc4f773e796"
+    },
+    {
+      "id": "misner_probe_packet",
+      "title": "Misner test-field wave packet",
+      "format": "csv",
+      "path": "/workspace/results/misner_probe_packet.csv",
+      "bytes": 10259,
+      "sha256": "25c353579aaa38dcb49eb8d45076bb64901fc2f00dffcfb58213b4bdf5c28914"
+    },
+    {
+      "id": "ring_core_gate",
+      "title": "Physical source gate: FKZ ring",
+      "format": "json",
+      "path": "/workspace/results/ring_core_gate.json",
+      "bytes": 31320,
+      "sha256": "cfd5c2307017d10b4fc45a32664e27e2636254b12be6a7737ec546a384a51253"
+    },
+    {
+      "id": "ring_core_gate_mesh",
+      "title": "Physical source gate: ring numerical checks",
+      "format": "csv",
+      "path": "/workspace/results/ring_core_gate_mesh.csv",
+      "bytes": 4092,
+      "sha256": "cd424c8b1dc00970e6aa7a0e7b03e040f8fa7253798471d8623bc8d97333a9de"
+    },
+    {
+      "id": "mmp_static_gate",
+      "title": "MMP static optical flight reproduction",
+      "format": "json",
+      "path": "/workspace/results/mmp_static_gate.json",
+      "bytes": 6739,
+      "sha256": "7bab1c8e4d4ccad199745a981f16ecd4ef2a949a94b66e415532701146506f47"
+    },
+    {
+      "id": "clock_ptb_reanalysis",
+      "title": "PTB empirical differential-clock reference",
+      "format": "txt",
+      "path": "/workspace/results/clock_ptb_reanalysis.txt",
+      "bytes": 890,
+      "sha256": "759a33151820aa8ba67e6e3117a11169aaee73f6c7544cf8c2b64b4e4673df1b"
+    },
+    {
+      "id": "maeda_round_trip_replay",
+      "title": "Maeda driven mouth archive reanalysis",
+      "format": "json",
+      "path": "/workspace/results/maeda_round_trip_replay.json",
+      "bytes": 1331,
+      "sha256": "91d7a653fd4ae1bcf35a37cd62cb321790ab30bd71905117aeaabb3f095c05ae"
+    },
+    {
+      "id": "abel_clearance",
+      "title": "Affine exterior comparison and Abel-vacuum stress gate",
+      "format": "json",
+      "path": "/workspace/results/abel_clearance.json",
+      "bytes": 7916,
+      "sha256": "5912bf063b64238a214d195e1b5a88468d4c2b603b6dff29d92668735c1a54e8"
+    },
+    {
+      "id": "fkz_finite_core",
+      "title": "FKZ finite core, matter obstruction and Maxwell benchmark",
+      "format": "json",
+      "path": "/workspace/results/fkz_finite_core.json",
+      "bytes": 2363,
+      "sha256": "e7695c773e5c46ea89f06d2b599249ad7cae6e609277853fc990003035eff80a"
+    }
+  ]
+}

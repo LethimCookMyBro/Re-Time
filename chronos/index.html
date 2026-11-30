@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHRONOS · Causality Lab</title><meta name="description" content="Interactive computational lab for a two-mouth wormhole chronology benchmark.">
+<link rel="stylesheet" href="style.css"><script defer src="model.js"></script><script defer src="app.js"></script><script defer src="aperture.js"></script><script defer src="phase-data.js"></script><script defer src="phase-view.js"></script></head>
+<body>
+<a class="skip" href="#main">ข้ามไปเนื้อหาหลัก</a>
+<header class="bar"><a class="brand" href="#top"><span class="mark" aria-hidden="true">◉</span> CHRONOS <small>CAUSALITY LAB</small></a><nav aria-label="ส่วนงาน"><a href="#lab">Simulator</a><a href="#gates">Physics</a><a href="#discovery">Discovery</a><a href="#aperture">Aperture</a><a href="#phase-study">Phase</a></nav><span class="run"><i></i> OFFLINE · RESEARCH BUILD</span></header>
+<main id="main">
+<section class="hero" id="top">
+<div class="intro"><p class="eyebrow"><span>01</span> / SPACETIME EXPERIMENT</p><h1>กลับมาถึง<br><em>ก่อนออกเดินทาง</em></h1><p>หักเวลาข้ามคอกับเวลาเดินทางกลับออกจากความเหลื่อมของนาฬิกา แล้วดูว่าสองปากรูหนอนจะเชื่อมเหตุการณ์เป็นวงปิดได้เมื่อใด</p><div class="hero-actions"><a class="btn solid" href="#lab">เปิดโต๊ะทดลอง ↓</a><button id="reset" class="btn">คืนค่าเคส +13 s</button></div></div>
+<div class="score" id="score"><p class="eyebrow">01.1 · TEMPORAL BUDGET · MOUTH A</p><div class="big"><output id="budget" aria-live="polite">+13.00</output><small>s</small></div><div class="badge" id="routeStatus">เส้นทางปิดในแบบจำลอง</div><p id="scoreNote">กลับถึงปาก A ก่อนเหตุการณ์ออกเดินทาง</p><div class="divider"></div><p class="micro">KINEMATIC RESULT ONLY · รูหนอนมีอยู่ตามสมมติฐาน</p></div>
+</section>
+<section id="lab" class="section">
+<div class="section-head"><div><p class="eyebrow"><span>02</span> / EXPERIMENT DECK</p><h2>ห้องทดลองเส้นโลก</h2></div><p>ภายนอกแบน · x เป็น light-seconds · นาฬิกา A อ่าน 0 ที่เหตุการณ์ออก</p></div>
+<div class="lab-grid">
+<aside class="card controls" aria-label="พารามิเตอร์"><h3>พารามิเตอร์</h3><p class="micro">PREPARATION → TRAVERSE → RETURN</p><div id="sliders"></div>
+<label class="select-label" for="profile">โปรไฟล์การเดินทางของปาก A</label>
+<select id="profile"><option value="ideal">Coast benchmark · กลับทิศทันที</option><option value="bounded">Finite proper acceleration · ไป–กลับสมมาตร</option></select>
+<div id="accelControl" hidden></div>
+<details><summary>ขั้นสูง · แรงโน้มถ่วง / null delay / ช่วงจอดนิ่ง</summary><div id="advanced"></div><p class="fine">lapse ratio α = dτ_A/dτ_B ในช่วงจอดเทียบต่างศักย์ เป็นขั้นเตรียมแยกต่างหาก ไม่ใช่คำตอบ global metric</p></details>
+<dl class="mini"><div><dt>Clock offset Δ</dt><dd id="offset">90.00 s</dd></div><div><dt>Null envelope</dt><dd id="nullVal">+29.00 s</dd></div><div><dt>τ ผู้เดินทางเฉพาะขากลับ</dt><dd id="proper">45.00 s</dd></div></dl>
+</aside>
+<div class="card plotting">
+<div class="card-head"><div><p class="eyebrow">02.1 · MINKOWSKI EXTERIOR</p><h3>แผนภาพกาลอวกาศ</h3></div><button class="btn small" id="play">▶ เล่นเส้นทาง</button></div>
+<div class="canvas-wrap"><svg id="diagram" viewBox="0 0 800 480" role="img" aria-label="แผนภาพ Minkowski พร้อมปาก A, B, worldline และ light cone"></svg></div>
+<div class="legend"><span class="cyan">● A / B worldline</span><span class="violet">┈ คอ · คนละ chart</span><span class="amber">━ ขากลับภายนอก</span><span class="mint">┈ ขอบกรวยแสง</span></div>
+<div class="playbar"><label for="progress">ลำดับการเดินทาง</label><input id="progress" type="range" min="0" max="1000" value="0"><output id="stage">A · ออกเดินทาง</output></div>
+<div class="viewtools"><label for="cone">จุดยอดกรวยแสง</label> <select id="cone"><option value="exit">B · ออกจากคอ</option><option value="departure">A · ออกเดินทาง</option><option value="arrival">A · กลับถึง</option></select></div>
+</div>
+</div>
+<div class="card timeline">
+<div class="card-head"><div><p class="eyebrow">02.2 · TWO-MOUTH TIMELINE</p><h3>ปาก A และ B บนนาฬิกาภายนอกเดียวกัน</h3></div><span class="tag" id="threshold">ขอบเส้นทาง T = 192.50 s</span></div>
+<svg id="timeline" viewBox="0 0 900 205" role="img" aria-label="ไทม์ไลน์ปาก A และ B พร้อมเหตุการณ์ย้อนเวลา"></svg>
+<div class="events" id="eventCards"></div><p class="fine" id="setupNote"></p>
+</div>
+</section>
+<section id="gates" class="section">
+<div class="section-head"><div><p class="eyebrow"><span>03</span> / PHYSICAL GATES</p><h2>ผ่านสมการ ≠ ผ่านฟิสิกส์</h2></div><p>Schwarzschild thin shell แบบสมมาตร · static benchmark แยกจากเส้นทางด้านบน</p></div>
+<div class="gates-grid">
+<div class="card shell-controls"><h3>เรขาคณิตของคอ</h3><div id="shellControls"></div><p class="fine">x = GM/(ac²) · a คือรัศมีคอ · η = dp/dσ เป็นพารามิเตอร์ปิดสมการ ไม่ได้ยืนยันว่ามีสสารชนิดนี้</p></div>
+<div class="card gates"><p class="eyebrow">03.1 · MODEL DIAGNOSTICS</p><dl id="gateRows"></dl><p class="fine">ตัวแปรระยะคงที่ ± perturbation แบบรัศมีเท่านั้น ไม่ใช่เสถียรภาพเต็มระบบ ไม่รวม semiclassical backreaction หรือการยืนยัน global horizon</p></div>
+</div>
+</section>
+<section id="discovery" class="section">
+<div class="section-head"><div><p class="eyebrow"><span>04</span> / DISCOVERY ENGINE</p><h2>สำรวจขอบเขต ไม่ใช่แค่กรณีสวย ๆ</h2></div><p>กดบน heatmap เพื่อย้ายจุดทดลอง · เส้นทึบคือ H=0 · เส้นประคือ null envelope=0</p></div>
+<div class="discovery-grid">
+<div class="card heat"><div class="card-head"><div><p class="eyebrow">04.1 · PARAMETER SPACE</p><h3>เวลาเตรียม × ความเร็ว</h3></div><span class="tag">v/c, T</span></div><canvas id="heat" width="790" height="410" tabindex="0" role="img" aria-label="Heatmap งบเวลา ตาม v และ T ใช้ปุ่มลูกศรเพื่อปรับจุด"></canvas><div class="legend"><span class="amber">■ กลับมาช้า</span><span class="cyan">■ กลับมาก่อนออก</span><span>× จุดที่เลือก</span></div><p class="fine" id="heatNote"></p></div>
+<div class="card scan"><div class="card-head"><div><p class="eyebrow">04.2 · AUTOMATED SWEEP</p><h3>สแกนและแสดง Pareto</h3></div><button id="scan" class="btn small">สแกน 3,721 กรณี</button></div><div class="scan-metrics" id="scanMetrics" aria-live="polite"></div><svg id="pareto" viewBox="0 0 480 242" role="img" aria-label="Pareto frontier ระหว่างงบเวลากับพลังงานจลน์ต่อหน่วยมวล ณ T คงที่"></svg><p id="scanNote" class="fine">กราฟใช้ K/(mc²)=γ_peak−1 เป็นตัวชี้วัดพลังงานจลน์ของปากใน benchmark ไม่ใช่พลังงานสร้างรูหนอน</p><button class="btn small" id="export" disabled>ดาวน์โหลดข้อมูลสแกน JSON</button></div>
+</div>
+</section>
+<section id="aperture" class="section">
+<div class="section-head"><div><p class="eyebrow"><span>05</span> / FALSIFICATION BENCH</p><h2>เปลี่ยนแค่มุม ลูปกลับปิด</h2></div><p>เทียบกับระยะศูนย์กลางเดิม · finite-aperture toy transfer · ไม่ใช่ผลเฉลย GR</p></div>
+<div class="discovery-grid"><div class="card"><p class="eyebrow">05.1 · SPATIAL SECTION</p><h3>หมุนวิธีจับคู่จุดบนปาก</h3><svg id="apDiagram" viewBox="0 0 642 214" role="img" aria-label="ปากวงกลมสองด้านและคอร์ดกลับภายนอก"></svg></div>
+<div class="card"><p class="eyebrow">05.2 · COUNTEREXAMPLE TO CENTER DISTANCE</p>
+<div class="input-line"><label for="apAngle"><span>มุมจับคู่ φ</span><output id="apAngleOut" for="apAngle">0°</output></label><input type="range" id="apAngle" min="0" max="180" step=".1" value="0"></div>
+<div class="hero-actions"><button id="apAligned" class="btn small">คู่แนวเดิม 0°</button><button id="apFlipped" class="btn small">หันเข้าหากัน 180°</button></div>
+<div class="scan-metrics"><div><small>งบแบบจุด</small><strong>−3.00 s</strong></div><div><small>งบเมื่อมีผิว</small><strong id="apScore" aria-live="polite">−3.00 s</strong></div><div><small>ระยะขากลับ</small><strong id="apDistance">60.00 light-s</strong></div></div>
+<p class="fine">ตรึง Δ = 74 s, d = 2 s, L = 60 light-s, R = 2 light-s, u = 0.8c; ขอบเส้นทางที่ φ ≈ 73.74° สูตรสมมติให้เลือกทิศขาออกได้อิสระ <a href="APERTURE.md">ดูบทพิสูจน์และผลสแกน</a></p></div></div></section>
+
+<section id="phase-study" class="section">
+<div class="section-head"><div><p class="eyebrow"><span>06</span> / SAME-GEOMETRY CHECK</p><h2>เขตที่สัญญาณกลับมาทัน</h2></div><p>Misner–AdS₃ branch ที่มี backreaction จากงานตีพิมพ์ · <a href="MISNER_PHASE.md">ที่มาและผลคำนวณ</a></p></div>
+<div class="discovery-grid"><div class="card"><p class="eyebrow">06.1 · CRITICAL μ FOR THE n-TH ECHO</p>
+<svg id="phaseChart" viewBox="0 0 610 310" role="img" aria-label="เส้นวิกฤตตามรอบแสงและค่าความโค้ง"></svg>
+<div class="legend"><span class="cyan">━ ถึงขอบเอกฐานในคำตอบ</span><span class="mint">━ cut K = 10,000</span><span class="amber">━ cut K = 100</span></div><p class="fine" id="phaseFlag">เส้นประขาวคือ μ ที่เลือก · เมื่อ μ ต่ำกว่าจุด threshold รับ echo รอบนั้นได้ใน window ที่เลือก</p></div>
+<div class="card"><p class="eyebrow">06.2 · PROPER-CLOCK EVENTS</p>
+<div class="input-line"><label for="muPhase"><span>μ (จุดใน grid)</span><output id="muOut" for="muPhase"></output></label><input type="range" id="muPhase" min="0" max="60" step="1"></div>
+<div class="viewtools"><label for="curvatureCut">หน้าต่างที่ใช้สังเกต</label><select id="curvatureCut"><option value="">คำตอบถึง singular endpoint</option><option value="10000.0">diagnostic K &lt; 10,000</option><option value="100.0">diagnostic K &lt; 100</option></select></div>
+<div class="scan-metrics"><div><small>รอบที่รับทัน</small><strong id="echoCount"></strong></div><div><small>Angular reach</small><strong id="echoAngle"></strong></div><div><small>Chronology race</small><strong>M ไม่นิยาม</strong></div></div>
+<p class="fine" id="phaseExample"></p><p class="fine" id="phaseScaling"></p><p class="fine">แสงที่วิ่งวนกลับมาถึงในอนาคตไม่ใช่ CTC. Cut เป็นตัวคัดช่วงความโค้งเพื่อทดสอบความไว ไม่ใช่เหตุการณ์คอพัง. <a href="PHASE_PROTOCOL.md">เกณฑ์ M</a> · <a href="MISNER_SCALING.md">อนุพันธ์ scaling</a></p></div></div>
+<div class="card timeline"><p class="eyebrow">06.3 · PUBLISHED EQUATION AUDIT</p><h3 id="ellisFlag">ทดสอบ Eq. (41) ของ Senjaya</h3><p class="fine">กิ่ง polynomial ที่ให้ความถี่จินตภาพไม่ทำให้สมการที่ตีพิมพ์เป็นศูนย์เมื่อแทนกลับ. ไม่ใช่ข้อสรุปว่ารูหนอนที่มีพลวัตเสถียร. <a href="ELLIS_KG_AUDIT.md">ดูหลักฐานและโค้ดตรวจ</a></p></div>
+</section>
+
+<footer><span class="brand">◉ CHRONOS</span><span>กรอบทดลองบนคอมพิวเตอร์ · ไม่ใช่หลักฐานการย้อนเวลาจริง</span><div><a href="RESEARCH.md">Research &amp; derivation</a><a href="EXPERIMENTS.md">Experiments</a><a href="results/summary.json">Batch data</a><a href="README.md">Reproduce</a></div></footer>
+<noscript>เปิด JavaScript เพื่อใช้แผนภาพและคำนวณจากพารามิเตอร์</noscript>
+</main>
+</body></html>

@@ -1,0 +1,294 @@
+{
+  "model_scope": "axisymmetric test scalar, even in z, finite boxes, not full matter/receiver",
+  "outer_smears": {
+    "source_center_r_z": [
+      1.99,
+      0
+    ],
+    "detector_center_r_abs_z": [
+      1.99,
+      0.22
+    ],
+    "radius": 0.11,
+    "profile_normalizations": "L2(w d3x) norm 1 each"
+  },
+  "flat_control": {
+    "state": "FLAT_NO_NEGATIVE_W",
+    "compact_negative_cells": 0
+  },
+  "fermi": {
+    "wide": {
+      "a_b": [
+        0.068,
+        0.4
+      ],
+      "spectrum": [
+        {
+          "state": "FINITE_BOX_FIRST_CROSSING",
+          "n_inside_2p2": 40,
+          "box_R": 4.0,
+          "axis_halfplane_shape": [
+            55,
+            55
+          ],
+          "kappa_R_over_c": 1.3655635518455176,
+          "growth_time_c_over_R": 0.7322983969867461,
+          "bracket": [
+            1.3655635386933676,
+            1.3655635649976676
+          ],
+          "compact_operator_residual": 6.823428585683542e-10,
+          "eigen_eq_rel_residual": 1.6345793133353095e-08,
+          "mode_norm_L2_weight": 1.0,
+          "dH_dk_mode": -14.124400332437567,
+          "source_mode_overlap": 0.012590927920575637,
+          "detector_mode_overlap": 0.017293599462210908,
+          "response_residue": 1.541605018203456e-05
+        },
+        {
+          "state": "FINITE_BOX_FIRST_CROSSING",
+          "n_inside_2p2": 80,
+          "box_R": 6.0,
+          "axis_halfplane_shape": [
+            106,
+            106
+          ],
+          "kappa_R_over_c": 1.3666702263520265,
+          "growth_time_c_over_R": 0.7317054112382634,
+          "bracket": [
+            1.3666702131998767,
+            1.3666702395041765
+          ],
+          "compact_operator_residual": 9.054558114408671e-10,
+          "eigen_eq_rel_residual": 1.0223747727064554e-08,
+          "mode_norm_L2_weight": 1.0000000000000002,
+          "dH_dk_mode": -14.130270550275336,
+          "source_mode_overlap": 0.01266180552743084,
+          "detector_mode_overlap": 0.017407974150768463,
+          "response_residue": 1.559887919621457e-05
+        },
+        {
+          "state": "FINITE_BOX_FIRST_CROSSING",
+          "n_inside_2p2": 140,
+          "box_R": 6.0,
+          "axis_halfplane_shape": [
+            171,
+            171
+          ],
+          "kappa_R_over_c": 1.366971857759284,
+          "growth_time_c_over_R": 0.7315439555860223,
+          "bracket": [
+            1.3669718446071342,
+            1.366971870911434
+          ],
+          "compact_operator_residual": 6.518188732282012e-10,
+          "eigen_eq_rel_residual": 7.625746775365352e-10,
+          "mode_norm_L2_weight": 1.0,
+          "dH_dk_mode": -14.13224811044991,
+          "source_mode_overlap": 0.012639593367231536,
+          "detector_mode_overlap": 0.01738456566625394,
+          "response_residue": 1.554839960139852e-05
+        },
+        {
+          "state": "FINITE_BOX_FIRST_CROSSING",
+          "n_inside_2p2": 140,
+          "box_R": 10.0,
+          "axis_halfplane_shape": [
+            177,
+            177
+          ],
+          "kappa_R_over_c": 1.3669718051506843,
+          "growth_time_c_over_R": 0.7315439837398605,
+          "bracket": [
+            1.3669717919985342,
+            1.3669718183028343
+          ],
+          "compact_operator_residual": 6.85324833792746e-10,
+          "eigen_eq_rel_residual": 1.2833270408765792e-08,
+          "mode_norm_L2_weight": 0.9999999999999999,
+          "dH_dk_mode": -14.132218908734215,
+          "source_mode_overlap": 0.012639751710850907,
+          "detector_mode_overlap": 0.017384785782038715,
+          "response_residue": 1.5548823383672158e-05,
+          "forced_probe_below_first_pole": [
+            {
+              "laplace_s": 1.3533020870991774,
+              "pole_scaled_transfer": 0.00012641664861236102,
+              "cg_iterations": 628
+            },
+            {
+              "laplace_s": 1.3656048333455335,
+              "pole_scaled_transfer": 2.6566050726411684e-05,
+              "cg_iterations": 667
+            },
+            {
+              "laplace_s": 1.3668351079701693,
+              "pole_scaled_transfer": 1.6648768493580364e-05,
+              "cg_iterations": 713
+            },
+            {
+              "laplace_s": 1.3669444657145813,
+              "pole_scaled_transfer": 1.5763533378946626e-05,
+              "cg_iterations": 742
+            }
+          ]
+        }
+      ],
+      "projected_pulse_differences": [
+        {
+          "T": -4.0,
+          "future_and_past_bounded_delta_Q": 2.005479711580002e-05,
+          "zero_before_source_delta_Q": 0.0
+        },
+        {
+          "T": -1.0,
+          "future_and_past_bounded_delta_Q": 0.0012112204882871868,
+          "zero_before_source_delta_Q": 0.0
+        },
+        {
+          "T": -0.25,
+          "future_and_past_bounded_delta_Q": 0.003376559774982393,
+          "zero_before_source_delta_Q": 0.0
+        },
+        {
+          "T": 1.0,
+          "future_and_past_bounded_delta_Q": 0.004752165098473199,
+          "zero_before_source_delta_Q": -0.01389272519320442
+        },
+        {
+          "T": 2.0,
+          "future_and_past_bounded_delta_Q": 0.0012112204882871868,
+          "zero_before_source_delta_Q": -0.0719411062480847
+        },
+        {
+          "T": 4.0,
+          "future_and_past_bounded_delta_Q": 7.868402807934406e-05,
+          "zero_before_source_delta_Q": -1.1259897071278149
+        }
+      ]
+    },
+    "published": {
+      "a_b": [
+        0.09,
+        10.0
+      ],
+      "spectrum": [
+        {
+          "state": "FINITE_BOX_FIRST_CROSSING",
+          "n_inside_2p2": 60,
+          "box_R": 4.0,
+          "axis_halfplane_shape": [
+            78,
+            78
+          ],
+          "kappa_R_over_c": 31.222327909490346,
+          "growth_time_c_over_R": 0.032028361334839474,
+          "bracket": [
+            31.22232757706643,
+            31.22232824191426
+          ],
+          "compact_operator_residual": 4.967713427862033e-10,
+          "eigen_eq_rel_residual": 2.5542004747834978e-09,
+          "mode_norm_L2_weight": 1.0000000000000002,
+          "dH_dk_mode": -0.570213620564169,
+          "source_mode_overlap": 9.763445968378632e-07,
+          "detector_mode_overlap": 6.430898783098634e-07,
+          "response_residue": 1.101126499482304e-12
+        },
+        {
+          "state": "FINITE_BOX_FIRST_CROSSING",
+          "n_inside_2p2": 100,
+          "box_R": 4.0,
+          "axis_halfplane_shape": [
+            122,
+            122
+          ],
+          "kappa_R_over_c": 31.273984591245537,
+          "growth_time_c_over_R": 0.031975458614247956,
+          "bracket": [
+            31.273984258821624,
+            31.273984923669452
+          ],
+          "compact_operator_residual": 1.3827499699886073e-09,
+          "eigen_eq_rel_residual": 7.735303694825431e-09,
+          "mode_norm_L2_weight": 1.0000000000000002,
+          "dH_dk_mode": -0.5710228905440474,
+          "source_mode_overlap": 7.365511126198919e-07,
+          "detector_mode_overlap": 4.877940483946758e-07,
+          "response_residue": 6.29195878176e-13
+        },
+        {
+          "state": "FINITE_BOX_FIRST_CROSSING",
+          "n_inside_2p2": 180,
+          "box_R": 4.0,
+          "axis_halfplane_shape": [
+            206,
+            206
+          ],
+          "kappa_R_over_c": 31.293413439346914,
+          "growth_time_c_over_R": 0.03195560631115574,
+          "bracket": [
+            31.293413106922998,
+            31.29341377177083
+          ],
+          "compact_operator_residual": 1.1086613591261896e-09,
+          "eigen_eq_rel_residual": 6.636432210918953e-09,
+          "mode_norm_L2_weight": 1.0,
+          "dH_dk_mode": -0.5712388030548623,
+          "source_mode_overlap": 6.425030454863208e-07,
+          "detector_mode_overlap": 4.2708882354484856e-07,
+          "response_residue": 4.803698004289476e-13,
+          "forced_probe_below_first_pole": [
+            {
+              "laplace_s": 30.667545170559976,
+              "pole_scaled_transfer": 6.979081830233675e-06,
+              "cg_iterations": 189
+            },
+            {
+              "laplace_s": 30.980479304953445,
+              "pole_scaled_transfer": 3.328091664698398e-06,
+              "cg_iterations": 193
+            },
+            {
+              "laplace_s": 31.136946372150177,
+              "pole_scaled_transfer": 1.6252462284984464e-06,
+              "cg_iterations": 195
+            }
+          ]
+        }
+      ],
+      "projected_pulse_differences": [
+        {
+          "T": -4.0,
+          "future_and_past_bounded_delta_Q": 6.903057698771734e-67,
+          "zero_before_source_delta_Q": 0.0
+        },
+        {
+          "T": -1.0,
+          "future_and_past_bounded_delta_Q": 4.080485447130046e-26,
+          "zero_before_source_delta_Q": 0.0
+        },
+        {
+          "T": -0.25,
+          "future_and_past_bounded_delta_Q": 6.362523739620163e-16,
+          "zero_before_source_delta_Q": 0.0
+        },
+        {
+          "T": 1.0,
+          "future_and_past_bounded_delta_Q": 1.589529564243018e-12,
+          "zero_before_source_delta_Q": -61.91920712226995
+        },
+        {
+          "T": 2.0,
+          "future_and_past_bounded_delta_Q": 4.0804854471300457e-26,
+          "zero_before_source_delta_Q": -2412026990184750.5
+        },
+        {
+          "T": 4.0,
+          "future_and_past_bounded_delta_Q": 2.689046300505864e-53,
+          "zero_before_source_delta_Q": -3.6601233045642325e+42
+        }
+      ]
+    }
+  }
+}

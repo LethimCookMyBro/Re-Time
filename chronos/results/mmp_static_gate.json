@@ -1,0 +1,212 @@
+{
+  "source": "https://arxiv.org/html/1807.04726v3#S5.SS5",
+  "scope": "static MMP variational approximation, not a driven or formed wormhole",
+  "asymptotic_throat_over_exterior_chord": 2.347117859997745,
+  "asymptotic_fixed_flight_shift_floor": 3.347117859997745,
+  "full_grid": {
+    "24": [
+      {
+        "d0_over_d": 0,
+        "throat_over_d": 2.347117859995789,
+        "fixed_flight_shift_floor_over_d": 3.347117859995789,
+        "stationary_residual": 5.551115123125783e-17
+      },
+      {
+        "d0_over_d": 0.001,
+        "throat_over_d": 2.350674864312789,
+        "fixed_flight_shift_floor_over_d": 3.350674864312789,
+        "stationary_residual": -3.04118709382184e-17
+      },
+      {
+        "d0_over_d": 0.01,
+        "throat_over_d": 2.382367976888939,
+        "fixed_flight_shift_floor_over_d": 3.382367976888939,
+        "stationary_residual": -4.7271214720367993e-17
+      },
+      {
+        "d0_over_d": 0.1,
+        "throat_over_d": 2.6738339320952162,
+        "fixed_flight_shift_floor_over_d": 3.6738339320952162,
+        "stationary_residual": -1.0408340855860843e-17
+      },
+      {
+        "d0_over_d": 1,
+        "throat_over_d": 4.710376049394677,
+        "fixed_flight_shift_floor_over_d": 5.710376049394677,
+        "stationary_residual": 5.551115123125783e-17
+      },
+      {
+        "d0_over_d": 10,
+        "throat_over_d": 17.063676398229603,
+        "fixed_flight_shift_floor_over_d": 18.063676398229603,
+        "stationary_residual": -1.1102230246251565e-16
+      },
+      {
+        "d0_over_d": 100,
+        "throat_over_d": 113.18415633097942,
+        "fixed_flight_shift_floor_over_d": 114.18415633097942,
+        "stationary_residual": 1.1102230246251565e-16
+      }
+    ],
+    "48": [
+      {
+        "d0_over_d": 0,
+        "throat_over_d": 2.3471178599977396,
+        "fixed_flight_shift_floor_over_d": 3.3471178599977396,
+        "stationary_residual": 0.0
+      },
+      {
+        "d0_over_d": 0.001,
+        "throat_over_d": 2.350674864314745,
+        "fixed_flight_shift_floor_over_d": 3.350674864314745,
+        "stationary_residual": -9.80118763926896e-17
+      },
+      {
+        "d0_over_d": 0.01,
+        "throat_over_d": 2.3823679768909427,
+        "fixed_flight_shift_floor_over_d": 3.3823679768909427,
+        "stationary_residual": 4.7271214720367993e-17
+      },
+      {
+        "d0_over_d": 0.1,
+        "throat_over_d": 2.6738339320976916,
+        "fixed_flight_shift_floor_over_d": 3.6738339320976916,
+        "stationary_residual": 3.469446951953614e-17
+      },
+      {
+        "d0_over_d": 1,
+        "throat_over_d": 4.710376049403589,
+        "fixed_flight_shift_floor_over_d": 5.710376049403589,
+        "stationary_residual": 2.7755575615628914e-17
+      },
+      {
+        "d0_over_d": 10,
+        "throat_over_d": 17.06367639856588,
+        "fixed_flight_shift_floor_over_d": 18.06367639856588,
+        "stationary_residual": 0.0
+      },
+      {
+        "d0_over_d": 100,
+        "throat_over_d": 113.18338928080576,
+        "fixed_flight_shift_floor_over_d": 114.18338928080576,
+        "stationary_residual": 1.1102230246251565e-16
+      }
+    ],
+    "96": [
+      {
+        "d0_over_d": 0,
+        "throat_over_d": 2.3471178599977387,
+        "fixed_flight_shift_floor_over_d": 3.3471178599977387,
+        "stationary_residual": 0.0
+      },
+      {
+        "d0_over_d": 0.001,
+        "throat_over_d": 2.350674864314744,
+        "fixed_flight_shift_floor_over_d": 3.350674864314744,
+        "stationary_residual": -4.2609145378680324e-17
+      },
+      {
+        "d0_over_d": 0.01,
+        "throat_over_d": 2.382367976890941,
+        "fixed_flight_shift_floor_over_d": 3.382367976890941,
+        "stationary_residual": -1.0842021724855044e-17
+      },
+      {
+        "d0_over_d": 0.1,
+        "throat_over_d": 2.67383393209769,
+        "fixed_flight_shift_floor_over_d": 3.67383393209769,
+        "stationary_residual": -4.163336342344337e-17
+      },
+      {
+        "d0_over_d": 1,
+        "throat_over_d": 4.710376049403589,
+        "fixed_flight_shift_floor_over_d": 5.710376049403589,
+        "stationary_residual": 2.7755575615628914e-17
+      },
+      {
+        "d0_over_d": 10,
+        "throat_over_d": 17.063676398566123,
+        "fixed_flight_shift_floor_over_d": 18.063676398566123,
+        "stationary_residual": 0.0
+      },
+      {
+        "d0_over_d": 100,
+        "throat_over_d": 113.18338923209251,
+        "fixed_flight_shift_floor_over_d": 114.18338923209251,
+        "stationary_residual": 0.0
+      }
+    ],
+    "192": [
+      {
+        "d0_over_d": 0,
+        "throat_over_d": 2.347117859997745,
+        "fixed_flight_shift_floor_over_d": 3.347117859997745,
+        "stationary_residual": 0.0
+      },
+      {
+        "d0_over_d": 0.001,
+        "throat_over_d": 2.35067486431475,
+        "fixed_flight_shift_floor_over_d": 3.35067486431475,
+        "stationary_residual": -4.1795993749316196e-17
+      },
+      {
+        "d0_over_d": 0.01,
+        "throat_over_d": 2.382367976890947,
+        "fixed_flight_shift_floor_over_d": 3.382367976890947,
+        "stationary_residual": -2.6020852139652106e-18
+      },
+      {
+        "d0_over_d": 0.1,
+        "throat_over_d": 2.673833932097698,
+        "fixed_flight_shift_floor_over_d": 3.673833932097698,
+        "stationary_residual": -1.3877787807814457e-17
+      },
+      {
+        "d0_over_d": 1,
+        "throat_over_d": 4.710376049403605,
+        "fixed_flight_shift_floor_over_d": 5.710376049403605,
+        "stationary_residual": -2.7755575615628914e-17
+      },
+      {
+        "d0_over_d": 10,
+        "throat_over_d": 17.063676398566223,
+        "fixed_flight_shift_floor_over_d": 18.063676398566223,
+        "stationary_residual": 0.0
+      },
+      {
+        "d0_over_d": 100,
+        "throat_over_d": 113.1833892320935,
+        "fixed_flight_shift_floor_over_d": 114.1833892320935,
+        "stationary_residual": 1.1102230246251565e-16
+      }
+    ]
+  },
+  "field_length_cross_checks": [
+    {
+      "nu": 0.1,
+      "gauss": 26.726202702517295,
+      "polyline": 26.72620266639658
+    },
+    {
+      "nu": 0.5,
+      "gauss": 4.859567208289716,
+      "polyline": 4.859567203851652
+    },
+    {
+      "nu": 1,
+      "gauss": 2.236083897082423,
+      "polyline": 2.2360838809012007
+    },
+    {
+      "nu": 1.5,
+      "gauss": 1.400832961644777,
+      "polyline": 1.4008329612547252
+    },
+    {
+      "nu": 1.9,
+      "gauss": 1.0622337533368373,
+      "polyline": 1.0622337532783903
+    }
+  ],
+  "max_polyline_absolute_difference": 3.612071353131796e-08
+}

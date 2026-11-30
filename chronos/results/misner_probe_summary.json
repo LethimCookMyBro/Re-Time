@@ -1,0 +1,165 @@
+{
+  "scope": "classical massless minimally coupled chi-independent brane test KG; no detectability claim",
+  "geometry_source": "https://arxiv.org/abs/2109.03611",
+  "emit_radius": 0.8,
+  "period": 3.141592653589793,
+  "winding": 3,
+  "nominal_delta": 0.08,
+  "mu": 0.00029798017525865496,
+  "geometric_winding_radius": 4.7599476059261916e-07,
+  "remaining_angle_at_winding": 0.07991381058266192,
+  "intrinsic_curvature_at_winding": 4.5805007523203275e+31,
+  "point_data_at_geometric_winding": [
+    {
+      "band": "low",
+      "optical_elapsed": 9.42477796076938,
+      "radius": 4.7599476059261916e-07,
+      "optical_remaining": 0.07991381058266192,
+      "q_potential": 117.44033698496786,
+      "kg_real_field": 0.2512120022481273,
+      "kg_analytic_magnitude": 0.27016814220610924,
+      "ray_reference_magnitude": 0.19983907127097383,
+      "kg_minus_ray_complex_abs": 0.11190412426166682
+    },
+    {
+      "band": "high",
+      "optical_elapsed": 9.42477796076938,
+      "radius": 4.7599476059261916e-07,
+      "optical_remaining": 0.07991381058266192,
+      "q_potential": 117.44033698496786,
+      "kg_real_field": 0.20151989312450688,
+      "kg_analytic_magnitude": 0.20230922518535605,
+      "ray_reference_magnitude": 0.19983907127097383,
+      "kg_minus_ray_complex_abs": 0.01793266383696646
+    }
+  ],
+  "lower_curvature_control": {
+    "winding": 1,
+    "mu": 1e-05,
+    "geometric_winding_radius": 0.04318864575005581,
+    "intrinsic_curvature_at_winding": 12.092455708895612,
+    "point_data_at_geometric_winding": [
+      {
+        "band": "low",
+        "kg_real_field": 1.0070582839454183,
+        "kg_analytic_magnitude": 1.007739583869377,
+        "ray_reference_magnitude": 1.0004088467436894,
+        "kg_minus_ray_complex_abs": 0.037641687651250956
+      },
+      {
+        "band": "high",
+        "kg_real_field": 1.0004993654076526,
+        "kg_analytic_magnitude": 1.0005113153064737,
+        "ray_reference_magnitude": 1.0004088467436891,
+        "kg_minus_ray_complex_abs": 0.00489081473815173
+      }
+    ]
+  },
+  "phase_reference": "v''+j^2 v=0 with same initial canonical data and amplitude conversion, not another metric",
+  "frequency_limits_local_only": {
+    "comoving": "omega*r=abs(J)",
+    "co_rotating_nonzero_p_phi": "omega->abs(J)/(2*abs(p_phi))",
+    "counter_rotating_nonzero_p_phi": "omega*r^2->2*abs(J)*abs(p_phi)"
+  },
+  "both_formulations_max_mode_abs_agreement_v": 3.4787341605542403e-08,
+  "max_relative_wronskian_error": 6.038819406214692e-10,
+  "convergence": [
+    {
+      "mesh_intervals_per_z": 96,
+      "mode3_v_abs_error_vs_flux": 1.1997841937697207e-05,
+      "mode24_v_abs_error_vs_flux": 0.26597755002707535
+    },
+    {
+      "mesh_intervals_per_z": 192,
+      "mode3_v_abs_error_vs_flux": 7.482073671937588e-07,
+      "mode24_v_abs_error_vs_flux": 0.017782276961995178
+    },
+    {
+      "mesh_intervals_per_z": 384,
+      "mode3_v_abs_error_vs_flux": 4.6638991580300286e-08,
+      "mode24_v_abs_error_vs_flux": 0.0011146741455750526
+    },
+    {
+      "mesh_intervals_per_z": 768,
+      "mode3_v_abs_error_vs_flux": 2.910759109748378e-09,
+      "mode24_v_abs_error_vs_flux": 6.96883359359635e-05
+    },
+    {
+      "mesh_intervals_per_z": 1536,
+      "mode3_v_abs_error_vs_flux": 1.8181222926808867e-10,
+      "mode24_v_abs_error_vs_flux": 4.356191388154052e-06
+    },
+    {
+      "mesh_intervals_per_z": 3072,
+      "mode3_v_abs_error_vs_flux": 1.1350142823396886e-11,
+      "mode24_v_abs_error_vs_flux": 2.714569660767278e-07
+    }
+  ],
+  "nonuniformity_at_successive_windings": [
+    {
+      "n": 2,
+      "mu": 0.006895467646322232,
+      "radius": 1.0556492957421121e-05,
+      "local_mode3_omega": 568370.5776341235,
+      "kg_Q_over_j_squared_mode3": 3.4038002361189097,
+      "limit_Q_over_j_squared_mode3": 3.255206113930328
+    },
+    {
+      "n": 3,
+      "mu": 0.00029798017525865496,
+      "radius": 4.7599476059261916e-07,
+      "local_mode3_omega": 12605180.764027588,
+      "kg_Q_over_j_squared_mode3": 3.2622315829157738,
+      "limit_Q_over_j_squared_mode3": 3.255206113930328
+    },
+    {
+      "n": 4,
+      "mu": 1.2876890937852048e-05,
+      "radius": 2.0612080556895332e-08,
+      "local_mode3_omega": 291091429.77771,
+      "kg_Q_over_j_squared_mode3": 3.2555116301223075,
+      "limit_Q_over_j_squared_mode3": 3.255206113930328
+    },
+    {
+      "n": 5,
+      "mu": 5.564609124798479e-07,
+      "radius": 8.908087922833362e-10,
+      "local_mode3_omega": 6735452155.361756,
+      "kg_Q_over_j_squared_mode3": 3.2552193192362466,
+      "limit_Q_over_j_squared_mode3": 3.255206113930328
+    },
+    {
+      "n": 6,
+      "mu": 2.404685638888832e-08,
+      "radius": 3.849548791928387e-11,
+      "local_mode3_omega": 155862422437.1597,
+      "kg_Q_over_j_squared_mode3": 3.255206677240814,
+      "limit_Q_over_j_squared_mode3": 3.255206113930328
+    },
+    {
+      "n": 7,
+      "mu": 1.0391588864900896e-09,
+      "radius": 1.66354115350097e-12,
+      "local_mode3_omega": 3606763792631.657,
+      "kg_Q_over_j_squared_mode3": 3.2552061197865734,
+      "limit_Q_over_j_squared_mode3": 3.255206113930328
+    },
+    {
+      "n": 8,
+      "mu": 4.4906127183855325e-11,
+      "radius": 7.188813246356624e-14,
+      "local_mode3_omega": 83463011131091.38,
+      "kg_Q_over_j_squared_mode3": 3.2552060732730235,
+      "limit_Q_over_j_squared_mode3": 3.255206113930328
+    },
+    {
+      "n": 9,
+      "mu": 1.9405697096656853e-12,
+      "radius": 3.1065679217129782e-15,
+      "local_mode3_omega": 1931391861115841.2,
+      "kg_Q_over_j_squared_mode3": 3.255206030022912,
+      "limit_Q_over_j_squared_mode3": 3.255206113930328
+    }
+  ],
+  "packet_rows": 62
+}

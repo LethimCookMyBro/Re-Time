@@ -1,0 +1,129 @@
+{
+  "scope": "exact spherical shell and one-branch chiral transport control; deck-equivariant complete generator theorem is separate; no driven 4D quotient geometry",
+  "shell": {
+    "m_minus": 1.0,
+    "delta_m": 0.01,
+    "Q": 0.8,
+    "radii": [
+      10.0,
+      9.0,
+      10.0
+    ],
+    "ramp_proper_duration": 100.0,
+    "max_sampled_abs_pressure_over_density": 0.0697778440290521,
+    "min_sampled_sigma": 8.867157183206114e-06,
+    "max_shell_conservation_residual": 1.3234889800848443e-23,
+    "static_clock_scale": 0.9987591507815291,
+    "retained_clock_phase_without_hold": -0.0192462145691253,
+    "ingoing_and_outgoing_late_affine_log_dilation": [
+      -0.0045052342778476645,
+      -0.004505234277847464
+    ],
+    "forced_negative_side_derivative_if_using_one_global_deck_equivariant_map": 1.0045153981035366,
+    "positive_side_pre_drive_derivative": 1.0,
+    "hold_rate": -0.0001745737082012866,
+    "standalone_hold_for_clock_phase_minus_626_82": 3590464.7970398758
+  },
+  "positive_half_local_test": {
+    "start_log_U_over_L": [
+      -30,
+      -18,
+      -6,
+      0,
+      6
+    ],
+    "ingoing": [
+      {
+        "image_change_over_abs_baseline": 0.00254035662560565,
+        "schwarzian_over_abs_baseline": 0.9550483168763149,
+        "total_over_abs_baseline": -0.04241132649807944
+      },
+      {
+        "image_change_over_abs_baseline": 0.0005496560566978034,
+        "schwarzian_over_abs_baseline": 5.868019666576768e-06,
+        "total_over_abs_baseline": -0.9994444759236356
+      },
+      {
+        "image_change_over_abs_baseline": -8.150915056104047e-06,
+        "schwarzian_over_abs_baseline": 3.605435892495387e-11,
+        "total_over_abs_baseline": -1.0000081508790017
+      },
+      {
+        "image_change_over_abs_baseline": -8.121821521640842e-09,
+        "schwarzian_over_abs_baseline": 8.936982066353954e-14,
+        "total_over_abs_baseline": -1.0000000081217322
+      },
+      {
+        "image_change_over_abs_baseline": -1.534306003672675e-16,
+        "schwarzian_over_abs_baseline": 2.215256374980307e-16,
+        "total_over_abs_baseline": -1.0
+      }
+    ],
+    "outgoing": [
+      {
+        "image_change_over_abs_baseline": 0.0032573148127038867,
+        "schwarzian_over_abs_baseline": 13.060970429932865,
+        "total_over_abs_baseline": 12.064227744745569
+      },
+      {
+        "image_change_over_abs_baseline": 0.0011699763986528602,
+        "schwarzian_over_abs_baseline": 8.024937586204797e-05,
+        "total_over_abs_baseline": -0.998749774225485
+      },
+      {
+        "image_change_over_abs_baseline": 3.221659299862764e-05,
+        "schwarzian_over_abs_baseline": 4.930692065184739e-10,
+        "total_over_abs_baseline": -0.9999677829139321
+      },
+      {
+        "image_change_over_abs_baseline": 1.1040829749060328e-08,
+        "schwarzian_over_abs_baseline": 1.2221963689048212e-12,
+        "total_over_abs_baseline": -0.9999999889579481
+      },
+      {
+        "image_change_over_abs_baseline": 2.0389392450562936e-16,
+        "schwarzian_over_abs_baseline": 3.0295219097365453e-15,
+        "total_over_abs_baseline": -0.9999999999999968
+      }
+    ],
+    "max_32_64_panel_disagreement": 4.4428460910239664e-11,
+    "scan_grid": [
+      -36,
+      12,
+      161
+    ],
+    "finite_scan_ingoing_outgoing": [
+      {
+        "minimum_on_grid": -1.0000098155982269,
+        "minimum_start_log_U_over_L": -7.200000000000003,
+        "zero_of_one_branch_ane": -30.043442078562258,
+        "nominal_frozen_throat_shortening_at_minimum": 8.375936046260912e-05
+      },
+      {
+        "minimum_on_grid": -1.0,
+        "minimum_start_log_U_over_L": 10.199999999999996,
+        "zero_of_one_branch_ane": -27.427553189390082,
+        "nominal_frozen_throat_shortening_at_minimum": 0.0
+      }
+    ]
+  },
+  "global_deck_compatible_test": {
+    "positive_bump": {
+      "positive_half_change_over_own_baseline": -0.00015269486692476146,
+      "negative_half_change_over_own_baseline": 0.00019830808969561564,
+      "complete_change_over_own_baseline": 2.2806611385427092e-05,
+      "analytic_first_variation_positive_half": -0.09565741166630608
+    },
+    "negative_bump": {
+      "positive_half_change_over_own_baseline": 0.0002299551987050844,
+      "negative_half_change_over_own_baseline": -0.00018434197593401576,
+      "complete_change_over_own_baseline": 2.280661138553432e-05,
+      "analytic_first_variation_positive_half": -0.09565741166630608
+    }
+  },
+  "normalized_negative_energy_bound_for_periodic_window_depth_point6": {
+    "1": 1.0,
+    "2": 1.5999999999999999,
+    "3": 2.5999999999999996
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "scope": "explicit local 1+1 pointer with calibrated shear, passive commuting delays; no 4D apparatus or chronology proof",
+  "baseline_inputs": {
+    "T_over_ell": 0.5,
+    "Pmin_over_ell": 3.291592653589793,
+    "guard_over_ell": 0.06,
+    "equal_prior_bit_error_target": 0.01
+  },
+  "timing_and_capture": [
+    {
+      "state": "conditional_1D_contact_budget",
+      "delay_bound_over_ell": 0.0,
+      "captured_amplitude_lower": 1.0,
+      "expected_minimum_gate_response": 0.6666666666666666,
+      "q": 65536,
+      "cut_cap_times_ell": 294.46753428739373,
+      "receiver_current_moments": {
+        "reference_v": 0.27388226065831633,
+        "v_upper": 0.274324427886939,
+        "energy_variance_per_energy_upper": 22.71339546163795
+      },
+      "source_pair_variance_per_single_pulse_energy_upper": 23.542622420794572,
+      "signal_meter_energy_cross_fraction_upper": 0.0,
+      "minimum_response_for_mean_energy_cap_only": 0.41563900693849376,
+      "from_choice_to_record_static_cut_over_ell": 3.427414652686004,
+      "first_gate_separation_from_recurrence_over_ell": 2.481592653589793,
+      "q_min_for_conservative_oscillator_energy_screen": 133263,
+      "mean_inside_selected_cut_energy_cap": true,
+      "combined_1pct_energy_screen_certified": false,
+      "mean_optimal": {
+        "imprecision_variance": 0.09150538821449557,
+        "one_source_pulse_energy_times_ell": 53.90083851503794,
+        "one_meter_added_field_energy_times_ell": 13.482272183188623,
+        "total_field_energy_times_ell": 134.76622139645312,
+        "oscillator_energy_sd_upper": 51.07357537755209,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 642.9418800842764
+      },
+      "sufficient_cap_optimal": {
+        "imprecision_variance": 0.15861885108760232,
+        "one_source_pulse_energy_times_ell": 63.789239529091134,
+        "one_meter_added_field_energy_times_ell": 7.777767533159216,
+        "total_field_energy_times_ell": 143.1340141245007,
+        "oscillator_energy_sd_upper": 45.793664098007554,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 598.7752188904803
+      },
+      "ideal_measurement_two_source_only_energy_times_ell": 80.83713266369863
+    },
+    {
+      "state": "conditional_1D_contact_budget",
+      "delay_bound_over_ell": 0.004043037942586547,
+      "captured_amplitude_lower": 1.0,
+      "expected_minimum_gate_response": 0.66580670208716,
+      "q": 65536,
+      "cut_cap_times_ell": 294.46753428739373,
+      "receiver_current_moments": {
+        "reference_v": 0.27388226065831633,
+        "v_upper": 0.274324427886939,
+        "energy_variance_per_energy_upper": 22.71339546163795
+      },
+      "source_pair_variance_per_single_pulse_energy_upper": 23.542622420794572,
+      "signal_meter_energy_cross_fraction_upper": 0.0009279162841646051,
+      "minimum_response_for_mean_energy_cap_only": 0.41563900693849376,
+      "from_choice_to_record_static_cut_over_ell": 3.427414652686004,
+      "first_gate_separation_from_recurrence_over_ell": 2.481592653589793,
+      "q_min_for_conservative_oscillator_energy_screen": 133519,
+      "mean_inside_selected_cut_energy_cap": true,
+      "combined_1pct_energy_screen_certified": false,
+      "mean_optimal": {
+        "imprecision_variance": 0.09138735112544785,
+        "one_source_pulse_energy_times_ell": 54.022730111577296,
+        "one_meter_added_field_energy_times_ell": 13.499686060958952,
+        "total_field_energy_times_ell": 135.0448323450725,
+        "oscillator_energy_sd_upper": 51.180699566576,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 644.286363255786
+      },
+      "sufficient_cap_optimal": {
+        "imprecision_variance": 0.15857223198906467,
+        "one_source_pulse_energy_times_ell": 63.94724142011437,
+        "one_meter_added_field_energy_times_ell": 7.78005414101283,
+        "total_field_energy_times_ell": 143.4545911222544,
+        "oscillator_energy_sd_upper": 45.877214665958434,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 599.9271135429766
+      },
+      "ideal_measurement_two_source_only_energy_times_ell": 81.04608810123669
+    },
+    {
+      "state": "conditional_1D_contact_budget",
+      "delay_bound_over_ell": 0.05,
+      "captured_amplitude_lower": 1.0,
+      "expected_minimum_gate_response": 0.5454237476562281,
+      "q": 65536,
+      "cut_cap_times_ell": 294.46753428739373,
+      "receiver_current_moments": {
+        "reference_v": 0.27388226065831633,
+        "v_upper": 0.274324427886939,
+        "energy_variance_per_energy_upper": 22.71339546163795
+      },
+      "source_pair_variance_per_single_pulse_energy_upper": 23.542622420794572,
+      "signal_meter_energy_cross_fraction_upper": 0.10182874616620775,
+      "minimum_response_for_mean_energy_cap_only": 0.41563900693849376,
+      "from_choice_to_record_static_cut_over_ell": 3.427414652686004,
+      "first_gate_separation_from_recurrence_over_ell": 2.481592653589793,
+      "q_min_for_conservative_oscillator_energy_screen": 175657,
+      "mean_inside_selected_cut_energy_cap": true,
+      "combined_1pct_energy_screen_certified": false,
+      "mean_optimal": {
+        "imprecision_variance": 0.07486381765603234,
+        "one_source_pulse_energy_times_ell": 76.86443412427536,
+        "one_meter_added_field_energy_times_ell": 16.479263130882575,
+        "total_field_energy_times_ell": 186.68739451031587,
+        "oscillator_energy_sd_upper": 68.38363521103336,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 867.0959738969168
+      },
+      "sufficient_cap_optimal": {
+        "imprecision_variance": 0.14812374915889612,
+        "one_source_pulse_energy_times_ell": 92.99064470216788,
+        "one_meter_added_field_energy_times_ell": 8.328850418259044,
+        "total_field_energy_times_ell": 202.63899024085384,
+        "oscillator_energy_sd_upper": 58.95770266496461,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 789.2607249639266
+      },
+      "ideal_measurement_two_source_only_energy_times_ell": 120.77034198678557
+    },
+    {
+      "state": "conditional_1D_contact_budget",
+      "delay_bound_over_ell": 0.05,
+      "captured_amplitude_lower": 0.7,
+      "expected_minimum_gate_response": 0.38179662335935965,
+      "q": 65536,
+      "cut_cap_times_ell": 294.46753428739373,
+      "receiver_current_moments": {
+        "reference_v": 0.27388226065831633,
+        "v_upper": 0.274324427886939,
+        "energy_variance_per_energy_upper": 22.71339546163795
+      },
+      "source_pair_variance_per_single_pulse_energy_upper": 23.542622420794572,
+      "signal_meter_energy_cross_fraction_upper": 0.10182874616620775,
+      "minimum_response_for_mean_energy_cap_only": 0.41563900693849376,
+      "from_choice_to_record_static_cut_over_ell": 3.427414652686004,
+      "first_gate_separation_from_recurrence_over_ell": 2.481592653589793,
+      "q_min_for_conservative_oscillator_energy_screen": 262434,
+      "mean_inside_selected_cut_energy_cap": false,
+      "combined_1pct_energy_screen_certified": false,
+      "mean_optimal": {
+        "imprecision_variance": 0.05240467235922263,
+        "one_source_pulse_energy_times_ell": 146.77684731634818,
+        "one_meter_added_field_energy_times_ell": 23.541804472689396,
+        "total_field_energy_times_ell": 340.63730357807515,
+        "oscillator_energy_sd_upper": 97.75823498153072,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 1313.319460381475
+      },
+      "sufficient_cap_optimal": {
+        "imprecision_variance": 0.11381990586670594,
+        "one_source_pulse_energy_times_ell": 174.36647537407012,
+        "one_meter_added_field_energy_times_ell": 10.839057902410776,
+        "total_field_energy_times_ell": 370.4110665529618,
+        "oscillator_energy_sd_upper": 81.28341313831373,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 1179.1708157306552
+      },
+      "ideal_measurement_two_source_only_energy_times_ell": 246.47008568731755
+    },
+    {
+      "state": "conditional_1D_contact_budget",
+      "delay_bound_over_ell": 0.06,
+      "captured_amplitude_lower": 0.35,
+      "expected_minimum_gate_response": 0.17437773001876966,
+      "q": 65536,
+      "cut_cap_times_ell": 294.46753428739373,
+      "receiver_current_moments": {
+        "reference_v": 0.27388226065831633,
+        "v_upper": 0.274324427886939,
+        "energy_variance_per_energy_upper": 22.71339546163795
+      },
+      "source_pair_variance_per_single_pulse_energy_upper": 23.542622420794572,
+      "signal_meter_energy_cross_fraction_upper": 0.1261620204649147,
+      "minimum_response_for_mean_energy_cap_only": 0.41563900693849376,
+      "from_choice_to_record_static_cut_over_ell": 3.427414652686004,
+      "first_gate_separation_from_recurrence_over_ell": 2.481592653589793,
+      "q_min_for_conservative_oscillator_energy_screen": 738251,
+      "mean_inside_selected_cut_energy_cap": false,
+      "combined_1pct_energy_screen_certified": false,
+      "mean_optimal": {
+        "imprecision_variance": 0.02393475282199502,
+        "one_source_pulse_energy_times_ell": 642.3114816576352,
+        "one_meter_added_field_energy_times_ell": 51.54431964730596,
+        "total_field_energy_times_ell": 1387.7116026098824,
+        "oscillator_energy_sd_upper": 248.00350484243907,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 3855.315319376259
+      },
+      "sufficient_cap_optimal": {
+        "imprecision_variance": 0.07131948907502467,
+        "one_source_pulse_energy_times_ell": 744.3561532694085,
+        "one_meter_added_field_energy_times_ell": 17.298224736837028,
+        "total_field_energy_times_ell": 1523.3087560124911,
+        "oscillator_energy_sd_upper": 180.28463832862212,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 3317.1182584153876
+      },
+      "ideal_measurement_two_source_only_energy_times_ell": 1181.5343240206585
+    },
+    {
+      "state": "guard_shorter_than_delay_bound"
+    }
+  ],
+  "larger_charge_controls": [
+    {
+      "state": "conditional_1D_contact_budget",
+      "delay_bound_over_ell": 0.0,
+      "captured_amplitude_lower": 1.0,
+      "expected_minimum_gate_response": 0.6666666666666666,
+      "q": 131072,
+      "cut_cap_times_ell": 588.9350685747875,
+      "receiver_current_moments": {
+        "reference_v": 0.27388226065831633,
+        "v_upper": 0.274324427886939,
+        "energy_variance_per_energy_upper": 22.71339546163795
+      },
+      "source_pair_variance_per_single_pulse_energy_upper": 23.542622420794572,
+      "signal_meter_energy_cross_fraction_upper": 0.0,
+      "minimum_response_for_mean_energy_cap_only": 0.27939306441532363,
+      "from_choice_to_record_static_cut_over_ell": 3.427414652686004,
+      "first_gate_separation_from_recurrence_over_ell": 2.481592653589793,
+      "q_min_for_conservative_oscillator_energy_screen": 133263,
+      "mean_inside_selected_cut_energy_cap": true,
+      "combined_1pct_energy_screen_certified": false,
+      "mean_optimal": {
+        "imprecision_variance": 0.09150538821449557,
+        "one_source_pulse_energy_times_ell": 53.90083851503794,
+        "one_meter_added_field_energy_times_ell": 13.482272183188623,
+        "total_field_energy_times_ell": 134.76622139645312,
+        "oscillator_energy_sd_upper": 51.07357537755209,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 642.9418800842764
+      },
+      "sufficient_cap_optimal": {
+        "imprecision_variance": 0.15861885108760232,
+        "one_source_pulse_energy_times_ell": 63.789239529091134,
+        "one_meter_added_field_energy_times_ell": 7.777767533159216,
+        "total_field_energy_times_ell": 143.1340141245007,
+        "oscillator_energy_sd_upper": 45.793664098007554,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 598.7752188904803
+      },
+      "ideal_measurement_two_source_only_energy_times_ell": 80.83713266369863
+    },
+    {
+      "state": "conditional_1D_contact_budget",
+      "delay_bound_over_ell": 0.0,
+      "captured_amplitude_lower": 1.0,
+      "expected_minimum_gate_response": 0.6666666666666666,
+      "q": 262144,
+      "cut_cap_times_ell": 1177.870137149575,
+      "receiver_current_moments": {
+        "reference_v": 0.27388226065831633,
+        "v_upper": 0.274324427886939,
+        "energy_variance_per_energy_upper": 22.71339546163795
+      },
+      "source_pair_variance_per_single_pulse_energy_upper": 23.542622420794572,
+      "signal_meter_energy_cross_fraction_upper": 0.0,
+      "minimum_response_for_mean_energy_cap_only": 0.19057606353022669,
+      "from_choice_to_record_static_cut_over_ell": 3.427414652686004,
+      "first_gate_separation_from_recurrence_over_ell": 2.481592653589793,
+      "q_min_for_conservative_oscillator_energy_screen": 133263,
+      "mean_inside_selected_cut_energy_cap": true,
+      "combined_1pct_energy_screen_certified": true,
+      "mean_optimal": {
+        "imprecision_variance": 0.09150538821449557,
+        "one_source_pulse_energy_times_ell": 53.90083851503794,
+        "one_meter_added_field_energy_times_ell": 13.482272183188623,
+        "total_field_energy_times_ell": 134.76622139645312,
+        "oscillator_energy_sd_upper": 51.07357537755209,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 642.9418800842764
+      },
+      "sufficient_cap_optimal": {
+        "imprecision_variance": 0.15861885108760232,
+        "one_source_pulse_energy_times_ell": 63.789239529091134,
+        "one_meter_added_field_energy_times_ell": 7.777767533159216,
+        "total_field_energy_times_ell": 143.1340141245007,
+        "oscillator_energy_sd_upper": 45.793664098007554,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 598.7752188904803
+      },
+      "ideal_measurement_two_source_only_energy_times_ell": 80.83713266369863
+    },
+    {
+      "state": "conditional_1D_contact_budget",
+      "delay_bound_over_ell": 0.05,
+      "captured_amplitude_lower": 0.7,
+      "expected_minimum_gate_response": 0.38179662335935965,
+      "q": 262144,
+      "cut_cap_times_ell": 1177.870137149575,
+      "receiver_current_moments": {
+        "reference_v": 0.27388226065831633,
+        "v_upper": 0.274324427886939,
+        "energy_variance_per_energy_upper": 22.71339546163795
+      },
+      "source_pair_variance_per_single_pulse_energy_upper": 23.542622420794572,
+      "signal_meter_energy_cross_fraction_upper": 0.10182874616620775,
+      "minimum_response_for_mean_energy_cap_only": 0.19057606353022669,
+      "from_choice_to_record_static_cut_over_ell": 3.427414652686004,
+      "first_gate_separation_from_recurrence_over_ell": 2.481592653589793,
+      "q_min_for_conservative_oscillator_energy_screen": 262434,
+      "mean_inside_selected_cut_energy_cap": true,
+      "combined_1pct_energy_screen_certified": false,
+      "mean_optimal": {
+        "imprecision_variance": 0.05240467235922263,
+        "one_source_pulse_energy_times_ell": 146.77684731634818,
+        "one_meter_added_field_energy_times_ell": 23.541804472689396,
+        "total_field_energy_times_ell": 340.63730357807515,
+        "oscillator_energy_sd_upper": 97.75823498153072,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 1313.319460381475
+      },
+      "sufficient_cap_optimal": {
+        "imprecision_variance": 0.11381990586670594,
+        "one_source_pulse_energy_times_ell": 174.36647537407012,
+        "one_meter_added_field_energy_times_ell": 10.839057902410776,
+        "total_field_energy_times_ell": 370.4110665529618,
+        "oscillator_energy_sd_upper": 81.28341313831373,
+        "sufficient_cap_times_ell_for_1pct_energy_tail": 1179.1708157306552
+      },
+      "ideal_measurement_two_source_only_energy_times_ell": 246.47008568731755
+    }
+  ]
+}

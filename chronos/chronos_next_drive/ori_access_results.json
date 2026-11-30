@@ -1,0 +1,75 @@
+{
+  "scope": "Ori 2007 exact vacuum characteristic and regular spherical exterior screen; no nonspherical continuation",
+  "strict_monotone_Ori_layer_limits": {
+    "theta_c": 1.3169578969248166,
+    "theta2_strict_lower_bound": 3.633915793849633,
+    "minimizer_of_relaxed_bound_delta": 1.1639488519365604,
+    "L0_over_3mu_strict_lower_bound": 4.797864645786193,
+    "period_over_4mu_strict_lower_bound": 39.160637298939726,
+    "initial_compactness_2M_over_R1_strict_lower_bound": 30.69267354571343,
+    "affine_holonomy_gain_strict_lower_bound": 1.0168307862699835e+17
+  },
+  "near_horizon_windings_at_infimum_not_a_construction": [
+    {
+      "turn": 0,
+      "log_r_offset_over_2mu": -2.3025850929940455,
+      "log_local_frequency_gain": 0.0
+    },
+    {
+      "turn": 1,
+      "log_r_offset_over_2mu": -41.363222391933775,
+      "log_local_frequency_gain": 38.9653271191354
+    },
+    {
+      "turn": 2,
+      "log_r_offset_over_2mu": -80.5238596908735,
+      "log_local_frequency_gain": 78.12596441807513
+    },
+    {
+      "turn": 10,
+      "log_r_offset_over_2mu": -393.8089580823913,
+      "log_local_frequency_gain": 391.4110628095929
+    },
+    {
+      "turn": 30,
+      "log_r_offset_over_2mu": -1177.0217040611858,
+      "log_local_frequency_gain": 1174.6238087883874
+    }
+  ],
+  "maximum_regular_flat_dust_comoving_travel_over_mu": 10.392304845413264,
+  "there_is_no_global_escape_claim": true,
+  "conditional_collar_tests_at_R1_equal_150mu": [
+    {
+      "initial_gap_over_mu": 2.0,
+      "state": "causal_boundary_reaches_R1_before_crunch_in_spherical_reference",
+      "dust_proper_crossing_time_over_mu": 1.6397911785649408,
+      "r_areal_crossing_over_mu": 97.82052863659297,
+      "compactness_at_crossing": 1277.850383168341,
+      "max_outward_areal_speed_at_crossing": -34.74703320792288
+    },
+    {
+      "initial_gap_over_mu": 5.0,
+      "state": "causal_boundary_reaches_R1_before_crunch_in_spherical_reference",
+      "dust_proper_crossing_time_over_mu": 2.9801763475123617,
+      "r_areal_crossing_over_mu": 40.38465492481577,
+      "compactness_at_crossing": 3095.2350647223025,
+      "max_outward_areal_speed_at_crossing": -54.63483679065036
+    },
+    {
+      "initial_gap_over_mu": 10.0,
+      "state": "causal_boundary_reaches_R1_before_crunch_in_spherical_reference",
+      "dust_proper_crossing_time_over_mu": 3.463915266592658,
+      "r_areal_crossing_over_mu": 0.21375429407600685,
+      "compactness_at_crossing": 584783.5737772475,
+      "max_outward_areal_speed_at_crossing": -763.711431702997
+    },
+    {
+      "initial_gap_over_mu": 10.392304845413264,
+      "state": "no_regular_crossing_in_homogeneous_reference_before_crunch"
+    },
+    {
+      "initial_gap_over_mu": 11.0,
+      "state": "no_regular_crossing_in_homogeneous_reference_before_crunch"
+    }
+  ]
+}

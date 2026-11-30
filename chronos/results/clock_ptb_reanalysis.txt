@@ -1,0 +1,14 @@
+Verified source ZIP SHA-256: c8c0a5baac3dbe04755b320a84efe4de040ba036a23256308e3daabf54c184cf
+Input: PTB ratio_data.csv; 5 local-before + 5 remote + 5 local-after days
+Local-before Birge ratio: 1.6553
+Local-before / local-after: 5.050 / 4.937 x 1e-17
+Pooled local offset: 5.0040 x 1e-17
+Remote comparison: 4364.4935 x 1e-17
+Remote minus pooled local: 4.35948948e-14 fractional frequency
+Clock-inferred geopotential: 3918.114 +/- 2.606 m^2/s^2 (standard uncertainty)
+Sensitivity: adding Birge excess as independent variance gives u = 2.696 m^2/s^2
+Published clock-inferred / independent GNSS+geoid: 3918.1 +/- 2.6 / 3915.88 +/- 0.30 m^2/s^2
+Reanalysis minus independent GNSS+geoid: +2.234 m^2/s^2
+Dropping one remote day at a time: 3917.703 to 3918.285 m^2/s^2
+Equivalent constant-rate offset over 86400 s: 3.7666 ns (derived, not measured)
+Published-result sanity check: PASS

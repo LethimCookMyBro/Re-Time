@@ -1,0 +1,37 @@
+[
+  {
+    "file": "Gibbons_Volkov_2016_Ring_Wormholes.pdf",
+    "url": "https://arxiv.org/pdf/1606.04879",
+    "sha256": "d0a1548751dce76135679511a2cea384e78d750af19408669569bc0ec819b714",
+    "pages": 15,
+    "first_page_head": "arXiv:1606.04879v3 [hep-th] 27 Jul 2016 Ring wormholes via duality rotations Gary W. Gibbonsa,b, Mikhail S. Volkovb,c aDAMTP, University of Cambridge, Wilberforce Road, Cambridge CB3 0WA, UK bLaborato"
+  },
+  {
+    "file": "Fewster_Pfenning_2006_Local_Covariant_QEI.pdf",
+    "url": "https://arxiv.org/pdf/math-ph/0602042",
+    "sha256": "b71af83da8599dc7233d33410e1d11e0e2a04d3652069c7154bcda99248cbf45",
+    "pages": 34,
+    "first_page_head": "arXiv:math-ph/0602042v1 16 Feb 2006 Quantum Energy Inequalities and local covariance I: Globally hyperbolic spacetimes Christopher J. Fewster\u2217 Department of Mathematics, University of York, Heslington"
+  },
+  {
+    "file": "Fewster_Smith_2008_Absolute_QEI.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/0702056",
+    "sha256": "29888fd77205f36ff17fb060169cdac62a6dedeb9878bb4cc82362f1251c4e50",
+    "pages": 31,
+    "first_page_head": "arXiv:gr-qc/0702056v3 20 Dec 2007 Absolute quantum energy inequalities Christopher J. Fewster(1)\u2217& Calvin J. Smith(1,2)\u2020 (1)Department of Mathematics, University of York, Heslington, York, YO10 5DD, U"
+  },
+  {
+    "file": "Volkov_2026_Stationary_Ring_v3.pdf",
+    "url": "https://arxiv.org/pdf/2605.27600v3",
+    "sha256": "d487825cfa92dfcf0d6a72bc2989a0086abd4d8bd08597eaa791e5245822e063",
+    "pages": 56,
+    "first_page_head": "Stationary generalizations for the vacuum ring wormhole Mikhail S. Volkov1, \u2217 1Institut Denis Poisson, UMR - CNRS 7013, Universit\u00b4e de Tours, Parc de Grandmont, 37200 Tours, France The ring wormhole i"
+  },
+  {
+    "file": "Axially_Symmetric_Wormholes_2026_v2.pdf",
+    "url": "https://arxiv.org/pdf/2602.19975v2",
+    "sha256": "ab7a17d56fd84713095aecddb49864deb622f571761e2bfe4cbb30e00351d24b",
+    "pages": 17,
+    "first_page_head": "Axially symmetric wormholes I. A. Sarmiento-Alvarado,1, \u2217Leonel Bixano,1, \u2020 and Tonatiuh Matos1, \u2021 1Departamento de F\u00b4\u0131sica, Centro de Investigaci\u00b4on y de Estudios Avanzados del Intituto Polit\u00b4ecnico "
+  }
+]

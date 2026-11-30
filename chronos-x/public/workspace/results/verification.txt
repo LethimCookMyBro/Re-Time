@@ -1,0 +1,227 @@
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe --version
+EXIT 0
+Python 3.11.9
+
+COMMAND node --version
+EXIT 0
+v22.23.2
+
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe experiments.py
+EXIT 0
+baseline: impulsive +13.000000000 s; finite +1.063771732 s
+grid: 2052/6561 retro-arrivals; 0 fully verified physical points
+lhs: 1232/4096 retro-arrivals; 0 fully verified physical points
+./chronos\results
+
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe aperture.py
+EXIT 0
+aperture data: ./chronos\results\aperture.csv; equality at 73.739795292 deg
+
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe ellis_kg.py
+EXIT 0
+Eq. (41) residual = ['0', '0', '-2'] ; actual c3 = -4/15 ; cases = 27
+
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe misner_phase.py
+EXIT 0
+183 phase samples; 183 counts confirmed with numerical Darboux checks.
+mu=0.02: model_echo_received; CTCs not_in_chronal_component
+./chronos\results\misner_summary.json
+
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe misner_scaling_check.py
+EXIT 0
+54 rows; n=8, delta=1, tau_remaining/mu=0.0876005968578; limit=0.0876005968219; relative_error=4.1e-10
+
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe run_phase_order.py
+EXIT 0
+Event order: ctc_excluded_in_stated_domain ; M = None
+
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe make_phase_view.py
+EXIT 0
+phase-data.js matches 4 inputs; 183 cells
+
+COMMAND C:\Users\DMI\AppData\Local\Programs\Python\Python311\python.exe -m unittest discover -s . -p test_*.py -v
+EXIT 0
+test_boundary_and_domain (test_aperture.ApertureTest.test_boundary_and_domain) ... ok
+test_formula_vs_direct_angular_scan (test_aperture.ApertureTest.test_formula_vs_direct_angular_scan) ... ok
+test_limits_and_sign (test_aperture.ApertureTest.test_limits_and_sign) ... ok
+test_repeat_at_other_scales (test_aperture.ApertureTest.test_repeat_at_other_scales) ... ok
+test_elliptic_ground_spectrum_is_positive (test_ellis_kg.EllisTests.test_elliptic_ground_spectrum_is_positive) ... ok
+test_published_branch_fails_exact_substitution (test_ellis_kg.EllisTests.test_published_branch_fails_exact_substitution) ... ok
+test_top_coefficient_exact_for_degrees (test_ellis_kg.EllisTests.test_top_coefficient_exact_for_degrees) ... ok
+test_finite_acceleration_penalty (test_experiments.KinematicsTests.test_finite_acceleration_penalty) ... ok
+test_ideal_13 (test_experiments.KinematicsTests.test_ideal_13) ... ok
+test_invalid_inputs (test_experiments.KinematicsTests.test_invalid_inputs) ... ok
+test_null_and_timelike_predicates_are_distinct (test_experiments.KinematicsTests.test_null_and_timelike_predicates_are_distinct) ... ok
+test_peak_and_accel_optimization (test_experiments.KinematicsTests.test_peak_and_accel_optimization) ... ok
+test_small_and_zero_acceleration (test_experiments.KinematicsTests.test_small_and_zero_acceleration) ... ok
+test_artifact_schema_and_reproducibility (test_experiments.SamplingTests.test_artifact_schema_and_reproducibility) ... ok
+test_lhs_exact_stratification_and_reproducibility (test_experiments.SamplingTests.test_lhs_exact_stratification_and_reproducibility) ... ok
+test_pareto_and_ties (test_experiments.SamplingTests.test_pareto_and_ties) ... ok
+test_validation_convergence_and_falsification (test_experiments.SamplingTests.test_validation_convergence_and_falsification) ... ok
+test_independent_conservation_potential (test_experiments.ShellTests.test_independent_conservation_potential) ... ok
+test_optical_time_cost_threshold_and_convergence (test_experiments.ShellTests.test_optical_time_cost_threshold_and_convergence) ... ok
+test_radial_and_tangential_nec (test_experiments.ShellTests.test_radial_and_tangential_nec) ... ok
+test_stability_domain_and_counterexample (test_experiments.ShellTests.test_stability_domain_and_counterexample) ... ok
+test_build_and_read_artifacts (test_misner_phase.DataTests.test_build_and_read_artifacts) ... ok
+test_bulk_period_and_chronal_sign (test_misner_phase.GeometryTests.test_bulk_period_and_chronal_sign) ... ok
+test_intrinsic_curvature_and_invariant_cut (test_misner_phase.GeometryTests.test_intrinsic_curvature_and_invariant_cut) ... ok
+test_remaining_proper_time_exponents (test_misner_phase.GeometryTests.test_remaining_proper_time_exponents) ... ok
+test_independent_angular_and_proper_quadrature (test_misner_phase.ReachTests.test_independent_angular_and_proper_quadrature) ... ok
+test_invalid_inputs (test_misner_phase.ReachTests.test_invalid_inputs) ... ok
+test_model_echo_and_censor_same_observer (test_misner_phase.ReachTests.test_model_echo_and_censor_same_observer) ... ok
+test_threshold_equality_is_not_an_event_in_open_window (test_misner_phase.ReachTests.test_threshold_equality_is_not_an_event_in_open_window) ... ok
+test_threshold_ratios_and_asymptotic_constant (test_misner_phase.ReachTests.test_threshold_ratios_and_asymptotic_constant) ... ok
+test_zero_backreaction_is_separate (test_misner_phase.ReachTests.test_zero_backreaction_is_separate) ... ok
+test_converges_to_two_closed_form_limits (test_misner_scaling.ScalingTest.test_converges_to_two_closed_form_limits) ... ok
+test_independent_quadratures_agree (test_misner_scaling.ScalingTest.test_independent_quadratures_agree) ... ok
+test_brackets_satisfy_order_and_signed_margin (test_phase_order.PhaseOrderTest.test_brackets_satisfy_order_and_signed_margin) ... ok
+test_censoring_and_counterfactual_guard (test_phase_order.PhaseOrderTest.test_censoring_and_counterfactual_guard) ... ok
+test_exact_coincidence_is_not_rounded (test_phase_order.PhaseOrderTest.test_exact_coincidence_is_not_rounded) ... ok
+test_independent_lapse_conversion_and_origin_shift (test_phase_order.PhaseOrderTest.test_independent_lapse_conversion_and_origin_shift) ... ok
+test_invalid_metadata_rejected (test_phase_order.PhaseOrderTest.test_invalid_metadata_rejected) ... ok
+test_known_exclusion_not_synonymous_with_not_seen (test_phase_order.PhaseOrderTest.test_known_exclusion_not_synonymous_with_not_seen) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 8.479s
+
+OK
+
+COMMAND node --check aperture.js
+EXIT 0
+
+COMMAND node --check app.js
+EXIT 0
+
+COMMAND node --check browser.test.js
+EXIT 0
+
+COMMAND node --check model.js
+EXIT 0
+
+COMMAND node --check model.test.js
+EXIT 0
+
+COMMAND node --check phase-data.js
+EXIT 0
+
+COMMAND node --check phase-view.js
+EXIT 0
+
+COMMAND node --test model.test.js
+EXIT 0
+TAP version 13
+# Subtest: default reproduces 13 s, causal events, both clocks unaffected by display origin
+ok 1 - default reproduces 13 s, causal events, both clocks unaffected by display origin
+  ---
+  duration_ms: 0.8019
+  type: 'test'
+  ...
+# Subtest: route equality is not null-envelope equality; no rounding to a claim
+ok 2 - route equality is not null-envelope equality; no rounding to a claim
+  ---
+  duration_ms: 0.1633
+  type: 'test'
+  ...
+# Subtest: proper-acceleration closed form agrees with midpoint quadrature, converges and stays below ideal
+ok 3 - proper-acceleration closed form agrees with midpoint quadrature, converges and stays below ideal
+  ---
+  duration_ms: 7.2419
+  type: 'test'
+  ...
+# Subtest: parked-mouth coverage is independent of kinematic score
+ok 4 - parked-mouth coverage is independent of kinematic score
+  ---
+  duration_ms: 0.1209
+  type: 'test'
+  ...
+# Subtest: constant redshift stage only adds offset accounted on B clock
+ok 5 - constant redshift stage only adds offset accounted on B clock
+  ---
+  duration_ms: 0.2103
+  type: 'test'
+  ...
+# Subtest: tangential NEC cannot stand in for the four-dimensional radial null test
+ok 6 - tangential NEC cannot stand in for the four-dimensional radial null test
+  ---
+  duration_ms: 0.292
+  type: 'test'
+  ...
+# Subtest: reject impossible speeds, negative distances, inverted causal delays and singular shell
+ok 7 - reject impossible speeds, negative distances, inverted causal delays and singular shell
+  ---
+  duration_ms: 0.4016
+  type: 'test'
+  ...
+# Subtest: scan counts all cells and gives a nondecreasing fixed-duration Pareto trade-off
+ok 8 - scan counts all cells and gives a nondecreasing fixed-duration Pareto trade-off
+  ---
+  duration_ms: 1.2232
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 65.2521
+
+COMMAND node browser.test.js
+EXIT 0
+{
+  "status": "PASS",
+  "baseline": [
+    "+13.00",
+    "90.00 s",
+    "+29.00 s",
+    "45.00 s",
+    "ขอบเส้นทาง T = 192.50 s"
+  ],
+  "layout": {
+    "window": 390,
+    "scroll": 390,
+    "grid": "364.406px"
+  },
+  "checks": [
+    "default +13, threshold 192.50 s, -13 arrival, chronology panel",
+    "slider crosses positive, negative, equality; finite-acceleration mode; reset",
+    "live animation and scrub, selectable cone, radial vs stability gates, heatmap keyboard, live sweep and JSON export",
+    "finite-aperture orientation toggles H from -3 s to +2 s",
+    "physical phase data loaded; curvature window reduces echo count; Eq. 41 audit displayed",
+    "390 px mobile layout fits viewport; no uncaught JS exceptions"
+  ]
+}
+
+DATA
+aperture.csv count=40 sha256=214c72d913c0f3f5a8254568ef1265e071b262db71a0d8f02862a6e60ffb547f
+ellis_kg.json count=9 sha256=8949cfa1ed5e06177f87785fcc2a18574fda9d96e837f5cf10acc85b2ac14c86
+event_order.json count=3 sha256=4f5c32916c335fceb91c945043162e30b58bc58457939fc8fb2dc3720b0c59ec
+exploratory_pareto.csv count=309 sha256=9083a0a39d91efeb4e992123b45807c1efb2cd8f0c83130cc2732798720fb0e9
+fixed_pareto.csv count=200 sha256=cf501b77f8d6564138365395be14c786975c1ebf3b52e47799360096df5da564
+lhs.csv count=4096 sha256=6530b78a6d7683c17f83829cfcae941dddb97f4238328a3bcfe72397696b3681
+local_lhs.csv count=4096 sha256=7a293220bde606d34bcd895d7a204d4db75aa50708afb4f69dbd4d182f6141fa
+misner_phase.csv count=183 sha256=3f5308bb29024ec7803180d183cd0bc70770e6413f75426259e2cab0410dcebc
+misner_scaling.csv count=54 sha256=7e39cf74949d265f1fc5df03c14aa7ba0463e1531fedb2d4ff40d0f0ac7aa62e
+misner_summary.json count=12 sha256=380bddb252182a0e1ba603de9b629743e15460f724190883d7879fd7846d1fec
+misner_thresholds.csv count=18 sha256=d039426a1ffdd2b62cfde3c6ad09465db4c90af25c71fc540eb2c14f665aed0e
+shell_latency_pareto.csv count=240 sha256=e587f9df2524257d874fcb4eb386631045ef0bf0df5fb8608833709243369f5f
+summary.json count=12 sha256=099794091f7cdcb1dad89ead463e894cc6301765cc06a8cb0dca62bdb62869da
+sweep.csv count=6561 sha256=5ede83686883ccdba3024d93d540076608f9f6c3fbf2ccb8f188e5cc0fe72b91
+PAPERS 28 PDFs reopened; signature, EOF, file set and SHA-256 match manifest
+ARTIFACTS
+index.html 14645 bytes sha256=7ba3b18029f3a9ff5ace7eff1bf8efab17851926c1d07508b109e1ab05ba8ea0
+README.md 6035 bytes sha256=d4e62b0237970313d7d45a2764dc2015176324ccfff88876db4c66c0f1f1dd70
+RESEARCH.md 53339 bytes sha256=ed2ee75d8f675aa9c2a68ae3816751d00a58b32a78007bd8291c3c5f4e4f391d
+EXPERIMENTS.md 26498 bytes sha256=6f84cd912e60aee5013fbebd115bb07a89d1c8ceabba128215ea922edc4f07f2
+APERTURE.md 6886 bytes sha256=a0680d181d99b70d578e506a6b38edc50e81341634f92e143d0202c2ae16b42d
+GAP_MATRIX.md 40965 bytes sha256=a427770f086800f62c8746a23c9b47b43586395e33c0ecb9c993f89e6bdf4739
+COUNCIL.md 11066 bytes sha256=a5eb93e7ce72032f7398394167e6f506e63fa21ec0f343b789c2235ba6f69d2e
+PAPER_DRAFT.md 10915 bytes sha256=01a2033ba378011b2ec2b642c5017c2bdbcaac74c71f00314fe1dea204ca6bc0
+ELLIS_KG_AUDIT.md 7359 bytes sha256=e504ffb7e98e033af52495db9748798314679eab99dfd9d07adf3e294bf7bd1c
+MISNER_PHASE.md 17238 bytes sha256=329cf581d50ab2814169c021c3c30c2f5de670c2a1a2834ae216c4daa603fcc5
+MISNER_SCALING.md 4145 bytes sha256=c5a3083f43a98f476561214b9a4601513c17ccbefd306bb6d161bc45db483d24
+PHASE_PROTOCOL.md 7408 bytes sha256=8470e9162663572b3c8534e8c78f60e4c70d73b4d17507be68f1c6fbdd12b428
+RESEARCH_LOG.md 4910 bytes sha256=3c452ecb77759220fdf211a4dfc814651a801ec2be48238b904a8fbbd7b22118
+CHECK PASS: inputs, outputs, metadata, local dashboard and mathematical/computational checks.

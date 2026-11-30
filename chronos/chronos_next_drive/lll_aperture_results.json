@@ -1,0 +1,247 @@
+{
+  "scope": "projected LLL aperture and separate exact angular collar; no 4D exterior scattering",
+  "reference_q": 65536,
+  "energy_times_ell": 25.686427237238913,
+  "frozen_noise_mismatch_screen_only": {
+    "central_mean_threshold_for_mean_cut_cap": 0.29534739249693215,
+    "central_mean_threshold_for_conditional_1pct_oscillator_energy_tail": 0.7023953778197889
+  },
+  "apertures": [
+    {
+      "aperture_fraction": 0.002497917360987117,
+      "core_fraction_of_aperture": 1.0,
+      "trace": 163.7035121696518,
+      "trace_projected_squared": 156.49666277701095,
+      "discarded_matrix_element_weight": 7.206849392640748,
+      "discarded_fraction_of_angular_operator_strength": 0.0440237921418084,
+      "transverse_dipole_relative_commutator": 0.0008379286684674931,
+      "peak_to_mean_common_flux": 418.76931326887836,
+      "poisson_north": 6.0319278133551855,
+      "poisson_south": -0.9987921779813179,
+      "theta": 0.1,
+      "mean_overlap_crossing_angle_rad": [
+        0.11203945677459287,
+        0.1293929716652625
+      ],
+      "energy_tail_overlap_crossing_angle_rad": [
+        0.04510983477569255,
+        0.059450735179031086
+      ]
+    },
+    {
+      "aperture_fraction": 0.002497917360987117,
+      "core_fraction_of_aperture": 0.75,
+      "trace": 143.2405731484367,
+      "trace_projected_squared": 134.7284372558967,
+      "discarded_matrix_element_weight": 3.2502372870954446,
+      "discarded_fraction_of_angular_operator_strength": 0.023556084285203928,
+      "transverse_dipole_relative_commutator": 0.0007748019190938875,
+      "peak_to_mean_common_flux": 486.43034339900913,
+      "poisson_north": 6.1793405795971275,
+      "poisson_south": -0.9989554460529478,
+      "theta": 0.1,
+      "mean_overlap_crossing_angle_rad": [
+        0.10914441767569938,
+        0.11803366242015162
+      ],
+      "energy_tail_overlap_crossing_angle_rad": [
+        0.04659251958533399,
+        0.05411490603900773
+      ]
+    },
+    {
+      "aperture_fraction": 0.009966711079379185,
+      "core_fraction_of_aperture": 1.0,
+      "trace": 653.1783772981942,
+      "trace_projected_squared": 638.8325793914668,
+      "discarded_matrix_element_weight": 14.345797906727512,
+      "discarded_fraction_of_angular_operator_strength": 0.02196306308556545,
+      "transverse_dipole_relative_commutator": 0.0005853023122661584,
+      "peak_to_mean_common_flux": 102.58712863772169,
+      "poisson_north": 4.629405218063942,
+      "poisson_south": -0.995097318464639,
+      "theta": 0.2,
+      "mean_overlap_crossing_angle_rad": [
+        0.23039609717173232,
+        0.24758411117011256
+      ],
+      "energy_tail_overlap_crossing_angle_rad": [
+        0.0925590180989572,
+        0.1068453020431743
+      ]
+    },
+    {
+      "aperture_fraction": 0.009966711079379185,
+      "core_fraction_of_aperture": 0.75,
+      "trace": 571.5310801358837,
+      "trace_projected_squared": 546.7037799114352,
+      "discarded_matrix_element_weight": 3.8322809541857623,
+      "discarded_fraction_of_angular_operator_strength": 0.006960998972819648,
+      "transverse_dipole_relative_commutator": 0.00044553930370440223,
+      "peak_to_mean_common_flux": 119.87478852004777,
+      "poisson_north": 4.783447592546194,
+      "poisson_south": -0.9957920807468642,
+      "theta": 0.2,
+      "mean_overlap_crossing_angle_rad": [
+        0.2226777963631851,
+        0.22859228400691187
+      ],
+      "energy_tail_overlap_crossing_angle_rad": [
+        0.09481768576101474,
+        0.10006661958860547
+      ]
+    },
+    {
+      "aperture_fraction": 0.02233175543719699,
+      "core_fraction_of_aperture": 1.0,
+      "trace": 1463.5339243321414,
+      "trace_projected_squared": 1442.1934498221676,
+      "discarded_matrix_element_weight": 21.34047450997423,
+      "discarded_fraction_of_angular_operator_strength": 0.014581468973951241,
+      "transverse_dipole_relative_commutator": 0.0004751434101727968,
+      "peak_to_mean_common_flux": 45.441892700373145,
+      "poisson_north": 3.8158631166034507,
+      "poisson_south": -0.9889024752067845,
+      "theta": 0.3,
+      "mean_overlap_crossing_angle_rad": [
+        0.34956966398841827,
+        0.36664548465762636
+      ],
+      "energy_tail_overlap_crossing_angle_rad": [
+        0.1404624878345344,
+        0.15472281892605222
+      ]
+    },
+    {
+      "aperture_fraction": 0.02233175543719699,
+      "core_fraction_of_aperture": 0.75,
+      "trace": 1280.5921837905407,
+      "trace_projected_squared": 1229.5933200451188,
+      "discarded_matrix_element_weight": 3.956701891972216,
+      "discarded_fraction_of_angular_operator_strength": 0.0032075731195390475,
+      "transverse_dipole_relative_commutator": 0.00030760098755561253,
+      "peak_to_mean_common_flux": 53.29892325504437,
+      "poisson_north": 3.9737762131216146,
+      "poisson_south": -0.9905187192840283,
+      "theta": 0.3,
+      "mean_overlap_crossing_angle_rad": [
+        0.33612238167356057,
+        0.34099973667676675
+      ],
+      "energy_tail_overlap_crossing_angle_rad": [
+        0.14317245911427343,
+        0.14773974470503473
+      ]
+    },
+    {
+      "aperture_fraction": 0.06120871905481365,
+      "core_fraction_of_aperture": 1.0,
+      "trace": 4011.374611976266,
+      "trace_projected_squared": 3976.752798005582,
+      "discarded_matrix_element_weight": 34.62181397068525,
+      "discarded_fraction_of_angular_operator_strength": 0.008630910179098996,
+      "transverse_dipole_relative_commutator": 0.00036446582439607307,
+      "peak_to_mean_common_flux": 16.479777177215414,
+      "poisson_north": 2.801935173686318,
+      "poisson_south": -0.9690139307843604,
+      "theta": 0.5,
+      "mean_overlap_crossing_angle_rad": [
+        0.5919627641740658,
+        0.6087681517774758
+      ],
+      "energy_tail_overlap_crossing_angle_rad": [
+        0.23859318952098518,
+        0.25280822504749567
+      ]
+    },
+    {
+      "aperture_fraction": 0.06120871905481365,
+      "core_fraction_of_aperture": 0.75,
+      "trace": 3509.9527854779203,
+      "trace_projected_squared": 3377.1007054931306,
+      "discarded_matrix_element_weight": 3.915038886866114,
+      "discarded_fraction_of_angular_operator_strength": 0.0011579475467908668,
+      "transverse_dipole_relative_commutator": 0.00018674145308312457,
+      "peak_to_mean_common_flux": 19.405995176098934,
+      "poisson_north": 2.9638792382169106,
+      "poisson_south": -0.9736875816722692,
+      "theta": 0.5,
+      "mean_overlap_crossing_angle_rad": [
+        0.5652830474303007,
+        0.5698172834591068
+      ],
+      "energy_tail_overlap_crossing_angle_rad": [
+        0.24152073729963688,
+        0.24616367262166866
+      ]
+    }
+  ],
+  "commuting_coaxial_receiver_checks": [
+    {
+      "receiver_theta": 0.05,
+      "overlap": 0.17645172836184642,
+      "conditional_mean_load": 0.15894208646766628
+    },
+    {
+      "receiver_theta": 0.09,
+      "overlap": 0.31094624209206273,
+      "conditional_mean_load": 0.051182337708174035
+    },
+    {
+      "receiver_theta": 0.1,
+      "overlap": 0.3445828806249556,
+      "conditional_mean_load": 0.04167766203171218
+    },
+    {
+      "receiver_theta": 0.2,
+      "overlap": 0.6804974654074668,
+      "conditional_mean_load": 0.010686554851321795
+    },
+    {
+      "receiver_theta": 3.141592653589793,
+      "overlap": 0.15053970790691235,
+      "conditional_mean_load": 0.21836780319746915
+    }
+  ],
+  "minimum_flavor_reference_trace_distance_for_1pct_BER_under_symmetric_readout": 0.98,
+  "exchange_even_two_window_relative_code": {
+    "conditional_total_energy_times_ell": 62.98230349461298,
+    "total_oscillator_sd_upper": 37.89437894145542,
+    "cantelli_upper_at_original_cut_cap": 0.02609864632590241,
+    "cantelli_upper_at_twice_original_cut_cap": 0.005164252690556519
+  },
+  "facing_cap_classical_fieldline_proxy": {
+    "theta_rad": 0.3,
+    "min_nu": 1.955336489125606,
+    "external_leg_length_spread_over_ell": 0.004043037942586547
+  },
+  "aligned_subaperture_example": {
+    "axis_mismatch_rad": 0.3,
+    "common_cap_radius_rad": 0.15,
+    "matched_common_smooth_cap": {
+      "aperture_fraction": 0.0056144610319788565,
+      "core_fraction_of_aperture": 0.75,
+      "trace": 321.9556534177477,
+      "trace_projected_squared": 306.47776975229226,
+      "discarded_matrix_element_weight": 3.6509412950536557,
+      "discarded_fraction_of_angular_operator_strength": 0.011772342143763282,
+      "transverse_dipole_relative_commutator": 0.0005684436674463433,
+      "peak_to_mean_common_flux": 213.83606404131854,
+      "poisson_north": 5.36099324560673,
+      "poisson_south": -0.997638302306344
+    }
+  },
+  "aligned_theta_point30_route": {
+    "angular_collection_u_over_ell": 0.35867228741000035,
+    "from_bit_choice_to_collected_record_over_ell": 2.867435902740736,
+    "universal_angular_only_advance_bound_full_pulse_over_ell": 7.61472036163671e-11,
+    "universal_angular_only_advance_bound_after_collection_over_ell": 2.3940835544563865e-11,
+    "south_axis_angular_only_fixed_cuts_shift_over_ell": -3.479913385627e-12,
+    "north_axis_angular_only_fixed_cuts_shift_over_ell": 1.3960762947761319e-11,
+    "south_same_A_clock_shift_over_r_e_sec_s_equal_B_proper_wait": -1.9230621541477067e-12,
+    "north_same_A_clock_shift_over_r_e_sec_s_equal_B_proper_wait": 7.71496640618916e-12,
+    "axis_refinement_128_to_256_over_ell": 1.5617921213018423e-22,
+    "maximum_negative_h_magnitude_for_temporal_tau_test": 3.017009224125763e-10,
+    "full_sphere_collection_angular_only_return_shift_over_ell": 0.0
+  }
+}

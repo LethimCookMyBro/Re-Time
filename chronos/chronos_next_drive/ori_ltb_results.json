@@ -1,0 +1,182 @@
+{
+  "scope": "classical matched spherical reference, shared predictable exterior; no torus evolution",
+  "circumscribed_matching_radius_over_mu": 64.3,
+  "initial_data_cut_over_mu": 64.4,
+  "regular_exterior_barrier_R_over_mu": 128.8,
+  "core_torus_theta_control": 1.35,
+  "core_torus_null_expansions_times_mu": [
+    -0.00353517808833953,
+    -0.7662651808311616
+  ],
+  "homogeneous_control_front_label_over_mu": 74.79230484541327,
+  "exact_branch_cases": [
+    {
+      "q1_over_mu": 65.0,
+      "density_shoulder_width_over_mu": 2.0,
+      "q2_over_mu": 100000.0,
+      "outer_density_tail_fraction": 1e-13,
+      "outer_mass_over_mu": 5324.701466472601,
+      "initial_qcut_compactness": 153.60592592592596,
+      "grid_steps": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "convergence": [
+        [
+          10649.402932911988,
+          125.13453089784754
+        ],
+        [
+          10649.40293291195,
+          125.13470183955518
+        ],
+        [
+          10649.402932911931,
+          125.1347158414465
+        ],
+        [
+          10649.40293291195,
+          125.13471670595509
+        ]
+      ],
+      "results": {
+        "initial_schwarzschild_separator_label_over_mu": 10649.40293291195,
+        "initial_separator_R_minus_2M_over_mu": 0.608844523472726,
+        "outer_dust_time_at_horizon_over_mu": 4.64279321319698,
+        "outgoing_inner_front": "SHELL_FOCUSING_IN_SPHERICAL_REFERENCE",
+        "front_end_label_over_mu": 125.13471670595509,
+        "front_end_dust_time_over_mu": 4.52857512441024,
+        "front_end_mass_over_mu": 5324.394807752272,
+        "gap_initial_separator_minus_qcut_over_mu": 10585.00293291195
+      }
+    },
+    {
+      "q1_over_mu": 65.0,
+      "density_shoulder_width_over_mu": 10.0,
+      "q2_over_mu": 100000.0,
+      "outer_density_tail_fraction": 1e-13,
+      "outer_mass_over_mu": 6362.626897863927,
+      "initial_qcut_compactness": 153.60592592592596,
+      "grid_steps": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "convergence": [
+        [
+          12725.253795705443,
+          72.20567477938013
+        ],
+        [
+          12725.2537957054,
+          72.20567479314381
+        ],
+        [
+          12725.253795705421,
+          72.20567479396813
+        ],
+        [
+          12725.2537957054,
+          72.20567479401853
+        ]
+      ],
+      "results": {
+        "initial_schwarzschild_separator_label_over_mu": 12725.2537957054,
+        "initial_separator_R_minus_2M_over_mu": 0.6056877508635807,
+        "outer_dust_time_at_horizon_over_mu": 4.534928838243136,
+        "outgoing_inner_front": "SHELL_FOCUSING_IN_SPHERICAL_REFERENCE",
+        "front_end_label_over_mu": 72.20567479401853,
+        "front_end_dust_time_over_mu": 3.528645996568189,
+        "front_end_mass_over_mu": 6347.155592610057,
+        "gap_initial_separator_minus_qcut_over_mu": 12660.8537957054
+      }
+    },
+    {
+      "q1_over_mu": 70.0,
+      "density_shoulder_width_over_mu": 40.0,
+      "q2_over_mu": 100000.0,
+      "outer_density_tail_fraction": 1e-13,
+      "outer_mass_over_mu": 13715.656371116602,
+      "initial_qcut_compactness": 153.60592592592596,
+      "grid_steps": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "convergence": [
+        [
+          27431.312742230028,
+          74.29183282389148
+        ],
+        [
+          27431.31274223008,
+          74.29183350913623
+        ],
+        [
+          27431.31274223008,
+          74.29183355400471
+        ],
+        [
+          27431.31274223008,
+          74.2918335568689
+        ]
+      ],
+      "results": {
+        "initial_schwarzschild_separator_label_over_mu": 27431.31274223008,
+        "initial_separator_R_minus_2M_over_mu": 0.5398376754565106,
+        "outer_dust_time_at_horizon_over_mu": 3.7707795999782605,
+        "outgoing_inner_front": "SHELL_FOCUSING_IN_SPHERICAL_REFERENCE",
+        "front_end_label_over_mu": 74.2918335568689,
+        "front_end_dust_time_over_mu": 3.46410451298898,
+        "front_end_mass_over_mu": 7593.249231619239,
+        "gap_initial_separator_minus_qcut_over_mu": 27366.912742230077
+      }
+    },
+    {
+      "q1_over_mu": 76.0,
+      "density_shoulder_width_over_mu": 10.0,
+      "q2_over_mu": 100000.0,
+      "outer_density_tail_fraction": 1e-13,
+      "outer_mass_over_mu": 9853.920146559847,
+      "initial_qcut_compactness": 153.60592592592596,
+      "grid_steps": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "convergence": [
+        [
+          19707.840293111683,
+          74.79230484541444
+        ],
+        [
+          19707.840293111753,
+          74.79230484541344
+        ],
+        [
+          19707.84029311179,
+          74.79230484541317
+        ],
+        [
+          19707.84029311182,
+          74.79230484541317
+        ]
+      ],
+      "results": {
+        "initial_schwarzschild_separator_label_over_mu": 19707.84029311182,
+        "initial_separator_R_minus_2M_over_mu": 0.5853038858003856,
+        "outer_dust_time_at_horizon_over_mu": 4.172103000717214,
+        "outgoing_inner_front": "SHELL_FOCUSING_IN_SPHERICAL_REFERENCE",
+        "front_end_label_over_mu": 74.79230484541317,
+        "front_end_dust_time_over_mu": 3.4641016151377615,
+        "front_end_mass_over_mu": 7747.774836931898,
+        "gap_initial_separator_minus_qcut_over_mu": 19643.44029311182
+      }
+    }
+  ]
+}

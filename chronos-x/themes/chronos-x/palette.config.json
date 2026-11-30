@@ -1,0 +1,25 @@
+{
+  "recipe": "astryx-oklch-v2",
+  "modeStrategy": "light-and-dark",
+  "families": [
+    {
+      "id": "accent",
+      "name": "Accent",
+      "seed": "#80d5bd",
+      "anchors": [
+        {
+          "mode": "light",
+          "stop": 80,
+          "color": "#80d5bd",
+          "policy": "exact"
+        },
+        {
+          "mode": "dark",
+          "stop": 80,
+          "color": "#80d5bd",
+          "policy": "exact"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "Einstein-Maxwell electrovac joined to an ordinary spherical dust shell; fixed instantaneous relay, not a wormhole",
+  "dynamic_inputs": {
+    "m_minus": 1,
+    "Q": 1,
+    "delta_m": 0.2,
+    "rest_mass": 0.2,
+    "relay_r": 50,
+    "first_crossing_r": 100,
+    "station_r": 160,
+    "units": "G=c=1, mass length"
+  },
+  "dynamic": [
+    {
+      "direction": "collapsing",
+      "outgoing_cross_radius": 86.64256505063028,
+      "maximum_shell_radius_during_echo": 108.66581739952852,
+      "junction_front_residual": -1.0658141036401503e-13,
+      "infinity_elapsed_shell": 225.38698902337455,
+      "station_proper_light_RN": 223.33196974332546,
+      "station_proper_shell": 223.69463504107864,
+      "station_proper_heavy_RN": 224.02253622581694,
+      "shell_minus_light_proper": 0.3626652977531819,
+      "strict_lower_delay_bound": 0.18654495914043423
+    },
+    {
+      "direction": "expanding",
+      "outgoing_cross_radius": 116.71924911869829,
+      "maximum_shell_radius_during_echo": 122.56698729888711,
+      "junction_front_residual": -8.526512829121202e-14,
+      "infinity_elapsed_shell": 225.29251801037452,
+      "station_proper_light_RN": 223.33196974332546,
+      "station_proper_shell": 223.60087337867492,
+      "station_proper_heavy_RN": 224.02253622581694,
+      "shell_minus_light_proper": 0.26890363534946005,
+      "strict_lower_delay_bound": 0.12283286445104125
+    }
+  ],
+  "max_24_64_node_echo_disagreement": 1.1368683772161603e-13,
+  "weak_harmonic": {
+    "inner_clock_r": 100,
+    "R": 10000000000.0,
+    "r_B": 1000000000000.0,
+    "eta": 0.01,
+    "omega": 1.0025e-15,
+    "station_proper_echo_amplitude": 0.00039999999888472716,
+    "coordinate_clock_phase_amplitude": 9.975062348149624,
+    "frequency_times_half_inner_echo": 1.0024999936723767e-05,
+    "amplitude_over_2r_B": 1.999999994423636e-16
+  },
+  "inside_clock_fixed_adm_control": {
+    "schwarzschild_radius": 0.2,
+    "clock_r": 0.99,
+    "relay_r": 10,
+    "reference": {
+      "shell_radius": 2,
+      "infinity_elapsed": 18.80710524615647,
+      "station_proper_elapsed": 17.841986631706842
+    },
+    "test": {
+      "shell_radius": 1,
+      "infinity_elapsed": 19.024571054571293,
+      "station_proper_elapsed": 17.01609364831851
+    }
+  }
+}

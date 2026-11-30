@@ -1,0 +1,95 @@
+{
+  "source": "https://arxiv.org/html/1807.04726v3#A4",
+  "scope": "static frozen affine common advance; no dynamical 4D or stress-backreaction solution",
+  "endpoint_derivative": 0.5890486225480862,
+  "slope_checks": [
+    {
+      "h": 0.1,
+      "slope": 0.6223375333683214
+    },
+    {
+      "h": 0.03,
+      "slope": 0.5986680814361862
+    },
+    {
+      "h": 0.01,
+      "slope": 0.5922217474828134
+    },
+    {
+      "h": 0.001,
+      "slope": 0.5893644559762459
+    },
+    {
+      "h": 0.0001,
+      "slope": 0.5890801911748745
+    },
+    {
+      "h": 1e-05,
+      "slope": 0.5890517792636778
+    },
+    {
+      "h": 1e-06,
+      "slope": 0.5890489382181733
+    }
+  ],
+  "f_alternate_coordinates_max_abs_diff": 1.9807181068920432e-13,
+  "integrals_d_unit": [
+    {
+      "shortest_positive_gap": 0.3,
+      "normalized_near": 0.1953718295372726,
+      "normalized_tail": 0.37206233705072844,
+      "normalized_total": 0.567434166588001,
+      "integral_measured_in_inverse_time_squared": 1.6055102665192955
+    },
+    {
+      "shortest_positive_gap": 0.1,
+      "normalized_near": 0.4170515812720292,
+      "normalized_tail": 0.32458864246028024,
+      "normalized_total": 0.7416402237323094,
+      "integral_measured_in_inverse_time_squared": 6.295237738814732
+    },
+    {
+      "shortest_positive_gap": 0.03,
+      "normalized_near": 0.6953840293253534,
+      "normalized_tail": 0.17761991423907383,
+      "normalized_total": 0.8730039435644272,
+      "integral_measured_in_inverse_time_squared": 24.700958747910512
+    },
+    {
+      "shortest_positive_gap": 0.01,
+      "normalized_near": 0.864978961048088,
+      "normalized_tail": 0.07516766534630173,
+      "normalized_total": 0.9401466263943897,
+      "integral_measured_in_inverse_time_squared": 79.80212417164611
+    },
+    {
+      "shortest_positive_gap": 0.001,
+      "normalized_near": 0.9814841884484408,
+      "normalized_tail": 0.008509649787842558,
+      "normalized_total": 0.9899938382362833,
+      "integral_measured_in_inverse_time_squared": 840.3328692577211
+    },
+    {
+      "shortest_positive_gap": 0.0001,
+      "normalized_near": 0.9977209444112981,
+      "normalized_tail": 0.0008621939715325859,
+      "normalized_total": 0.9985831383828306,
+      "integral_measured_in_inverse_time_squared": 8476.236936631769
+    },
+    {
+      "shortest_positive_gap": 1e-05,
+      "normalized_near": 0.9997303562352977,
+      "normalized_tail": 8.633315496279816e-05,
+      "normalized_total": 0.9998166893902605,
+      "integral_measured_in_inverse_time_squared": 84867.07642785819
+    },
+    {
+      "shortest_positive_gap": 1e-06,
+      "normalized_near": 0.9999701159257911,
+      "normalized_tail": 8.634454561176588e-06,
+      "normalized_total": 0.9999787503803523,
+      "integral_measured_in_inverse_time_squared": 848808.3259194111
+    }
+  ],
+  "max_128_256_difference_normalized_total": 1.0841278250683928e-06
+}

@@ -1,0 +1,85 @@
+{
+  "scope": "conserved spherical conformal state difference, sourced RN\u2013Vaidya and ideal relay; not a full 4D quantum state or a wormhole",
+  "inputs": {
+    "M": 1.0,
+    "Q": 0.8,
+    "relay_r": 2.0,
+    "station_r": 8.0,
+    "epsilon": 0.01,
+    "G_times_c_CFT": 0.1,
+    "pulse_advanced_window": [
+      4.0974861637635716,
+      17.560654987558166
+    ],
+    "gauss_nodes": 192,
+    "rk4_steps_runs": [
+      1800,
+      3600
+    ]
+  },
+  "baseline": {
+    "advanced_arrival": 23.414206650077553,
+    "station_proper_echo": 20.41203212617321
+  },
+  "finite_receiver": {
+    "advanced_arrival": 23.414199917735736,
+    "station_proper_echo": 20.412022498575162,
+    "exact_source_comparator_change": -9.627598046790808e-06,
+    "linear_metric_change": -9.627640122224136e-06,
+    "first_order_epsilon_slope": -0.002052518392863008,
+    "rk4_refinement_abs_difference": 3.497291345411213e-11
+  },
+  "source": {
+    "total_G_times_chiral_energy": 2.0998947776950443e-06,
+    "independent_rk4_total_mass_change": 2.0998947776950727e-06,
+    "minimum_sampled_K": 0.1433957649631801,
+    "minimum_sampled_K_second_derivative": 0.0019238849923658948,
+    "eta_upper_bound": 0.01059959376819858,
+    "certified_proper_echo_lower_bound_if_eta_under_one": 20.197942144488056,
+    "observed_fraction_of_baseline_advanced": 4.716628891861226e-07
+  },
+  "finite_resource": {
+    "linear_change_lower_bound": -0.0005855402470683608,
+    "lagrange_multiplier": 130.3016337357369,
+    "budget_norm_integral_z_prime_squared": 0.0031665667233207948,
+    "linear_response_nonzero_root_if_bracketed": 0.019038251897061396
+  },
+  "predeclared_smoothed_chiral_observable": [
+    {
+      "step": 0.02,
+      "launch_window": [
+        -2.0,
+        -0.5
+      ],
+      "mean_over_G_c": -6.675722615287334e-05,
+      "line_QEI_lower_over_G_c": -0.8388696258552168,
+      "vacuum_induced_sd_over_G_sqrt_c": 4.138873509970562,
+      "prepared_induced_sd_over_G_sqrt_c": 4.138870567311709,
+      "absolute_mean_over_induced_sd_divided_by_sqrt_c": 1.6129334094212488e-05
+    },
+    {
+      "step": 0.01,
+      "launch_window": [
+        -2.0,
+        -0.5
+      ],
+      "mean_over_G_c": -6.675684039612871e-05,
+      "line_QEI_lower_over_G_c": -0.8378616769087587,
+      "vacuum_induced_sd_over_G_sqrt_c": 4.133933274481541,
+      "prepared_induced_sd_over_G_sqrt_c": 4.13393026870564,
+      "absolute_mean_over_induced_sd_divided_by_sqrt_c": 1.614851631666025e-05
+    },
+    {
+      "step": 0.005,
+      "launch_window": [
+        -2.0,
+        -0.5
+      ],
+      "mean_over_G_c": -6.675669406242592e-05,
+      "line_QEI_lower_over_G_c": -0.837413088586487,
+      "vacuum_induced_sd_over_G_sqrt_c": 4.1317184570158325,
+      "prepared_induced_sd_over_G_sqrt_c": 4.131715419764475,
+      "absolute_mean_over_induced_sd_divided_by_sqrt_c": 1.6157137479287314e-05
+    }
+  ]
+}

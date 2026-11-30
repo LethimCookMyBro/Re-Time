@@ -1,0 +1,224 @@
+{
+  "source_doi": "10.1140/epjc/s10052-026-15299-7",
+  "equations": [
+    41,
+    42,
+    43,
+    48,
+    53,
+    65,
+    68
+  ],
+  "claim_test": "ell=0, b0^2(mu\u00b2-omega_-\u00b2)=4, A1=1, A2=0, c0=1",
+  "polynomial_coeffs": [
+    "1",
+    "-2"
+  ],
+  "cleared_residual_low_to_high": [
+    "0",
+    "0",
+    "-2"
+  ],
+  "actual_regular_series": [
+    "1",
+    "-2",
+    "0",
+    "-4/15",
+    "-19/105",
+    "-26/175",
+    "-2162/17325"
+  ],
+  "current_65_for_pure_imaginary_omega": 0,
+  "finite_box_lowest_omega_squared": [
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 200,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.09252831491467362
+    },
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 400,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.09253833701899339
+    },
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 800,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.09254084201916157
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 200,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.02426511470878623
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 400,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.02426993517433118
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 800,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.02427113913819312
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 200,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.006140201536093848
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 400,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.006142380527801805
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 800,
+      "mu_b0": 0.0,
+      "ell": 0,
+      "lambda_b0_squared": 0.006142922757121028
+    },
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 200,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.0925283149146736
+    },
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 400,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.0925383370189934
+    },
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 800,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.0925408420191616
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 200,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.0242651147087862
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 400,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.0242699351743312
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 800,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.0242711391381931
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 200,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.0061402015360938
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 400,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.0061423805278018
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 800,
+      "mu_b0": 1.0,
+      "ell": 0,
+      "lambda_b0_squared": 1.006142922757121
+    },
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 200,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.1974015931599098
+    },
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 400,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.1974161852467091
+    },
+    {
+      "halfwidth_b0": 10.0,
+      "cells": 800,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.1974198334253288
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 200,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.050206951160579
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 400,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.0502108091930182
+    },
+    {
+      "halfwidth_b0": 20.0,
+      "cells": 800,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.0502117737486856
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 200,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.012601882116317
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 400,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.0126028587707445
+    },
+    {
+      "halfwidth_b0": 40.0,
+      "cells": 800,
+      "mu_b0": 1.0,
+      "ell": 1,
+      "lambda_b0_squared": 1.0126031029467555
+    }
+  ],
+  "scope": "standard test-field Cauchy problem on fixed, two-ended ultrastatic Ellis; no coupled ghost-metric evolution or resonance pole claim"
+}

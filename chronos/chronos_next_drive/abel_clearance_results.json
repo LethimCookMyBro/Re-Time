@@ -1,0 +1,209 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.23917339",
+  "archive_sha256": "ed46f5998634ba32aa2266b183d93b555eb3977fdf9f72b1e2518a83e8f1c049",
+  "scope": "2D antiperiodic Abel-vacuum, flat affine exterior section; archive replay, not a 4D or driven gravity solution",
+  "bounds": [
+    {
+      "peak_negative_chiral_stress_cap_over_static": 1.0,
+      "guaranteed_remaining_lap_fraction": 1.0
+    },
+    {
+      "peak_negative_chiral_stress_cap_over_static": 1.1,
+      "guaranteed_remaining_lap_fraction": 0.9534625892455922
+    },
+    {
+      "peak_negative_chiral_stress_cap_over_static": 2.0,
+      "guaranteed_remaining_lap_fraction": 0.7071067811865475
+    },
+    {
+      "peak_negative_chiral_stress_cap_over_static": 4.0,
+      "guaranteed_remaining_lap_fraction": 0.5
+    },
+    {
+      "peak_negative_chiral_stress_cap_over_static": 10.0,
+      "guaranteed_remaining_lap_fraction": 0.31622776601683794
+    },
+    {
+      "peak_negative_chiral_stress_cap_over_static": 100.0,
+      "guaranteed_remaining_lap_fraction": 0.1
+    }
+  ],
+  "archive_cases": [
+    {
+      "case": "R2_d_over_d0_1e-2",
+      "delta": 0.001,
+      "grid": 1024,
+      "validated_archive_samples": 612,
+      "prescribed_fixed_point": {
+        "slope_a": 0.9995126180357432,
+        "balance_residual": -4.440892098500626e-16,
+        "exterior_lap": 3.173735956186549,
+        "mouth_lap": 3.1705638065695165,
+        "fraction_of_undriven_exterior_lap": 1.0004829141486025
+      },
+      "baseline_affine_lap": 3.1722040539666345,
+      "min_mouth_lap": 3.1705476036721003,
+      "sample_min_exterior_affine_lap": 3.172568493134439,
+      "sample_departure_t1": 0.0,
+      "direction": "R",
+      "affine_lap_fraction": 1.0001148851592156,
+      "necessary_peak_negative_chiral_stress_ratio": 0.9997702692713036,
+      "mouth_clock_only_stress_ratio_at_same_event_not_physical": 1.0007703091152758,
+      "mouth_sample_max_residual": 9.66083968378939e-09,
+      "ramp_quadrature_max_128_512_difference": 1.2261303083960229e-12
+    },
+    {
+      "case": "R2_d_over_d0_1e-2",
+      "delta": 0.01,
+      "grid": 1024,
+      "validated_archive_samples": 612,
+      "prescribed_fixed_point": {
+        "slope_a": 0.9951256745327033,
+        "balance_residual": -4.440892098500626e-16,
+        "exterior_lap": 3.187592205906796,
+        "mouth_lap": 3.1558751335181676,
+        "fraction_of_undriven_exterior_lap": 1.0048509338234153
+      },
+      "baseline_affine_lap": 3.1722040539666345,
+      "min_mouth_lap": 3.15573145412582,
+      "sample_min_exterior_affine_lap": 3.1758485521500863,
+      "sample_departure_t1": 0.0,
+      "direction": "R",
+      "affine_lap_fraction": 1.0011488851667327,
+      "necessary_peak_negative_chiral_stress_ratio": 0.997706183420788,
+      "mouth_clock_only_stress_ratio_at_same_event_not_physical": 1.0077100878577594,
+      "mouth_sample_max_residual": 9.649799626032518e-09,
+      "ramp_quadrature_max_128_512_difference": 1.227462576025573e-11
+    },
+    {
+      "case": "R2_d_over_d0_1e-2",
+      "delta": 0.1,
+      "grid": 1024,
+      "validated_archive_samples": 612,
+      "prescribed_fixed_point": {
+        "slope_a": 0.9512423053595753,
+        "balance_residual": 0.0,
+        "exterior_lap": 3.333232231987408,
+        "mouth_lap": 3.016033246505725,
+        "fraction_of_undriven_exterior_lap": 1.0507622382675599
+      },
+      "baseline_affine_lap": 3.1722040539666345,
+      "min_mouth_lap": 3.0154032391810004,
+      "sample_min_exterior_affine_lap": 3.2086545607405332,
+      "sample_departure_t1": 0.0,
+      "direction": "R",
+      "affine_lap_fraction": 1.0114905933394542,
+      "necessary_peak_negative_chiral_stress_ratio": 0.9774089319216852,
+      "mouth_clock_only_stress_ratio_at_same_event_not_physical": 1.0777181246447136,
+      "mouth_sample_max_residual": 9.782399779112438e-09,
+      "ramp_quadrature_max_128_512_difference": 1.52181822699049e-10
+    },
+    {
+      "case": "R2_d_over_d0_1",
+      "delta": 0.001,
+      "grid": 1024,
+      "validated_archive_samples": 604,
+      "prescribed_fixed_point": {
+        "slope_a": 0.999753550451913,
+        "balance_residual": -4.440892098500626e-16,
+        "exterior_lap": 4.315662212102266,
+        "mouth_lap": 4.311348707002173,
+        "fraction_of_undriven_exterior_lap": 1.0001794797429018
+      },
+      "baseline_affine_lap": 4.3148877771533725,
+      "min_mouth_lap": 4.311203770772201,
+      "sample_min_exterior_affine_lap": 4.3149231926745095,
+      "sample_departure_t1": 0.0,
+      "direction": "R",
+      "affine_lap_fraction": 1.0000082077502281,
+      "necessary_peak_negative_chiral_stress_ratio": 0.9999835847016432,
+      "mouth_clock_only_stress_ratio_at_same_event_not_physical": 1.000983731139201,
+      "mouth_sample_max_residual": 9.497600039765075e-09,
+      "ramp_quadrature_max_128_512_difference": 2.277289468111121e-12
+    },
+    {
+      "case": "R2_d_over_d0_1",
+      "delta": 0.01,
+      "grid": 1024,
+      "validated_archive_samples": 604,
+      "prescribed_fixed_point": {
+        "slope_a": 0.9975310188555686,
+        "balance_residual": -4.440892098500626e-16,
+        "exterior_lap": 4.322663508312186,
+        "mouth_lap": 4.279652287758075,
+        "fraction_of_undriven_exterior_lap": 1.0018020703110715
+      },
+      "baseline_affine_lap": 4.3148877771533725,
+      "min_mouth_lap": 4.278221059589001,
+      "sample_min_exterior_affine_lap": 4.315241851677264,
+      "sample_departure_t1": 0.0,
+      "direction": "R",
+      "affine_lap_fraction": 1.0000820588024946,
+      "necessary_peak_negative_chiral_stress_ratio": 0.999835902593742,
+      "mouth_clock_only_stress_ratio_at_same_event_not_physical": 1.0098503912262915,
+      "mouth_sample_max_residual": 9.652000088067325e-09,
+      "ramp_quadrature_max_128_512_difference": 2.2790658249505213e-11
+    },
+    {
+      "case": "R2_d_over_d0_1",
+      "delta": 0.1,
+      "grid": 1024,
+      "validated_archive_samples": 604,
+      "prescribed_fixed_point": {
+        "slope_a": 0.9748690269006695,
+        "balance_residual": 0.0,
+        "exterior_lap": 4.39587432846214,
+        "mouth_lap": 3.97755157737624,
+        "fraction_of_undriven_exterior_lap": 1.0187690979444652
+      },
+      "baseline_affine_lap": 4.3148877771533725,
+      "min_mouth_lap": 3.96510191073,
+      "sample_min_exterior_affine_lap": 4.318418514918353,
+      "sample_departure_t1": 0.0,
+      "direction": "R",
+      "affine_lap_fraction": 1.0008182687354408,
+      "necessary_peak_negative_chiral_stress_ratio": 0.9983654690309958,
+      "mouth_clock_only_stress_ratio_at_same_event_not_physical": 1.0996558075677818,
+      "mouth_sample_max_residual": 9.789999921849812e-09,
+      "ramp_quadrature_max_128_512_difference": 2.3517898739555676e-10
+    }
+  ],
+  "manufactured_analytic_charts": [
+    {
+      "gap": 1.25,
+      "a": 0,
+      "b": 0,
+      "n": 4096,
+      "identity_normalized_residual": 3.5996515507839103e-16,
+      "weighted_Q_ratio": 1.0000000000000002,
+      "sample_max_Q_ratio": 1.0000000000000002
+    },
+    {
+      "gap": 1.25,
+      "a": 0.2,
+      "b": 0,
+      "n": 4096,
+      "identity_normalized_residual": 1.469791691689685e-16,
+      "weighted_Q_ratio": 1.0006634531642862,
+      "sample_max_Q_ratio": 1.1400000000000001
+    },
+    {
+      "gap": 1.25,
+      "a": -0.31,
+      "b": 0.2,
+      "n": 4096,
+      "identity_normalized_residual": 0.0,
+      "weighted_Q_ratio": 1.0378942098162933,
+      "sample_max_Q_ratio": 2.8342895955811818
+    },
+    {
+      "gap": 1.25,
+      "a": 0.62,
+      "b": -0.18,
+      "n": 4096,
+      "identity_normalized_residual": 4.550890397432094e-16,
+      "weighted_Q_ratio": 1.9292447564664936,
+      "sample_max_Q_ratio": 12.943531070568694
+    }
+  ]
+}

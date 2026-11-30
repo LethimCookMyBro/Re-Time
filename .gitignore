@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.pdf
+*.zip
+*.tar.gz
+.env
+.env.*

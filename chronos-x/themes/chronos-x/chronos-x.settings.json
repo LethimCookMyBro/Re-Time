@@ -1,0 +1,19 @@
+{
+  "name": "chronos-x",
+  "like": "neutral",
+  "mode": "both",
+  "settings": [
+    {
+      "thing": "accent",
+      "value": "#80d5bd",
+      "source": "dial"
+    },
+    {
+      "thing": "corners",
+      "value": "small",
+      "source": "dial"
+    }
+  ],
+  "lifted": [],
+  "palette": "3898cf4db137c7c6ea93a42d1ae6397a443f7f4b3822b0189216ce4fa23da208"
+}

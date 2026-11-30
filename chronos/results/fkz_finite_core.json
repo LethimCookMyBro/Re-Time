@@ -1,0 +1,64 @@
+{
+  "status": "mathematical geometry and independent forward test-field; no physical source or earlier bit",
+  "ring_radius_m": 1.0,
+  "cap_proper_radius_m": 0.01,
+  "collar_coordinate_m": 0.007317245508613092,
+  "k_dimensionless": 2.1291782203064056,
+  "collar_slope": 2.000000000000001,
+  "collar_max_abs_Ricci_scale_m2_inv": 1.2893163016391326e-13,
+  "negative_proper_energy_J": -1.901064994944619e+44,
+  "negative_proper_energy_exact_J": -1.901064994945539e+44,
+  "full_NEC_excluded_for_every_ultrastatic_matched_disk": true,
+  "full_WEC_excluded_for_every_static_matched_disk_with_constant_collar_lapse": true,
+  "WEC_disk_upper_over_unit": -6.282848878847831,
+  "ultrastatic_NEC_disk_upper_over_unit": -6.283017093013709,
+  "nonnegative_density_initial_data_same_spatial_disk": {
+    "disk_area_m2": 0.00038588105639872843,
+    "maximal_slice_excluded": true,
+    "necessary_sup_abs_trace_extrinsic_per_m": 221.01014263068086
+  },
+  "two_end_radial_ANEC_J_m2": -1.7464302511037586e+45,
+  "seed_qei": {
+    "sample_half_seconds": 3.0020768567833684e-12,
+    "sample_ratio_dimensionless": 42.900000000000034,
+    "reference_coefficient_assumed": 1,
+    "difference_cost_upper_J_m3": 1.3090745813164041e-14,
+    "required_negative_magnitude_J_m3": 2.1830378138796982e+47,
+    "conditional_min_species": 1.6593829245472605e+61,
+    "single_species_reference_must_be_at_most_J_m3": -2.1830378138796982e+47
+  },
+  "unshifted_maxwell_cap": {
+    "E0": 0.09099546433766773,
+    "cap_flux": 0.008558177288092663,
+    "fraction": 0.09405059197604414,
+    "fraction_exact": 0.09405059197604443,
+    "axial_E_y_bit1": -2.0,
+    "axial_E_y_bit0": 0.0,
+    "cone_radial_bound_over_a": 0.4375,
+    "source_clear_of_mouth_at_t0": true,
+    "cap_wholly_on_B": true,
+    "arrival_window_a_over_c": [
+      0.21875,
+      0.28125
+    ],
+    "cone_clear_of_core": true
+  },
+  "prescribed_guide": {
+    "period": -0.1,
+    "path_m": 100,
+    "send_ct_m": 1300,
+    "receive_ct_m": 1295.3129448260167,
+    "interval_s": -1.563433318253541e-08,
+    "threshold_ct_m": 1250.7468683883105,
+    "pace": 1.25
+  },
+  "zero_period_control": {
+    "period": 0,
+    "path_m": 100,
+    "send_ct_m": 1300,
+    "receive_ct_m": 1425.0,
+    "interval_s": 4.1695511899769006e-07,
+    "threshold_ct_m": null,
+    "pace": 1.25
+  }
+}

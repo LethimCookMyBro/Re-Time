@@ -1,0 +1,30 @@
+{
+  "case": "R2_d_over_d0_1|0.1|const|M1024",
+  "archive_sha256": "ed46f5998634ba32aa2266b183d93b555eb3977fdf9f72b1e2518a83e8f1c049",
+  "verified_manifest_members": [
+    "layer2/out/evolve/R2_d_over_d0_1_0.1_const.json",
+    "layer2/out/evolve_summary.json",
+    "layer2/evolve.py",
+    "docs/paper/manuscript-v1.0/tokimori-v1.0.tex"
+  ],
+  "units": "Maeda dimensionless model time, normalized to static throat length (c=1)",
+  "departure_window_end": 301.57971671961405,
+  "archived_samples_total": 620,
+  "samples_in_window": 604,
+  "exterior_light_time_d": 1.1732951235635793,
+  "static_round_trip_pi_plus_d": 4.3148877771533725,
+  "min_B_reconstructed_samples": 3.96510191073,
+  "min_B_t1": 11.0015417,
+  "min_B_direction": "L",
+  "min_B_arrival_t1": 14.966643610730001,
+  "min_B_fraction_of_static": 0.9189351184808486,
+  "max_sample_B_abs_difference": 9.789999921849812e-09,
+  "archived_M1024_full_grid_min_B": 3.9650131242138036,
+  "archived_M512_full_grid_min_B": 3.9650131241083337,
+  "A_samples_reconstructed": 601,
+  "min_A_reconstructed_samples": 1.8420757400905483,
+  "min_A_t1": 12.0020414,
+  "max_sample_A_abs_difference": 0.001286186608145945,
+  "archived_M1024_full_grid_min_A": 1.8417304638149037,
+  "control": "PASS: static finite-exterior clock and driven inverse-clock checks"
+}

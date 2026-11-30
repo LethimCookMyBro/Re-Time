@@ -1,0 +1,52 @@
+CHRONOS-X | FKZ finite-core checkpoint
+Changed branch: Discovery D-09 and fkz_finite_core.run() add matched collar matter and initial-data constraints, a separate forward Maxwell flux benchmark and a prescribed guide control. Canonical +13 s input untouched.
+MODIFIED_FILE: ./chronos/chronos_next_drive/fkz_finite_core.py
+DIFF_FILE: ./research-mission/fkz-core-verification/DIFF_FILE.patch
+VERIFICATION: ./research-mission/fkz-core-verification/VERIFICATION.txt
+ROLLBACK: ./research-mission/fkz-core-verification/ROLLBACK.sh
+
+BASELINE
+Input: original notes and research suite without FKZ tests; original public snapshot.
+Command: python -m unittest discover -s chronos/chronos_next_drive -p test_*.py
+Ran 96 tests in 10.026s
+OK
+Exit 0.
+Command (from chronos-x): npm run data:check; npm test
+CHRONOS-X verified: 29 PDFs, 16 docs, 25 results; 0 file(s) written.
+# tests 8; # pass 8; # fail 0
+Exit 0 for both.
+
+MODIFIED
+Input: a=1 m, b=0.01 m, 1,000/2,000 RK4 slices, Maxwell cap pi/6 unshifted and P=-0.1 prescribed guide (100 m).
+Command: python chronos/chronos_next_drive/fkz_finite_core.py --output chronos/results/fkz_finite_core.json
+FKZ cap E = -1.901065e+44 J; local Maxwell cap fraction = 0.094050592; earlier independently selectable bit = NOT_DEMONSTRATED
+Exit 0.
+Command: python -m unittest discover -s chronos/chronos_next_drive -p test_*.py
+Ran 102 tests in 15.140s
+OK
+Exit 0.
+Command (from chronos-x): npm run data:sync; npm run data:check; npm test; npm run build; npx astryx doctor --built dist
+CHRONOS-X verified: 29 PDFs, 17 docs, 26 results; 0 file(s) written. [read-only check]
+# tests 9; # pass 9; # fail 0
+Vite production build completed; Astryx pass: 25, warn: 1, fail: 0, info: 11 (CLI-path warning).
+Exit 0 for all.
+Command (from chronos-x): npm run test:e2e -- --grep "FKZ finite-core|chronology crosses"
+2 passed (10.4s)
+Exit 0; original +13.00 s and boundary slider regression passed. Browser run was before a wording-only edit to the staged Markdown ("reference pulse" -> "reference state"); final Markdown sync and byte check passed.
+Command: python chronos/chronos_next_drive/fkz_finite_core.py --output research-mission/fkz-core-verification/replay.json
+Exit 0. Exact SHA-256 match to original: E7695C773E5C46EA89F06D2B599249AD7CAE6E609277853FC990003035EFF80A.
+
+ROLLBACK
+Input: original SHA-256-checked copies, compatible local assets, fresh scratch.
+Command: D:/Git/bin/bash.exe -c "chmod +x research-mission/fkz-core-verification/ROLLBACK.sh && test -x research-mission/fkz-core-verification/ROLLBACK.sh && research-mission/fkz-core-verification/ROLLBACK.sh restore-check-fkz"
+Baseline materialized; working files were not reverted.
+Exit 0; 7 restored hashes recorded in rollback.log. New sources/result absent in scratch.
+Command: python -m unittest discover -s research-mission/fkz-core-verification/restore-check-fkz/chronos/chronos_next_drive -p test_*.py
+Ran 96 tests in 10.992s
+OK
+Exit 0.
+Command (from scratch/chronos-x): node --test tests/data.test.mjs
+# tests 8; # pass 8; # fail 0
+Exit 0.
+Command: git apply --check --reverse research-mission/fkz-core-verification/DIFF_FILE.patch
+Exit 0. Patch covers 14 text/source/metadata paths. Archived PDFs are independent inputs, not patches.

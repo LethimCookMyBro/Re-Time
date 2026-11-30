@@ -1,0 +1,961 @@
+{
+  "source": "https://doi.org/10.1103/PhysRevD.108.024034",
+  "type": "conditional mathematical obstruction",
+  "assumptions": [
+    "4D Einstein equations",
+    "smooth regular axis",
+    "static diagonal cylindrical core",
+    "same time/axis normalization at conical outer boundary"
+  ],
+  "fkz_flat_ring_cone_slope": 2,
+  "fkz_required_upper_for_at_least_one_weighted_null_integral_J_per_m": -3.0256389108455157e+43,
+  "max_identity_residual_finest": 5.5356608186230005e-11,
+  "max_intervals": 1024,
+  "examples": {
+    "minkowski": {
+      "profile": {
+        "beta": 1,
+        "a0": 0,
+        "b0": 0,
+        "radius": 1.0
+      },
+      "results": [
+        {
+          "n": 32,
+          "radial_weighted": 0.0,
+          "angular_weighted": 0.0,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            0.0,
+            0.0
+          ],
+          "boundary": {
+            "x_edge": 1.0,
+            "y_edge": 1.0,
+            "positive_boundary": true,
+            "product": 1.0,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 64,
+          "radial_weighted": 0.0,
+          "angular_weighted": 0.0,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            0.0,
+            0.0
+          ],
+          "boundary": {
+            "x_edge": 1.0,
+            "y_edge": 1.0,
+            "positive_boundary": true,
+            "product": 1.0,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 128,
+          "radial_weighted": 0.0,
+          "angular_weighted": 0.0,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            0.0,
+            0.0
+          ],
+          "boundary": {
+            "x_edge": 1.0,
+            "y_edge": 1.0,
+            "positive_boundary": true,
+            "product": 1.0,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 256,
+          "radial_weighted": 0.0,
+          "angular_weighted": 0.0,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            0.0,
+            0.0
+          ],
+          "boundary": {
+            "x_edge": 1.0,
+            "y_edge": 1.0,
+            "positive_boundary": true,
+            "product": 1.0,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 512,
+          "radial_weighted": 0.0,
+          "angular_weighted": 0.0,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            0.0,
+            0.0
+          ],
+          "boundary": {
+            "x_edge": 1.0,
+            "y_edge": 1.0,
+            "positive_boundary": true,
+            "product": 1.0,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 1024,
+          "radial_weighted": 0.0,
+          "angular_weighted": 0.0,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            0.0,
+            0.0
+          ],
+          "boundary": {
+            "x_edge": 1.0,
+            "y_edge": 1.0,
+            "positive_boundary": true,
+            "product": 1.0,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.0,
+            "note": "not excluded is not certification"
+          }
+        }
+      ]
+    },
+    "ordinary_deficit": {
+      "profile": {
+        "beta": 0.7,
+        "a0": 0,
+        "b0": 0,
+        "radius": 1.0
+      },
+      "results": [
+        {
+          "n": 32,
+          "radial_weighted": 0.30000057220458987,
+          "angular_weighted": 0.30000057220458987,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            5.722045898215455e-07,
+            5.722045898215455e-07
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 64,
+          "radial_weighted": 0.3000000357627869,
+          "angular_weighted": 0.3000000357627869,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            3.5762786843029915e-08,
+            3.5762786843029915e-08
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 128,
+          "radial_weighted": 0.3000000022351742,
+          "angular_weighted": 0.3000000022351742,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            2.235174156872688e-09,
+            2.235174156872688e-09
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 256,
+          "radial_weighted": 0.3000000001396984,
+          "angular_weighted": 0.3000000001396984,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            1.3969836398786128e-10,
+            1.3969836398786128e-10
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 512,
+          "radial_weighted": 0.30000000000873117,
+          "angular_weighted": 0.30000000000873117,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            8.731126932559619e-12,
+            8.731126932559619e-12
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 1024,
+          "radial_weighted": 0.3000000000005457,
+          "angular_weighted": 0.3000000000005457,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            5.456746166032644e-13,
+            5.456746166032644e-13
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        }
+      ]
+    },
+    "fkz_direct_smooth": {
+      "profile": {
+        "beta": 2,
+        "a0": 0,
+        "b0": 0,
+        "radius": 1.0
+      },
+      "results": [
+        {
+          "n": 32,
+          "radial_weighted": -1.0000019073486328,
+          "angular_weighted": -1.0000019073486328,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            1.9073486328125e-06,
+            1.9073486328125e-06
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 64,
+          "radial_weighted": -1.0000001192092896,
+          "angular_weighted": -1.0000001192092896,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            1.1920928955078125e-07,
+            1.1920928955078125e-07
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 128,
+          "radial_weighted": -1.0000000074505806,
+          "angular_weighted": -1.0000000074505806,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            7.450580596923828e-09,
+            7.450580596923828e-09
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 256,
+          "radial_weighted": -1.0000000004656613,
+          "angular_weighted": -1.0000000004656613,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            4.656612873077393e-10,
+            4.656612873077393e-10
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 512,
+          "radial_weighted": -1.0000000000291038,
+          "angular_weighted": -1.0000000000291038,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            2.9103830456733704e-11,
+            2.9103830456733704e-11
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 1024,
+          "radial_weighted": -1.000000000001819,
+          "angular_weighted": -1.000000000001819,
+          "radial_warp_penalty": 0.0,
+          "identity_abs_error": [
+            1.8189894035458565e-12,
+            1.8189894035458565e-12
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        }
+      ]
+    },
+    "fkz_both_warps": {
+      "profile": {
+        "beta": 2,
+        "a0": 0.2,
+        "b0": -0.05,
+        "radius": 1.0
+      },
+      "results": [
+        {
+          "n": 32,
+          "radial_weighted": -1.142768919954685,
+          "angular_weighted": -0.8381712803651135,
+          "radial_warp_penalty": 0.003473783463182662,
+          "identity_abs_error": [
+            3.112916560299439e-06,
+            5.523093396520018e-06
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 64,
+          "radial_weighted": -1.1427660085007472,
+          "angular_weighted": -0.8381661016142616,
+          "radial_warp_penalty": 0.0034737898004484685,
+          "identity_abs_error": [
+            1.9512535653909424e-07,
+            3.4434254470028236e-07
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 128,
+          "radial_weighted": -1.1427658258954243,
+          "angular_weighted": -0.8381657787796987,
+          "radial_warp_penalty": 0.0034737901161442175,
+          "identity_abs_error": [
+            1.2204337984655922e-08,
+            2.1507981728952075e-08
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 256,
+          "radial_weighted": -1.1427658144724593,
+          "angular_weighted": -0.8381657586157554,
+          "radial_warp_penalty": 0.0034737901346048802,
+          "identity_abs_error": [
+            7.629121778762737e-10,
+            1.3440384361018687e-09
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 512,
+          "radial_weighted": -1.1427658137583652,
+          "angular_weighted": -0.838165757355716,
+          "radial_warp_penalty": 0.0034737901357387658,
+          "identity_abs_error": [
+            4.76843009522554e-11,
+            8.39990299539295e-11
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 1024,
+          "radial_weighted": -1.1427658137137318,
+          "angular_weighted": -0.8381657572769666,
+          "radial_warp_penalty": 0.003473790135809322,
+          "identity_abs_error": [
+            2.9802826873037702e-12,
+            5.249689571940053e-12
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        }
+      ]
+    },
+    "fkz_high_blue": {
+      "profile": {
+        "beta": 2,
+        "a0": 0.6,
+        "b0": 0.6,
+        "radius": 1.0
+      },
+      "results": [
+        {
+          "n": 32,
+          "radial_weighted": -2.040598118129521,
+          "angular_weighted": 1.3200991182017696,
+          "radial_warp_penalty": 0.3417976610164455,
+          "identity_abs_error": [
+            5.330974722328463e-06,
+            1.7804534777621228e-05
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 64,
+          "radial_weighted": -2.040603572243659,
+          "angular_weighted": 1.3201158344731585,
+          "radial_warp_penalty": 0.3417981354133715,
+          "identity_abs_error": [
+            3.5125751018938445e-07,
+            1.088263388737687e-06
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 128,
+          "radial_weighted": -2.0406039196313452,
+          "angular_weighted": 1.3201168551044065,
+          "radial_warp_penalty": 0.341798153783897,
+          "identity_abs_error": [
+            2.2240349561997164e-08,
+            6.763214077665225e-08
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 256,
+          "radial_weighted": -2.0406039414460655,
+          "angular_weighted": 1.320116918515547,
+          "radial_warp_penalty": 0.34179815475278824,
+          "identity_abs_error": [
+            1.3945204990761795e-09,
+            4.221000216020343e-09
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 512,
+          "radial_weighted": -2.0406039428111002,
+          "angular_weighted": 1.3201169224728284,
+          "radial_warp_penalty": 0.3417981548105303,
+          "identity_abs_error": [
+            8.722778055414437e-11,
+            2.637188245557809e-10
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 1024,
+          "radial_weighted": -2.04060394289644,
+          "angular_weighted": 1.3201169227200662,
+          "radial_warp_penalty": 0.3417981548140952,
+          "identity_abs_error": [
+            5.452971407748919e-12,
+            1.6481038755955524e-11
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        }
+      ]
+    },
+    "fkz_small_core": {
+      "profile": {
+        "beta": 2,
+        "a0": 0.2,
+        "b0": -0.05,
+        "radius": 0.01
+      },
+      "results": [
+        {
+          "n": 32,
+          "radial_weighted": -1.1427689199546853,
+          "angular_weighted": -0.8381712803651133,
+          "radial_warp_penalty": 0.0034737834631826626,
+          "identity_abs_error": [
+            3.1129165605214837e-06,
+            5.523093396408996e-06
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 64,
+          "radial_weighted": -1.1427660085007472,
+          "angular_weighted": -0.8381661016142617,
+          "radial_warp_penalty": 0.003473789800448468,
+          "identity_abs_error": [
+            1.9512535653909424e-07,
+            3.4434254481130466e-07
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 128,
+          "radial_weighted": -1.1427658258954245,
+          "angular_weighted": -0.8381657787796988,
+          "radial_warp_penalty": 0.0034737901161442175,
+          "identity_abs_error": [
+            1.2204338206700527e-08,
+            2.1507981839974377e-08
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 256,
+          "radial_weighted": -1.1427658144724595,
+          "angular_weighted": -0.8381657586157555,
+          "radial_warp_penalty": 0.0034737901346048802,
+          "identity_abs_error": [
+            7.629123999208787e-10,
+            1.3440385471241711e-09
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 512,
+          "radial_weighted": -1.1427658137583654,
+          "angular_weighted": -0.838165757355716,
+          "radial_warp_penalty": 0.0034737901357387658,
+          "identity_abs_error": [
+            4.7684522996860323e-11,
+            8.39990299539295e-11
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 1024,
+          "radial_weighted": -1.1427658137137318,
+          "angular_weighted": -0.8381657572769667,
+          "radial_warp_penalty": 0.003473790135809323,
+          "identity_abs_error": [
+            2.9802826873037702e-12,
+            5.249800594242515e-12
+          ],
+          "boundary": {
+            "x_edge": 2.0,
+            "y_edge": 2.0,
+            "positive_boundary": true,
+            "product": 4.0,
+            "both_nec_forbidden": true,
+            "min_weighted_null_integral_upper": -1.0,
+            "note": "not excluded is not certification"
+          }
+        }
+      ]
+    },
+    "deficit_not_certificate": {
+      "profile": {
+        "beta": 0.7,
+        "a0": 2,
+        "b0": -0.3,
+        "radius": 1.0
+      },
+      "results": [
+        {
+          "n": 32,
+          "radial_weighted": -0.5699942155798826,
+          "angular_weighted": 4.773887568985134,
+          "radial_warp_penalty": 0.0526745252703265,
+          "identity_abs_error": [
+            3.2143622908931135e-06,
+            5.982274206584037e-05
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 64,
+          "radial_weighted": -0.5699912750950368,
+          "angular_weighted": 4.773943736324936,
+          "radial_warp_penalty": 0.05267459039033532,
+          "identity_abs_error": [
+            2.087574362263922e-07,
+            3.655402263547103e-06
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 128,
+          "radial_weighted": -0.5699910821883882,
+          "angular_weighted": 4.773947164561094,
+          "radial_warp_penalty": 0.05267459306884404,
+          "identity_abs_error": [
+            1.317227893427031e-08,
+            2.2716610548201288e-07
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 256,
+          "radial_weighted": -0.5699910699865781,
+          "angular_weighted": 4.773947377549541,
+          "radial_warp_penalty": 0.05267459321408449,
+          "identity_abs_error": [
+            8.25228330114669e-10,
+            1.4177659046765712e-08
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 512,
+          "radial_weighted": -0.5699910692216865,
+          "angular_weighted": 4.773947390841412,
+          "radial_warp_penalty": 0.0526745932228139,
+          "identity_abs_error": [
+            5.160738503207085e-11,
+            8.857874433942925e-10
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        },
+        {
+          "n": 1024,
+          "radial_weighted": -0.5699910691738452,
+          "angular_weighted": 4.773947391671843,
+          "radial_warp_penalty": 0.05267459322335403,
+          "identity_abs_error": [
+            3.2259750426533174e-12,
+            5.5356608186230005e-11
+          ],
+          "boundary": {
+            "x_edge": 0.7,
+            "y_edge": 0.7,
+            "positive_boundary": true,
+            "product": 0.48999999999999994,
+            "both_nec_forbidden": false,
+            "min_weighted_null_integral_upper": 0.30000000000000004,
+            "note": "not excluded is not certification"
+          }
+        }
+      ]
+    }
+  },
+  "finite_ring_time_symmetric_tube": {
+    "critical_ratio": 0.7453559924999299,
+    "case_rows": [
+      {
+        "tube_over_ring_radius": 0.05,
+        "kg_integral": 12.566370614359172,
+        "normal_log_axial_scale_flux": -0.0157374771928339,
+        "integrated_density_upper": -6.267447829986752,
+        "integrated_density_upper_J_per_m": -3.0180606012739714e+43,
+        "nonnegative_density_excluded": true
+      },
+      {
+        "tube_over_ring_radius": 0.1,
+        "kg_integral": 12.566370614359172,
+        "normal_log_axial_scale_flux": -0.06330705363393287,
+        "integrated_density_upper": -6.219878253545653,
+        "integrated_density_upper_J_per_m": -2.9951536910976687e+43,
+        "nonnegative_density_excluded": true
+      },
+      {
+        "tube_over_ring_radius": 0.25,
+        "kg_integral": 12.566370614359172,
+        "normal_log_axial_scale_flux": -0.4121211487563851,
+        "integrated_density_upper": -5.871064158423201,
+        "integrated_density_upper_J_per_m": -2.8271838720875715e+43,
+        "nonnegative_density_excluded": true
+      },
+      {
+        "tube_over_ring_radius": 0.5,
+        "kg_integral": 12.566370614359172,
+        "normal_log_axial_scale_flux": -1.9440242995145698,
+        "integrated_density_upper": -4.339161007665016,
+        "integrated_density_upper_J_per_m": -2.0895029739474886e+43,
+        "nonnegative_density_excluded": true
+      },
+      {
+        "tube_over_ring_radius": 0.7,
+        "kg_integral": 12.566370614359172,
+        "normal_log_axial_scale_flux": -5.0300678854428025,
+        "integrated_density_upper": -1.2531174217367838,
+        "integrated_density_upper_J_per_m": -6.034329159021976e+42,
+        "nonnegative_density_excluded": true
+      },
+      {
+        "tube_over_ring_radius": 0.75,
+        "kg_integral": 12.566370614359172,
+        "normal_log_axial_scale_flux": -6.432195973220442,
+        "integrated_density_upper": 0.1490106660408559,
+        "integrated_density_upper_J_per_m": 7.175539909495364e+41,
+        "nonnegative_density_excluded": false
+      },
+      {
+        "tube_over_ring_radius": 0.8,
+        "kg_integral": 12.566370614359172,
+        "normal_log_axial_scale_flux": -8.377580409572785,
+        "integrated_density_upper": 2.0943951023931984,
+        "integrated_density_upper_J_per_m": 1.0085463036151734e+43,
+        "nonnegative_density_excluded": false
+      },
+      {
+        "tube_over_ring_radius": 0.9,
+        "kg_integral": 12.566370614359172,
+        "normal_log_axial_scale_flux": -16.26286075146755,
+        "integrated_density_upper": 9.979675444287963,
+        "integrated_density_upper_J_per_m": 4.805666690642479e+43,
+        "nonnegative_density_excluded": false
+      }
+    ],
+    "max_boundary_flux_error": 3.552713678800501e-15
+  },
+  "limits": [
+    "not ANEC along a null geodesic",
+    "not ADM mass",
+    "not coupled finite ring",
+    "not a quantum state or sufficient condition for general NEC",
+    "no chronology operation achieved"
+  ]
+}

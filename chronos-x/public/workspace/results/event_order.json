@@ -1,0 +1,56 @@
+{
+  "misner": {
+    "ctc": {
+      "model": "ET2022:induced-chronal-kappa-1:alpha=2:ell=.01:r0=.8",
+      "clock": "gamma(chi,phi const); origin emission; L3/c",
+      "kind": "ctc_onset",
+      "status": "excluded_in_domain",
+      "sec": null,
+      "evidence": "f(r)=1-r^2+mu/r>0, g^rr=-f<0 throughout tested chronal interior"
+    },
+    "physical_break": {
+      "model": "ET2022:induced-chronal-kappa-1:alpha=2:ell=.01:r0=.8",
+      "clock": "gamma(chi,phi const); origin emission; L3/c",
+      "kind": "physical_break",
+      "status": "not_defined",
+      "sec": null,
+      "evidence": "No monitored bidirectional wormhole throat in this branch"
+    },
+    "result": {
+      "classification": "ctc_excluded_in_stated_domain",
+      "margin": null,
+      "validity": "f(r)=1-r^2+mu/r>0, g^rr=-f<0 throughout tested chronal interior"
+    },
+    "clock_endpoint": 0.878004040609733,
+    "first_echo": {
+      "status": "model_echo_received",
+      "r_received": 0.03361019168770028,
+      "receiver_elapsed_proper_time": 0.857077680967248,
+      "received_k": 1664901.082695641,
+      "theta_available": 5.294137788406895,
+      "r_lower": 0.0,
+      "same_observer_proper_time_to_lower_limit": 0.878004040609733
+    },
+    "echo_is_ctc": false,
+    "cutoff_kind": "diagnostic, not an EFT validity proof",
+    "would_mix_branches": {
+      "classification": "different_model_or_clock",
+      "margin": null,
+      "validity": ""
+    }
+  },
+  "ellis_ordinary_test_scalar": {
+    "model": "ultrastatic two-ended Ellis, stable time direction, no mouth shift",
+    "ctc": "excluded in metric by temporal function t",
+    "throat_collapse": "not evaluated by the test-field equation",
+    "margin_M": null
+  },
+  "shinkai_hayward_2002": {
+    "source_doi": "10.1103/PhysRevD.66.044005",
+    "model": "published spherically symmetric two-ended dual-null Einstein + scalar simulation",
+    "ctc": "not tested as competing onset; no same-exterior moving-mouth matching",
+    "throat_outcomes": "collapse or inflationary expansion, depending on pulse",
+    "margin_M": null,
+    "evidence": "literature-only; not a reproduced time-evolution"
+  }
+}

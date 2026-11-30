@@ -1,0 +1,126 @@
+{
+  "scope": "exact classical dihole trial-path times, plus conditional leading round RN FGM opening; no dynamical matching or measured time travel",
+  "dimensionless_applicability": {
+    "G_times_c_over_m2": 1e-08,
+    "G_N_mu": 0.0005000000000000004,
+    "mu_times_m2": 100000.00000000009,
+    "round_kappa": 0.23437499999999994,
+    "kappa_center_separation_for_nominal_case": 46.874999999999986
+  },
+  "scales": [
+    {
+      "weyl_center_separation": 60,
+      "axis_exterior": 63.885104104103846,
+      "axis_shapiro_excess_over_chord": 11.885104104103846,
+      "matched_xmid": 38.22495229240564,
+      "log_opening": -29.568891967423273,
+      "nominal_throat": 270.800867876831,
+      "nominal_throat_over_weyl_center_separation": 4.5133477979471825
+    },
+    {
+      "weyl_center_separation": 200,
+      "axis_exterior": 208.9205939945939,
+      "axis_shapiro_excess_over_chord": 16.9205939945939,
+      "matched_xmid": 110.74269723765067,
+      "log_opening": -46.565238438965075,
+      "nominal_throat": 415.8363577673211,
+      "nominal_throat_over_weyl_center_separation": 2.0791817888366055
+    },
+    {
+      "weyl_center_separation": 600,
+      "axis_exterior": 614.0620151944934,
+      "axis_shapiro_excess_over_chord": 22.06201519449337,
+      "matched_xmid": 313.3134078376004,
+      "log_opening": -94.04274873582827,
+      "nominal_throat": 820.9777789672204,
+      "nominal_throat_over_weyl_center_separation": 1.3682962982787006
+    },
+    {
+      "weyl_center_separation": 2000,
+      "axis_exterior": 2021.6569698114286,
+      "axis_shapiro_excess_over_chord": 29.656969811428553,
+      "matched_xmid": 1017.110885146068,
+      "log_opening": -258.9952824800003,
+      "nominal_throat": 2228.5727335841557,
+      "nominal_throat_over_weyl_center_separation": 1.114286366792078
+    }
+  ],
+  "central_and_outer_conic_factors": [
+    0.998,
+    0.9978363320879551
+  ],
+  "nominal": {
+    "a": 100,
+    "m": 1,
+    "b": 0.6,
+    "rn_cut_proxy": 5,
+    "theta": 0.4,
+    "rho": 1.5400498475390876,
+    "z_abs": 96.31575602398846,
+    "clock_lapse": 0.7864166647112789,
+    "exact_classical_killing_surface_gravity": 0.2306353275905432,
+    "bow_heights": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0,
+      32.0
+    ],
+    "trial_return_times": [
+      209.7396592862692,
+      209.73594009462255,
+      209.73896726337824,
+      209.7652551709122,
+      209.89866708616796,
+      210.48716804778758,
+      212.9241818334505,
+      222.45231438342194
+    ],
+    "max_32_64_node_time_difference": 5.684341886080802e-14,
+    "shortest_examined_return": 209.73594009462255,
+    "matched_midpoint_tortoise_values": [
+      110.7661894754035,
+      110.74269723765067,
+      110.70315573577459,
+      110.66813474773633
+    ],
+    "opening_w": 5.9837562960171176e-21,
+    "nominal_throat_time": 415.8363577673211,
+    "last_feature_budget": 1.0,
+    "decode_budget": 0.25,
+    "nominal_required_clock_advance": 626.8222978619436,
+    "nominal_required_clock_advance_station_proper": 492.94350085124955
+  },
+  "positive_uniform_affine_pulse": {
+    "beta": 0.7499999999999999,
+    "critical_ratio_nominal_angle": 2.321053596088646,
+    "angles": [
+      0.25,
+      0.4,
+      1.5707963267948966,
+      3.141592653589793
+    ],
+    "critical_total_affine_I_over_string_magnitude": [
+      2.977189725919834,
+      2.321053596088646,
+      0.8009380526428804,
+      0.505129816068147
+    ],
+    "extra_throat_time_at_half_local_closure": 5.914855940778201,
+    "narrow_killing_mass_to_close_early": 1.8164538351592437e-21,
+    "narrow_killing_mass_to_close_late": 3.3999808536454766e-10,
+    "critical_early_leak_fraction_of_shell_dm": 1.8164538351592438e-19
+  },
+  "frozen_physical_anchor_control": {
+    "standalone_RN_static_shell_rate": 0.9987591507815291,
+    "R": 10,
+    "delta_m": 0.01,
+    "z_over_w": 0.5003104048874487,
+    "zero_dwell_margin": 627.0806118570626,
+    "critical_dwell": 504736.98983484606,
+    "relative_stationary_HH_chiral_mismatch": 0.0024801587301588324
+  }
+}
