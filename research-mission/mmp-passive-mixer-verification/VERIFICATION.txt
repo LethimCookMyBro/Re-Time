@@ -1,0 +1,20 @@
+CHRONOS-X / compare passive unitary conversion on unequal MMP exterior loops
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: new solver and tests with same dependencies and OPENBLAS_NUM_THREADS=1.
+Output: Ran 234 tests in 49.552s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p test_mmp_passive_mixer.py
+Output: Ran 5 tests in 0.581s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_passive_mixer.py --q 16 --nodes 48 --output research-mission/mmp-passive-mixer-verification/mixer.json
+Input: q=16 MMP leading dipole lengths, nu>=.25, d0/d=.1, stationary contact and unchanged classical/anomaly terms. Output:
+identity: force ratio=1; stationary T/d=2.3225581802156605; lap floor/d=3.3225581802156605
+dipole_pi_over_2: force ratio=0.7770488322; stationary T/d=3.1206903034970317; lap floor/d=4.120690303497032
+dipole_2rad: force ratio=0.638732351; stationary T/d=4.142151216256044; lap floor/d=5.142151216256044
+dipole_pi: force ratio=0.1102238734; stationary T/d=None; lap floor/d=None
+periodic_control: force ratio=-2; stationary T/d=None; lap floor/d=None
+Independent commensurate spectrum residual: 2.22e-16
+Exit: 0
+With q=16 and 64 nodes, maximum absolute equilibrium change 1.06581e-14 d/c. With q=64 and 48 nodes, identity/first dipole/second dipole T/d: 2.3281268626582743, 3.2433634590558285, 4.559071857462538 (both exit 0). Station control 48/96/192 nodes returned 0.835250935438 d/c differential between nu=1 and 1.5, independent of shared throat (exit 0). No full metric or material contact solved.

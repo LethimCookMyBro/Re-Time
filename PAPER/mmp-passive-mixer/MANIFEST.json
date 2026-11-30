@@ -1,0 +1,93 @@
+[
+  {
+    "file": "harrison-weyand-kirsten-1606.07834v1.pdf",
+    "title": "Zeta Functions of the Dirac Operator on Quantum Graphs",
+    "authors": [
+      "J. M. Harrison",
+      "T. Weyand",
+      "K. Kirsten"
+    ],
+    "year": 2016,
+    "doi": "10.1063/1.4964260",
+    "pdf_url": "https://arxiv.org/pdf/1606.07834v1",
+    "pages": 26,
+    "bytes": 255991,
+    "sha256": "462b9873ce8c2299260a0ef0de1d2261dd86fe2fe3d7b5455131a15cd1052e54",
+    "note": "Dirac rose graph, secular equation and contour method"
+  },
+  {
+    "file": "sadhukhan-2610.09847v2.pdf",
+    "title": "Axial-metric/polar-gauge perturbations of the Maldacena-Milekhin-Popov wormhole",
+    "authors": [
+      "Abhishake Sadhukhan"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arXiv.2610.09847",
+    "pdf_url": "https://arxiv.org/pdf/2610.09847v2",
+    "pages": 52,
+    "bytes": 716406,
+    "sha256": "a83242af965401815a564ef7ac029fb5e61ab7e1b0566827b7b2b8a50ccb925d",
+    "note": "Axial sector gauge/Schwinger response, constitutive and higher mode limitations"
+  },
+  {
+    "file": "mondal-sadhukhan-2511.22671v3.pdf",
+    "title": "Echoes of the Maldacena-Milekhin-Popov traversable wormhole",
+    "authors": [
+      "Rajdeep Mondal",
+      "Abhishake Sadhukhan"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arXiv.2511.22671",
+    "pdf_url": "https://arxiv.org/pdf/2511.22671v3",
+    "pages": 34,
+    "bytes": 1499318,
+    "sha256": "e4c85bc14716736fc8e967d1de61d9b580fa64cd4e02d4a3e9815e3f0aa91957",
+    "note": "2025 preprint updated substantially in 2026; scalar/gauge echoes, not fermion orbit returns"
+  },
+  {
+    "file": "../12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+    "title": "Traversable wormholes in four dimensions",
+    "authors": [
+      "Juan Maldacena",
+      "Alexey Milekhin",
+      "Fedor Popov"
+    ],
+    "year": 2023,
+    "doi": "10.1088/1361-6382/acde30",
+    "pdf_url": "https://arxiv.org/pdf/1807.04726v3",
+    "pages": 40,
+    "bytes": 1145190,
+    "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53",
+    "note": "Reuse canonical copy; Eqs. 2.10, 5.25-27, 5.44-49, Appendix D"
+  },
+  {
+    "file": "../payload-junction/Freivogel_Fumagalli_Tomasevic_2026_Transmission_Probe_v2.pdf",
+    "title": "How traversable is a traversable wormhole?",
+    "authors": [
+      "Ben Freivogel",
+      "Alessandro Fumagalli",
+      "Marija Tomašević"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arXiv.2606.12528",
+    "pdf_url": "https://arxiv.org/pdf/2606.12528v2",
+    "pages": 69,
+    "bytes": 874038,
+    "sha256": "8f7cc61b97695c4e1c324657bd4adfbeda34aaecfe7f319da3a96962440761c0",
+    "note": "Reuse canonical copy; section 4.3 free LLL and screened singlet"
+  },
+  {
+    "file": "../fgm-precursor/Tsai_2026_Hexagon_Loop_No_Shortcut_v4.pdf",
+    "title": "Can moving the mouths of a self-supporting wormhole make a shortcut?",
+    "authors": [
+      "MengHan Tsai"
+    ],
+    "year": 2026,
+    "doi": null,
+    "pdf_url": "https://hexagonmath.org/pdf/2611.00646v4",
+    "pages": 19,
+    "bytes": 344514,
+    "sha256": "7eac958a5aa6c472527b4191333f2e49fb91d50dde9c37aa8c13bdbcf5906720",
+    "note": "Reuse canonical copy; self-posted Hexagon, not arXiv; section 6 excludes mode conversion / gravitating exterior"
+  }
+]

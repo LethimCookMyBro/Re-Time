@@ -1,0 +1,86 @@
+[
+  {
+    "file": "engelhardt-penington-shahbazi-2024-033.pdf",
+    "title": "Twice upon a time: timelike-separated quantum extremal surfaces",
+    "authors": [
+      "Netta Engelhardt",
+      "Geoff Penington",
+      "Arvin Shahbazi-Moghaddam"
+    ],
+    "year": 2024,
+    "doi": "10.1007/JHEP01(2024)033",
+    "pdf_url": "https://scoap3-prod-backend.s3.cern.ch/media/files/82593/10.1007/JHEP01%282024%29033_a.pdf",
+    "pages": 33,
+    "bytes": 2300963,
+    "sha256": "d6791acf10278e88ce153a597fcf0b6b1dd7e38bf58dd7f549588e9cc3f44950",
+    "note": "Published OA; Appendix A Riemann kernel, different sign convention"
+  },
+  {
+    "file": "wilson-et-al-1105.4714v1.pdf",
+    "title": "Observation of the Dynamical Casimir Effect in a Superconducting Circuit",
+    "authors": [
+      "C. M. Wilson",
+      "G. Johansson",
+      "A. Pourkabirian",
+      "J. R. Johansson",
+      "T. Duty",
+      "F. Nori",
+      "P. Delsing"
+    ],
+    "year": 2011,
+    "doi": "10.1038/nature10561",
+    "pdf_url": "https://arxiv.org/pdf/1105.4714v1",
+    "pages": 12,
+    "bytes": 2073669,
+    "sha256": "a054d8e168a78298517cbfcd00148dc764863dda677a142631443fae091c27e4",
+    "note": "Experiment detects pair creation and two-mode squeezing, not null curvature"
+  },
+  {
+    "file": "fliss-freivogel-kontou-2111.05772v1.pdf",
+    "title": "The double smeared null energy condition",
+    "authors": [
+      "Jackson R. Fliss",
+      "Ben Freivogel",
+      "Eleni-Alexandra Kontou"
+    ],
+    "year": 2023,
+    "doi": "10.21468/SciPostPhys.14.2.024",
+    "pdf_url": "https://arxiv.org/pdf/2111.05772v1",
+    "pages": 33,
+    "bytes": 674490,
+    "sha256": "59936ecfd95b91f990422ad8d3f1d87f436158a07eee19319d1002af894dbf3f",
+    "note": "2021 author manuscript of 2023 journal article; free-field smearing scope"
+  },
+  {
+    "file": "../12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+    "title": "Traversable wormholes in four dimensions",
+    "authors": [
+      "Juan Maldacena",
+      "Alexey Milekhin",
+      "Fedor Popov"
+    ],
+    "year": 2023,
+    "doi": "10.1088/1361-6382/acde30",
+    "pdf_url": "https://arxiv.org/pdf/1807.04726v3",
+    "pages": 40,
+    "bytes": 1145190,
+    "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53",
+    "note": "Reuse canonical copy, App. A sphere-reduced Maxwell coefficient"
+  },
+  {
+    "file": "../payload-junction/Freivogel_Fumagalli_Tomasevic_2026_Transmission_Probe_v2.pdf",
+    "title": "How traversable is a traversable wormhole?",
+    "authors": [
+      "Ben Freivogel",
+      "Alessandro Fumagalli",
+      "Marija Tomašević"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arXiv.2606.12528",
+    "pdf_url": "https://arxiv.org/pdf/2606.12528v2",
+    "pages": 69,
+    "bytes": 874038,
+    "sha256": "8f7cc61b97695c4e1c324657bd4adfbeda34aaecfe7f319da3a96962440761c0",
+    "note": "Reuse canonical v2; Eqs. 134-143 singlet/flavor split"
+  }
+]

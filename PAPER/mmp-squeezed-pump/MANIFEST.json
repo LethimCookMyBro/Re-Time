@@ -1,0 +1,85 @@
+[
+  {
+    "file": "baacke-heitmann-patzold-9608006v2.pdf",
+    "title": "Nonequilibrium dynamics: a renormalized computation scheme",
+    "authors": [
+      "Jürgen Baacke",
+      "Katrin Heitmann",
+      "Carsten Pätzold"
+    ],
+    "year": 1997,
+    "doi": "10.1103/PhysRevD.55.2320",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/9608006v2",
+    "pages": 23,
+    "bytes": 219165,
+    "sha256": "1ff3480a16b38af5638d0f72a66d323d6abaa350faea684a7764c7e373f1617d",
+    "note": "Renormalized quantum covariance coupled to a classical (homogeneous) field; no local MMP application"
+  },
+  {
+    "file": "fulling-settlemyre-milton-1802.02883v1.pdf",
+    "title": "Renormalization for a Scalar Field in an External Scalar Potential",
+    "authors": [
+      "Stephen A. Fulling",
+      "Thomas E. Settlemyre",
+      "Kimball A. Milton"
+    ],
+    "year": 2018,
+    "doi": "10.3390/sym10030054",
+    "pdf_url": "https://arxiv.org/pdf/1802.02883v1",
+    "pages": 19,
+    "bytes": 240078,
+    "sha256": "6f8f8ca3b5d0043401baf54cbb2b25a545ada8379e4d9c0d34b92353deee21e7",
+    "note": "Covariant field-potential counterterms and finite ambiguity, §§2–4"
+  },
+  {
+    "file": "fosco-guntsche-2604.13237v3.pdf",
+    "title": "Dynamical Casimir effect in the worldline formulation",
+    "authors": [
+      "C. D. Fosco",
+      "B. C. Guntsche"
+    ],
+    "year": 2026,
+    "doi": "10.1103/vn2g-ryw1",
+    "pdf_url": "https://arxiv.org/pdf/2604.13237v3",
+    "pages": 26,
+    "bytes": 537429,
+    "sha256": "25b55add3b7a50fd8db075bd1809657f14a6a3828e483587f16b3ce7d6824907",
+    "note": "Prescribed variable mass DCE, latest v3 primary baseline"
+  },
+  {
+    "file": "../mmp-active-port/wilson-et-al-1105.4714v1.pdf",
+    "title": "Observation of the Dynamical Casimir Effect in a Superconducting Circuit",
+    "authors": [
+      "C. M. Wilson",
+      "G. Johansson",
+      "A. Pourkabirian",
+      "J. R. Johansson",
+      "T. Duty",
+      "F. Nori",
+      "P. Delsing"
+    ],
+    "year": 2011,
+    "doi": "10.1038/nature10561",
+    "pdf_url": "https://arxiv.org/pdf/1105.4714v1",
+    "pages": 12,
+    "bytes": 2073669,
+    "sha256": "a054d8e168a78298517cbfcd00148dc764863dda677a142631443fae091c27e4",
+    "note": "Reuse prior full text; experiment in circuit, not a gravitational source"
+  },
+  {
+    "file": "../12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+    "title": "Traversable wormholes in four dimensions",
+    "authors": [
+      "Juan Maldacena",
+      "Alexey Milekhin",
+      "Fedor Popov"
+    ],
+    "year": 2023,
+    "doi": "10.1088/1361-6382/acde30",
+    "pdf_url": "https://arxiv.org/pdf/1807.04726v3",
+    "pages": 40,
+    "bytes": 1145190,
+    "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53",
+    "note": "Reuse canonical copy; supports static LLL/Casimir comparison, not pump closure"
+  }
+]

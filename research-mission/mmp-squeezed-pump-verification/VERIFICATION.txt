@@ -1,0 +1,29 @@
+CHRONOS-X / dynamical squeezed pump and local null-tube budget
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: new solver/test files with same dependencies and OPENBLAS_NUM_THREADS=1.
+Output: Ran 246 tests in 51.393s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p test_mmp_squeezed_pump.py
+Output: Ran 6 tests in 0.766s; OK; Exit: 0
+Command: python -B research-mission/mmp-squeezed-pump-verification/run.py
+Input: PYTHONPATH=chronos/chronos_next_drive, OPENBLAS_NUM_THREADS=1, 15 amplitudes; center 1.52 kept fixed after pilot. At amplitude -8 compare 79/119/159/239 sites and a halved time step at 159.
+Output:
+sites=79 steps=207 A=-8: field=-0.007641657815, pump=0.003485013656, total=-0.004156644159, RMS=30.59652318; work residual=4.4597425e-08
+sites=119 steps=311 A=-8: field=-0.007675670933, pump=0.003840325671, total=-0.003835345263, RMS=30.80031101; work residual=2.0221401e-08
+sites=159 steps=414 A=-8: field=-0.00768451235, pump=0.003957701725, total=-0.003726810625, RMS=30.87806833; work residual=1.1660148e-08
+sites=239 steps=621 A=-8: field=-0.007692491388, pump=0.004041669581, total=-0.003650821807, RMS=30.9354202; work residual=5.3596195e-09
+sites=159 steps=827 A=-8: field=-0.007686099902, pump=0.003957702869, total=-0.003728397033, RMS=30.8780634; work residual=2.9249796e-09
+selected: work=0.01204142399; peak N_X=0.001405640312; coherent displacement/noise ceiling=0.0749837399; later disjoint max=0.04423580165; pre-cone pad=2.620859622e-12
+Maximum N_X over scan: 0.005645379572
+Exit: 0
+Command: python -B research-mission/mmp-squeezed-pump-verification/linear_oracle.py
+Input: OPENBLAS_NUM_THREADS=1; induced weak pump + quantum tadpole linearization, RK4 dt .002; compare split at ±.02 and dt/h .1 at gates 1.52 and 1.82.
+Output:
+gates=1.52,1.82; weak RK4 dt=.002; split amplitude=+/- .02, step_ratio=.1
+sites=63 RK4=[ 0.000920354954 -0.001635136162] split=[ 0.000920199061 -0.00163500795 ] abs_error=[1.558929052857e-07 1.282117075530e-07] pre_t_.89_max=2.25602331024e-10
+sites=103 RK4=[ 0.000927434486 -0.001616999168] split=[ 0.000927367663 -0.001616733651] abs_error=[6.682266562134e-08 2.655167376988e-07] pre_t_.89_max=5.50399067988e-12
+Exit: 0
+Peak N_X is a free-mode coherent occupation diagnostic only. Target-only variance is not total quantum pump variance or metric noise; no metric inference. Pre-front leakage is a finite numerical check, not analytic acausality.

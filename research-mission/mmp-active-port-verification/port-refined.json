@@ -1,0 +1,164 @@
+{
+  "cells": 960,
+  "coordinate_front": 1.15,
+  "ports": [
+    {
+      "mu": 0.3,
+      "early_field_coefficient": -0.005718168500604172,
+      "work": 0.00020417265225759212,
+      "max_work_residual": 2.1873778829895052e-17,
+      "relative_work_residual": 1.0713373504252787e-13,
+      "peak_force_on_static_beta": 1.3627844929029988e-07,
+      "prefront_max": 0.0,
+      "early_field_over_offset6": -0.005945168220313257,
+      "measured_gate_current": -1.6872709938371354e-06,
+      "peak_current": 1.3440355467151524e-05,
+      "peak_field": 6.957030242579689e-06,
+      "excess_affine_null_integral": 6.955360867212293e-05,
+      "singlet_affine_null_integral": 1.3692282389223398e-10
+    },
+    {
+      "mu": 0.9,
+      "early_field_coefficient": -0.05146351650543753,
+      "work": 0.0002040062771595116,
+      "max_work_residual": 1.748276003132876e-17,
+      "relative_work_residual": 8.569716713990652e-14,
+      "peak_force_on_static_beta": 1.1119506907143981e-06,
+      "prefront_max": 0.0,
+      "early_field_over_offset6": -0.05333950371122761,
+      "measured_gate_current": -1.4646712217738126e-05,
+      "peak_current": 0.00011089508948312457,
+      "peak_field": 5.423218212618455e-05,
+      "excess_affine_null_integral": 6.940902187568604e-05,
+      "singlet_affine_null_integral": 8.905900254903313e-09,
+      "opposite_bit_field_antisymmetry": 0.0,
+      "opposite_bit_work_difference": 0.0
+    },
+    {
+      "mu": 2.0,
+      "early_field_coefficient": -0.2541408222490743,
+      "work": 0.0002032766877630374,
+      "max_work_residual": 2.3798237686056822e-17,
+      "relative_work_residual": 1.1707312800078078e-13,
+      "peak_force_on_static_beta": 4.267282930275193e-06,
+      "prefront_max": 0.0,
+      "early_field_over_offset6": -0.25977860773330314,
+      "measured_gate_current": -6.138844881314271e-05,
+      "peak_current": 0.0004141031988124301,
+      "peak_field": 0.00013002884857677335,
+      "excess_affine_null_integral": 6.883457582925918e-05,
+      "singlet_affine_null_integral": 8.14226748846229e-08
+    }
+  ],
+  "scalar_green_checks": [
+    {
+      "mu": 0.0,
+      "checks": [
+        {
+          "t": 1.2,
+          "measured": 7.1281189328417365e-06,
+          "exact": 7.1831380803367066e-06
+        },
+        {
+          "t": 1.35,
+          "measured": 0.002438095238804633,
+          "exact": 0.0024380952380952366
+        },
+        {
+          "t": 1.5,
+          "measured": 0.004869062358676443,
+          "exact": 0.004869007338110102
+        },
+        {
+          "t": 1.65,
+          "measured": 0.004876190477609305,
+          "exact": 0.004876190476190437
+        }
+      ],
+      "green_front_tail_exact": -0.0,
+      "green_front_tail_difference_quotient": 0.0
+    },
+    {
+      "mu": 0.9,
+      "checks": [
+        {
+          "t": 1.2,
+          "measured": 7.098937030333745e-06,
+          "exact": 7.154303865434025e-06
+        },
+        {
+          "t": 1.35,
+          "measured": 0.0023837542243063717,
+          "exact": 0.0023837732576433963
+        },
+        {
+          "t": 1.5,
+          "measured": 0.0044984902248243214,
+          "exact": 0.004498440950534905
+        },
+        {
+          "t": 1.65,
+          "measured": 0.004091448681252266,
+          "exact": 0.004091452790939682
+        }
+      ],
+      "green_front_tail_exact": -0.2347800598842151,
+      "green_front_tail_difference_quotient": -0.2347800598878624
+    },
+    {
+      "mu": 2.0,
+      "checks": [
+        {
+          "t": 1.2,
+          "measured": 6.985021316113171e-06,
+          "exact": 7.041707749213049e-06
+        },
+        {
+          "t": 1.35,
+          "measured": 0.0021787030555314693,
+          "exact": 0.002178777890523884
+        },
+        {
+          "t": 1.5,
+          "measured": 0.003193234972202806,
+          "exact": 0.0031931588705424127
+        },
+        {
+          "t": 1.65,
+          "measured": 0.0016094029797414098,
+          "exact": 0.0016093618349142412
+        }
+      ],
+      "green_front_tail_exact": -1.1594077031319263,
+      "green_front_tail_difference_quotient": -1.1594077032384131
+    }
+  ],
+  "uniform_exact": [
+    {
+      "t": 1.2,
+      "measured": -2.0393217403040593e-08,
+      "exact": -2.0151520700966073e-08
+    },
+    {
+      "t": 1.35,
+      "measured": -3.7732364959234726e-05,
+      "exact": -3.7719714987679816e-05
+    },
+    {
+      "t": 1.5,
+      "measured": -0.00025401490255930604,
+      "exact": -0.0002540128025997467
+    },
+    {
+      "t": 1.65,
+      "measured": -0.0005273996974063674,
+      "exact": -0.0005273996052267262
+    }
+  ],
+  "forcing_l2_above_center_gap_upper": {
+    "4096": 2.93082791758333e-05,
+    "65536": 1.1191740953659086e-10
+  },
+  "scope": "frozen AdS2 throat, local dynamical polarization and its external work; no moving cuts or ambient route",
+  "earlier_bit": "NOT_DEMONSTRATED"
+}

@@ -1,0 +1,19 @@
+CHRONOS-X / same-state Bondi junction and finite affine QEI gate
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: modified source and new reciprocal state/geometry tests, same fixtures and OPENBLAS_NUM_THREADS=1.
+Output: Ran 229 tests in 37.198s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p test_fgm_state_junction.py
+Output: Ran 6 tests in 0.882s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/fgm_state_junction.py --steps 4800 --output research-mission/fgm-state-junction-verification/state-final.json
+Input: precomputed P(v) with amplitude .2; h=0.01 ... 0.00001, eta in {0.85,0.6808710828273029}, fixed M=1.
+Output: eta=0.850000000 h=0.01: max |S|=5.10226184e-05, max |delta_B|=5.10226184e-07, min f=0.0148866843
+Output: Smooth affine-profile QEI control residual: -0.736310598558 at cutoff 256
+Output: Smallest sampled classical echo: 15.025613739 M; no semiclassical trajectory inferred
+Exit: 0. At 9600 (state-refined.json, exit 0), maximum relative peak flux change 3.704688923e-06, maximum absolute echo change 1.024329066e-09; independent 5-point analytic Schwarzian mismatch 1.130436676e-11; QEI completed square versus direct sample mismatch at most 4.996003611e-15.
+Command: python -B chronos/chronos_next_drive/transparent_vaidya.py --output [legacy-before.json or legacy-after.json]
+Output from both: Transparent pulse: final m_B=0.9993999725, shortest sampled echo=14.973088004 M; no earlier bit
+Exit 0; output JSON byte-identical SHA256 c73019a2b30ae4a65bfb745411720031409b83149ee67a563ba2748006f7fdcc.

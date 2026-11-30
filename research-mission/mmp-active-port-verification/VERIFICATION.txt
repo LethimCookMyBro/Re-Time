@@ -1,0 +1,19 @@
+CHRONOS-X / active Maxwell polarization: exact causal front, positive coherent flux
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: new solver and tests, same dependencies and OPENBLAS_NUM_THREADS=1.
+Output: Ran 240 tests in 49.269s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p test_mmp_active_port.py
+Output: Ran 6 tests in 0.313s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_active_port.py --cells 960 --output research-mission/mmp-active-port-verification/port-refined.json
+Input: frozen AdS2 product, local port aligned on +/-1.2 optical box, x0=-.65, A centered at -.55, B=.50, mu in {.3,.9,2}, both bit signs at mu=.9.
+Output:
+mu=0.3: peak normalized current=1.344035547e-05; work=0.0002041726523; null load=6.955360867e-05; pre-front=0
+mu=0.9: peak normalized current=0.0001108950895; work=0.0002040062772; null load=6.940902188e-05; pre-front=0
+mu=2: peak normalized current=0.0004141031988; work=0.0002032766878; null load=6.883457583e-05; pre-front=0
+mu=0.9: exact front-tail slope=-0.2347800599; max field error=5.53668e-08
+Exit: 0
+At 240/480/960, exact scalar convolution errors = 8.7005844e-07, 2.2068446e-07, 5.5366835e-08; uniform-coupled decoupled exact errors = 2.0387498e-07, 5.0671875e-08, 1.2649972e-08. All runs exit 0. At mu=.9 relative energy-work residual 8.5697167e-14, peak static-envelope reaction 1.1119507e-06; opposite fields and identical work to arithmetic. Exact direct Ferrers normalization, one-sided tail and independent characteristic rectangle tests passed. No complete 4D source or exterior path inferred.

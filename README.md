@@ -52,6 +52,30 @@ python -B -m unittest discover -s chronos/chronos_next_drive -p test_helical_vac
 
 Public copies of verification notes use repository-relative paths where appropriate. Full local run logs, native binaries, large work arrays, and rollback workspaces are not part of this checkpoint.
 
+## Reproduce the state-junction and MMP pump checkpoint
+
+The [same-state Bondi junction](chronos/chronos_next_drive/FGM_STATE_JUNCTION.md)
+is a classical comparator and a conditional semiclassical consistency test, not
+a coupled semiclassical evolution. The MMP series separates
+[passive mixing](chronos/chronos_next_drive/MMP_PASSIVE_MIXER.md),
+[a coherent Maxwell drive](chronos/chronos_next_drive/MMP_ACTIVE_PORT.md), and
+[a reduced squeezed scalar pump](chronos/chronos_next_drive/MMP_SQUEEZED_PUMP.md).
+The reduced pump has a negative two-field mean in a finite window, but its
+occupation is too low for the modeled classical actuator to be controlled.
+Neither a four-dimensional backreaction nor an earlier bit is demonstrated.
+
+From the checkout root (Python 3.11+ and NumPy; POSIX shell):
+
+```sh
+OPENBLAS_NUM_THREADS=1 python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_mmp_*.py'
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=chronos/chronos_next_drive python -B research-mission/mmp-squeezed-pump-verification/run.py
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=chronos/chronos_next_drive python -B research-mission/mmp-squeezed-pump-verification/linear_oracle.py
+```
+
+The pump runner regenerates [the checked-in data](research-mission/mmp-squeezed-pump-verification/pump-results.json).
+[Original run notes and results](research-mission/mmp-squeezed-pump-verification/VERIFICATION.txt) |
+[Primary-source metadata](PAPER/mmp-squeezed-pump/MANIFEST.json).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

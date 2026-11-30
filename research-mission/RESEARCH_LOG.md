@@ -317,3 +317,42 @@ This was an additional local research iteration; no push, website or deployment 
 - A chronal family on the exact spacelike translational quotient cancels the entire renormalized mean stress with seven periodic and eight antiperiodic real massless fields. It assumes the quotient rather than forming it. Adding common mass gives a residual lab energy density asymptotic to m^2/(16 gap^2); this is not an invariant metric-failure threshold.
 - Fixed-lab Gaussian canonical energy variance has a finite one-sided endpoint (ratio 2.18857165734 at sigma/L=.25). If sigma tracks gap, the variance ratio to the identical Minkowski reader tends to one, with a proved BV-grid envelope; the raw sigma^-8 growth alone is not a chronology signal. A changing comoving rest observer has a different limit.
 - The null quotient itself has no locally Hadamard homogeneous KG bisolution under the stated assumptions: a local spacelike pair can be connected by a winding null line, and propagation gives a contradictory wavefront. Both sectors also give extra singular terms in the one-sided station two-point restrictions. The retarded winding front is strictly +gap in every tested spacelike case; periodic self-return piles up logarithmically during switching-on, without yielding an earlier bit. No metric-noise solve or external publish/push.
+
+## 2026-12-01 — Same-state flux and finite affine quantum gate (PROGRESS)
+
+[Derivation and numerical replay](../chronos/chronos_next_drive/FGM_STATE_JUNCTION.md) · [verification](fgm-state-junction-verification/VERIFICATION.txt) · [primary PDFs](../PAPER/fgm-state-junction/MANIFEST.json).
+
+- A chiral CFT transmitted from one prepared affine-past state at both mouths adds the Bondi term −h{q,u} that the classical transparent dust misses. The fixed barotropic junction cannot satisfy zero Schwarzian for a nonzero drive and stable equilibrium. The neutral static-curve EOS loophole has no restoring stiffness and a vacuum reparametrization has strictly positive integrated input energy when nontrivial, so it does not reset. The bulk geometric trace is a separate obstruction already in the static past.
+- With the regular classical comparator at h=.01, eta=.85, measured peak Bondi mismatch 5.10226184e−7 (4,800 steps), shortest sampled classical station return +15.025613739 M. The mismatch scales as h² and as h³ at tangent stiffness, not zero. The earlier positive-mass-pulse report replayed byte-identically. None of this is a coupled semiclassical solution.
+- A distinct smooth Einstein–Maxwell model with an area-lifted 2D CFT obeys a finite-radius affine QEI budget from the completed square with χ/r. A complete nonconstant crossing staying above the model scale ell is excluded. The same ell is the principal coefficient degeneracy of unregularized smooth field equations; large charge requires a spacelike critical level, excluding a compact subcritical pocket surrounded by a supercritical boundary in one global conformal chart. The proof applies to its stated QEI/state/topology, not a 4D chronology-protection theorem.
+- No semiclassical trajectory, earlier bit, deployment, or push in this research iteration. The finite-affine and state constraints now distinguish a genuine next candidate from a larger scan of an excluded surrogate.
+
+
+
+## 2026-12-01 — Passive conversion between unequal magnetic loops (PROGRESS)
+
+[Derivation, model comparison, and station protocol](../chronos/chronos_next_drive/MMP_PASSIVE_MIXER.md) · [Verification](mmp-passive-mixer-verification/VERIFICATION.txt) · [PDF manifest](../PAPER/mmp-passive-mixer/MANIFEST.json).
+
+- For fixed unequal exterior legs and a common MMP-type conformal throat, spectral log-majorization gives dE_C(T,U)/dT ≤ dE_C(T,I)/dT for every stationary unitary vertex without creation-annihilation mixing. It excludes a shorter stationary throat solely by passive conversion in the same radial energy functional. It does not supply the stress or mass of a physical connector. This closes the passive part of one mode-conversion gap left by fixed-throat scattering and rigid-exterior loop models.
+- For q=16 the π/2 dipole variation reduces the force derivative to 0.7770488322 of the unmixed value and lengthens the same-station geometric lap floor from +3.3225581802 to +4.1206903035 d/c; q=64 preserves the sign. An independent commensurate spectral ladder yields energy agreement at 2.22e−16. The positive-delay retarded recurrence adds whole exterior return legs: no prelaunch signal is inferred from mode phases or covariance.
+- A separate unmixed stationary helical comparator keeping the original anomaly and relying on both chiralities loses slow-direction negative support for H≥y−1, before the hypothetical fast lap becomes null at H=y+1. This is a stress consistency test in that specific geometry, not a solved source or a general chronology conjecture. No past bit, push, or deployment.
+
+
+
+## 2026-12-01 — Retarded Maxwell polarization port and coherent stress (PROGRESS)
+
+[Action, causal geometry gate and results](../chronos/chronos_next_drive/MMP_ACTIVE_PORT.md) · [Verification](mmp-active-port-verification/VERIFICATION.txt) · [Primary PDFs](../PAPER/mmp-active-port/MANIFEST.json).
+
+- The local Schwinger singlet is excited through a dynamical neutral polarization field with a conserved electric current, fixed past displacement, and a causally activated common-precursor source. The exact finite-cut Ferrers kernel and an independent characteristic solve fix the front; screening adds a causal tail, not a different cone. For the actuator-to-current channel the first nonzero signal turns on at fifth order in post-front time, so a detection threshold can lag the front.
+- At mu=.9, 960 cells give zero pre-front signal, work 2.040062772e-4 (relative discrete residual 8.57e-14), held beta force peak 1.11195e-6 and positive affine null load 6.9409022e-5. Opposite electrical bits produce exactly opposite fields but equal quadratic field stress and work. This excludes coherent linear driving as a source of extra negative null support under the centered, already-coupled reference; it does not establish full backreaction or device realizability.
+- A complete geometry must still solve the Ward/matching equations with pump and support, and compare through-throat and ambient optical paths on the same station clock. The conditional metric cone bound is not supplied by the work/flux numbers. No earlier bit, push, or deployment.
+
+
+
+## 2026-12-01 — Dynamical mass pump: negative window fails the classical actuator gate (PROGRESS)
+
+[Reduced action, field/actuator budget, and covariance analysis](../chronos/chronos_next_drive/MMP_SQUEEZED_PUMP.md) · [verification](mmp-squeezed-pump-verification/VERIFICATION.txt) · [primary PDFs](../PAPER/mmp-squeezed-pump/MANIFEST.json).
+
+- A local, positive squared-mass interaction drives a Gaussian target while the classical pump evolves with subtracted quantum tadpole feedback. The same Hamiltonian balances pump and target work. An independent small-amplitude RK4 oracle agrees with the split solver's tube derivative within 2.66e-7; positive wall-bounded sector Hessian checked. No implied covariant 4D stress closure.
+- For the selected gate t=1.52 at amplitude −8, 239 sites give target −.00769249 and pump +.00404167, combined −.00365082; a later disjoint gate is positive. All use a finite reference vacuum and a compact tube, not absolute RSET or complete ANEC. Target-only RMS 30.93542. Spectrum/phase and time-step checks are separate from detection.
+- Peak coherent pump occupation .00140564 gives displacement/noise ceiling .074984 for every linear quadrature. No scanned amplitude uses a controlled coherent classical actuator (largest N_X .00564538). The negative reduced-model mean is a real mathematical candidate, not a physical source that qualifies for a metric solve. No same-clock past bit, push, or deployment.

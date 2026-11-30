@@ -1,0 +1,157 @@
+{
+  "scope": "directed graph with static shared throat, free winding Dirac vacuum, no 4D self-energy of connector",
+  "q": 16,
+  "retained_orbitals": 14,
+  "d0_over_d": 0.1,
+  "quadrature": 64,
+  "nu": [
+    0.26666666666666666,
+    0.4,
+    0.5333333333333333,
+    0.6666666666666666,
+    0.8,
+    0.9333333333333333,
+    1.0666666666666667,
+    1.2,
+    1.3333333333333333,
+    1.4666666666666666,
+    1.6,
+    1.7333333333333334,
+    1.8666666666666667,
+    2.0
+  ],
+  "exterior_over_d": [
+    9.586765240354138,
+    6.200334051872604,
+    4.526424788753808,
+    3.5339864609156724,
+    2.8802943771218086,
+    2.418947121821643,
+    2.07701321061564,
+    1.8141378501187124,
+    1.606212119473828,
+    1.4379633199171262,
+    1.2992575263070252,
+    1.183112946321764,
+    1.0845673163403395,
+    1.0
+  ],
+  "cases": [
+    {
+      "contact": "identity",
+      "unmixed_throat": 2.3225581802156605,
+      "stationary_throat": 2.3225581802156605,
+      "winding_energy_at_unmixed_throat": -1.605605079239735,
+      "force_ratio_at_unmixed_throat": 0.9999999999999997,
+      "root_search_upper_over_d": 297.28744706760455,
+      "first_geometric_lap_bound": 3.3225581802156605,
+      "response": [
+        {
+          "t": 0.0,
+          "transfer_norm": 0.0
+        },
+        {
+          "t": 3.3215581802156606,
+          "transfer_norm": 0.0
+        },
+        {
+          "t": 3.3725581802156603,
+          "transfer_norm": 0.4999999999999972
+        },
+        {
+          "t": 3.4225581802156606,
+          "transfer_norm": 1.0
+        },
+        {
+          "t": 6.745116360431321,
+          "transfer_norm": 1.0
+        }
+      ]
+    },
+    {
+      "contact": "dipole_pi_over_2",
+      "unmixed_throat": 2.3225581802156605,
+      "stationary_throat": 3.120690303497039,
+      "winding_energy_at_unmixed_throat": -1.23283856868495,
+      "force_ratio_at_unmixed_throat": 0.7770488321735621,
+      "root_search_upper_over_d": 297.28744706760455,
+      "first_geometric_lap_bound": 4.120690303497039,
+      "response": [
+        {
+          "t": 0.0,
+          "transfer_norm": 0.0
+        },
+        {
+          "t": 4.1196903034970385,
+          "transfer_norm": 0.0
+        },
+        {
+          "t": 4.170690303497039,
+          "transfer_norm": 0.4689442418575174
+        },
+        {
+          "t": 4.220690303497038,
+          "transfer_norm": 0.9380890150838722
+        },
+        {
+          "t": 8.341380606994077,
+          "transfer_norm": 0.8732958232938437
+        }
+      ]
+    },
+    {
+      "contact": "dipole_2rad",
+      "unmixed_throat": 2.3225581802156605,
+      "stationary_throat": 4.142151216256055,
+      "winding_energy_at_unmixed_throat": -1.0014263340456229,
+      "force_ratio_at_unmixed_throat": 0.6387323510079275,
+      "root_search_upper_over_d": 297.28744706760455,
+      "first_geometric_lap_bound": 5.142151216256055,
+      "response": [
+        {
+          "t": 0.0,
+          "transfer_norm": 0.0
+        },
+        {
+          "t": 5.141151216256055,
+          "transfer_norm": 0.0
+        },
+        {
+          "t": 5.192151216256055,
+          "transfer_norm": 0.45059166116670135
+        },
+        {
+          "t": 5.242151216256055,
+          "transfer_norm": 0.9014967799771461
+        },
+        {
+          "t": 10.38430243251211,
+          "transfer_norm": 0.8026111590725403
+        }
+      ]
+    },
+    {
+      "contact": "dipole_pi",
+      "unmixed_throat": 2.3225581802156605,
+      "stationary_throat": null,
+      "winding_energy_at_unmixed_throat": -0.1160887202547258,
+      "force_ratio_at_unmixed_throat": 0.11022387343254983,
+      "root_search_upper_over_d": 297.28744706760455,
+      "first_geometric_lap_bound": null
+    },
+    {
+      "contact": "periodic_control",
+      "unmixed_throat": 2.3225581802156605,
+      "stationary_throat": null,
+      "winding_energy_at_unmixed_throat": 3.211210314212854,
+      "force_ratio_at_unmixed_throat": -1.9999999999999998,
+      "root_search_upper_over_d": 297.28744706760455,
+      "first_geometric_lap_bound": null
+    }
+  ],
+  "commensurate": {
+    "spectrum": -0.5374793819647589,
+    "winding": -0.537479381964759
+  },
+  "earlier_bit": "NOT_DEMONSTRATED"
+}

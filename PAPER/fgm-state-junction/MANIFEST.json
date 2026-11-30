@@ -1,0 +1,95 @@
+[
+  {
+    "file": "flanagan-0208066v4.pdf",
+    "title": "Quantum inequalities in two dimensional curved spacetimes",
+    "authors": [
+      "Éanna É. Flanagan"
+    ],
+    "year": 2002,
+    "doi": "10.1103/PhysRevD.66.104007",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/0208066v4",
+    "pages": 5,
+    "bytes": 148002,
+    "sha256": "1bcb4e080ab8fca09068a7db15d455e320fe72dc7d059430f1cc32db54e88f36",
+    "note": "affine-null Eq. (1.11), smooth nonnegative smearing"
+  },
+  {
+    "file": "freivogel-kontou-krommydas-2012.11569v2.pdf",
+    "title": "The Return of the Singularities: Applications of the Smeared Null Energy Condition",
+    "authors": [
+      "Ben Freivogel",
+      "Eleni-Alexandra Kontou",
+      "Dimitrios Krommydas"
+    ],
+    "year": 2022,
+    "doi": "10.21468/SciPostPhys.13.1.001",
+    "pdf_url": "https://arxiv.org/pdf/2012.11569v2",
+    "pages": 30,
+    "bytes": 975570,
+    "sha256": "331251391e871dc824ec2be45bd43d2f5d0da7d5db6cac361629ab44e4381368",
+    "note": "Appendix A Eq. (103); compare different longitudinal state in section 3.3.2"
+  },
+  {
+    "file": "kain-2507.00109v1.pdf",
+    "title": "Dynamical evolution and stability of quantum corrected Schwarzschild black holes in semiclassical gravity",
+    "authors": [
+      "Ben Kain"
+    ],
+    "year": 2025,
+    "doi": "10.1103/ms6s-92tx",
+    "pdf_url": "https://arxiv.org/pdf/2507.00109v1",
+    "pages": 12,
+    "bytes": 1534457,
+    "sha256": "0c1c76bcc56badef7f438dfaaafe108a083dd626df892875c9e8afb2a22954c8",
+    "note": "Uncharged evolution benchmark; no two-flat-end traversable connector"
+  },
+  {
+    "file": "boyanov-hilditch-semiao-2506.04845v1.pdf",
+    "title": "Semiclassical evolution of a dynamically formed spherical black hole with an inner horizon",
+    "authors": [
+      "Valentin Boyanov",
+      "David Hilditch",
+      "Artur Semião"
+    ],
+    "year": 2026,
+    "doi": "10.1088/1361-6382/ae3656",
+    "pdf_url": "https://arxiv.org/pdf/2506.04845v1",
+    "pages": 24,
+    "bytes": 3222433,
+    "sha256": "7aa9b80099a678586d1bf70b920e385e9d28eb3d7d05e63a7b6d8e24bab36663",
+    "note": "2025 preprint of 2026 journal article; compare Eqs. (16)–(19) before elimination"
+  },
+  {
+    "file": "../retarded-receiver/Fabbri_Farese_NavarroSalas_2003_Dilaton_Virasoro_v1.pdf",
+    "title": "Generalized Virasoro anomaly and stress tensor for dilaton coupled theories",
+    "authors": [
+      "A. Fabbri",
+      "S. Farese",
+      "J. Navarro-Salas"
+    ],
+    "year": 2003,
+    "doi": "10.1016/j.physletb.2003.09.012",
+    "pdf_url": "https://arxiv.org/pdf/hep-th/0309160v1",
+    "pages": 15,
+    "bytes": 134078,
+    "sha256": "5857d5176e686b08b7235b683625c89d6b25d7f6c2c070c11251707d56809ae2",
+    "note": "Eq. (5) pure CFT; Eqs. (29)–(30) true dilaton terms; reuse existing copy"
+  },
+  {
+    "file": "../semiclassical-cavity/arrechea-et-al-2102.03544v1.pdf",
+    "title": "Reissner–Nordström geometry counterpart in semiclassical gravity",
+    "authors": [
+      "Julio Arrechea",
+      "Carlos Barceló",
+      "Raúl Carballo-Rubio",
+      "Luis J. Garay"
+    ],
+    "year": 2021,
+    "doi": "10.1088/1361-6382/abf628",
+    "pdf_url": "https://arxiv.org/pdf/2102.03544v1",
+    "pages": 36,
+    "bytes": 747810,
+    "sha256": "e0473a20927106e6d69829499de6d067cfb93839ca1593cda288218f70aa7b01",
+    "note": "Regularized Polyakov one-sided charged exterior; reuse existing copy"
+  }
+]

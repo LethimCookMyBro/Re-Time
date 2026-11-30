@@ -48,16 +48,22 @@ def fixed_radius(delta, r=R0):
     return 1-delta-r*shift**2, a/(beta+shift)
 
 
-def evolve(mass=PULSE, n=2400, eta=ETA):
+def evolve(mass=PULSE, n=2400, eta=ETA, *, profile=None):
+    """Use a supplied (m_A, dm_A/dv) only as a signed null-dust comparator."""
     if not (math.isfinite(mass) and mass >= 0 and n >= 400 and 0 <= eta <= 1):
         raise ValueError("invalid pulse, steps, or pressure slope")
+    source=(lambda v:incoming(v,mass)) if profile is None else profile
+    if tuple(source(0.))!=(1.,0.):
+        raise ValueError("source must match the identical static past at v=0")
     sigma0,p0,_ = equilibrium(eta=eta)
     beta0 = math.sqrt(f(1.,R0))
     y0 = np.array([R0,0.,0.,0.,1.,4*math.pi*R0**2*sigma0])
 
     def local(y):
         r,w,v,u,mb,e = map(float,y)
-        ma,mp = incoming(v,mass)
+        ma,mp = source(v)
+        if not (math.isfinite(ma) and math.isfinite(mp)):
+            raise ValueError("invalid supplied mass profile")
         fa,fb = f(ma,r),f(mb,r)
         if not (0 < r < min(STATION,RELAY) and min(w*w+fa,w*w+fb)>0):
             raise ValueError("no regular shell branch at RK stage")
@@ -79,7 +85,7 @@ def evolve(mass=PULSE, n=2400, eta=ETA):
         return np.array([w,acc,dv,du,-power/du,-8*math.pi*r*p*w])
 
     def margin(z):
-        return min(f(incoming(float(z[2]),mass)[0],z[0]), f(z[4],z[0]))
+        return min(f(source(float(z[2]))[0],z[0]), f(z[4],z[0]))
 
     grid = [0.]
     rows = [y0]
@@ -92,7 +98,7 @@ def evolve(mass=PULSE, n=2400, eta=ETA):
             h = bisect(lambda h:margin(rk4(rhs,s,y,h)),0,h)
             nxt = rk4(rhs,s,y,h)
             event = {"s":float(s+h),"radius":float(nxt[0]),"radial_speed":float(nxt[1]),
-                     "f_a":float(f(incoming(float(nxt[2]),mass)[0],nxt[0])),
+                     "f_a":float(f(source(float(nxt[2]))[0],nxt[0])),
                      "f_b":float(f(nxt[4],nxt[0]))}
         rows.append(nxt)
         grid.append(s+h)
@@ -121,7 +127,8 @@ def evolve(mass=PULSE, n=2400, eta=ETA):
     # Equal normal pressures require S^{ab} avg(K_ab)=0 at this junction.
     normal_res = [abs((a+b)*(ka-kb)/(8*math.pi*r)+p*(a-b)/r)
                   for (r,*_),(a,b,_,_,_,p,_,ka,kb,_,_) in zip(rows,checks)]
-    return {"at":at,"invert":invert,"mb":mb,"radius":radius,"ma":lambda v:incoming(v,mass)[0],
+    return {"at":at,"invert":invert,"mb":mb,"radius":radius,"ma":lambda v:source(v)[0],
+            "trajectory":lambda:(grid.copy(),rows.copy()),"local":local,"rhs":rhs,
             "first_marginal_seam_event":event,
             "max_v":float(rows[-1,2]),"max_u":float(rows[-1,3]),"mass_b_final":float(rows[-1,4]),
             "minimum_radius":float(min(rows[:,0])),

@@ -240,3 +240,33 @@ For chronologically relevant progress, require a candidate extension to violate 
 [Helical vacuum](../chronos/chronos_next_drive/HELICAL_VACUUM.md) rules out the simple attempt to let an exactly mean-cancelled constant translation pass through a null quotient with a locally Hadamard KG field. It does not rule out other geometries. Do not spend the next iteration making its fixed-window variance look large or interpreting its positive-gap echoes as earlier signals.
 
 For the existing FGM/two-mouth branch, use a fixed state and causal source prepared identically before the selected pulse; couple both physical collars to the transmitted field and its return rather than adjusting a clock identification at will. Audit support and regularity of the retarded matter propagator and characteristic influx, and check the geometric return and same-clock causal front in the solution, not just integrated stress. If studying fluctuation backreaction, choose stress noise smearing and a gauge-invariant metric/receiver response rather than a universal threshold on the ratio of variance to mean. Preserve independent selection and no postselection as the evidentiary standard for an earlier bit.
+
+## Test the topology-dependent state before driving a throat
+
+[Same-state junction and affine QEI gate](../chronos/chronos_next_drive/FGM_STATE_JUNCTION.md) rule out two shortcuts: specifying A and B Bondi powers independently of the state in the transparent dust junction, and searching for a smooth macroscopic complete crossing using only the identical noncompact CFT source (plus radial Maxwell). Do not try to repair a missing bulk/angular contribution by shifting a clock or replacing the QEI with an artificial stress. The critical coefficient at r=ell is a model-validity gate, not a measured instability or chronology onset.
+
+Next compare an actual closed longitudinal fermion/string sector (MMP or FGM) to its published static or perturbative traversal, with the ambient route included. State preparation and one independently chosen intervention must agree through the past between the two bit branches. Compute the retarded field front of their difference and compare with the exterior control at the same station; separately audit the period, stress renormalization, matter support and tidal constraints of that geometry. Global line QEI cannot be applied in place of the compact-sector energy bound. A known long wormhole is a traversal positive control and a past-bit negative control; a metric that only exists by choosing its extension after the intervention fails the operational test. Preserve the separate forward time-dilation benchmark.
+
+
+
+## Test an active physical source rather than permuting static optical loops
+
+[Passive MMP mixer](../chronos/chronos_next_drive/MMP_PASSIVE_MIXER.md) excludes shorter common throats from stationary passive unitary conversion at fixed exterior and unchanged classical/anomaly response. A passive phase or a change in captured modes can move a detector peak but is not an invariant time advance. The helical two-chirality check also rejects an imposed stationary bias within its unchanged-support model.
+
+The next discriminator is a genuinely local Maxwell–fermion perturbation with common precursor: derive the retarded singlet and traceless current kernels between finite throat cuts, and verify the exact first-front normalization against independent finite-band propagation and full null characteristic support. Use a physical contact supported in the allowed angular and frequency regime and include polarization and work/traction of its source. Only compare optical time variations after solving the coupled stress/current response; propagate both the throat and the ambient control in the same metric and close the return to the station before assessing earlier choice. Use the unequal-mode return difference 0.835250935438 d/c as a calibration control, not a shortcut. Preserve forward time-dilation and the separate FGM sourced portal branch.
+
+
+
+## Test a local covariance-changing pump with its own stress
+
+[Active Maxwell port](../chronos/chronos_next_drive/MMP_ACTIVE_PORT.md) now closes the linear coherent option for *additional negative support*: in the fixed quadratic theory opposite electric bits have equal excess stress and a positive null-load control, while the exact retarded physical cone stays unchanged. The polarization work/holding force are explicit but the full 4D actuator/boundary stress and clock response are not solved.
+
+Next use a local covariant pump field with a stable mass-modulation interaction (e.g. X a^2 at small fixed coupling, with a bounded total potential) rather than an assumed squeezed global excitation. Compute its retarded Bogoliubov map, smallest finite-window null load after including the pump and compensation, and the variance; check the bound for the actual fields/smear, not Minkowski-line QEI of different matter. Only if the total conserved source yields a qualified metric variation should the two optical paths and return at the same station be compared. A phase advance or a negative sampled lobe alone does not pass. Keep the alternative sourced FGM branch and physically verified forward benchmark separate.
+
+
+
+## Quantize the pump before a metric calculation
+
+[Local squeezed pump](../chronos/chronos_next_drive/MMP_SQUEEZED_PUMP.md) makes a negative finite tube expectation after adding modeled pump stress, but its largest coherent-mode occupation is far below one and the recorded variance is target-only. Refining this classical surrogate is not a substitute for a quantum actuator or a covariantly renormalized stress source.
+
+Next use a closed pump–target Hamiltonian with pump quantum modes and a causally launched source. Compare the classical limit at high occupation with the measured low-occupation regime using the same finite detector operator and energy budget. Keep entanglement and pump–target cross-covariance, not only a mean mass curve; if a genuinely different material acts as the reservoir, derive its gauge/dilaton and holding stresses. Only a source surviving this gap is suitable for a matched optical variation and same-station earlier-bit test. Preserve the sourced FGM alternative and the separately verified forward time-dilation route.
