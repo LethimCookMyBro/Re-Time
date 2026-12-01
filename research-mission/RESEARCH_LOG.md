@@ -409,3 +409,47 @@ This was an additional local research iteration; no push, website or deployment 
 - For the explicit derivative coupling, proved by a matrix norm and positive ordered switch integrals that a nonreal periodic mode exists above B=1 and none at or below; no branch stitching is used. For every finite |kappa| range there is a right neighborhood of B=1 without nonreal roots. Independent RK4, asymptotic, commuting and zero transverse momentum controls reproduced the scaled midpoint solver. At m=.4 and eta=.3 the sampled root rises from gamma=8.03138 at B=1.3 to 149.73391 at B=1.025.
 - Actual one-mass conversion (not external perfect conversion) gives zero below threshold at the selected earlier clock event, and a nonzero supercritical single-winding Born term. The entire supercritical cone envelope can reach any finite event and provides no global retarded selection; the all-orders response to either physical choice remains undetermined. On the subcritical ring a common periodic time gives exactly no earlier response to later interventions.
 - Derived the exact external drives needed for a C² ramp from the flat precursor to a supercritical plateau; both inverse effective metrics stay local Lorentzian with uniform shared local covector. This establishes a sourced background construction only, not a conserving dynamical actuator or physical extension. Three independent Codex analyses and one anonymous review separated eternal spectral growth, scope of local WKB stability, and controlled formation; no external model diversity claimed. No push, deployment, or physical experiment.
+
+## 2026-12-01 — Galileon ramp joint Cauchy boundary (PROGRESS)
+
+[Proof and actuator identity](../chronos/chronos_next_drive/GALILEON_RAMP_DOMAIN.md) · [data](galileon-ramp-domain-verification/results.json) · [verification](galileon-ramp-domain-verification/VERIFICATION.txt).
+
+- The previous turn completed a verified public checkpoint (24 files, main a63670e), not a physical experiment. This pass worked in the current local source and kept that checkpoint unchanged.
+- Proved the right-envelope shooting map has a unique periodic graph for the existing exact ramp. In four dimensions t<h(t+x) is the initial-data region after t=0; strict envelope loops exist exactly above the graph. Nonmonotone winding and transverse paths are included by cover-time comparison. The fixed-station boundary is t≈52.75867. At t_write=53 the earliest geometric return is t≈52.98269, outside D+. Pre-horizon example t_write=52.5 stays causal and returns later. This is not an observable post-horizon field response.
+- The analytic source/controller construction supplies one conserving on-shell trajectory, not dynamical selection across H. Two independent Codex analyses separately checked the horizon proof and controller regularity/energy balance (no external model diversity); gap noted: any representable response must be derived from finite-band dynamics and common preparation, not a postselected solution. No push, web change, or physical trial.
+
+
+## 2026-12-01 — Retarded Galileon pulse and exact two-conversion support gate (PROGRESS)
+
+[Derivation](../chronos/chronos_next_drive/GALILEON_PULSE.md) · [waveforms](galileon-pulse-verification/results.json) · [wide/fine control](galileon-pulse-verification/wide-results.json) · [verification](galileon-pulse-verification/VERIFICATION.txt).
+
+- Last turn made progress by proving the fixed ramp's joint domain boundary. This turn integrated the actual local mass-coupled 1+1 field system from common zero perturbations. The outward interval front oracle bounds the admissible deck lifts: through 50.43 only direct and first winding; first winding excluded through 50.19. The first winding is absent even up to 50.55 with no more than one mode change, implying an exact O(m^4) lower bound on the first possible order in the small-mass response.
+- Fine 8th-order result: delayed winding ~4.87e-11 vs direct ~1.62e-4 in the full-image window; the two fine stencils differ by up to 1.36e-11. Prefront falls from 9.09e-7 to 1.23e-12 with refinement. Widening at the same fine resolution does not alter the winding trace. Filtered arrival, work balance, fixed-flat analytic control and mass-off scope logged separately; no physical detector data.
+- Two independent Codex checks supported the causal-lift exclusions, passive filter interpretation, mass-basis projections and work sign. Neither classical envelope nor this finite pulse fixes post-horizon evolution or a UV cutoff. No push or public deployment.
+
+
+## 2026-12-01 — Finite clocks and same-clock receipt in a noncausal process (PROGRESS)
+
+[Writeup](../chronos/chronos_next_drive/PROCESS_CLOCK.md) · [audit](process-clock-verification/results.json) · [verification](process-clock-verification/VERIFICATION.txt) · [papers](../PAPER/process-clock/MANIFEST.json).
+
+- Prior turn produced the retarded Galileon waveform and numerical precursor falsifier. This turn pivoted to quantum-causal-process prior art and the classical Lugano closed-port rule. All 64 operation profiles have unique fixed points, but two synchronous profiles cycle and six out of 384 periodic profile/order pairs fail to settle. A heterogeneous three-clock trajectory persists for an open interval of positive link delay.
+- Proved an all-profile finite-lag Poisson settling bound, an exact sharp fresh-read lower spectral exponent, and a causal vanishing-lag limit that computes the fixed point only after setting. An operational sealed-record control gives zero early TV; a future equality test produces TV=1 at equal acceptance 1/8. The composition extremum 1±D supplies a separate falsifier for a claimed context-independent past-signaling kernel.
+- Three independent Codex reviews checked primary literature, delayed/fair dynamics and the recorded-bit/feedback hypotheses. The recent closed-lab and categorical trace studies are distinct from the clock model. No external-model diversity claimed, hardware run, new push or deploy.
+
+
+## 2026-12-01 — Positive-frequency neutral Dirac source loading (PROGRESS)
+
+[Derivation](../chronos/chronos_next_drive/DIRAC_LOADING.md) · [results](dirac-loading-verification/results.json) · [verification](dirac-loading-verification/VERIFICATION.txt) · [papers](../PAPER/dirac-loading/MANIFEST.json).
+
+- The previous pass progressed by distinguishing logical fixed points from physical receipt. This pass tests an actual 4D spherical source instead of another port game. Reproduced Weinbaum's held-geometry positive-frequency ANEC sign and frequency with Prüfer and original-component shooting, but its geometric 8πG R² rho is −33.25820522, incompatible with the source's positive local excitation density.
+- Proved a finite-occupation pressure bound from the proper-distance Dirac transport norm, lapse comparison and throat Einstein constraint. It is one-sided even for an asymmetric lapse, sharper when the throat's lapse is minimum and both sides are available. In the stipulated 1 m neutral electron-mass κ=1 full shell control, excitation support is ≤1.402e−44 of the required radial tension for b≤1, and still ≤1.675e−22 at Planck radial tide. Higher occupancy and vacuum stress are distinct hypotheses rather than a rescaling of one eigenfunction.
+- Three independent Codex reviews verified the primary model/sourcing distinctions, the positive-frequency binding and flare gate, and the opposite-parity multifrequency/asymmetric alternatives. The charged dynamical cases and the held neutral negative-ANEC geometry are not interchangeable. No self-consistent BVP, full Dirac RSET, experiment, push or deploy.
+
+
+## 2026-12-01 — Full angular Dirac winding and Maxwell–Einstein holonomy test (PROGRESS)
+
+[Derivation](../chronos/chronos_next_drive/DIRAC_WINDING.md) · [data](dirac-winding-verification/results.json) · [verification](dirac-winding-verification/VERIFICATION.txt) · [papers](../PAPER/dirac-winding/MANIFEST.json).
+
+- Prior pass made progress on normalized particle loading. This pass computes a different state contribution: ground-state winding minus boost-invariant cover on a spherical compact product. Verified full monopole tower, pressure by geometric variation, trace subtraction, and Poisson/Bessel vs real-momentum quadrature. Neutral loss is exponential in L/R; charged massless zeros dominate the long-loop sample, but mL=20 suppresses their null load by over six orders.
+- At exact radius the radial Einstein equation requires zero total null projection. A tunable Wilson phase does reach zero; for a single charged field the same phase carries nonzero longitudinal current, incompatible with source-free Maxwell on the product. Derived separate throat pressure and density budgets, and an optical exit inequality rejecting the very short formal neutral pressure-match length on a smooth collar. The closed null winding has timelike-related endpoints and is not an achronal through-ray.
+- Three independently tasked Codex analyses checked mode multiplicity, phase/current, tail and smooth-exit assumptions, and primary MMP/2026 scattering literature. No absolute Dirac RSET on an open geometry, CTC, physical readout, push or deploy.

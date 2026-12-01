@@ -1,0 +1,119 @@
+[
+  {
+    "arxiv": "1507.01714v2",
+    "authors": [
+      "Ämin Baumeler",
+      "Stefan Wolf"
+    ],
+    "title": "The space of logically consistent classical processes without causal order",
+    "year": 2016,
+    "doi": "10.1088/1367-2630/18/1/013036",
+    "role": "Three-party binary logically consistent deterministic processes.",
+    "url": "https://arxiv.org/pdf/1507.01714v2",
+    "file": "arxiv-1507.01714v2.pdf",
+    "pages": 14,
+    "bytes": 299557,
+    "sha256": "3b3873b8c559da49f4ea9a2abe4c6af74b461778c78c3eabd577cd375f248d46"
+  },
+  {
+    "arxiv": "1703.00779v2",
+    "authors": [
+      "Ämin Baumeler",
+      "Fabio Costa",
+      "Timothy C. Ralph",
+      "Stefan Wolf",
+      "Magdalena Zych"
+    ],
+    "title": "Reversible time travel with freedom of choice",
+    "year": 2019,
+    "doi": "10.1088/1361-6382/ab4973",
+    "role": "Theorem 1 and reversible process extensions.",
+    "url": "https://arxiv.org/pdf/1703.00779v2",
+    "file": "arxiv-1703.00779v2.pdf",
+    "pages": 11,
+    "bytes": 293040,
+    "sha256": "897b4dc3976d69046f1a3d19ca5e28dd340093b43cbfe1bb1a049b2dabc92d7f"
+  },
+  {
+    "arxiv": "2105.02304v2",
+    "authors": [
+      "Veronika Baumann",
+      "Marius Krumm",
+      "Philippe Allard Guérin",
+      "Časlav Brukner"
+    ],
+    "title": "Noncausal Page-Wootters circuits",
+    "year": 2022,
+    "doi": "10.1103/PhysRevResearch.4.013180",
+    "role": "Section V.D: separate quantum clock constructions.",
+    "url": "https://arxiv.org/pdf/2105.02304v2",
+    "file": "arxiv-2105.02304v2.pdf",
+    "pages": 27,
+    "bytes": 1177974,
+    "sha256": "a09116ad58af99594c0f3d281d09119cbd578c279fbf740bd4cacdce102660c0"
+  },
+  {
+    "arxiv": "2201.11832v3",
+    "authors": [
+      "Julian Wechs",
+      "Cyril Branciard",
+      "Ognyan Oreshkov"
+    ],
+    "title": "Existence of processes violating causal inequalities on time-delocalised subsystems",
+    "year": 2023,
+    "doi": "10.1038/s41467-023-36893-3",
+    "role": "Equation (4) and logical time-delocalized circuit realization.",
+    "url": "https://arxiv.org/pdf/2201.11832v3",
+    "file": "arxiv-2201.11832v3.pdf",
+    "pages": 40,
+    "bytes": 2305764,
+    "sha256": "cfd9264ddaec437e312d8bd7b65dab01ea0f4da2219565bc12175517b680806a"
+  },
+  {
+    "arxiv": "2502.15579v3",
+    "authors": [
+      "Anna Steffinlongo",
+      "Hippolyte Dourdent"
+    ],
+    "title": "Simulating Noncausality with Quantum Control of Causal Orders",
+    "year": 2026,
+    "doi": "10.1103/9jss-yf1c",
+    "role": "SHIFT with quantum inputs and time-delocalized subsystem comparison.",
+    "url": "https://arxiv.org/pdf/2502.15579v3",
+    "file": "arxiv-2502.15579v3.pdf",
+    "pages": 20,
+    "bytes": 2512574,
+    "sha256": "5110eadfcd381378f50910ab4ab7f35b5f90ceca581815d468d3d2d394a6aad6"
+  },
+  {
+    "arxiv": "2605.08351v1",
+    "authors": [
+      "Matthias Salzger",
+      "V. Vilasini"
+    ],
+    "title": "Higher-order quantum processes respecting closed labs in a spacetime have quantum controlled causal order",
+    "year": 2026,
+    "doi": null,
+    "role": "Preprint, Section 6 and Example 6: fine-grained Acting Once and Local Order.",
+    "url": "https://arxiv.org/pdf/2605.08351v1",
+    "file": "arxiv-2605.08351v1.pdf",
+    "pages": 64,
+    "bytes": 1137429,
+    "sha256": "433278ae6b95c0286c89b8f957ceace7eb3f4d83361f1ea9d0b3c8abc883dd65"
+  },
+  {
+    "arxiv": "2609.08716v2",
+    "authors": [
+      "Mark Carney"
+    ],
+    "title": "Tracing the Loop: Non-Causal Computation, Partial Traces, & Postselected Entanglement",
+    "year": 2026,
+    "doi": null,
+    "role": "Preprint, Theorem 3: postselected Bell protocol and normalization.",
+    "url": "https://arxiv.org/pdf/2609.08716v2",
+    "file": "arxiv-2609.08716v2.pdf",
+    "pages": 11,
+    "bytes": 453673,
+    "sha256": "3af42ceff46904dab7580ba6a8a2703b3366e824cc1370f2b511d41516559a3d"
+  }
+]

@@ -1,0 +1,35 @@
+CHRONOS-X / retarded pre-horizon Galileon pulse
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same fixture, finite-pulse solver and 4 new regression tests; OPENBLAS_NUM_THREADS=1.
+Output: Ran 299 tests in 52.145s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_galileon_pulse.py'
+Output: Ran 4 tests in 0.404s; OK; Exit: 0
+Initial targeted flat resolution and derivative-at-switch failures retained in targeted-first.log. The rerun used a better-resolved flat control and evaluated derivative away from a C² splice.
+Command: python -B chronos/chronos_next_drive/galileon_pulse.py --output research-mission/galileon-pulse-verification/results.json
+Input: m=.4 and mass-off, 4th and 8th spatial order, fixed rectilinear source and station clock.
+Output:
+280/0.4/o4: winding peak=9.09216652e-07; direct peak=0.000202505625; edge=2.179e-26; balance=-1.063e-07
+560/0.4/o4: winding peak=4.25798988e-09; direct peak=0.000166523474; edge=7.776e-47; balance=-2.798e-11
+1120/0.4/o4: winding peak=2.60899953e-10; direct peak=0.000161616321; edge=2.667e-85; balance=-6.344e-13
+560/0.0/o4: winding peak=3.36018086e-10; direct peak=0.000166583662; edge=7.775e-47; balance=-2.798e-11
+420/0.4/o8: winding peak=4.07086115e-08; direct peak=0.000167474303; edge=5.775e-06; balance=-9.368e-10
+840/0.4/o8: winding peak=3.99209871e-10; direct peak=0.000161656701; edge=2.301e-08; balance=-2.777e-12
+840/0.0/o8: winding peak=3.05057215e-11; direct peak=0.000161760388; edge=2.301e-08; balance=-2.776e-12
+Exit: 0
+Command: python -B research-mission/galileon-pulse-verification/frontend_oracle.py
+Input: 65536 interval Euler steps, analytic local truncation and switch rounding.
+Output:
+n=1, t=50.19: phase discrepancy [+0.00254817537, +0.00451905827]
+n=1, t=50.20: phase discrepancy [-0.0035089933, -0.00153505865]
+n=2, t=50.43: phase discrepancy [+0.00882358888, +0.0183314301]
+n=3, t=50.55: phase discrepancy [+0.0706962732, +0.0973169114]
+at most one conversion: virtual-ray discrepancy [+0.386241327, +0.390694761]
+Exit: 0
+Command: python -B research-mission/galileon-pulse-verification/wide_oracle.py
+Input: PYTHONPATH=chronos/chronos_next_drive; 8th order, 840 cells/circumference with pad 17 and 1680 cells/circumference with pad 10.
+Output: same-grid padded winding trace bit-identical; finest false prefront 1.22786756417e-12; full-image-window winding 4.86871943484e-11; direct 0.000161617991392; tagged-only extension 2.57944483314e-10; cross-stencil trace difference 1.36474784712e-11. Exit: 0. All literal output in wide.log.
+Independent final-source replay (420 cells/circumference, 8th order), identical clock, direct and winding arrays and metadata; Exit: 0. See replay.log.

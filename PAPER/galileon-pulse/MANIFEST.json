@@ -1,0 +1,36 @@
+[
+  {
+    "arxiv": "2207.03491v2",
+    "authors": [
+      "Mariana Carrillo González",
+      "Claudia de Rham",
+      "Victor Pozsgay",
+      "Andrew J. Tolley"
+    ],
+    "title": "Causal Effective Field Theories",
+    "year": 2022,
+    "doi": "10.1103/PhysRevD.106.105018",
+    "role": "WKB resolvability and EFT-control conditions; not this Galileon ramp.",
+    "url": "https://arxiv.org/pdf/2207.03491v2",
+    "file": "arxiv-2207.03491v2.pdf",
+    "pages": 39,
+    "bytes": 2385357,
+    "sha256": "537387a1613acc587013830e65b4d46b391a67973eda160705def46a27109bdd"
+  },
+  {
+    "arxiv": "2007.01847v2",
+    "authors": [
+      "Claudia de Rham",
+      "Andrew J. Tolley"
+    ],
+    "title": "Causality in Curved Spacetimes: The Speed of Light & Gravity",
+    "year": 2020,
+    "doi": "10.1103/PhysRevD.102.084048",
+    "role": "Low-energy propagation vs causal front in gravitational EFT; not a completion of this model.",
+    "url": "https://arxiv.org/pdf/2007.01847v2",
+    "file": "arxiv-2007.01847v2.pdf",
+    "pages": 59,
+    "bytes": 750524,
+    "sha256": "9a41bbcdd69e0103c82d4d5e497582132f913765b57d63b01ac026e6aba67e98"
+  }
+]

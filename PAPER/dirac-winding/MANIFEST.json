@@ -1,0 +1,90 @@
+[
+  {
+    "arxiv": "0902.3726v1",
+    "authors": [
+      "S. Bellucci",
+      "A. A. Saharian"
+    ],
+    "title": "Fermionic Casimir densities in toroidally compactified spacetimes with applications to nanotubes",
+    "year": 2009,
+    "doi": "10.1103/PhysRevD.79.085019",
+    "role": "Circle mode, twist and stress, Eqs. (45)–(48).",
+    "url": "https://arxiv.org/pdf/0902.3726v1",
+    "local_source": "arXiv",
+    "file": "arxiv-0902.3726v1.pdf",
+    "pages": 17,
+    "bytes": 257253,
+    "sha256": "2a3f9409dab96f79364894e0b743ec4fd1faa7a3d80745040a8bb5c367dc661f"
+  },
+  {
+    "arxiv": "2603.15730v1",
+    "authors": [
+      "Alberto Castellano",
+      "Carmine Montella",
+      "Matteo Zatti"
+    ],
+    "title": "Exact Path Integral Methods in Supersymmetric AdS2 × S2 Backgrounds",
+    "year": 2026,
+    "doi": "10.1016/j.nuclphysb.2026.117500",
+    "role": "Angular Dirac heat trace, Eqs. (2.29)–(2.31).",
+    "url": "https://arxiv.org/pdf/2603.15730v1",
+    "local_source": "arXiv",
+    "file": "arxiv-2603.15730v1.pdf",
+    "pages": 75,
+    "bytes": 1351143,
+    "sha256": "dc137a65e71ac32e0c165165aea898d5fc6718bf16dc6cb7ff8adfbf17f84ea7"
+  },
+  {
+    "arxiv": "2606.12528v2",
+    "authors": [
+      "Ben Freivogel",
+      "Alessandro Fumagalli",
+      "Marija Tomašević"
+    ],
+    "title": "How traversable is a traversable wormhole?",
+    "year": 2026,
+    "doi": null,
+    "role": "Preprint, actual MMP massless probes and next two-leg scattering check.",
+    "url": "https://arxiv.org/pdf/2606.12528v2",
+    "local_source": "arXiv",
+    "file": "arxiv-2606.12528v2.pdf",
+    "pages": 69,
+    "bytes": 874038,
+    "sha256": "8f7cc61b97695c4e1c324657bd4adfbeda34aaecfe7f319da3a96962440761c0"
+  },
+  {
+    "arxiv": "1807.04726",
+    "authors": [
+      "Juan Maldacena",
+      "Alexey Milekhin",
+      "Fedor Popov"
+    ],
+    "title": "Traversable wormholes in four dimensions",
+    "year": 2023,
+    "doi": "10.1088/1361-6382/acde30",
+    "role": "Actual exterior magnetic return and massless flux channels; existing local copy.",
+    "url": "https://arxiv.org/pdf/1807.04726",
+    "local_source": "existing",
+    "file": "../12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+    "pages": 40,
+    "bytes": 1145190,
+    "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53"
+  },
+  {
+    "arxiv": "2603.11724",
+    "authors": [
+      "Haris Mehulić",
+      "Tomislav Prokopec"
+    ],
+    "title": "Quantum backreaction and stability of topological wormholes",
+    "year": 2026,
+    "doi": "10.1103/rqr3-6w4j",
+    "role": "Noncompact scalar product and counterterms; existing local copy.",
+    "url": "https://arxiv.org/pdf/2603.11724",
+    "local_source": "existing",
+    "file": "../24_Mehulic_Prokopec_2026_Quantum_Backreaction_of_Topological_Wormholes.pdf",
+    "pages": 28,
+    "bytes": 553565,
+    "sha256": "47a30ee914c8ea8988eab9038618eee235fdf3b93a867b48babb27c83db5bda8"
+  }
+]

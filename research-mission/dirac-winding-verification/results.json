@@ -1,0 +1,293 @@
+{
+  "neutral": [
+    {
+      "alpha": 0.07,
+      "flux": 0,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -1545.9017139543955,
+      "scaled_p_long": -4638.254126481561,
+      "scaled_p_ang": 1546.1762062635846,
+      "scaled_null": -6184.155840435957,
+      "trace_residual": 4.092726157978177e-12,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 1051,
+      "tail_bound_null": 1.68257204877541e-16,
+      "zero_mode_fraction": 0.0
+    },
+    {
+      "alpha": 0.14,
+      "flux": 0,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -386.26925553067554,
+      "scaled_p_long": -1159.3583177763574,
+      "scaled_p_ang": 386.54453112284193,
+      "scaled_null": -1545.627573307033,
+      "trace_residual": 2.0463630789890885e-12,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 526,
+      "tail_bound_null": 3.9148349379852666e-17,
+      "zero_mode_fraction": 0.0
+    },
+    {
+      "alpha": 1.0,
+      "flux": 0,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -7.288056231847236,
+      "scaled_p_long": -22.459872936335852,
+      "scaled_p_ang": 7.585908352244311,
+      "scaled_null": -29.747929168183088,
+      "trace_residual": 5.329070518200751e-15,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 74,
+      "tail_bound_null": 4.393975748160453e-19,
+      "zero_mode_fraction": 0.0
+    },
+    {
+      "alpha": 2.0,
+      "flux": 0,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -1.5903916854319107,
+      "scaled_p_long": -5.393357197527326,
+      "scaled_p_ang": 1.901482756047709,
+      "scaled_null": -6.983748882959237,
+      "trace_residual": 2.6645352591003757e-15,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 37,
+      "tail_bound_null": 7.3784488322045e-20,
+      "zero_mode_fraction": 0.0
+    },
+    {
+      "alpha": 5.0,
+      "flux": 0,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -0.08221677785787838,
+      "scaled_p_long": -0.464050803656778,
+      "scaled_p_ang": 0.1909170128994498,
+      "scaled_null": -0.5462675815146564,
+      "trace_residual": 0.0,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 15,
+      "tail_bound_null": 1.4841647756203987e-21,
+      "zero_mode_fraction": 0.0
+    },
+    {
+      "alpha": 10.0,
+      "flux": 0,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -0.0007460333090579306,
+      "scaled_p_long": -0.007859666020969231,
+      "scaled_p_ang": 0.0035568163559556503,
+      "scaled_null": -0.008605699330027161,
+      "trace_residual": 0.0,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 10,
+      "tail_bound_null": 8.243798213813173e-31,
+      "zero_mode_fraction": 0.0
+    },
+    {
+      "alpha": 20.0,
+      "flux": 0,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -4.7064463994375985e-08,
+      "scaled_p_long": -9.656625238482243e-07,
+      "scaled_p_ang": 4.5929902992692416e-07,
+      "scaled_null": -1.0127269878426002e-06,
+      "trace_residual": 0.0,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 10,
+      "tail_bound_null": 2.69809690155218e-64,
+      "zero_mode_fraction": 0.0
+    },
+    {
+      "alpha": 40.0,
+      "flux": 0,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -1.3595411127777653e-16,
+      "scaled_p_long": -5.507385215341497e-15,
+      "scaled_p_ang": 2.68571555203186e-15,
+      "scaled_null": -5.6433393266192735e-15,
+      "trace_residual": 0.0,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 10,
+      "tail_bound_null": 1.4755569199804877e-131,
+      "zero_mode_fraction": 0.0
+    }
+  ],
+  "flat": {
+    "reference": -0.3838179489312528,
+    "scan": [
+      {
+        "alpha": 0.07,
+        "rho_L4": -0.38374984905881626,
+        "pressure_ratio": 3.000355122588596
+      },
+      {
+        "alpha": 0.14,
+        "rho_L4": -0.38354513011512426,
+        "pressure_ratio": 3.001425304179527
+      }
+    ]
+  },
+  "flux_scan": [
+    {
+      "alpha": 2.0,
+      "flux": 1,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -1.9242837871061869,
+      "scaled_p_long": -5.268309266767879,
+      "scaled_p_ang": 1.6720127398308464,
+      "scaled_null": -7.1925930538740666,
+      "trace_residual": 4.440892098500626e-16,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 37,
+      "tail_bound_null": 7.475533685259821e-20,
+      "zero_mode_fraction": 0.22869833654251215
+    },
+    {
+      "alpha": 2.0,
+      "flux": 8,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -6.754508437308256,
+      "scaled_p_long": -7.768354176705557,
+      "scaled_p_ang": 0.5069228696986496,
+      "scaled_null": -14.522862614013814,
+      "trace_residual": -2.220446049250313e-15,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 37,
+      "tail_bound_null": 8.155127656647077e-20,
+      "zero_mode_fraction": 0.9061211198188709
+    },
+    {
+      "alpha": 2.0,
+      "flux": 100,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -82.24670552059449,
+      "scaled_p_long": -82.24674825588369,
+      "scaled_p_ang": 2.1367644597255178e-05,
+      "scaled_null": -164.4934537764782,
+      "trace_residual": -4.448169805583435e-15,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 37,
+      "tail_bound_null": 1.7086934137736732e-19,
+      "zero_mode_fraction": 0.9999997137171451
+    },
+    {
+      "alpha": 10.0,
+      "flux": 100,
+      "mR": 0.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -82.24670334241132,
+      "scaled_p_long": -82.24670334241132,
+      "scaled_p_ang": 2.9060853560787913e-39,
+      "scaled_null": -164.49340668482265,
+      "trace_residual": 5.8121707121575826e-39,
+      "scaled_mass_trace": -0.0,
+      "holonomy_J_theta": 0.0,
+      "nmax": 10,
+      "tail_bound_null": 4.571560827660033e-30,
+      "zero_mode_fraction": 1.0
+    },
+    {
+      "alpha": 10.0,
+      "flux": 100,
+      "mR": 0.1,
+      "theta": 3.141592653589793,
+      "scaled_rho": -54.287383323915265,
+      "scaled_p_long": -87.63473742418961,
+      "scaled_p_ang": 2.8915919088524723e-39,
+      "scaled_null": -141.92212074810487,
+      "trace_residual": -1.4210854715202004e-14,
+      "scaled_mass_trace": -33.34735410027433,
+      "holonomy_J_theta": 0.0,
+      "nmax": 10,
+      "tail_bound_null": 4.571560827660033e-30,
+      "zero_mode_fraction": 1.0
+    },
+    {
+      "alpha": 10.0,
+      "flux": 100,
+      "mR": 0.5,
+      "theta": 3.141592653589793,
+      "scaled_rho": -2.017661359058164,
+      "scaled_p_long": -11.20120110008426,
+      "scaled_p_ang": 2.564818292448096e-39,
+      "scaled_null": -13.218862459142425,
+      "trace_residual": -1.7763568394002505e-15,
+      "scaled_mass_trace": -9.183539741026093,
+      "holonomy_J_theta": 0.0,
+      "nmax": 10,
+      "tail_bound_null": 4.571560827660033e-30,
+      "zero_mode_fraction": 1.0
+    },
+    {
+      "alpha": 10.0,
+      "flux": 100,
+      "mR": 2.0,
+      "theta": 3.141592653589793,
+      "scaled_rho": -1.176611593061694e-06,
+      "scaled_p_long": -2.4141562820836345e-05,
+      "scaled_p_ang": 4.01065396904289e-40,
+      "scaled_null": -2.5318174413898038e-05,
+      "trace_residual": 0.0,
+      "scaled_mass_trace": -2.296495122777465e-05,
+      "holonomy_J_theta": 0.0,
+      "nmax": 11,
+      "tail_bound_null": 4.296105127588867e-33,
+      "zero_mode_fraction": 1.0
+    }
+  ],
+  "holonomy": [
+    {
+      "mR": 0.0,
+      "theta_null_zero": 1.3485357200707773,
+      "holonomy_J_theta": 7.342953477118365,
+      "ns_scaled_null": -14.522862614013814,
+      "periodic_scaled_null": 27.686075809453122
+    },
+    {
+      "mR": 0.5,
+      "theta_null_zero": 1.428845934765545,
+      "holonomy_J_theta": 4.9245079066658,
+      "ns_scaled_null": -12.633151306184121,
+      "periodic_scaled_null": 17.005388299425075
+    }
+  ],
+  "local": {
+    "radius_m": 1.0,
+    "optical_ratio_bound": 2.633915793849633,
+    "analytic_flat_tension_match_L_m": 9.324521171888297e-18,
+    "neutral_at_optical_bound": {
+      "winding_flare": 8.952934601228118e-71,
+      "radial_tension_fraction": 1.412227957845156e-70,
+      "boost_invariant_energy_needed_fraction": 1.0
+    }
+  },
+  "massive": {
+    "mL": 25896055252555.434,
+    "flux_near_extremal_example": 10472164049876218953130497504444416,
+    "log10_flare_upper": -5623256949647.763
+  },
+  "scope": "winding part only on fixed compact product; no exterior, absolute vacuum, or CTC"
+}

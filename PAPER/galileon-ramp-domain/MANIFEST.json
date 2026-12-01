@@ -1,0 +1,32 @@
+[
+  {
+    "arxiv": "1310.0738v2",
+    "authors": [
+      "Christian Bär"
+    ],
+    "title": "Green-hyperbolic operators on globally hyperbolic spacetimes",
+    "year": 2015,
+    "doi": "10.1007/s00220-014-2097-7",
+    "role": "Corollary 5.4: finite propagation for symmetric hyperbolic systems.",
+    "url": "https://arxiv.org/pdf/1310.0738v2",
+    "file": "arxiv-1310.0738v2.pdf",
+    "pages": 26,
+    "bytes": 306046,
+    "sha256": "879948318de8b4a5a74b52179f78120d074bc7773734b82495b6db4c363f4c99"
+  },
+  {
+    "arxiv": "1709.06494v4",
+    "authors": [
+      "Ettore Minguzzi"
+    ],
+    "title": "Causality theory for closed cone structures with applications",
+    "year": 2019,
+    "doi": "10.1142/S0129055X19300012",
+    "role": "Section 2.9: domain of dependence for a closed cone structure.",
+    "url": "https://arxiv.org/pdf/1709.06494v4",
+    "file": "arxiv-1709.06494v4.pdf",
+    "pages": 138,
+    "bytes": 1684071,
+    "sha256": "8946ccd9eae40ffa85b78e7ee31f2ac4718f0197616c078daa56c79b526dcfe1"
+  }
+]

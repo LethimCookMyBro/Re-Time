@@ -1,0 +1,45 @@
+CHRONOS-X / Dirac winding source gate
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: current tree, same fixture, winding solver plus four tests; OPENBLAS_NUM_THREADS=1.
+Output: Ran 311 tests in 78.825s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_dirac_winding.py'
+Output: Ran 4 tests in 1.120s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/dirac_winding.py --output research-mission/dirac-winding-verification/results.json
+Input: one complex Dirac field on compact product minus its decompactified reference; all angular modes with explicit tail, specified flux/mass/phase, and optical exit comparator.
+Output:
+neutral L/R=5: -(rho+p_long)*2pi^2 R^2 L^2=0.5462675815; tail < 1.48e-21
+neutral L/R=10: -(rho+p_long)*2pi^2 R^2 L^2=0.00860569933; tail < 8.24e-31
+neutral L/R=20: -(rho+p_long)*2pi^2 R^2 L^2=1.012726988e-06; tail < 2.7e-64
+neutral L/R=40: -(rho+p_long)*2pi^2 R^2 L^2=5.643339327e-15; tail < 1.48e-131
+flux=1 L/R=2 mR=0: scaled null=-7.192593054; zero fraction=0.228698337
+flux=8 L/R=2 mR=0: scaled null=-14.52286261; zero fraction=0.90612112
+flux=100 L/R=2 mR=0: scaled null=-164.4934538; zero fraction=0.999999714
+flux=100 L/R=10 mR=0: scaled null=-164.4934067; zero fraction=1
+flux=100 L/R=10 mR=0.1: scaled null=-141.9221207; zero fraction=1
+flux=100 L/R=10 mR=0.5: scaled null=-13.21886246; zero fraction=1
+flux=100 L/R=10 mR=2: scaled null=-2.531817441e-05; zero fraction=1
+Null-zero phase (not current-free): [{'mR': 0.0, 'theta_null_zero': 1.3485357200707773, 'holonomy_J_theta': 7.342953477118365, 'ns_scaled_null': -14.522862614013814, 'periodic_scaled_null': 27.686075809453122}, {'mR': 0.5, 'theta_null_zero': 1.428845934765545, 'holonomy_J_theta': 4.9245079066658, 'ns_scaled_null': -12.633151306184121, 'periodic_scaled_null': 17.005388299425075}]
+Short-circle and smooth-exit comparison: {'radius_m': 1.0, 'optical_ratio_bound': 2.633915793849633, 'analytic_flat_tension_match_L_m': 9.324521171888297e-18, 'neutral_at_optical_bound': {'winding_flare': 8.952934601228118e-71, 'radial_tension_fraction': 1.412227957845156e-70, 'boost_invariant_energy_needed_fraction': 1.0}}
+One-metre electron-mass charged comparator, analytic bound: {'mL': 25896055252555.434, 'flux_near_extremal_example': 10472164049876218953130497504444416, 'log10_flare_upper': -5623256949647.763}
+Exit: 0
+
+Command: python -B research-mission/dirac-winding-verification/bessel_oracle.py
+Input: PYTHONPATH=chronos/chronos_next_drive; divisor sum and independent massive Bessel winding, phases 0, pi and 1.4.
+Output:
+Neutral AP alpha=2: Bessel null sum=6.98374888296; first-bundle excess=0.720069
+Neutral AP alpha=5: Bessel null sum=0.546267581515; first-bundle excess=0.0289572
+Neutral AP alpha=10: Bessel null sum=0.00860569933003; first-bundle excess=0.000206014
+Neutral AP alpha=20: Bessel null sum=1.01272698784e-06; first-bundle excess=9.75173e-09
+Neutral AP alpha=40: Bessel null sum=5.64333932662e-15; first-bundle excess=0
+Flux/mass/phase 8/0.5/3.14159265: independent null sum=12.6331513062
+Flux/mass/phase 8/0.5/0.00000000: independent null sum=-17.0053882994
+Flux/mass/phase 8/0.5/1.40000000: independent null sum=-0.401120788581
+Flux/mass/phase 100/0.5/3.14159265: independent null sum=13.2188624591
+Exit: 0
+
+Command: python -B chronos/chronos_next_drive/dirac_winding.py --output research-mission/dirac-winding-verification/replay-results.json
+Output: byte-identical JSON; SHA256 eb734872cfef49bf07f81701a281cddfbda1c8e081fd1c78279d9a4d2f221d3f; Exit: 0. Full stdout in replay.log.

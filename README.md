@@ -122,6 +122,26 @@ OPENBLAS_NUM_THREADS=1 PYTHONPATH=chronos/chronos_next_drive python -B research-
 [EsGB sources](PAPER/esgb-throat/MANIFEST.json) |
 [GLPV and Galileon sources](PAPER/glpv-vacuum/MANIFEST.json).
 
+## Reproduce the retarded-response and Dirac source checkpoint
+
+| Benchmark | What the calculation establishes | Results |
+| --- | --- | --- |
+| [Driven Galileon ramp](chronos/chronos_next_drive/GALILEON_RAMP_DOMAIN.md) | Earlier geometric returns lie beyond the domain of dependence of the shared preparation. | [JSON](research-mission/galileon-ramp-domain-verification/results.json) |
+| [Finite Galileon pulse](chronos/chronos_next_drive/GALILEON_PULSE.md) | The retarded winding is delayed; the apparent numerical prefront vanishes under refinement and appears in an exactly excluded control. | [JSON](research-mission/galileon-pulse-verification/results.json) |
+| [Finite-clock Lugano process](chronos/chronos_next_drive/PROCESS_CLOCK.md) | Fixed-point consistency does not enforce a physical dynamics. Future conditioning differs from an independently sealed early record. | [JSON](research-mission/process-clock-verification/results.json) |
+| [Neutral Dirac loading](chronos/chronos_next_drive/DIRAC_LOADING.md) | The positive-frequency test reproduces negative ANEC on a prescribed metric, but does not supply the required local stress. | [JSON](research-mission/dirac-loading-verification/results.json) |
+| [Dirac winding](chronos/chronos_next_drive/DIRAC_WINDING.md) | Relative winding stress on a compact product does not solve the one-species Einstein-Maxwell support test merely by tuning the phase. | [JSON](research-mission/dirac-winding-verification/results.json) |
+
+Run from the repository root with Python 3.11+ and NumPy (POSIX shell):
+
+    export OPENBLAS_NUM_THREADS=1
+    for module in galileon_ramp_domain galileon_pulse process_clock dirac_loading dirac_winding; do
+      python -B -m unittest discover -s chronos/chronos_next_drive -p "test_$module.py" || exit
+      python -B "chronos/chronos_next_drive/$module.py" --output "/tmp/chronos-$module.json" || exit
+    done
+
+Complete-suite replay also needs the ignored fixture described in the [Maeda replication instructions](chronos/maeda_replication/README.md). Paper metadata and download links are in the [ramp](PAPER/galileon-ramp-domain/MANIFEST.json), [pulse](PAPER/galileon-pulse/MANIFEST.json), [process clock](PAPER/process-clock/MANIFEST.json), [Dirac loading](PAPER/dirac-loading/MANIFEST.json), and [Dirac winding](PAPER/dirac-winding/MANIFEST.json) manifests. These are analytical and numerical benchmarks, not physical demonstrations of backward signaling.
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

@@ -1,0 +1,32 @@
+CHRONOS-X / exact Galileon ramp initial-data boundary
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same fixture, ramp-domain solver and 4 new tests; OPENBLAS_NUM_THREADS=1.
+Output: Ran 295 tests in 50.360s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_galileon_ramp_domain.py'
+Output: Ran 4 tests in 0.366s; OK; Exit: 0
+The initial flat/plateau control was rerun after setting the RK4 tolerance to 1e-9 rather than 11 decimal places for a switched slope; the observed initial discrepancy was 3.23e-11. Original failing output retained in targeted-first.log.
+Command: python -B chronos/chronos_next_drive/galileon_ramp_domain.py --output research-mission/galileon-ramp-domain-verification/results.json
+Input: L=2pi, eta=.3, a_f=3.5, duration 80, 2048/8192 RK4 steps and 131072 Euler steps for the bracket.
+Output:
+proof bounds: {'integrated_log_gap_upper': -0.0032722453766903595, 'single_mode_temporal_norm_upper': -0.7242909526300001, 'lipschitz_t': 0.05594561805555555, 'lipschitz_theta': 2.265633652777778, 'max_abs_slope': 1.55, 'n_contraction_upper': -0.16533144960371177, 'transverse_lower': 0.8188849477451566, 'det_upper': -0.7980273493278254}
+Euler bracket: {'n': 131072, 'truncation_bound': 0.000503481356071779, 'delta': [(52.21, 0.0007619253979740392), (52.24, -0.0015065693808864467)], 'rounding': 'IEEE float; analytic bound excludes floating-point rounding'}
+coarse: theta seam=52.220099760; x=0=52.758666962; min/max=51.46162130/52.98154105; phase multiplier=0.92436989
+fine: theta seam=52.220095946; x=0=52.758671814; min/max=51.46161676/52.98153748; phase multiplier=0.92437137
+45 -> 46.008199186; delay=+1.008199186; read in D+=True
+50 -> 50.273162482; delay=+0.273162482; read in D+=True
+52.5 -> 52.521573526; delay=+0.021573526; read in D+=True
+53 -> 52.982693346; delay=-0.017306654; read in D+=False
+55 -> 54.667406125; delay=-0.332593875; read in D+=False
+80 -> 79.293438042; delay=-0.706561958; read in D+=False
+Exit: 0
+Command: python -B research-mission/galileon-ramp-domain-verification/controller_oracle.py
+Input: PYTHONPATH=chronos/chronos_next_drive; A_pi=1, 24 Gauss points per segment, 16 time segments across ramp, centered derivative step 1e-4, OPENBLAS_NUM_THREADS=1.
+Output:
+Controller divergence and periodicity: 63 sampled events; max residual 6.54761981e-10
+Final average pump energy and momentum transfer: 6.125, 6.125 (A_pi=1)
+Analytic target kinetic lower bound at K_Q=64: 3.57254494 (A_pi=1)
+Exit: 0

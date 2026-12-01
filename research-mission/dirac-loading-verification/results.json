@@ -1,0 +1,181 @@
+{
+  "fixed_background": [
+    {
+      "domain": 2000,
+      "refine": 1,
+      "omega": 111.88334326680982,
+      "anec_radial_norm_1": -3.5901922141063825,
+      "anec_isotropic_one_particle": -0.28569841876253355,
+      "pruefer_match_residual": 1.7763568394002505e-15,
+      "endpoint_norm_density_max": 9.284517053781537e-11,
+      "throat_D_over_S": -0.6204686734615026,
+      "throat_P_over_S": -0.7842312320055376
+    },
+    {
+      "domain": 2800,
+      "refine": 2,
+      "omega": 111.8833433426509,
+      "anec_radial_norm_1": -3.59015316031138,
+      "anec_isotropic_one_particle": -0.28569531096027295,
+      "pruefer_match_residual": 1.3322676295501878e-15,
+      "endpoint_norm_density_max": 6.405661162522117e-13,
+      "throat_D_over_S": -0.6204686702414617,
+      "throat_P_over_S": -0.784231234553172
+    },
+    {
+      "domain": 4200,
+      "refine": 3,
+      "omega": 111.88334334842514,
+      "anec_radial_norm_1": -3.59014594972652,
+      "anec_isotropic_one_particle": -0.2856947371601614,
+      "pruefer_match_residual": -8.881784197001252e-16,
+      "endpoint_norm_density_max": 1.0848831311639195e-16,
+      "throat_D_over_S": -0.6204686701379737,
+      "throat_P_over_S": -0.7842312346350497
+    }
+  ],
+  "geometry": {
+    "radius": 0.01639344262295082,
+    "r_proper_second": 1044.8752593388874,
+    "geometric_rho_times_8piG_R2": -33.25820522422582,
+    "lapse_tidal_times_R2": 8.599838753023381e-05
+  },
+  "one_meter": {
+    "radius_pl": 6.18714249917247e+34,
+    "mu_e_pl": 4.1854628782218984e-23,
+    "occupation": 2,
+    "kappa": 1,
+    "one_sided_ratio_bound": 1.4014479603981537e-44,
+    "ratio_bound_with_planck_tide": 1.6741851512887593e-22,
+    "necessary_tidal_pl": 5.973055006671258e+21
+  },
+  "occupation_scan": [
+    {
+      "root_k": 0.0,
+      "occupation": 1,
+      "kappa": 1,
+      "min_lapse_bound_pl": 1.5208666231788148,
+      "quadrature_estimate_pl": 1.5208666231788153
+    },
+    {
+      "root_k": 0.0,
+      "occupation": 2,
+      "kappa": 1,
+      "min_lapse_bound_pl": 2.1508302050600516,
+      "quadrature_estimate_pl": 2.150830205060052
+    },
+    {
+      "root_k": 0.0,
+      "occupation": 1,
+      "kappa": 2,
+      "min_lapse_bound_pl": 2.854690680776149,
+      "quadrature_estimate_pl": 2.85469068077615
+    },
+    {
+      "root_k": 0.0,
+      "occupation": 4,
+      "kappa": 2,
+      "min_lapse_bound_pl": 5.709381361552298,
+      "quadrature_estimate_pl": 5.7093813615523
+    },
+    {
+      "root_k": 0.0,
+      "occupation": 1,
+      "kappa": 4,
+      "min_lapse_bound_pl": 5.657803319878389,
+      "quadrature_estimate_pl": 5.657803319878391
+    },
+    {
+      "root_k": 0.0,
+      "occupation": 8,
+      "kappa": 4,
+      "min_lapse_bound_pl": 16.00268437642308,
+      "quadrature_estimate_pl": 16.002684376423087
+    },
+    {
+      "root_k": 1.0,
+      "occupation": 1,
+      "kappa": 1,
+      "min_lapse_bound_pl": 1.7768475144124687,
+      "quadrature_estimate_pl": 1.5841682118202978
+    },
+    {
+      "root_k": 1.0,
+      "occupation": 2,
+      "kappa": 1,
+      "min_lapse_bound_pl": 2.512841853151037,
+      "quadrature_estimate_pl": 2.240352170236599
+    },
+    {
+      "root_k": 1.0,
+      "occupation": 1,
+      "kappa": 2,
+      "min_lapse_bound_pl": 3.172985431586953,
+      "quadrature_estimate_pl": 2.917277153881251
+    },
+    {
+      "root_k": 1.0,
+      "occupation": 4,
+      "kappa": 2,
+      "min_lapse_bound_pl": 6.345970863173906,
+      "quadrature_estimate_pl": 5.834554307762502
+    },
+    {
+      "root_k": 1.0,
+      "occupation": 1,
+      "kappa": 4,
+      "min_lapse_bound_pl": 6.000370263683239,
+      "quadrature_estimate_pl": 5.699125729295444
+    },
+    {
+      "root_k": 1.0,
+      "occupation": 8,
+      "kappa": 4,
+      "min_lapse_bound_pl": 16.97161001232212,
+      "quadrature_estimate_pl": 16.11956180007815
+    },
+    {
+      "root_k": 10.0,
+      "occupation": 1,
+      "kappa": 1,
+      "min_lapse_bound_pl": 3.464112257274764,
+      "quadrature_estimate_pl": 2.8074522946480993
+    },
+    {
+      "root_k": 10.0,
+      "occupation": 2,
+      "kappa": 1,
+      "min_lapse_bound_pl": 4.898994535820847,
+      "quadrature_estimate_pl": 3.9703371108068084
+    },
+    {
+      "root_k": 10.0,
+      "occupation": 1,
+      "kappa": 2,
+      "min_lapse_bound_pl": 5.2915048221487515,
+      "quadrature_estimate_pl": 4.34803373791713
+    },
+    {
+      "root_k": 10.0,
+      "occupation": 4,
+      "kappa": 2,
+      "min_lapse_bound_pl": 10.583009644297503,
+      "quadrature_estimate_pl": 8.69606747583426
+    },
+    {
+      "root_k": 10.0,
+      "occupation": 1,
+      "kappa": 4,
+      "min_lapse_bound_pl": 8.485281438853903,
+      "quadrature_estimate_pl": 7.136195112847312
+    },
+    {
+      "root_k": 10.0,
+      "occupation": 8,
+      "kappa": 4,
+      "min_lapse_bound_pl": 24.000000182759756,
+      "quadrature_estimate_pl": 20.184207824658536
+    }
+  ],
+  "scope": "neutral free positive-frequency excitations only; no renormalized vacuum, self-consistent BVP or CTC"
+}

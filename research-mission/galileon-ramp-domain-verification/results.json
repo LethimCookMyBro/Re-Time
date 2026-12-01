@@ -1,0 +1,140 @@
+{
+  "parameters": {
+    "L": 6.283185307179586,
+    "final_amplitude": 3.5,
+    "ramp_duration": 80.0,
+    "eta": 0.3
+  },
+  "proof_bounds": {
+    "integrated_log_gap_upper": -0.0032722453766903595,
+    "single_mode_temporal_norm_upper": -0.7242909526300001,
+    "lipschitz_t": 0.05594561805555555,
+    "lipschitz_theta": 2.265633652777778,
+    "max_abs_slope": 1.55,
+    "n_contraction_upper": -0.16533144960371177,
+    "transverse_lower": 0.8188849477451566,
+    "det_upper": -0.7980273493278254
+  },
+  "euler": {
+    "n": 131072,
+    "truncation_bound": 0.000503481356071779,
+    "delta": [
+      [
+        52.21,
+        0.0007619253979740392
+      ],
+      [
+        52.24,
+        -0.0015065693808864467
+      ]
+    ],
+    "rounding": "IEEE float; analytic bound excludes floating-point rounding"
+  },
+  "coarse": {
+    "n": 2048,
+    "phase_fixed_point": 52.22009975978045,
+    "orbit_residual": 7.105427357601002e-15,
+    "station_x0": 52.758666961640685,
+    "minimum_t_and_phase": [
+      51.46162129943314,
+      4.356505437595221
+    ],
+    "maximum_t_and_phase": [
+      52.9815410488175,
+      1.9144080232812801
+    ],
+    "phase_return_slope_fd": 0.9243698857623883,
+    "returns": [
+      {
+        "write": 45.0,
+        "earliest_one_winding": 46.00819810438769,
+        "delay": 1.008198104387688,
+        "read_in_domain": true
+      },
+      {
+        "write": 50.0,
+        "earliest_one_winding": 50.27316130211314,
+        "delay": 0.27316130211313805,
+        "read_in_domain": true
+      },
+      {
+        "write": 52.5,
+        "earliest_one_winding": 52.52157530381297,
+        "delay": 0.021575303812973345,
+        "read_in_domain": true
+      },
+      {
+        "write": 53.0,
+        "earliest_one_winding": 52.98269334722237,
+        "delay": -0.017306652777627107,
+        "read_in_domain": false
+      },
+      {
+        "write": 55.0,
+        "earliest_one_winding": 54.667406072173485,
+        "delay": -0.3325939278265153,
+        "read_in_domain": false
+      },
+      {
+        "write": 80.0,
+        "earliest_one_winding": 79.29343803256124,
+        "delay": -0.7065619674387591,
+        "read_in_domain": false
+      }
+    ]
+  },
+  "fine": {
+    "n": 8192,
+    "phase_fixed_point": 52.22009594560461,
+    "orbit_residual": 0.0,
+    "station_x0": 52.75867181367394,
+    "minimum_t_and_phase": [
+      51.46161676294206,
+      4.354971456807335
+    ],
+    "maximum_t_and_phase": [
+      52.98153748038687,
+      1.9144080232812801
+    ],
+    "phase_return_slope_fd": 0.9243713672333342,
+    "returns": [
+      {
+        "write": 45.0,
+        "earliest_one_winding": 46.00819918615517,
+        "delay": 1.0081991861551671,
+        "read_in_domain": true
+      },
+      {
+        "write": 50.0,
+        "earliest_one_winding": 50.27316248176417,
+        "delay": 0.27316248176416735,
+        "read_in_domain": true
+      },
+      {
+        "write": 52.5,
+        "earliest_one_winding": 52.521573525948654,
+        "delay": 0.021573525948653582,
+        "read_in_domain": true
+      },
+      {
+        "write": 53.0,
+        "earliest_one_winding": 52.98269334589595,
+        "delay": -0.01730665410404697,
+        "read_in_domain": false
+      },
+      {
+        "write": 55.0,
+        "earliest_one_winding": 54.667406124941515,
+        "delay": -0.33259387505848537,
+        "read_in_domain": false
+      },
+      {
+        "write": 80.0,
+        "earliest_one_winding": 79.29343804164772,
+        "delay": -0.7065619583522817,
+        "read_in_domain": false
+      }
+    ]
+  },
+  "scope": "Combined cone envelope, prescribed background. No post-horizon PDE or detector response."
+}

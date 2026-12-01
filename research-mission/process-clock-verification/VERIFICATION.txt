@@ -1,0 +1,36 @@
+CHRONOS-X / finite clocks in the Lugano process
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: working directory, same fixture and new process clock source plus four tests; OPENBLAS_NUM_THREADS=1.
+Output: Ran 303 tests in 58.513s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_process_clock.py'
+Output: Ran 4 tests in 0.127s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/process_clock.py --output research-mission/process-clock-verification/results.json
+Input: all 64 truth-table combinations, all 8 initial states; six serial clock orders; explicit unequal periodic schedule with bounded positive delay; replays with no postselection and a future selector.
+Output:
+64 profiles; synchronous failures: [('I', 'I', 'I'), ('N', 'N', 'N')]
+periodic sweep failures: 6 / 384
+512 start/profile pairs: successful permutation counts {1: 24, 2: 90, 3: 128, 6: 270}
+equal-rate min decay exponent=0.38196601125; worst mean=3.33333333333
+positive-delay orbit (first period): 010 -> 011 -> 001 -> 101 -> 101 -> 101 -> 100 -> 110 -> 010
+read response (clock, P(R=1|0), P(R=1|1)): [(-1.0, -0.0, 0.0), (0.0, -0.0, 0.0), (0.25, -0.0, 0.0), (0.5, -0.0, 0.22119921692859512), (1.0, -0.0, 0.5276334472589853), (2.0, -0.0, 0.8262260565495548), (5.0, -0.0, 0.9913483047968794)]
+future equality selection: {'acceptance': [0.125, 0.125], 'unconditional_tv': 0.0, 'accepted_tv': 1.0, 'equal_rate_cap_at_p_075': 0.3333333333333333}
+naive feedback normalization: {'perfect': (np.float64(0.0), np.float64(2.0)), 'noisy': (np.float64(0.5), np.float64(1.5))}
+Exit: 0
+
+Command: python -B research-mission/process-clock-verification/clock_oracle.py
+Input: integer truth table, three unequal rates (.3,1.7,.9) for the determinant, and four exact-rational event-set controls.
+Output:
+Independent integer-state graph: 62 acyclic profiles; feedback cores III and NNN.
+Unequal-rate full transient determinant: both orientations match the analytic polynomial.
+Future selection rate pair 1/2 1/2 max TV 1
+Future selection rate pair 3/4 3/4 max TV 1/3
+Future selection rate pair 3/4 1 max TV 1/4
+Future selection rate pair 1 1 max TV 0
+Exit: 0
+
+Command: python -B chronos/chronos_next_drive/process_clock.py --output research-mission/process-clock-verification/replay-results.json
+Output: byte-identical results; SHA256 c7a1252a6eb4b08b330fb5b5192d71a6092ebdb4e23fc78bd5b59be8d0b3a2e4; Exit: 0. Full stdout in replay.log.

@@ -1,0 +1,78 @@
+[
+  {
+    "arxiv": "2607.28738v1",
+    "authors": [
+      "Robert J. Weinbaum"
+    ],
+    "title": "Obstructions to Traversable Wormholes in Einstein-Dirac Theory",
+    "year": 2026,
+    "doi": "10.1103/g89c-gqyf",
+    "role": "Equations (60), (62), (91), (96), (112)-(117), and §V.4–V.5.",
+    "url": "https://arxiv.org/pdf/2607.28738v1",
+    "file": "arxiv-2607.28738v1.pdf",
+    "pages": 76,
+    "bytes": 1862365,
+    "sha256": "e80c958d1bdfbd274112e47f59f525d558b2b54cd1d7630a4d9d46427f376a2f"
+  },
+  {
+    "arxiv": "2305.11217v2",
+    "authors": [
+      "Ben Kain"
+    ],
+    "title": "Are Einstein-Dirac-Maxwell wormholes traversable?",
+    "year": 2023,
+    "doi": "10.1103/PhysRevD.108.044019",
+    "role": "Charged classical/first-quantized dynamical controls, Figs. 3–5.",
+    "url": "https://arxiv.org/pdf/2305.11217v2",
+    "file": "arxiv-2305.11217v2.pdf",
+    "pages": 17,
+    "bytes": 2052678,
+    "sha256": "75ebd8ccf8a5b30968bda6094214d8fc50fcf9b7b211b4937e7297b10186ee08"
+  },
+  {
+    "arxiv": "2308.00049v2",
+    "authors": [
+      "Ben Kain"
+    ],
+    "title": "Einstein-Dirac-Maxwell wormholes in quantum field theory",
+    "year": 2023,
+    "doi": "10.1103/PhysRevD.108.084010",
+    "role": "Semiclassical charged mean field and occupation normalization; vacuum normal-ordered out.",
+    "url": "https://arxiv.org/pdf/2308.00049v2",
+    "file": "arxiv-2308.00049v2.pdf",
+    "pages": 12,
+    "bytes": 1157059,
+    "sha256": "ac76547a6112cd37d140b194a6d14d8501baf1a982e5d7296785759a6410642e"
+  },
+  {
+    "arxiv": "2106.05034v4",
+    "authors": [
+      "Roman A. Konoplya",
+      "Alexander Zhidenko"
+    ],
+    "title": "Traversable Wormholes in General Relativity",
+    "year": 2022,
+    "doi": "10.1103/PhysRevLett.128.091104",
+    "role": "Smooth asymmetric classical Einstein–Dirac–Maxwell solutions.",
+    "url": "https://arxiv.org/pdf/2106.05034v4",
+    "file": "arxiv-2106.05034v4.pdf",
+    "pages": 8,
+    "bytes": 259362,
+    "sha256": "b641ab8b7f0622bc6da0fbb60686473114108851f313e1e8411c039ac4b768eb"
+  },
+  {
+    "arxiv": "1210.4031v3",
+    "authors": [
+      "Jochen Zahn"
+    ],
+    "title": "The renormalized locally covariant Dirac field",
+    "year": 2014,
+    "doi": "10.1142/S0129055X13300124",
+    "role": "Locally covariant fermionic Hadamard renormalization and conservation.",
+    "url": "https://arxiv.org/pdf/1210.4031v3",
+    "file": "arxiv-1210.4031v3.pdf",
+    "pages": 40,
+    "bytes": 420400,
+    "sha256": "2a5120e76068f9a59d070040cf572ab4189d41b842cd021d012c18959970225e"
+  }
+]

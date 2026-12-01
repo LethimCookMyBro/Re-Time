@@ -1,0 +1,30 @@
+CHRONOS-X / neutral Dirac loading gate
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same fixture and new Dirac-loading solver plus four tests; OPENBLAS_NUM_THREADS=1.
+Output: Ran 307 tests in 70.360s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_dirac_loading.py'
+Output: Ran 4 tests in 0.295s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/dirac_loading.py --output research-mission/dirac-loading-verification/results.json
+Input: three domains/refinements, Weinbaum Eq. (112), mass units mu=1; stated neutral electron-mass occupation and tidal bounds.
+Pilot with an extra inverse lapse factor in the ANEC integrand is preserved in pilot.log/pilot-results.json and superseded. The final integration uses the original Eq. (113), also checked in Cartesian variables.
+Output:
+edge=2000: omega=111.8833433; Eq.113 ANEC=-3.590192214; match=+1.78e-15
+edge=2800: omega=111.8833433; Eq.113 ANEC=-3.59015316; match=+1.33e-15
+edge=4200: omega=111.8833433; Eq.113 ANEC=-3.59014595; match=-8.88e-16
+Fixed metric throat: {'radius': 0.01639344262295082, 'r_proper_second': 1044.8752593388874, 'geometric_rho_times_8piG_R2': -33.25820522422582, 'lapse_tidal_times_R2': 8.599838753023381e-05}
+One-metre electron-mass comparator: {'radius_pl': 6.18714249917247e+34, 'mu_e_pl': 4.1854628782218984e-23, 'occupation': 2, 'kappa': 1, 'one_sided_ratio_bound': 1.4014479603981537e-44, 'ratio_bound_with_planck_tide': 1.6741851512887593e-22, 'necessary_tidal_pl': 5.973055006671258e+21}
+Minimum-lapse, kappa=1, filled shell, scaled curvature <=1: 2.512841853151037 Planck lengths (conservative)
+Exit: 0
+
+Command: python -B research-mission/dirac-loading-verification/cartesian_oracle.py
+Input: PYTHONPATH=chronos/chronos_next_drive; original two spinor components with per-step rescaling, independent grid to |x|=3600.
+Output:
+Cartesian spinor match: omega=111.8833433889; determinant=-1.17e-15; normalized Eq.113 ANEC=-3.590214740
+Exit: 0
+
+Command: python -B chronos/chronos_next_drive/dirac_loading.py --output research-mission/dirac-loading-verification/replay-results.json
+Output: byte-identical results; SHA256 dfd1857cb15f26540e49f36fe76d272bc365beeee2cc38999cfc9af89fab2512; Exit: 0. Full stdout in replay.log.
