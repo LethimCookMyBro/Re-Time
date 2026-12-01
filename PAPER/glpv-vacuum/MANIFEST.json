@@ -1,0 +1,102 @@
+[
+  {
+    "arxiv": "2212.05969v1",
+    "title": "In hot pursuit of a stable wormhole in beyond Horndeski theory",
+    "year": 2023,
+    "doi": "10.1103/PhysRevD.107.104061",
+    "authors": [
+      "S. Mironov",
+      "V. Rubakov (arXiv version)",
+      "V. Volkova"
+    ],
+    "role": "Source for the reconstructed background and perturbation coefficients; journal credits Mironov and Volkova.",
+    "url": "https://arxiv.org/pdf/2212.05969v1",
+    "file": "../beyond-horndeski/Mironov_Rubakov_Volkova_2023_Hot_Pursuit.pdf",
+    "bytes": 680050,
+    "pages": 30,
+    "sha256": "2a8ea802bed7b44917e332be50e40c8424b54e1e29200bebfcdc5d08e1563e44"
+  },
+  {
+    "arxiv": "2404.06297v2",
+    "title": "Complete stability for spherically symmetric backgrounds in beyond Horndeski theory",
+    "year": 2025,
+    "doi": null,
+    "authors": [
+      "S. Mironov",
+      "V. Volkova"
+    ],
+    "role": "Follow-up sufficient stability criteria; does not certify the old example.",
+    "url": "https://arxiv.org/pdf/2404.06297v2",
+    "file": "../beyond-horndeski/Mironov_Volkova_2025_Complete_Stability.pdf",
+    "bytes": 246067,
+    "pages": 16,
+    "sha256": "22eb223ea0c6afa377c4f914a46389e7763beae2288b8bf22b13952e1a954c84"
+  },
+  {
+    "arxiv": "1812.07022v2",
+    "title": "More about stable wormholes in beyond Horndeski theory",
+    "year": 2019,
+    "doi": "10.1088/1361-6382/ab2574",
+    "authors": [
+      "S. Mironov",
+      "V. Rubakov",
+      "V. Volkova"
+    ],
+    "role": "Standard covariant GLPV normalization.",
+    "url": "https://arxiv.org/pdf/1812.07022v2",
+    "file": "../beyond-horndeski/Mironov_Rubakov_Volkova_2019_More_About_Stable_Wormholes.pdf",
+    "bytes": 661002,
+    "pages": 28,
+    "sha256": "df81435c478c9b1f0c1bacc204ad13b3d3fabeb872161cd777469c255dea792b"
+  },
+  {
+    "arxiv": "1111.5549v1",
+    "title": "Chronology Protection in Galileon Models and Massive Gravity",
+    "year": 2012,
+    "doi": "10.1088/1475-7516/2012/07/004",
+    "authors": [
+      "Clare Burrage",
+      "Claudia de Rham",
+      "Lavinia Heisenberg",
+      "Andrew J. Tolley"
+    ],
+    "role": "Two-metric Galileon tube and formation obstruction; next candidate.",
+    "url": "https://arxiv.org/pdf/1111.5549v1",
+    "file": "burrage-et-al-1111.5549v1.pdf",
+    "bytes": 351981,
+    "pages": 35,
+    "sha256": "f7fc1be42c98dbec8a4ff3d6d7a61634c86d1508b78708bdefc0419ffab4543b"
+  },
+  {
+    "arxiv": "1112.1349v1",
+    "title": "Stability of Closed Timelike Curves in a Galileon Model",
+    "year": 2012,
+    "doi": "10.1007/JHEP03(2012)009",
+    "authors": [
+      "Jarah Evslin"
+    ],
+    "role": "Local WKB counterpoint and nonlocal constraint.",
+    "url": "https://arxiv.org/pdf/1112.1349v1",
+    "file": "evslin-1112.1349v1.pdf",
+    "bytes": 254910,
+    "pages": 11,
+    "sha256": "2e4127f0fdd50feacba97e1f0d09c2dcbc8d1ee417f1bfdeb08567316c6578c8"
+  },
+  {
+    "arxiv": "0708.0561",
+    "title": "k-Essence, superluminal propagation, causality and emergent geometry",
+    "year": 2008,
+    "doi": "10.1088/1126-6708/2008/02/101",
+    "authors": [
+      "Eugeny Babichev",
+      "Viatcheslav Mukhanov",
+      "Alexander Vikman"
+    ],
+    "role": "Common time versus tilting a single characteristic cone.",
+    "url": "https://arxiv.org/pdf/0708.0561",
+    "file": "babichev-et-al-0708.0561.pdf",
+    "bytes": 489049,
+    "pages": 34,
+    "sha256": "838a0f730f397d1f1f5786e3bc6e225a82670c4367ee5461322f695dc83d33ac"
+  }
+]

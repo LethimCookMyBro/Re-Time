@@ -1,0 +1,209 @@
+[
+  {
+    "arxiv": "1202.4893",
+    "authors_surnames": [
+      "Kobayashi",
+      "Motohashi",
+      "Suyama"
+    ],
+    "year": 2012,
+    "doi": "10.1103/PhysRevD.85.084025",
+    "study_scope": "Odd-mode coefficients, Sec. IV.",
+    "pdf_url": "https://arxiv.org/pdf/1202.4893",
+    "file": "kobayashi-motohashi-suyama-1202.4893v5.pdf",
+    "pages": 10,
+    "bytes": 184024,
+    "sha256": "faffc19e421a5b9040ea26da115620c8b96ef0826b3deb97ea7d87e06dc81fc9",
+    "title_page": "arXiv:1202.4893v5 [gr-qc] 14 Nov 2017 RESCEU-3/12, KUNS-2385 Black hole perturbation in the most general scalar-tensor theory with second-order field equations I: The odd-parity sector Tsutomu Kobayashi,1,2, ∗Hayato Motohashi,3, 4"
+  },
+  {
+    "arxiv": "1111.4049",
+    "authors_surnames": [
+      "Kanti",
+      "Kleihaus",
+      "Kunz"
+    ],
+    "year": 2012,
+    "doi": "10.1103/PhysRevD.85.044007",
+    "study_scope": "Static construction and reflected junction.",
+    "pdf_url": "https://arxiv.org/pdf/1111.4049",
+    "file": "kanti-kleihaus-kunz-1111.4049v3.pdf",
+    "pages": 29,
+    "bytes": 1692628,
+    "sha256": "5d5eb03b47a572299b7faa726cc787b48f8030d06d117696abeafc79fac101b5",
+    "title_page": "arXiv:1111.4049v3 [hep-th] 21 Mar 2012 Stable Lorentzian Wormholes in Dilatonic Einstein-Gauss-Bonnet Theory Panagiota Kanti Division of Theoretical Physics, Department of Physics, University of Ioannina, Ioannina GR-45110, Greece"
+  },
+  {
+    "arxiv": "1804.11170",
+    "authors_surnames": [
+      "Cuyubamba",
+      "Konoplya",
+      "Zhidenko"
+    ],
+    "year": 2018,
+    "doi": "10.1103/PhysRevD.98.044040",
+    "study_scope": "Radial stability for the dilatonic family.",
+    "pdf_url": "https://arxiv.org/pdf/1804.11170",
+    "file": "cuyubamba-konoplya-zhidenko-1804.11170v2.pdf",
+    "pages": 7,
+    "bytes": 308725,
+    "sha256": "a1f84639710f858df1e9d3e0bc734aa71e8bbd7faa2d33f2eceaa5166c599e3d",
+    "title_page": "arXiv:1804.11170v2 [gr-qc] 19 Aug 2018 No stable wormholes in Einstein-dilaton-Gauss-Bonnet theory M. A. Cuyubamba,1, ∗R. A. Konoplya,2, 3, 4, † and A. Zhidenko1, ‡ 1Centro de Matem ́atica, Computa ̧c ̃ao e Cogni ̧c ̃ao (CMCC), Un"
+  },
+  {
+    "arxiv": "1711.04152",
+    "authors_surnames": [
+      "Evseev",
+      "Melichev"
+    ],
+    "year": 2018,
+    "doi": "10.1103/PhysRevD.97.124040",
+    "study_scope": "Global static Horndeski perturbation obstruction.",
+    "pdf_url": "https://arxiv.org/pdf/1711.04152",
+    "file": "evseev-melichev-1711.04152v1.pdf",
+    "pages": 5,
+    "bytes": 116308,
+    "sha256": "1ae54ea0c19c397de0d39a701b9788d5ebd8e0a6384b000106c12fba02bdd4df",
+    "title_page": "arXiv:1711.04152v1 [gr-qc] 11 Nov 2017 INR-TH-2017-023 No static sphericaly symmetric wormholes in Horndeski theory O. A. Evseev∗and O. I. Melichev† Institute for Nuclear Research of the Russian Academy of Sciences, 60th October A"
+  },
+  {
+    "arxiv": "1904.13091",
+    "authors_surnames": [
+      "Antoniou",
+      "Bakopoulos",
+      "Kanti",
+      "Kleihaus",
+      "Kunz"
+    ],
+    "year": 2020,
+    "doi": "10.1103/PhysRevD.101.024033",
+    "study_scope": "Static EsGB equations and Sec. IV junction.",
+    "pdf_url": "https://arxiv.org/pdf/1904.13091",
+    "file": "antoniou-et-al-1904.13091v2.pdf",
+    "pages": 15,
+    "bytes": 962520,
+    "sha256": "43641caf099f86d271915bb82c1da5bf5c1665445d988866ea14d6a7ab99bc94",
+    "title_page": "Novel Einstein-Scalar-Gauss-Bonnet Wormholes without Exotic Matter Georgios Antoniou∗ School of Physics and Astronomy, University of Minnesota, Minneapolis, MN 55455, USA Athanasios Bakopoulos† and Panagiota Kanti‡ Division of The"
+  },
+  {
+    "arxiv": "2006.13008",
+    "authors_surnames": [
+      "Ibadov",
+      "Kleihaus",
+      "Kunz",
+      "Murodov"
+    ],
+    "year": 2020,
+    "doi": "10.1103/PhysRevD.102.064010",
+    "study_scope": "Wormhole background with scalar potential.",
+    "pdf_url": "https://arxiv.org/pdf/2006.13008",
+    "file": "ibadov-et-al-2006.13008v1.pdf",
+    "pages": 16,
+    "bytes": 1229383,
+    "sha256": "8ddabbc16b508d0dcec7de70af1e63dd777d526d242fdefb041472fd67e64605",
+    "title_page": "arXiv:2006.13008v1 [gr-qc] 23 Jun 2020 Wormholes in Einstein-scalar-Gauss-Bonnet theories with a scalar self-interaction potential Rustam Ibadov∗ Department of Theoretical Physics and Computer Science, Samarkand State University, "
+  },
+  {
+    "arxiv": "1812.07022",
+    "authors_surnames": [
+      "Mironov",
+      "Rubakov",
+      "Volkova"
+    ],
+    "year": 2019,
+    "doi": "10.1088/1361-6382/ab2574",
+    "study_scope": "General radial coordinate, both parity conditions.",
+    "pdf_url": "https://arxiv.org/pdf/1812.07022",
+    "file": "mironov-rubakov-volkova-perturbations-1812.07022v2.pdf",
+    "pages": 28,
+    "bytes": 661002,
+    "sha256": "df81435c478c9b1f0c1bacc204ad13b3d3fabeb872161cd777469c255dea792b",
+    "title_page": "More about stable wormholes in beyond Horndeski theory S. Mironova,c1, V. Rubakova,b2, V. Volkovaa,b3 aInstitute for Nuclear Research of the Russian Academy of Sciences, 60th October Anniversary Prospect, 7a, 117312 Moscow, Russia"
+  },
+  {
+    "arxiv": "2212.05969",
+    "authors_surnames": [
+      "Mironov",
+      "Rubakov",
+      "Volkova"
+    ],
+    "year": 2023,
+    "doi": "10.1103/PhysRevD.107.104061",
+    "study_scope": "Beyond-Horndeski alternative, Sec. 4.",
+    "pdf_url": "https://arxiv.org/pdf/2212.05969",
+    "file": "mironov-rubakov-volkova-wormhole-2212.05969v1.pdf",
+    "pages": 30,
+    "bytes": 680050,
+    "sha256": "2a8ea802bed7b44917e332be50e40c8424b54e1e29200bebfcdc5d08e1563e44",
+    "title_page": "In hot pursuit of a stable wormhole in beyond Horndeski theory S. Mironova,b,d1, V. Rubakova,c , V. Volkovaa2 aInstitute for Nuclear Research of the Russian Academy of Sciences, 117312 Moscow, Russia bInstitute for Theoretical and"
+  },
+  {
+    "arxiv": "2510.09547",
+    "authors_surnames": [
+      "Bakopoulos",
+      "Charmousis",
+      "Chatzifotis",
+      "Nakas"
+    ],
+    "year": 2026,
+    "doi": "10.1103/ff4t-dfy4",
+    "study_scope": "Active scalar in stealth Minkowski.",
+    "pdf_url": "https://arxiv.org/pdf/2510.09547",
+    "file": "bakopoulos-et-al-stealth-2510.09547v1.pdf",
+    "pages": 19,
+    "bytes": 990310,
+    "sha256": "72927b31dcdecb71bf786102e9146cbbad17beb49cfe1bb27c354f6f649b4719",
+    "title_page": "Theoretical filters for shift-symmetric Horndeski gravities Athanasios Bakopoulos ,1, 2, ∗Christos Charmousis ,3, † Nikos Chatzifotis ,2, ‡ and Theodoros Nakas 4, § 1Division of Applied Analysis, Department of Mathematics, Univers"
+  },
+  {
+    "arxiv": "2609.18475",
+    "authors_surnames": [
+      "Murodov",
+      "Rahmatov",
+      "Rayimbaev",
+      "Ahmedov"
+    ],
+    "year": 2026,
+    "doi": null,
+    "study_scope": "Preprint: slow rotation and explicit surface sources.",
+    "pdf_url": "https://arxiv.org/pdf/2609.18475",
+    "file": "murodov-et-al-slow-rotation-2609.18475v1.pdf",
+    "pages": 18,
+    "bytes": 468920,
+    "sha256": "c4d7f31bfa5b6df8b584ce6493dfb5d59926e0bf1b2201411d095208903c89cf",
+    "title_page": "Second-order slow rotation of wormholes in Einstein–scalar–Gauss–Bonnet gravity Sardor Murodov ,1, ∗Bekzod Rahmatov ,2, † Javlon Rayimbaev ,3, ‡ and Bobomurat Ahmedov 3, 4, § 1New Uzbekistan University, Movarounnahr Street 1, Tash"
+  },
+  {
+    "arxiv": "2609.28456",
+    "authors_surnames": [
+      "Kehagias",
+      "Riotto"
+    ],
+    "year": 2026,
+    "doi": null,
+    "study_scope": "Preprint: Euclidean/complex, not a Lorentzian signal geometry.",
+    "pdf_url": "https://arxiv.org/pdf/2609.28456",
+    "file": "kehagias-riotto-euclidean-2609.28456v1.pdf",
+    "pages": 24,
+    "bytes": 345464,
+    "sha256": "31e4a98e9337c309e8b8c4b4d38cdba6ee644f2f134c0a7b0d0ef2cba59a6a27",
+    "title_page": "Prepared for submission to JHEP Scalar Gauss-Bonnet Wormholes and the Imaginary Distance Bound Alex Kehagias , a Antonio Riotto b aPhysics Division, National Technical University of Athens, Athens, 15780, Greece bDepartment of The"
+  },
+  {
+    "arxiv": "1402.6740v4",
+    "authors_surnames": [
+      "Kobayashi",
+      "Motohashi",
+      "Suyama"
+    ],
+    "year": 2014,
+    "doi": "10.1103/PhysRevD.89.084042",
+    "study_scope": "Even parity: scalar radial cone and kinetic condition.",
+    "pdf_url": "https://arxiv.org/pdf/1402.6740v4",
+    "file": "kobayashi-motohashi-suyama-even-1402.6740v4.pdf",
+    "pages": 16,
+    "bytes": 252163,
+    "sha256": "a897ddd28054e5ac64a9fa7c28b80654d78f99bf9135dfbd96000de0eb3819e9",
+    "title_page": "arXiv:1402.6740v4 [gr-qc] 21 Dec 2018 RUP-14-4, RESCEU-5/14 Black hole perturbation in the most general scalar-tensor theory with second-order ﬁeld equations II: the even-parity sector Tsutomu Kobayashi,1 Hayato Motohashi,2 and Te"
+  }
+]

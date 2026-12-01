@@ -1,0 +1,29 @@
+CHRONOS-X / massive Galileon companion: spectrum, first conversion and manufactured precursor
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same fixture, finite-mass Galileon solver and six new tests; OPENBLAS_NUM_THREADS=1.
+Output: Ran 291 tests in 51.967s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_galileon_mass.py'
+Output: Ran 6 tests in 0.570s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/galileon_mass.py --output research-mission/galileon-mass-verification/results.json
+Input: L=2pi, eta=.3, spectral p=.9 and 2048/8192 steps; first conversion p=0; manufactured ramp a_f=3.5, duration 80.
+Output:
+B=1.3 m=0.4: gamma=8.031380289, refinement=-1.55e-05, growth=2*gamma
+B=1.3 m=0.1: gamma=11.51443044, refinement=-2.094e-05, growth=2*gamma
+B=1.3 m=0.025: gamma=14.84805858, refinement=-2.619e-05, growth=2*gamma
+B=1.1 m=0.4: gamma=29.91232546, refinement=-0.0001429, growth=2*gamma
+B=1.025 m=0.4: gamma=149.7339126, refinement=-0.002583, growth=2*gamma
+first conversion, subcritical early/later: {} / {0: 0.00018683818850448865}
+supercritical one-conversion term (not a retarded solution): {1: 0.00014138088017212546}
+ramp uniform bounds: {'n_contraction_upper': -0.16533144960371177, 'transverse_lower': 0.8188849477451566, 'det_upper': -0.7980273493278254}
+Exit: 0
+
+Command: python -B research-mission/galileon-mass-verification/source_oracle.py
+Input: PYTHONPATH=chronos/chronos_next_drive, OPENBLAS_NUM_THREADS=1; finite-difference Hessians over 144 events and independent 40000-point causal-volume quadrature.
+Output:
+Independent manufactured source residual (144 events): 1.5831826e-07
+Causal-volume convolution midpoint difference (40000 points): 2.5218843e-13
+Exit: 0

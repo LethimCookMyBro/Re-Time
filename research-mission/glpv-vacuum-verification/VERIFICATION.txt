@@ -1,0 +1,38 @@
+CHRONOS-X / fixed GLPV vacuum discriminator and Galileon pilot
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same fixture, GLPV solver and six additional tests; OPENBLAS_NUM_THREADS=1.
+Output: Ran 285 tests in 54.148s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_glpv_vacuum.py'
+Output: Ran 6 tests in 0.005s; OK; Exit: 0
+
+Command: python -B chronos/chronos_next_drive/glpv_vacuum.py --output research-mission/glpv-vacuum-verification/results.json
+Input: rho=8,12,20,32,45,60; tau=100, ell=8; native v=1 and independent c=.25/.5 rays.
+Output:
+rho=8: Zscaled=0.865573044; F4_can scaled=1.33293918; Gtt scaled=-9.37605547; twoG4=0.988053054; H=-0.0612891817; Xcan=-2.09e-07
+rho=12: Zscaled=0.916391581; F4_can scaled=1.19076797; Gtt scaled=-9.58335424; twoG4=0.995011015; H=-0.289921822; Xcan=-1.02e-08
+rho=20: Zscaled=0.94999984; F4_can scaled=1.10803361; Gtt scaled=-9.75000001; twoG4=0.999605939; H=-0.369038181; Xcan=-3.08e-11
+rho=32: Zscaled=0.96875; F4_can scaled=1.06555671; Gtt scaled=-9.84375; twoG4=0.999992717; H=-0.37489074; Xcan=-6.58e-15
+rho=45: Zscaled=0.977777778; F4_can scaled=1.04597107; Gtt scaled=-9.88888889; twoG4=0.999999904; H=-0.374998566; Xcan=-8.13e-19
+rho=60: Zscaled=0.983333333; F4_can scaled=1.03418558; Gtt scaled=-9.91666667; twoG4=0.999999999; H=-0.37499999; Xcan=-2.79e-23
+Exit: 0
+
+Command: python -B research-mission/glpv-vacuum-verification/oracle.py
+Input: PYTHONPATH=chronos/chronos_next_drive, OPENBLAS_NUM_THREADS=1; independent prior MRV implementation and radial TT normalization check.
+Output:
+Legacy MRV cross-check: max tensor difference=9.714e-17; scalar gap difference=2.22e-16
+Same H-limit with alpha=1,2 in radial ADM/TT cross-check: -0.3749999903383424 -0.3749999877619004
+Exit: 0
+
+Command: python -B research-mission/glpv-vacuum-verification/galileon_control.py
+Input: same environment; eta=.3, L=2*pi, explicit derivative mixing, massless companion; ideal conversion introduced only for ray test.
+Output:
+ideal converter amp=2: delta t/L=+0.231312251564
+ideal converter amp=2.69389347592: delta t/L=-2.82715971686e-16
+ideal converter amp=3.5: delta t/L=-0.252850447547
+kappa=1.3: |U-exact| max, 4000/8000 = 5.11711e-11, 3.20044e-12
+kappa=2.7: |U-exact| max, 4000/8000 = 4.78183e-10, 2.89053e-11
+Exit: 0

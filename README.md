@@ -102,6 +102,26 @@ OPENBLAS_NUM_THREADS=1 python -B chronos/chronos_next_drive/smooth_flyby.py --ou
 [Run notes](research-mission/smooth-flyby-verification/VERIFICATION.txt) |
 [Primary-source metadata](PAPER/smooth-flyby/MANIFEST.json).
 
+## Reproduce the modified-gravity and Galileon checkpoint
+
+- [EsGB throat](chronos/chronos_next_drive/ESGB_THROAT.md): the specified static no-potential branch fails the odd-mode stability gate.
+- [GLPV vacuum](chronos/chronos_next_drive/GLPV_VACUUM.md): the fixed quadratic tail and the direction-dependent canonical vacuum limit are separate checks.
+- [Massive Galileon](chronos/chronos_next_drive/GALILEON_MASS.md): on the eternal ring with nonzero mass and mixing, growing periodic modes occur exactly above the loop threshold in the unregulated model. An advanced first-conversion term is not a retarded signal computed from common initial data.
+
+From the repository root (Python 3.11+ and NumPy; POSIX shell):
+
+```sh
+OPENBLAS_NUM_THREADS=1 python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_galileon_mass.py'
+OPENBLAS_NUM_THREADS=1 python -B chronos/chronos_next_drive/galileon_mass.py --output /tmp/galileon-results.json
+OPENBLAS_NUM_THREADS=1 PYTHONPATH=chronos/chronos_next_drive python -B research-mission/galileon-mass-verification/source_oracle.py
+```
+
+[EsGB results](research-mission/esgb-throat-verification/results.json) |
+[GLPV results](research-mission/glpv-vacuum-verification/results.json) |
+[Galileon results](research-mission/galileon-mass-verification/results.json) |
+[EsGB sources](PAPER/esgb-throat/MANIFEST.json) |
+[GLPV and Galileon sources](PAPER/glpv-vacuum/MANIFEST.json).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

@@ -1,0 +1,27 @@
+CHRONOS-X / static Einstein–scalar–Gauss–Bonnet viability gate
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: same fixture, EsGB solver and six additional tests; OPENBLAS_NUM_THREADS=1.
+Output: Ran 279 tests in 58.839s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_esgb_throat.py'
+Output: Ran 6 tests in 0.156s; OK; Exit: 0
+
+Command: python -B chronos/chronos_next_drive/esgb_throat.py --output research-mission/esgb-throat-verification/results.json
+Input: three local throat examples; f_phi=.7,.3,.9, V0=0,.6,.6; two-sided RK4 with 12,48 steps; OPENBLAS_NUM_THREADS=1.
+Output:
+vacuum: r''=1; (F,G,H)=(2.04,-0.04,1); c²=(-0.0196078431,-0.04); L=+1.3136; det=-2.6272; local defects=1.8e-10,7.712e-13
+potential_below_mixing_gate: r''=0.12; (F,G,H)=(0.58,0.26,1); c²=(0.448275862,0.26); L=+0.6256; det=-1.2512; local defects=3.159e-12,1.299e-14
+potential_above_mixing_gate: r''=0.12; (F,G,H)=(0.58,0.26,1); c²=(0.448275862,0.26); L=-2.3696; det=+4.7392; local defects=8.932e-10,3.837e-12
+Exit: 0
+
+Command: python -B research-mission/esgb-throat-verification/contrarian.py
+Input: PYTHONPATH=chronos/chronos_next_drive, OPENBLAS_NUM_THREADS=1; signed nonthroat crossing and three fully normalized even-radial throat controls.
+Output:
+Nonthroat jet: z=0; z'=0.0277777777778; L=-1; det=-9.125; max residual=4.441e-16
+linear f_phi=0.2: 2P1-F=+0.5025; K_eff=+0.3216; radial scalar c^2=2.592039801
+linear f_phi=0.3: 2P1-F=-0.3655555556; K_eff=-0.5264; radial scalar c^2=-1.188449848
+linear f_phi=0.9: 2P1-F=-0.9828395062; K_eff=-12.7376; radial scalar c^2=0.1860319055
+Exit: 0

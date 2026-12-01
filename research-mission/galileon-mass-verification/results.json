@@ -1,0 +1,56 @@
+{
+  "rows": [
+    {
+      "B": 1.3,
+      "mass": 0.4,
+      "gamma": 8.0313802887725,
+      "coarse": 8.031395789654749,
+      "asymptote_at_root": -0.0077413702364268755
+    },
+    {
+      "B": 1.3,
+      "mass": 0.1,
+      "gamma": 11.514430444942377,
+      "coarse": 11.514451386563032,
+      "asymptote_at_root": -0.005371777986103346
+    },
+    {
+      "B": 1.3,
+      "mass": 0.025,
+      "gamma": 14.848058582550344,
+      "coarse": 14.848084774203063,
+      "asymptote_at_root": -0.004154300029737282
+    },
+    {
+      "B": 1.1,
+      "mass": 0.4,
+      "gamma": 29.91232545585556,
+      "coarse": 29.912468310744188,
+      "asymptote_at_root": -0.002425309626864776
+    },
+    {
+      "B": 1.025,
+      "mass": 0.4,
+      "gamma": 149.73391263545153,
+      "coarse": 149.73649583875323,
+      "asymptote_at_root": -0.0004954235538950635
+    }
+  ],
+  "eta": 0.3,
+  "k_perp": 0.9,
+  "driven": {
+    "precritical_early": {},
+    "precritical_later": {
+      "0": 0.00018683818850448865
+    },
+    "supercritical_early_term": {
+      "1": 0.00014138088017212546
+    },
+    "ramp": {
+      "n_contraction_upper": -0.16533144960371177,
+      "transverse_lower": 0.8188849477451566,
+      "det_upper": -0.7980273493278254
+    }
+  },
+  "scope": "eternal linear spectrum; manufactured precursor requires external sources; no supercritical retarded selection"
+}
