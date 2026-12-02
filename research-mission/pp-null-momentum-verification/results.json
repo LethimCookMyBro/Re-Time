@@ -1,0 +1,104 @@
+{
+  "scope": "Analytic null-charge no-go tested by a positive-p squeezed wavepacket and an exact source-backed optical control.",
+  "previous_wall_radii": [
+    0.0,
+    0.5,
+    0.625,
+    1.0,
+    1.5
+  ],
+  "previous_wall_H_samples": [
+    -7.0,
+    -7.0,
+    -6.4888029382410135,
+    0.0,
+    0.0
+  ],
+  "old_exterior_Tuu_fixture": -0.0017878556019309867,
+  "longitudinal_incoming_p_support": [
+    1,
+    3
+  ],
+  "incoming_transverse_RMS": 0.42,
+  "u_sample": 0.54,
+  "v_windows_half_widths": [
+    12,
+    20,
+    32
+  ],
+  "lowest_grid": {
+    "grid": 128,
+    "transverse_box_half_side": 6.5,
+    "positive_p_nodes": 44,
+    "steps": 56,
+    "squeeze_number": 0.5754492326965701,
+    "spectral_Pv_hbar": 1.1508984653931404,
+    "flat_Pu_hbar": 0.8249900550557709,
+    "localization_floor_Pv_hbar": 1.137723531920974,
+    "incoming": {
+      "finite_window_flux_hbar": [
+        1.1508978369705325,
+        1.1508984585405901,
+        1.1508984652812506
+      ],
+      "axis_min_Tvv_hbar": -0.2214222608401778,
+      "axis_min_v": 0.0,
+      "transverse_edge_norm": 2.608805889761088e-75,
+      "max_transverse_norm_error": 0.0
+    },
+    "wall_plateau": {
+      "finite_window_flux_hbar": [
+        1.1508896679536909,
+        1.1508984307493817,
+        1.15089846482144
+      ],
+      "axis_min_Tvv_hbar": -0.06384613301815274,
+      "axis_min_v": -0.7265625,
+      "transverse_edge_norm": 1.0531220731199346e-06,
+      "max_transverse_norm_error": 2.9753977059954195e-14
+    }
+  },
+  "refined_grid": {
+    "grid": 192,
+    "transverse_box_half_side": 8.0,
+    "positive_p_nodes": 64,
+    "steps": 96,
+    "squeeze_number": 0.5754492326965701,
+    "spectral_Pv_hbar": 1.1508984653931402,
+    "flat_Pu_hbar": 0.8249900550557706,
+    "localization_floor_Pv_hbar": 1.1377235319209744,
+    "incoming": {
+      "finite_window_flux_hbar": [
+        1.1508978369705363,
+        1.1508984585405935,
+        1.1508984652812544
+      ],
+      "axis_min_Tvv_hbar": -0.2214222608401782,
+      "axis_min_v": 0.0,
+      "transverse_edge_norm": 3.0970355023952655e-121,
+      "max_transverse_norm_error": 4.440892098500626e-16
+    },
+    "wall_plateau": {
+      "finite_window_flux_hbar": [
+        1.1508895580147218,
+        1.1508984290760325,
+        1.1508984648539755
+      ],
+      "axis_min_Tvv_hbar": -0.06379123440254801,
+      "axis_min_v": -0.7265625,
+      "transverse_edge_norm": 1.15442461593174e-08,
+      "max_transverse_norm_error": 1.7985612998927536e-14
+    }
+  },
+  "wall_axis_min_resolution_difference": 5.4898615604731527e-05,
+  "maxwell_optical": {
+    "chi_peak": 0.75,
+    "a_out": 0.8585346520516041,
+    "da_dv_out": -0.28136276514139613,
+    "positive_weighted_flux_for_G_times_4pi": 0.2813627651413942,
+    "future_Rosen_coordinate_caustic": 4.051344237465663,
+    "max_refinement_change": 5.7626792226983525e-11,
+    "scope": "Exact Einstein-Maxwell plane sandwich with infinite transverse front; numerical optical ODE, no clock return."
+  },
+  "conformal_cap_extra_trace_magnitude_floor_per_flux_line_for_deltaH_7_and_width_1": 0.010343204163488648
+}

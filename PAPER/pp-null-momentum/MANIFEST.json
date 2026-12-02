@@ -1,0 +1,93 @@
+[
+  {
+    "file": "Morinelli_Tanimoto_Wegener_2022_Null_plane.pdf",
+    "title": "Modular Operator for Null Plane Algebras in Free Fields",
+    "authors": [
+      "Vincenzo Morinelli",
+      "Yoh Tanimoto",
+      "Benedikt Wegener"
+    ],
+    "year": 2022,
+    "published_crossref": [
+      2022,
+      9,
+      3
+    ],
+    "doi": "https://doi.org/10.1007/s00220-022-04432-8",
+    "arxiv": "2107.00039v1",
+    "url": "https://arxiv.org/pdf/2107.00039v1",
+    "pages": 35,
+    "bytes": 746734,
+    "sha256": "6e9f047393a7b78985bd01823302441da857c3861537f225fca5d4f17ac4234e",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W3174461558"
+  },
+  {
+    "file": "Brecher_Gregory_Saffin_2003_Plane_waves.pdf",
+    "title": "String theory and the classical stability of plane waves",
+    "authors": [
+      "D. Brecher",
+      "J. P. Gregory",
+      "P. M. Saffin"
+    ],
+    "year": 2003,
+    "published_crossref": [
+      2003,
+      2,
+      27
+    ],
+    "doi": "https://doi.org/10.1103/PhysRevD.67.045014",
+    "arxiv": "hep-th/0210308v2",
+    "url": "https://arxiv.org/pdf/hep-th/0210308v2",
+    "pages": 23,
+    "bytes": 239495,
+    "sha256": "250d07ad64279e18bfb4803d6c4d2a0a58d453e66744569add59403642e51bd6",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2096435600"
+  },
+  {
+    "file": "Ratzel_Wilkens_Menzel_2016_Finite_pulse.pdf",
+    "title": "Gravitational properties of light—the gravitational field of a laser pulse",
+    "authors": [
+      "Dennis Rätzel",
+      "Martin Wilkens",
+      "Ralf Menzel"
+    ],
+    "year": 2016,
+    "published_crossref": [
+      2016,
+      1,
+      29
+    ],
+    "doi": "https://doi.org/10.1088/1367-2630/18/2/023009",
+    "arxiv": "1511.01023v1",
+    "url": "https://arxiv.org/pdf/1511.01023v1",
+    "pages": 19,
+    "bytes": 2668450,
+    "sha256": "7368430e3b5596c218da57d099864830d21a7213fddb0e5254d13b169b28b8af",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2230422634"
+  },
+  {
+    "file": "../krasnikov-qei/Lousto_Mazzitelli_1997_Semiclassical_pp_wave.pdf",
+    "title": "Exact self-consistent gravitational shock wave in semiclassical gravity",
+    "authors": [
+      "Carlos O. Lousto",
+      "Francisco D. Mazzitelli"
+    ],
+    "year": 1997,
+    "published_crossref": [
+      1997,
+      9,
+      15
+    ],
+    "doi": "https://doi.org/10.1103/PhysRevD.56.3471",
+    "arxiv": "gr-qc/9611009v2",
+    "url": "https://arxiv.org/pdf/gr-qc/9611009v2",
+    "pages": 17,
+    "bytes": 173019,
+    "sha256": "29727a691e29eab45d298d0ea6d199c14fb5db7b790d83ca4acf23ea53f2e568",
+    "source": "Existing archive copy, PDF title and authors reopened",
+    "openalex": "https://openalex.org/W1987069169"
+  }
+]

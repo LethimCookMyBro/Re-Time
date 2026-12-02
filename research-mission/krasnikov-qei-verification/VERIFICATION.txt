@@ -1,0 +1,24 @@
+Scoped research runs from the originating workspace. See the repository README for replay instructions.
+
+BASELINE
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 414 tests in 36.813s
+
+OK
+Exit: 0
+
+MODIFIED
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 420 tests in 48.967s
+
+OK
+Exit: 0
+
+ROLLBACK
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 414 tests in 48.213s
+
+OK
+Exit: 0
+
+These are computations, not observations of an earlier received signal.

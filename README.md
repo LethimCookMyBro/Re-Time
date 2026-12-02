@@ -264,6 +264,18 @@ Run from the repository root with Python 3.11. The full tests use NumPy and the 
 
 [Dipole references](PAPER/dipole-junction/MANIFEST.json) · [Current/wall references](PAPER/current-drive/MANIFEST.json) · [Next experiment](research-mission/NEXT_EXPERIMENT.md).
 
+## Krasnikov QEI and pp null-momentum checkpoint
+
+- [Krasnikov wall source audit](chronos/chronos_next_drive/KRASNIKOV_QEI.md): the trace equation rules out the stated trace-free source class; the pre-onset QEI gives a conditional scaling constraint, not a computed numerical cutoff. The pp comparator has a noncompact vacuum stress tail. [Data](research-mission/krasnikov-qei-verification/results.json) · [Verification](research-mission/krasnikov-qei-verification/VERIFICATION.txt).
+- [Incoming pp null momentum](chronos/chronos_next_drive/PP_NULL_MOMENTUM.md): finite nonvacuum in-Fock packets can produce negative local stress but have positive total null momentum. They cannot satisfy the exact pp source constraint with separately NEC ordinary matter under the tested assumptions. The separate exact Maxwell example retains optical memory, not an earlier signal. [Data](research-mission/pp-null-momentum-verification/results.json) · [Verification](research-mission/pp-null-momentum-verification/VERIFICATION.txt).
+
+From the repository root, replay the numerical results using Python 3.11 (use a separate output file for each run):
+
+    uv run --no-project --with sympy==1.13.3 --with scipy==1.15.3 --with numpy==2.2.6 --python 3.11 python -B research-mission/krasnikov-qei-verification/verify_wall.py --output wall-replay.json
+    uv run --no-project --with scipy==1.15.3 --with numpy==2.2.6 --python 3.11 python -B research-mission/pp-null-momentum-verification/verify_packet.py --output packet-replay.json
+
+For the symbolic checks, use uv with only sympy==1.13.3 and run [wall](research-mission/krasnikov-qei-verification/symbolic.py) or [pp](research-mission/pp-null-momentum-verification/symbolic.py). See the [wall references](PAPER/krasnikov-qei/MANIFEST.json), [pp references](PAPER/pp-null-momentum/MANIFEST.json), and [next experiment](research-mission/NEXT_EXPERIMENT.md).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

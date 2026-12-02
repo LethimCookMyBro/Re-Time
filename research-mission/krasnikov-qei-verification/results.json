@@ -1,0 +1,99 @@
+{
+  "scope": "Semiclassical necessary conditions on prescribed stationary walls; no formation or signal experiment.",
+  "one_tube": {
+    "reference_diamond": {
+      "cauchy_time": [
+        18.734375,
+        18.765625
+      ],
+      "x": [
+        5.875,
+        6.125
+      ],
+      "r": [
+        0.5927251387816048,
+        0.6572748612183952
+      ],
+      "exterior_time": [
+        23.875,
+        24.125
+      ],
+      "switch_reserve": 16.08516149089447,
+      "sampler_half_width": 0.0078125
+    },
+    "max_inverse_T_norm": -0.234375,
+    "sample_r": 0.625,
+    "latest_single_tube_T": 30,
+    "hypothesis": "Second tube identically inactive through an open collar of T=30."
+  },
+  "minimal_qei": {
+    "jets": [
+      2.856228162116796,
+      81.24382327798887,
+      794.3840498292245,
+      -29015.07802204521
+    ],
+    "tensor_and_point_split": {
+      "G": -87.85329816589302,
+      "R": -183.86463564585512,
+      "box_R": 18389.272423443883,
+      "H1": 21375.417652362114,
+      "H2": -12172.32356841777,
+      "V1": 274.65736591120236,
+      "V0_KK": -120.82426576251784,
+      "DV": 12.371789518639282,
+      "log": -0.31338108945060006
+    },
+    "source_G_KK_over_8pi": -3.4955716675070043,
+    "reference_signed_bound": null,
+    "required_reference_depth_at_1e30_lp_if_Lref_equals_lp": 3.495571667507005e+60,
+    "verdict": "Eventual exclusion for fixed finite species and couplings; no computed finite cutoff."
+  },
+  "pp_comparator": {
+    "scope": "Smooth v-independent pp comparator in the prescribed in-vacuum; not capped-pair backreaction.",
+    "inherited_formed_pair_same_clock_delta": -5.499999999999998,
+    "core_H": -7.0,
+    "integrated_H": -11.218424940238641,
+    "radial_samples": [
+      1.05,
+      1.2,
+      1.5,
+      2.0,
+      3.0,
+      5.0,
+      10.0,
+      40.0
+    ],
+    "vacuum_T_uu_units_N_hbar_over_L4": [
+      -0.11829085380344763,
+      -0.017167946222490436,
+      -0.0017878556019309867,
+      -0.0001783780862265993,
+      -1.0855211190183936e-05,
+      -4.247740286430251e-07,
+      -6.1753016648002705e-09,
+      -1.4743985600993078e-12
+    ],
+    "angular_crosscheck_abs_delta": 4.336808689942018e-19,
+    "r6_tail_limit": -0.0060301903041061755,
+    "verdict": "Trace zero does not imply support: exterior T_uu<0. No smooth compact H with compact classical source; nonnegative classical null matter also cannot compensate with zero integral."
+  },
+  "trace_gate": {
+    "radial_integrals_rF": {
+      "grad_squared": 5.2757037711859125,
+      "laplacian_squared": 555.4645508053362,
+      "R_squared": 2569.068160678329
+    },
+    "gradient_profile_independent_min": 2.4115698976131776,
+    "quadrature_max_abs_delta": 4.547473508864641e-13,
+    "euler_boundary_residual": 7.144892316679474e-16,
+    "Einstein_coefficient": 0.10495679168409894,
+    "anomaly_coefficient_one_conformal_scalar": 0.009770889888707663,
+    "anomaly_coefficient_one_minimal_scalar": 0.23572664240413466,
+    "minimal_radial_wick_flux_required_coefficients": [
+      0.20991358336819788,
+      0.4714532848082693
+    ],
+    "verdict": "Conformal + trace-free: no wall at any L. Radial bounded Wick square with no flux: also no massless minimal-scalar wall."
+  }
+}

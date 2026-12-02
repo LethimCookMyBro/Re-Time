@@ -1,0 +1,132 @@
+[
+  {
+    "file": "Zahn_2026_Quantum_fields_self_similar.pdf",
+    "title": "Quantum fields on self-similar spacetimes",
+    "authors": [
+      "Jochen Zahn"
+    ],
+    "year": 2026,
+    "published_crossref": [
+      2026,
+      1,
+      28
+    ],
+    "doi": "https://doi.org/10.1088/1361-6382/ae3879",
+    "arxiv": "2509.10360v3",
+    "url": "https://arxiv.org/pdf/2509.10360v3",
+    "pages": 14,
+    "bytes": 325811,
+    "sha256": "1a6ac5e5009e1938ec1423a1a326260a8dbe3a545aa3b3baca3a4b8b4c656fe6",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W4414596882"
+  },
+  {
+    "file": "Kontou_Olum_2015_Small_curvature_QEI.pdf",
+    "title": "Quantum inequality in spacetimes with small curvature",
+    "authors": [
+      "Eleni-Alexandra Kontou",
+      "Ken D. Olum"
+    ],
+    "year": 2015,
+    "published_crossref": [
+      2015,
+      5,
+      7
+    ],
+    "doi": "https://doi.org/10.1103/PhysRevD.91.104005",
+    "arxiv": "1410.0665v2",
+    "url": "https://arxiv.org/pdf/1410.0665v2",
+    "pages": 21,
+    "bytes": 240847,
+    "sha256": "0d88abf6880c96ad057968ae40a3f7485e0599e5dfe40b1b87276a45492682bd",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W1832092523"
+  },
+  {
+    "file": "Lousto_Mazzitelli_1997_Semiclassical_pp_wave.pdf",
+    "title": "Exact self-consistent gravitational shock wave in semiclassical gravity",
+    "authors": [
+      "Carlos O. Lousto",
+      "Francisco D. Mazzitelli"
+    ],
+    "year": 1997,
+    "published_crossref": [
+      1997,
+      9,
+      15
+    ],
+    "doi": "https://doi.org/10.1103/PhysRevD.56.3471",
+    "arxiv": "gr-qc/9611009v2",
+    "url": "https://arxiv.org/pdf/gr-qc/9611009v2",
+    "pages": 17,
+    "bytes": 173019,
+    "sha256": "29727a691e29eab45d298d0ea6d199c14fb5db7b790d83ca4acf23ea53f2e568",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W1987069169"
+  },
+  {
+    "file": "../compensated-shell-loop/Fewster_Smith_arxiv-gr-qc-0702056v3.pdf",
+    "title": "Absolute Quantum Energy Inequalities in Curved Spacetime",
+    "authors": [
+      "Christopher J. Fewster",
+      "Calvin J. Smith"
+    ],
+    "year": 2008,
+    "published_crossref": [
+      2008,
+      5
+    ],
+    "doi": "https://doi.org/10.1007/s00023-008-0361-0",
+    "arxiv": "gr-qc/0702056v3",
+    "url": "https://arxiv.org/pdf/gr-qc/0702056v3",
+    "pages": 31,
+    "bytes": 375690,
+    "sha256": "29888fd77205f36ff17fb060169cdac62a6dedeb9878bb4cc82362f1251c4e50",
+    "source": "Existing archive copy, PDF title and authors reopened",
+    "openalex": "https://openalex.org/W2088291070"
+  },
+  {
+    "file": "../fkz-product-source/Decanini_Folacci_2008_Hadamard_Renormalization.pdf",
+    "title": "Hadamard renormalization of the stress-energy tensor for a quantized scalar field in a general spacetime of arbitrary dimension",
+    "authors": [
+      "Yves Décanini",
+      "Antoine Folacci"
+    ],
+    "year": 2008,
+    "published_crossref": [
+      2008,
+      8,
+      13
+    ],
+    "doi": "https://doi.org/10.1103/PhysRevD.78.044025",
+    "arxiv": "gr-qc/0512118v2",
+    "url": "https://arxiv.org/pdf/gr-qc/0512118v2",
+    "pages": 26,
+    "bytes": 448374,
+    "sha256": "676f41aac1dcff7f622ac147936e58e5e2ff60939a9688043d1657b92db29977",
+    "source": "Existing archive copy, PDF title and authors reopened",
+    "openalex": "https://openalex.org/W2011207698"
+  },
+  {
+    "file": "../current-drive/Everett_Roman_1997_Krasnikov.pdf",
+    "title": "Superluminal subway: The Krasnikov tube",
+    "authors": [
+      "Allen E. Everett",
+      "Thomas A. Roman"
+    ],
+    "year": 1997,
+    "published_crossref": [
+      1997,
+      8,
+      15
+    ],
+    "doi": "https://doi.org/10.1103/PhysRevD.56.2100",
+    "arxiv": "gr-qc/9702049v1",
+    "url": "https://arxiv.org/pdf/gr-qc/9702049v1",
+    "pages": 20,
+    "bytes": 203880,
+    "sha256": "b44b4fff2a3bd1d290f1dcecf7e570bab9673affa2aff5fc6011a097af81bd9f",
+    "source": "Existing archive copy, PDF title and authors reopened",
+    "openalex": "https://openalex.org/W2082160999"
+  }
+]
