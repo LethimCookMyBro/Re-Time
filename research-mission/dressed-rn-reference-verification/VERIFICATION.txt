@@ -1,0 +1,14 @@
+Historical local research runs (with the external Maeda fixture). See the root README for replay.
+
+BASELINE
+Ran 374 tests in 35.060s
+OK
+Exit: 0
+
+MODIFIED
+Ran 380 tests in 35.834s
+OK
+
+ROLLBACK
+Ran 374 tests in 36.317s
+OK

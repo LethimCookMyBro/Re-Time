@@ -1,0 +1,50 @@
+[
+  {
+    "arxiv": "hep-th/9706191v1",
+    "authors": "Valter Moretti",
+    "doi": "10.48550/arXiv.hep-th/9706191",
+    "url": "https://arxiv.org/pdf/hep-th/9706191v1",
+    "file": "throat-source/Moretti_1997_ESU_local_zeta.pdf",
+    "bytes": 226784,
+    "pages": 22,
+    "sha256": "74145b7870e4732117571adfef557e828941d4016b282980fb8dacfa0b7da769",
+    "first_page": "arXiv:hep-th/9706191v1 26 Jun 1997 preprint - UTF 403 hep-th/9706191 ζ-function renormalization of one-loop stress tensors in curved spacetime, a check on the method in the conical manifold and other cases. Valter Moretti 1 Europe",
+    "role": "Closed Einstein universe local zeta stress, section 1"
+  },
+  {
+    "arxiv": "0711.4564v2",
+    "authors": "Carlos A. R. Herdeiro; Raquel H. Ribeiro; Marco Sampaio",
+    "doi": "10.1088/0264-9381/25/16/165010",
+    "url": "https://arxiv.org/pdf/0711.4564v2",
+    "file": "throat-source/Herdeiro_Ribeiro_Sampaio_2008_ESU.pdf",
+    "bytes": 810306,
+    "pages": 37,
+    "sha256": "954b0c8b05da20ecdd3a1e95fa6ed56235e2ab3868d6f325e67c4cb9480d9485",
+    "first_page": "arXiv:0711.4564v2 [hep-th] 29 Aug 2008 Scalar Casimir Eﬀect on a D-dimensional Einstein Static Universe Carlos A. R. Herdeiro1∗, Raquel H. Ribeiro1† and Marco Sampaio2‡ 1Departamento de F´ısica e Centro de F´ısica do Porto Faculda",
+    "role": "Abel-Plana & renormalized gravitational couplings on Einstein static universe"
+  },
+  {
+    "arxiv": "gr-qc/9701064v1",
+    "authors": "David Hochberg; Arkadiy Popov; Sergey V. Sushkov",
+    "doi": "10.1103/PhysRevLett.78.2050",
+    "url": "https://arxiv.org/pdf/gr-qc/9701064v1",
+    "file": "throat-source/Hochberg_Popov_Sushkov_1997_wormhole_approximation.pdf",
+    "bytes": 118889,
+    "pages": 12,
+    "sha256": "72be06767e58846e2b0545392704da2455b4977af73838aa1c426c708b3a4af8",
+    "first_page": "arXiv:gr-qc/9701064v1 30 Jan 1997 LAEFF 96/25 KSPU-96-03 October 23, 1996 Self-consistent Wormhole Solutions of Semiclassical Gravity David Hochberga,1, Arkadiy Popovb,2 and Sergey V. Sushkovb,3 aLaboratorio de Astrof´ısica Espaci",
+    "role": "Prior two-function wormhole using an analytic stress approximation, Eq. (4)"
+  },
+  {
+    "arxiv": "2107.08754v3",
+    "authors": "Atsushi Higuchi; Lasse Schmieding; David Serrano Blanco",
+    "doi": "10.1063/5.0117631",
+    "url": "https://arxiv.org/pdf/2107.08754v3",
+    "file": "throat-source/Higuchi_Schmieding_SerranoBlanco_2022_AdS2_v3.pdf",
+    "bytes": 438158,
+    "pages": 30,
+    "sha256": "4123bd0d94710c8436ffa732b510b93e48056e90bee97d6a5219f6de90f6b759",
+    "first_page": "arXiv:2107.08754v3 [math-ph] 11 Jan 2023 Scalar ﬁeld in AdS2 and representations of g SL(2, R) Atsushi Higuchi,a) Lasse Schmieding,b) and David Serrano Blancoc) Departmen",
+    "role": "Global AdS2 spectral and boundary-condition controls; checked v3 PDF, J. Math. Phys. 63, 122301 (2022)"
+  }
+]

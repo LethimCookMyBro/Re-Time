@@ -1,0 +1,66 @@
+{
+  "scope": "New source PDFs compared against filename/metadata, first-page title or identifier, and full bytes SHA256. Original Aharonov-Casher is an author-hosted scanned image. MMP and 2606.12528 already archived separately.",
+  "existing_pdf_count": 285,
+  "records": [
+    {
+      "file": "magnetic-return/Aharonov_Casher_1979_planar_zero_modes.pdf",
+      "title": "Ground state of a spin-1/2 charged particle in a two-dimensional magnetic field",
+      "authors": "Aharonov, Casher",
+      "doi": "10.1103/PhysRevA.19.2461",
+      "source": "https://www.tau.ac.il/~yakir/yahp/yh123",
+      "pages": 2,
+      "bytes": 247448,
+      "sha256": "a48000a28a15b12fc07033e09fbe85d77fdfe306b94569668193adcb15fbceba",
+      "first_page_text": null,
+      "role": "Planar theorem (scanned author-hosted original)"
+    },
+    {
+      "file": "magnetic-return/Erdos_Vougalter_2002_planar_flux.pdf",
+      "title": "Pauli operator and Aharonov-Casher theorem for measure valued magnetic fields",
+      "authors": "Erdos, Vougalter",
+      "doi": "10.1007/s002200100585",
+      "source": "https://arxiv.org/pdf/math-ph/0109015v1",
+      "pages": 30,
+      "bytes": 295077,
+      "sha256": "b64707f28373e46bbe381185bc6f2ce1f9a332e018c08663150885299f278470",
+      "first_page_text": "arXiv:math-ph/0109015v1 19 Sep 2001 Pauli operator and Aharonov Casher theorem for measure valued magnetic ﬁelds L´aszl´o Erd˝os ∗ School of Mathematics, Georgiatech, Atlanta GA 30332 and Vitali Vougalter † Department of",
+      "role": "Integer-flux counting on R2; domains"
+    },
+    {
+      "file": "magnetic-return/Erdos_Solovej_2001_dirac_kernel.pdf",
+      "title": "The kernel of Dirac operators on S3 and R3",
+      "authors": "Erdos, Solovej",
+      "doi": "10.1142/S0129055X01000983",
+      "source": "https://arxiv.org/pdf/math-ph/0001036v1",
+      "pages": 52,
+      "bytes": 350339,
+      "sha256": "c18e803aee001390e66642cf5af7aa404157ef9b578420a53d3d0eb98bf683d9",
+      "first_page_text": "arXiv:math-ph/0001036v1 24 Jan 2000 The kernel of Dirac operators on S3 and R3 L´aszl´o Erd˝os ∗ School of Mathematics GeorgiaTech Atlanta GA-30332, USA Jan Philip Solovej† Department of Mathematics University of Copenha",
+      "role": "Conformal spinor transport; 3D zero modes in special fields"
+    },
+    {
+      "file": "magnetic-return/van_Baal_2002_BPS_dipole.pdf",
+      "title": "Chiral zero-mode for abelian BPS dipoles",
+      "authors": "van Baal",
+      "doi": "10.48550/arXiv.hep-th/0202182",
+      "source": "https://arxiv.org/pdf/hep-th/0202182v1",
+      "pages": 9,
+      "bytes": 169775,
+      "sha256": "8b543a9afee4cd4c3d48b89d51fefb4182f903ec87438313ef3bc743777ae974",
+      "first_page_text": "arXiv:hep-th/0202182v1 26 Feb 2002 CHIRAL ZERO-MODE FOR ABELIAN BPS DIPOLES INLO-PUB-01/02 PIERRE VAN BAAL Instituut-Lorentz for Theoretical Physics University of Leiden, P.O.Box 9506 NL-2300 RA Leiden, The Netherlands A",
+      "role": "Two-pole exact BPS solution includes extra temporal/Higgs field"
+    },
+    {
+      "file": "magnetic-return/Vento_Traini_2020_two_centre_scattering.pdf",
+      "title": "Scattering of charged particles off monopole-antimonopole pairs",
+      "authors": "Vento, Traini",
+      "doi": "10.1140/epjc/s10052-020-7618-2",
+      "source": "https://arxiv.org/pdf/1909.03952v2",
+      "pages": 14,
+      "bytes": 323957,
+      "sha256": "f5e210309470501f11d73c5c4637baa01a8ab8672b2f2bd45a35b4f8756c3aad",
+      "first_page_text": "arXiv:1909.03952v2 [hep-ph] 7 Jan 2020 Scattering of charged particles oﬀmonopole-anti-monopole pairs. Vicente Vento Departamento de F´ısica Te´orica - IFIC, Universidad de Valencia - CSIC, E-46100 Burjassot (Valencia), ",
+      "role": "Finite separation plane-beam Born comparator, different ports"
+    }
+  ]
+}

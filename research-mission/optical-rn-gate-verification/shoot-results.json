@@ -1,0 +1,432 @@
+{
+  "convention": "R=a/(1-x^2), w=1/R, a=M=1, alpha is solved not imposed. d*u\u00b2*w\u2074 perturbs F, not lapse. Reduced trace drops O(epsilon\u00b2); full residual uses +BoxR.",
+  "limitation": "Solved only trace and asymptotic mass slip. No full renormalized stress on this nonconformal wormhole, no tensor solution, no verified traversal.",
+  "runs": [
+    {
+      "d": -0.00018307494693858324,
+      "epsilon": 0,
+      "eta": 3.0517578125e-05,
+      "steps": 1600,
+      "normalized_N0": 3.047470895823594e-05,
+      "mass_slip": -2.220446049250313e-16,
+      "max_abs_full_trace_residual": 0.0,
+      "throat_full_trace_residual": -0.0,
+      "round_trip_proper_time_at_R2_test_mirror": 103127.5777180248,
+      "R2_lapse": 0.4999990625772287,
+      "throat_required_8piG_times_areal_radius_squared_null": -6.103515625e-05,
+      "throat_required_8piG_times_areal_radius_squared_pr": 0.0,
+      "max_abs_independent_geometric_trace_error": 1.4345236110102633e-10,
+      "min_sampled_V0_over_N2w3": 3.051757812500011e-05,
+      "withheld": [
+        {
+          "R": 1.001001001001001,
+          "trace_lhs": 0.0,
+          "full_rhs": 0.0,
+          "full_residual": 0.0,
+          "independent_geometry_residual": -5.336809437929218e-12
+        },
+        {
+          "R": 1.0204081632653061,
+          "trace_lhs": 0.0,
+          "full_rhs": 0.0,
+          "full_residual": 0.0,
+          "independent_geometry_residual": -4.130558766870769e-12
+        },
+        {
+          "R": 1.1111111111111112,
+          "trace_lhs": 0.0,
+          "full_rhs": 0.0,
+          "full_residual": 0.0,
+          "independent_geometry_residual": -3.5890836891739506e-12
+        },
+        {
+          "R": 1.3333333333333333,
+          "trace_lhs": 0.0,
+          "full_rhs": 0.0,
+          "full_residual": 0.0,
+          "independent_geometry_residual": 1.1604683596017846e-12
+        },
+        {
+          "R": 2.0,
+          "trace_lhs": 0.0,
+          "full_rhs": 0.0,
+          "full_residual": 0.0,
+          "independent_geometry_residual": 5.56117928757074e-13
+        },
+        {
+          "R": 4.0,
+          "trace_lhs": 0.0,
+          "full_rhs": 0.0,
+          "full_residual": 0.0,
+          "independent_geometry_residual": -5.752404896883347e-14
+        },
+        {
+          "R": 10.000000000000002,
+          "trace_lhs": 0.0,
+          "full_rhs": 0.0,
+          "full_residual": 0.0,
+          "independent_geometry_residual": -2.332118504455709e-15
+        }
+      ],
+      "initial_mass_slip_bracket": [
+        -6.362741505949732e-05,
+        6.970339889611488e-05
+      ]
+    },
+    {
+      "d": -0.00010113020073640602,
+      "epsilon": 0.0015707963267948967,
+      "eta": 3.0517578125e-05,
+      "steps": 1600,
+      "normalized_N0": 3.047258979476036e-05,
+      "mass_slip": 2.220446049250313e-16,
+      "max_abs_full_trace_residual": 1.5432114986491964e-11,
+      "throat_full_trace_residual": -1.5432119876219996e-11,
+      "round_trip_proper_time_at_R2_test_mirror": 103134.49290399981,
+      "R2_lapse": 0.4999985182167495,
+      "throat_required_8piG_times_areal_radius_squared_null": -6.103515625e-05,
+      "throat_required_8piG_times_areal_radius_squared_pr": 1.388888888888889e-06,
+      "max_abs_independent_geometric_trace_error": 1.5576742236256995e-10,
+      "min_sampled_V0_over_N2w3": 2.9591708709227157e-05,
+      "withheld": [
+        {
+          "R": 1.001001001001001,
+          "trace_lhs": 5.510680038679436e-06,
+          "full_rhs": 5.5106953459071e-06,
+          "full_residual": -1.5307227663983033e-11,
+          "independent_geometry_residual": -1.9493015753291225e-11
+        },
+        {
+          "R": 1.0204081632653061,
+          "trace_lhs": 4.749666311483762e-06,
+          "full_rhs": 4.749679163063554e-06,
+          "full_residual": -1.285157979294642e-11,
+          "independent_geometry_residual": -1.2295538942083627e-11
+        },
+        {
+          "R": 1.1111111111111112,
+          "trace_lhs": 2.7457437738304846e-06,
+          "full_rhs": 2.745748155953863e-06,
+          "full_residual": -4.3821233784373885e-12,
+          "independent_geometry_residual": 3.214058627126215e-11
+        },
+        {
+          "R": 1.3333333333333333,
+          "trace_lhs": 1.297749838285482e-06,
+          "full_rhs": 1.2977501098203595e-06,
+          "full_residual": -2.7153487757698254e-13,
+          "independent_geometry_residual": 6.966284296463484e-12
+        },
+        {
+          "R": 2.0,
+          "trace_lhs": 2.8211997943029874e-07,
+          "full_rhs": 2.821197571498245e-07,
+          "full_residual": 2.2228047423752053e-13,
+          "independent_geometry_residual": -5.310119348006343e-13
+        },
+        {
+          "R": 4.0,
+          "trace_lhs": 9.25134144918893e-09,
+          "full_rhs": 9.251331776386837e-09,
+          "full_residual": 9.672802093954227e-15,
+          "independent_geometry_residual": -5.465378386758819e-14
+        },
+        {
+          "R": 10.000000000000002,
+          "trace_lhs": 5.453695199446646e-11,
+          "full_rhs": 5.4536935338117554e-11,
+          "full_residual": 1.6656348898705812e-17,
+          "independent_geometry_residual": -2.5987105213614744e-15
+        }
+      ],
+      "initial_mass_slip_bracket": [
+        -6.499381526048342e-05,
+        6.833835463937454e-05
+      ]
+    },
+    {
+      "d": -1.9185374412521972e-05,
+      "epsilon": 0.0031415926535897933,
+      "eta": 3.0517578125e-05,
+      "steps": 800,
+      "normalized_N0": 3.0470470767848076e-05,
+      "mass_slip": -3.3306690738754696e-16,
+      "max_abs_full_trace_residual": 6.172848708320942e-11,
+      "throat_full_trace_residual": -6.172856521260171e-11,
+      "round_trip_proper_time_at_R2_test_mirror": 103141.42046576057,
+      "R2_lapse": 0.49999803043448804,
+      "throat_required_8piG_times_areal_radius_squared_null": -6.103515625e-05,
+      "throat_required_8piG_times_areal_radius_squared_pr": 2.777777777777778e-06,
+      "max_abs_independent_geometric_trace_error": 1.1971880064074348e-09,
+      "min_sampled_V0_over_N2w3": 2.8665839293454252e-05,
+      "withheld": [
+        {
+          "R": 1.001001001001001,
+          "trace_lhs": 1.1021360503304248e-05,
+          "full_rhs": 1.1021421732298072e-05,
+          "full_residual": -6.122899382422282e-11,
+          "independent_geometry_residual": 3.793041664155033e-12
+        },
+        {
+          "R": 1.0204081632653061,
+          "trace_lhs": 9.499340070374235e-06,
+          "full_rhs": 9.499391476770554e-06,
+          "full_residual": -5.140639632041454e-11,
+          "independent_geometry_residual": 2.2749460000724234e-12
+        },
+        {
+          "R": 1.1111111111111112,
+          "trace_lhs": 5.491504913467044e-06,
+          "full_rhs": 5.4915224422436725e-06,
+          "full_residual": -1.7528776628969637e-11,
+          "independent_geometry_residual": -9.306911512870436e-13
+        },
+        {
+          "R": 1.3333333333333333,
+          "trace_lhs": 2.5954984393850776e-06,
+          "full_rhs": 2.595499525537225e-06,
+          "full_residual": -1.0861521475105145e-12,
+          "independent_geometry_residual": -1.64262592321475e-12
+        },
+        {
+          "R": 2.0,
+          "trace_lhs": 5.642418288802099e-07,
+          "full_rhs": 5.642409397669421e-07,
+          "full_residual": 8.891132678525315e-13,
+          "independent_geometry_residual": -8.100089218919341e-13
+        },
+        {
+          "R": 4.0,
+          "trace_lhs": 1.85463953144897e-08,
+          "full_rhs": 1.854635650309329e-08,
+          "full_residual": 3.881139641182741e-14,
+          "independent_geometry_residual": -4.612153222429716e-13
+        },
+        {
+          "R": 10.000000000000002,
+          "trace_lhs": 1.1349742630187263e-10,
+          "full_rhs": 1.1349735512285638e-10,
+          "full_residual": 7.117901625123767e-17,
+          "independent_geometry_residual": -1.0426613190201211e-13
+        }
+      ],
+      "initial_mass_slip_bracket": [
+        -6.636023774131417e-05,
+        6.697329667582075e-05
+      ]
+    },
+    {
+      "d": -1.9185371363528538e-05,
+      "epsilon": 0.0031415926535897933,
+      "eta": 3.0517578125e-05,
+      "steps": 1600,
+      "normalized_N0": 3.0470470755687112e-05,
+      "mass_slip": 4.440892098500626e-16,
+      "max_abs_full_trace_residual": 6.172854565553772e-11,
+      "throat_full_trace_residual": -6.172856521260171e-11,
+      "round_trip_proper_time_at_R2_test_mirror": 103141.40863187099,
+      "R2_lapse": 0.4999979738570851,
+      "throat_required_8piG_times_areal_radius_squared_null": -6.103515625e-05,
+      "throat_required_8piG_times_areal_radius_squared_pr": 2.777777777777778e-06,
+      "max_abs_independent_geometric_trace_error": 1.580421259542896e-10,
+      "min_sampled_V0_over_N2w3": 2.866583929345431e-05,
+      "withheld": [
+        {
+          "R": 1.001001001001001,
+          "trace_lhs": 1.1021360496919998e-05,
+          "full_rhs": 1.102142172591385e-05,
+          "full_residual": -6.122899385173323e-11,
+          "independent_geometry_residual": 1.950697610309691e-11
+        },
+        {
+          "R": 1.0204081632653061,
+          "trace_lhs": 9.499338892124805e-06,
+          "full_rhs": 9.499390298520687e-06,
+          "full_residual": -5.14063958812764e-11,
+          "independent_geometry_residual": 3.6779130283821704e-12
+        },
+        {
+          "R": 1.1111111111111112,
+          "trace_lhs": 5.491493604309011e-06,
+          "full_rhs": 5.49151113295534e-06,
+          "full_residual": -1.75286463284856e-11,
+          "independent_geometry_residual": -1.2201122314728166e-11
+        },
+        {
+          "R": 1.3333333333333333,
+          "trace_lhs": 2.5954974679940353e-06,
+          "full_rhs": 2.5954985541393666e-06,
+          "full_residual": -1.0861453312247721e-12,
+          "independent_geometry_residual": 7.284881112479118e-12
+        },
+        {
+          "R": 2.0,
+          "trace_lhs": 5.6424108157849e-07,
+          "full_rhs": 5.642401924634323e-07,
+          "full_residual": 8.891150577440131e-13,
+          "independent_geometry_residual": 5.603893607899585e-13
+        },
+        {
+          "R": 4.0,
+          "trace_lhs": 1.8502718125086014e-08,
+          "full_rhs": 1.8502679433779824e-08,
+          "full_residual": 3.869130619009156e-14,
+          "independent_geometry_residual": 2.7646581784235698e-14
+        },
+        {
+          "R": 10.000000000000002,
+          "trace_lhs": 1.0907394374039466e-10,
+          "full_rhs": 1.090738771149505e-10,
+          "full_residual": 6.662544416638146e-17,
+          "independent_geometry_residual": -1.9550592366376457e-15
+        }
+      ],
+      "initial_mass_slip_bracket": [
+        -6.636023353390197e-05,
+        6.697329232863147e-05
+      ]
+    },
+    {
+      "d": -1.9185371214300276e-05,
+      "epsilon": 0.0031415926535897933,
+      "eta": 3.0517578125e-05,
+      "steps": 3200,
+      "normalized_N0": 3.0470470754921493e-05,
+      "mass_slip": 0.0,
+      "max_abs_full_trace_residual": 6.172856032106617e-11,
+      "throat_full_trace_residual": -6.172856521260171e-11,
+      "round_trip_proper_time_at_R2_test_mirror": 103141.40277038168,
+      "R2_lapse": 0.4999979456663458,
+      "throat_required_8piG_times_areal_radius_squared_null": -6.103515625e-05,
+      "throat_required_8piG_times_areal_radius_squared_pr": 2.777777777777778e-06,
+      "max_abs_independent_geometric_trace_error": 5.334413416226884e-10,
+      "min_sampled_V0_over_N2w3": 2.866583929345431e-05,
+      "withheld": [
+        {
+          "R": 1.001001001001001,
+          "trace_lhs": 1.1021360493712904e-05,
+          "full_rhs": 1.1021421722706768e-05,
+          "full_residual": -6.122899386344087e-11,
+          "independent_geometry_residual": -1.4349241803784607e-10
+        },
+        {
+          "R": 1.0204081632653061,
+          "trace_lhs": 9.499338300336871e-06,
+          "full_rhs": 9.499389706732527e-06,
+          "full_residual": -5.140639565621004e-11,
+          "independent_geometry_residual": 3.723940109941398e-11
+        },
+        {
+          "R": 1.1111111111111112,
+          "trace_lhs": 5.491487942828919e-06,
+          "full_rhs": 5.4915054714098715e-06,
+          "full_residual": -1.752858095277413e-11,
+          "independent_geometry_residual": 5.1030474979445176e-11
+        },
+        {
+          "R": 1.3333333333333333,
+          "trace_lhs": 2.595496979965719e-06,
+          "full_rhs": 2.595498066107582e-06,
+          "full_residual": -1.0861418631730113e-12,
+          "independent_geometry_residual": 2.8013801648645254e-11
+        },
+        {
+          "R": 2.0,
+          "trace_lhs": 5.642407093920442e-07,
+          "full_rhs": 5.642398202760762e-07,
+          "full_residual": 8.891159681256776e-13,
+          "independent_geometry_residual": -8.539280367104121e-12
+        },
+        {
+          "R": 4.0,
+          "trace_lhs": 1.8480309348726465e-08,
+          "full_rhs": 1.848027071910292e-08,
+          "full_residual": 3.862962354225771e-14,
+          "independent_geometry_residual": -4.782634889484957e-13
+        },
+        {
+          "R": 10.000000000000002,
+          "trace_lhs": 1.084593977306324e-10,
+          "full_rhs": 1.084593317672982e-10,
+          "full_residual": 6.596333420184669e-17,
+          "independent_geometry_residual": 7.193974335214858e-15
+        }
+      ],
+      "initial_mass_slip_bracket": [
+        -6.636023327055707e-05,
+        6.697329205529456e-05
+      ]
+    },
+    {
+      "d": 0.00014470453702860459,
+      "epsilon": 0.006283185307179587,
+      "eta": 3.0517578125e-05,
+      "steps": 1600,
+      "normalized_N0": 3.046623305073845e-05,
+      "mass_slip": 2.220446049250313e-16,
+      "max_abs_full_trace_residual": 2.469148682953217e-10,
+      "throat_full_trace_residual": -2.4691494651218256e-10,
+      "round_trip_proper_time_at_R2_test_mirror": 103155.24171344786,
+      "R2_lapse": 0.49999688514020924,
+      "throat_required_8piG_times_areal_radius_squared_null": -6.103515625e-05,
+      "throat_required_8piG_times_areal_radius_squared_pr": 5.555555555555556e-06,
+      "max_abs_independent_geometric_trace_error": 1.687486360295678e-10,
+      "min_sampled_V0_over_N2w3": 2.681410046190856e-05,
+      "withheld": [
+        {
+          "R": 1.001001001001001,
+          "trace_lhs": 2.2042722672077145e-05,
+          "full_rhs": 2.2042967588718156e-05,
+          "full_residual": -2.4491664101040276e-10,
+          "independent_geometry_residual": 1.5648955070081204e-11
+        },
+        {
+          "R": 1.0204081632653061,
+          "trace_lhs": 1.8998702860845843e-05,
+          "full_rhs": 1.8998908487043058e-05,
+          "full_residual": -2.056261972146816e-10,
+          "independent_geometry_residual": 2.2786311646972856e-11
+        },
+        {
+          "R": 1.1111111111111112,
+          "trace_lhs": 1.098301143568558e-05,
+          "full_rhs": 1.098308155149346e-05,
+          "full_residual": -7.011580787945553e-11,
+          "independent_geometry_residual": -1.2073012561027851e-11
+        },
+        {
+          "R": 1.3333333333333333,
+          "trace_lhs": 5.190986101794514e-06,
+          "full_rhs": 5.19099044642241e-06,
+          "full_residual": -4.344627895738084e-12,
+          "independent_geometry_residual": 1.5447110060208786e-12
+        },
+        {
+          "R": 2.0,
+          "trace_lhs": 1.1284866539887626e-06,
+          "full_rhs": 1.1284830975832454e-06,
+          "full_residual": 3.5564055173097326e-12,
+          "independent_geometry_residual": -2.0834452478171102e-13
+        },
+        {
+          "R": 4.0,
+          "trace_lhs": 3.700557715692026e-08,
+          "full_rhs": 3.700542239091304e-08,
+          "full_residual": 1.547660072245511e-13,
+          "independent_geometry_residual": -1.8998993579946076e-14
+        },
+        {
+          "R": 10.000000000000002,
+          "trace_lhs": 2.1814804648654432e-10,
+          "full_rhs": 2.181477799843791e-10,
+          "full_residual": 2.665021652275056e-16,
+          "independent_geometry_residual": 5.574324020255325e-17
+        }
+      ],
+      "initial_mass_slip_bracket": [
+        -6.909312429836945e-05,
+        6.424311354669143e-05
+      ]
+    }
+  ]
+}

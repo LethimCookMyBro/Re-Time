@@ -1,0 +1,257 @@
+{
+  "definition": "Hypothetical clock offset \u0394 in fixed mirror-exterior AP chiral winding seam; not a calibrated mouth drive. The conformal anomaly is reflection even, and the numbers report only winding flux.",
+  "holdouts": [
+    {
+      "y": 0.8,
+      "d0_over_D": 0.1,
+      "min_delta_over_D_ideal": 0.7582314902378933
+    },
+    {
+      "y": 0.8,
+      "d0_over_D": 1.0,
+      "min_delta_over_D_ideal": 1.2733240929791372
+    },
+    {
+      "y": 1.0,
+      "d0_over_D": 0.1,
+      "min_delta_over_D_ideal": 0.5865300789364432
+    },
+    {
+      "y": 1.0,
+      "d0_over_D": 1.0,
+      "min_delta_over_D_ideal": 1.2758207855067207
+    },
+    {
+      "y": 1.4,
+      "d0_over_D": 0.1,
+      "min_delta_over_D_ideal": 0.0
+    },
+    {
+      "y": 1.4,
+      "d0_over_D": 1.0,
+      "min_delta_over_D_ideal": 1.2261233169966903
+    },
+    {
+      "y": 2.0,
+      "d0_over_D": 0.1,
+      "min_delta_over_D_ideal": 0.0
+    },
+    {
+      "y": 2.0,
+      "d0_over_D": 1.0,
+      "min_delta_over_D_ideal": 0.9999999999999994
+    }
+  ],
+  "necessary_T_over_D_with_NEC_compensator_at_fixed_leading_geometry": [
+    {
+      "delta_over_D": 0.0,
+      "d0_over_D": 0.1,
+      "lower": 1.2550864875411512
+    },
+    {
+      "delta_over_D": 0.5,
+      "d0_over_D": 0.1,
+      "lower": 1.76649930408104
+    },
+    {
+      "delta_over_D": 1.0,
+      "d0_over_D": 0.1,
+      "lower": 2.2732350496749754
+    },
+    {
+      "delta_over_D": 2.0,
+      "d0_over_D": 0.1,
+      "lower": 3.2808780358806686
+    },
+    {
+      "delta_over_D": 0.0,
+      "d0_over_D": 1.0,
+      "lower": 2.6775809346654587
+    },
+    {
+      "delta_over_D": 0.5,
+      "d0_over_D": 1.0,
+      "lower": 3.32933687027362
+    },
+    {
+      "delta_over_D": 1.0,
+      "d0_over_D": 1.0,
+      "lower": 3.9431503703072406
+    },
+    {
+      "delta_over_D": 2.0,
+      "d0_over_D": 1.0,
+      "lower": 5.107243151757945
+    }
+  ],
+  "measured_exterior": [
+    {
+      "m": 3.5,
+      "q": 16,
+      "rows": [
+        {
+          "delta_over_d": 0.0,
+          "chiral_force_plus": 0.001468561546972362,
+          "chiral_force_minus": 0.001468561546972362,
+          "net_local_optical_flux": 0.0,
+          "flux_relative_to_total_winding": 0.0,
+          "uncompensated_winding_over_untwisted": 1.0,
+          "max_nec_compensated_support_over_untwisted": 1.0,
+          "upper_tail_per_chirality": 3.738661985617836e-12
+        },
+        {
+          "delta_over_d": 0.5,
+          "chiral_force_plus": 0.0015865065378095366,
+          "chiral_force_minus": 0.0013634076443040722,
+          "net_local_optical_flux": -0.0002230988935054644,
+          "flux_relative_to_total_winding": -0.07562894366832544,
+          "uncompensated_winding_over_untwisted": 1.0043549717733162,
+          "max_nec_compensated_support_over_untwisted": 0.9283966661900696,
+          "upper_tail_per_chirality": 1.513736831219302e-11
+        },
+        {
+          "delta_over_d": 1.0,
+          "chiral_force_plus": 0.0017194297773192246,
+          "chiral_force_minus": 0.0012692465279346375,
+          "net_local_optical_flux": -0.00045018324938458703,
+          "flux_relative_to_total_winding": -0.1506296444995397,
+          "uncompensated_winding_over_untwisted": 1.0175522814877667,
+          "max_nec_compensated_support_over_untwisted": 0.8642787430675688,
+          "upper_tail_per_chirality": 6.152173456321444e-11
+        },
+        {
+          "delta_over_d": 2.0,
+          "chiral_force_plus": 0.0020415836021449103,
+          "chiral_force_minus": 0.0011081874359412003,
+          "net_local_optical_flux": -0.00093339616620371,
+          "flux_relative_to_total_winding": -0.29633778294274615,
+          "uncompensated_winding_over_untwisted": 1.072400079036452,
+          "max_nec_compensated_support_over_untwisted": 0.7546074171871641,
+          "upper_tail_per_chirality": 1.030034351042089e-09
+        },
+        {
+          "delta_over_d": 4.0,
+          "chiral_force_plus": 0.00303992068985129,
+          "chiral_force_minus": 0.0008665045309411061,
+          "net_local_optical_flux": -0.0021734161589101837,
+          "flux_relative_to_total_winding": -0.5563695798762324,
+          "uncompensated_winding_over_untwisted": 1.3300175361550284,
+          "max_nec_compensated_support_over_untwisted": 0.5900362383364335,
+          "upper_tail_per_chirality": 3.120519867300498e-07
+        }
+      ]
+    },
+    {
+      "m": 8.5,
+      "q": 16,
+      "rows": [
+        {
+          "delta_over_d": 0.0,
+          "chiral_force_plus": 0.0025845061670919075,
+          "chiral_force_minus": 0.0025845061670919075,
+          "net_local_optical_flux": 0.0,
+          "flux_relative_to_total_winding": 0.0,
+          "uncompensated_winding_over_untwisted": 1.0,
+          "max_nec_compensated_support_over_untwisted": 1.0,
+          "upper_tail_per_chirality": 3.738661985617836e-12
+        },
+        {
+          "delta_over_d": 0.5,
+          "chiral_force_plus": 0.002861899717594018,
+          "chiral_force_minus": 0.0023455799018876973,
+          "net_local_optical_flux": -0.0005163198157063205,
+          "flux_relative_to_total_winding": -0.09914965653916631,
+          "uncompensated_winding_over_untwisted": 1.0074419024004853,
+          "max_nec_compensated_support_over_untwisted": 0.9075543837943129,
+          "upper_tail_per_chirality": 1.513736831219302e-11
+        },
+        {
+          "delta_over_d": 1.0,
+          "chiral_force_plus": 0.0031864903988581797,
+          "chiral_force_minus": 0.002138320949204933,
+          "net_local_optical_flux": -0.0010481694496532468,
+          "flux_relative_to_total_winding": -0.19684630705921927,
+          "uncompensated_winding_over_untwisted": 1.030140963845059,
+          "max_nec_compensated_support_over_untwisted": 0.8273615193617343,
+          "upper_tail_per_chirality": 6.152173456321444e-11
+        },
+        {
+          "delta_over_d": 2.0,
+          "chiral_force_plus": 0.004026325096878237,
+          "chiral_force_minus": 0.0017984525714413834,
+          "net_local_optical_flux": -0.0022278725254368534,
+          "flux_relative_to_total_winding": -0.3824819851157629,
+          "uncompensated_winding_over_untwisted": 1.1268647261294165,
+          "max_nec_compensated_support_over_untwisted": 0.6958592687225067,
+          "upper_tail_per_chirality": 1.030034351042089e-09
+        },
+        {
+          "delta_over_d": 4.0,
+          "chiral_force_plus": 0.007125115465669484,
+          "chiral_force_minus": 0.0013232677246170028,
+          "net_local_optical_flux": -0.005801847741052481,
+          "flux_relative_to_total_winding": -0.6867405999911492,
+          "uncompensated_winding_over_untwisted": 1.6344289090616928,
+          "max_nec_compensated_support_over_untwisted": 0.5120002194097865,
+          "upper_tail_per_chirality": 3.120519867300498e-07
+        }
+      ]
+    },
+    {
+      "m": 14.5,
+      "q": 16,
+      "rows": [
+        {
+          "delta_over_d": 0.0,
+          "chiral_force_plus": 0.0031467206380384923,
+          "chiral_force_minus": 0.0031467206380384923,
+          "net_local_optical_flux": 0.0,
+          "flux_relative_to_total_winding": 0.0,
+          "uncompensated_winding_over_untwisted": 1.0,
+          "max_nec_compensated_support_over_untwisted": 1.0,
+          "upper_tail_per_chirality": 3.738661985617836e-12
+        },
+        {
+          "delta_over_d": 0.5,
+          "chiral_force_plus": 0.0035223038568698607,
+          "chiral_force_minus": 0.0028281562819056057,
+          "net_local_optical_flux": -0.000694147574964255,
+          "flux_relative_to_total_winding": -0.10930665806810413,
+          "uncompensated_winding_over_untwisted": 1.0090600452434864,
+          "max_nec_compensated_support_over_untwisted": 0.8987630639078709,
+          "upper_tail_per_chirality": 1.513736831219302e-11
+        },
+        {
+          "delta_over_d": 1.0,
+          "chiral_force_plus": 0.0039693737787303155,
+          "chiral_force_minus": 0.0025556259814240516,
+          "net_local_optical_flux": -0.001413747797306264,
+          "flux_relative_to_total_winding": -0.2166663370532933,
+          "uncompensated_winding_over_untwisted": 1.0367936195667062,
+          "max_nec_compensated_support_over_untwisted": 0.8121553437349623,
+          "upper_tail_per_chirality": 6.152173456321444e-11
+        },
+        {
+          "delta_over_d": 2.0,
+          "chiral_force_plus": 0.00516246382940078,
+          "chiral_force_minus": 0.0021166805872793316,
+          "net_local_optical_flux": -0.003045783242121448,
+          "flux_relative_to_total_winding": -0.4184259945635995,
+          "uncompensated_winding_over_untwisted": 1.1566238719585806,
+          "max_nec_compensated_support_over_untwisted": 0.6726623779983101,
+          "upper_tail_per_chirality": 1.030034351042089e-09
+        },
+        {
+          "delta_over_d": 4.0,
+          "chiral_force_plus": 0.00998208851751262,
+          "chiral_force_minus": 0.0015205536383399697,
+          "net_local_optical_flux": -0.00846153487917265,
+          "flux_relative_to_total_winding": -0.7356166317724999,
+          "uncompensated_winding_over_untwisted": 1.8277189936731657,
+          "max_nec_compensated_support_over_untwisted": 0.48321850372068825,
+          "upper_tail_per_chirality": 3.120519867300498e-07
+        }
+      ]
+    }
+  ]
+}

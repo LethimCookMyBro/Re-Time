@@ -1,0 +1,1215 @@
+{
+  "runs": [
+    {
+      "case": "shot",
+      "jets": [
+        0.9999445200602446,
+        3.0517578125e-05,
+        0.999644939146726,
+        3.0501830205715e-05
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 13,
+      "qmax": 16.0,
+      "cells": 2048,
+      "quadrature_order": 12,
+      "local_addback": [
+        8.250320183540076e-08,
+        6.522883159618158e-08
+      ],
+      "partial_remainder": [
+        -5.455321552679873e-08,
+        -5.1221211256196196e-08
+      ],
+      "finite_cutoff": {
+        "rho": -3.51650235577359e-05,
+        "pr": 3.5192973544044505e-05,
+        "pt": 3.5179031178075885e-05,
+        "radial_null": 2.7949986308602026e-08,
+        "angular_null": 1.400762033998538e-08,
+        "trace": 0.0001407160594579322
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -2.16336466394818e-11,
+          2.632779080602387e-13
+        ],
+        [
+          -2.209385948513653e-11,
+          2.6697337723502117e-13
+        ]
+      ],
+      "estimate": {
+        "rho": -3.516503981377114e-05,
+        "pr": 3.5192968429711014e-05,
+        "pt": 3.517902560722502e-05,
+        "radial_null": 2.7928615939870605e-08,
+        "angular_null": 1.3985793453877478e-08,
+        "trace": 0.0001407160594579322
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": -1.9185371214300276e-05,
+        "epsilon": 0.0031415926535897933,
+        "eta": 3.0517578125e-05,
+        "normalized_N0": 3.0470470754921493e-05,
+        "mass_slip": 0.0
+      },
+      "geometry_required_8piGa2": {
+        "rho": -6.381293402777777e-05,
+        "pr": 2.777777777777778e-06,
+        "pt": -2.7740139408187324e-05,
+        "radial_null": -6.103515625e-05
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7765202536838255e-06,
+        "pr": 2.7787254088101976e-06,
+        "pt": 2.7776245276728267e-06,
+        "radial_null": 2.2051551263718505e-09
+      },
+      "local_flare_from_source": -1.1025775631859252e-09,
+      "relative_null_mismatch": 1.0000361292615905,
+      "log_length_change_needed_if_gravity_frozen": 20004.601202775026,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "13",
+        "--qmax",
+        "16",
+        "--cells",
+        "2048",
+        "--order",
+        "12"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        0.9999445200602446,
+        3.0517578125e-05,
+        0.999644939146726,
+        3.0501830205715e-05
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 26,
+      "qmax": 32.0,
+      "cells": 8192,
+      "quadrature_order": 16,
+      "local_addback": [
+        8.250320183540076e-08,
+        6.522883159618158e-08
+      ],
+      "partial_remainder": [
+        -5.4569362306651444e-08,
+        -5.123780255228705e-08
+      ],
+      "finite_cutoff": {
+        "rho": -3.516503589007891e-05,
+        "pr": 3.519296972960766e-05,
+        "pt": 3.5179026919122804e-05,
+        "radial_null": 2.7933839528749315e-08,
+        "angular_null": 1.3991029043894526e-08,
+        "trace": 0.0001407160594579322
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -5.4851439494180026e-12,
+          1.637570458690434e-14
+        ],
+        [
+          -5.619030223297819e-12,
+          1.6567436111160463e-14
+        ]
+      ],
+      "estimate": {
+        "rho": -3.5165040058502366e-05,
+        "pr": 3.519296842926287e-05,
+        "pt": 3.5179025485083475e-05,
+        "radial_null": 2.7928370760504484e-08,
+        "angular_null": 1.398542658110734e-08,
+        "trace": 0.0001407160594579322
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": -1.9185371214300276e-05,
+        "epsilon": 0.0031415926535897933,
+        "eta": 3.0517578125e-05,
+        "normalized_N0": 3.0470470754921493e-05,
+        "mass_slip": 0.0
+      },
+      "geometry_required_8piGa2": {
+        "rho": -6.381293402777777e-05,
+        "pr": 2.777777777777778e-06,
+        "pt": -2.7740139408187324e-05,
+        "radial_null": -6.103515625e-05
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7765202730070284e-06,
+        "pr": 2.7787254087748137e-06,
+        "pt": 2.7776245180289165e-06,
+        "radial_null": 2.2051357677850432e-09
+      },
+      "local_flare_from_source": -1.1025678838925216e-09,
+      "relative_null_mismatch": 1.0000361289444193,
+      "log_length_change_needed_if_gravity_frozen": 20004.601196430373,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "26",
+        "--qmax",
+        "32",
+        "--cells",
+        "8192",
+        "--order",
+        "16"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        0.9999445200602446,
+        3.0517578125e-05,
+        0.999644939146726,
+        3.0501830205715e-05
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 40,
+      "qmax": 48.0,
+      "cells": 16384,
+      "quadrature_order": 16,
+      "local_addback": [
+        8.250320183540076e-08,
+        6.522883159618158e-08
+      ],
+      "partial_remainder": [
+        -5.457260053851211e-08,
+        -5.12410345163964e-08
+      ],
+      "finite_cutoff": {
+        "rho": -3.5165038315618934e-05,
+        "pr": 3.519296891691582e-05,
+        "pt": 3.517902611269872e-05,
+        "radial_null": 2.793060129688865e-08,
+        "angular_null": 1.3987797079785174e-08,
+        "trace": 0.0001407160594579322
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -2.2007663958572477e-12,
+          2.5273792173536207e-15
+        ],
+        [
+          -2.3241308728312704e-12,
+          2.3345809966088337e-15
+        ]
+      ],
+      "estimate": {
+        "rho": -3.516504002607683e-05,
+        "pr": 3.519296842913471e-05,
+        "pt": 3.5179025501360324e-05,
+        "radial_null": 2.792840305787201e-08,
+        "angular_null": 1.398547528349334e-08,
+        "trace": 0.0001407160594579322
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": -1.9185371214300276e-05,
+        "epsilon": 0.0031415926535897933,
+        "eta": 3.0517578125e-05,
+        "normalized_N0": 3.0470470754921493e-05,
+        "mass_slip": 0.0
+      },
+      "geometry_required_8piGa2": {
+        "rho": -6.381293402777777e-05,
+        "pr": 2.777777777777778e-06,
+        "pt": -2.7740139408187324e-05,
+        "radial_null": -6.103515625e-05
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.776520270446811e-06,
+        "pr": 2.778725408764694e-06,
+        "pt": 2.777624519314085e-06,
+        "radial_null": 2.2051383178829686e-09
+      },
+      "local_flare_from_source": -1.1025691589414843e-09,
+      "relative_null_mismatch": 1.0000361289862,
+      "log_length_change_needed_if_gravity_frozen": 20004.60119726615,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "40",
+        "--qmax",
+        "48",
+        "--cells",
+        "16384",
+        "--order",
+        "16"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        0.9999445200602446,
+        3.0517578125e-05,
+        0.999644939146726,
+        3.0501830205715e-05
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 56,
+      "qmax": 64.0,
+      "cells": 16384,
+      "quadrature_order": 20,
+      "local_addback": [
+        8.250320183540076e-08,
+        6.522883159618158e-08
+      ],
+      "partial_remainder": [
+        -5.457387985831598e-08,
+        -5.124234502651946e-08
+      ],
+      "finite_cutoff": {
+        "rho": -3.516503929070394e-05,
+        "pr": 3.519296861268103e-05,
+        "pt": 3.51790257772736e-05,
+        "radial_null": 2.7929321977084776e-08,
+        "angular_null": 1.3986486569662115e-08,
+        "trace": 0.0001407160594579322
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -1.0130018548287113e-12,
+          4.3249342492458433e-16
+        ],
+        [
+          -1.1515755275399868e-12,
+          2.5398977408613945e-16
+        ]
+      ],
+      "estimate": {
+        "rho": -3.5165040119507054e-05,
+        "pr": 3.5192968428914776e-05,
+        "pt": 3.5179025454755176e-05,
+        "radial_null": 2.7928309407723372e-08,
+        "angular_null": 1.3985335248124349e-08,
+        "trace": 0.0001407160594579322
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": -1.9185371214300276e-05,
+        "epsilon": 0.0031415926535897933,
+        "eta": 3.0517578125e-05,
+        "normalized_N0": 3.0470470754921493e-05,
+        "mass_slip": 0.0
+      },
+      "geometry_required_8piGa2": {
+        "rho": -6.381293402777777e-05,
+        "pr": 2.777777777777778e-06,
+        "pt": -2.7740139408187324e-05,
+        "radial_null": -6.103515625e-05
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7765202778237656e-06,
+        "pr": 2.778725408747329e-06,
+        "pt": 2.77762451563429e-06,
+        "radial_null": 2.2051309235636154e-09
+      },
+      "local_flare_from_source": -1.1025654617818077e-09,
+      "relative_null_mismatch": 1.0000361288650517,
+      "log_length_change_needed_if_gravity_frozen": 20004.60119484271,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "56",
+        "--qmax",
+        "64",
+        "--cells",
+        "16384",
+        "--order",
+        "20"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        0.9997614135745913,
+        0.0001220703125,
+        0.9985469147934539,
+        0.00012182856260307394
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 36,
+      "qmax": 48.0,
+      "cells": 8192,
+      "quadrature_order": 16,
+      "local_addback": [
+        3.2981622558024615e-07,
+        2.4972882056166607e-07
+      ],
+      "partial_remainder": [
+        -2.1814545281952804e-07,
+        -1.9763515642153957e-07
+      ],
+      "finite_cutoff": {
+        "rho": -3.5118610723418355e-05,
+        "pr": 3.5230281496179075e-05,
+        "pt": 3.5170704387558485e-05,
+        "radial_null": 1.1167077276071811e-07,
+        "angular_null": 5.20936641401265e-08,
+        "trace": 0.00014069030099471438
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -1.3834841357369928e-11,
+          2.278669949129743e-14
+        ],
+        [
+          -1.214285568876382e-11,
+          2.5125925119027903e-14
+        ]
+      ],
+      "estimate": {
+        "rho": -3.51186202352969e-05,
+        "pr": 3.5230277196002954e-05,
+        "pt": 3.517070178170726e-05,
+        "radial_null": 1.1165696070606023e-07,
+        "angular_null": 5.2081546410362856e-08,
+        "trace": 0.00014069030099471438
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": -0.0005680453639517304,
+        "epsilon": 0.0031415926535897933,
+        "eta": 0.0001220703125,
+        "normalized_N0": 0.0001214943583228547,
+        "mass_slip": -9.992007221626409e-16
+      },
+      "geometry_required_8piGa2": {
+        "rho": -0.00024691840277777776,
+        "pr": 2.777777777777778e-06,
+        "pt": -0.00011929389068652663,
+        "radial_null": -0.000244140625
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7728551106757766e-06,
+        "pr": 2.7816711909221507e-06,
+        "pt": 2.7769673047531146e-06,
+        "radial_null": 8.81608024637435e-09
+      },
+      "local_flare_from_source": -4.408040123187175e-09,
+      "relative_null_mismatch": 1.0000361106646891,
+      "log_length_change_needed_if_gravity_frozen": 20016.206194782848,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "36",
+        "--qmax",
+        "48",
+        "--cells",
+        "8192",
+        "--order",
+        "16",
+        "--eta",
+        "0.0001220703125"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        0.9999902966817235,
+        7.62939453125e-06,
+        0.9999195604601069,
+        7.628251297903322e-06
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 36,
+      "qmax": 48.0,
+      "cells": 8192,
+      "quadrature_order": 16,
+      "local_addback": [
+        2.062887265664335e-08,
+        1.9043005239196832e-08
+      ],
+      "partial_remainder": [
+        -1.3644939250547589e-08,
+        -1.4594711607312619e-08
+      ],
+      "finite_cutoff": {
+        "rho": -3.51766550529353e-05,
+        "pr": 3.51836389863414e-05,
+        "pt": 3.5181103346567185e-05,
+        "radial_null": 6.983933406095762e-09,
+        "angular_null": 4.448293631884213e-09,
+        "trace": 0.00014072250073241105
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -8.049651819431428e-13,
+          1.793510750638478e-15
+        ],
+        [
+          -1.0784754668209822e-12,
+          2.3979635323542857e-15
+        ]
+      ],
+      "estimate": {
+        "rho": -3.517665579176696e-05,
+        "pr": 3.518363892200139e-05,
+        "pt": 3.518110300932134e-05,
+        "radial_null": 6.983130234424569e-09,
+        "angular_null": 4.447217554380925e-09,
+        "trace": 0.00014072250073241105
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": 0.00011811473076330414,
+        "epsilon": 0.0031415926535897933,
+        "eta": 7.62939453125e-06,
+        "normalized_N0": 7.624994289249264e-06,
+        "mass_slip": -1.1102230246251565e-16
+      },
+      "geometry_required_8piGa2": {
+        "rho": -1.8036566840277778e-05,
+        "pr": 2.777777777777778e-06,
+        "pt": -4.851701523071582e-06,
+        "radial_null": -1.52587890625e-05
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7774374145442295e-06,
+        "pr": 2.77798878040739e-06,
+        "pt": 2.777788552767808e-06,
+        "radial_null": 5.513658631604552e-10
+      },
+      "local_flare_from_source": -2.756829315802276e-10,
+      "relative_null_mismatch": 1.000036134313208,
+      "log_length_change_needed_if_gravity_frozen": 20001.70149773424,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "36",
+        "--qmax",
+        "48",
+        "--cells",
+        "8192",
+        "--order",
+        "16",
+        "--eta",
+        "7.62939453125e-06"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        0.9999979261186391,
+        3.814697265625e-06,
+        0.999965335160761,
+        3.814358473877729e-06
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 36,
+      "qmax": 48.0,
+      "cells": 8192,
+      "quadrature_order": 16,
+      "local_addback": [
+        1.0314692359393758e-08,
+        1.1343001394281541e-08
+      ],
+      "partial_remainder": [
+        -6.8226583842716284e-09,
+        -8.485453682618927e-09
+      ],
+      "finite_cutoff": {
+        "rho": -3.517859180331578e-05,
+        "pr": 3.51820838372909e-05,
+        "pt": 3.5181449351027444e-05,
+        "radial_null": 3.4920339751221295e-09,
+        "angular_null": 2.8575477116626143e-09,
+        "trace": 0.00014072357434266155
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -3.7185678091328685e-13,
+          1.0924311153838087e-15
+        ],
+        [
+          -7.11099529287011e-13,
+          1.6385190358929912e-15
+        ]
+      ],
+      "estimate": {
+        "rho": -3.517859225073737e-05,
+        "pr": 3.518208391394815e-05,
+        "pt": 3.5181449088988023e-05,
+        "radial_null": 3.4916632107723315e-09,
+        "angular_null": 2.856838250652363e-09,
+        "trace": 0.00014072357434266155
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": 0.00014100141552624758,
+        "epsilon": 0.0031415926535897933,
+        "eta": 3.814697265625e-06,
+        "normalized_N0": 3.8131834309861937e-06,
+        "mass_slip": -4.440892098500626e-16
+      },
+      "geometry_required_8piGa2": {
+        "rho": -1.0407172309027778e-05,
+        "pr": 2.777777777777778e-06,
+        "pt": -1.0369618730172825e-06,
+        "radial_null": -7.62939453125e-06
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7775903112160446e-06,
+        "pr": 2.777866001892782e-06,
+        "pt": 2.7778158781230194e-06,
+        "radial_null": 2.756906767372832e-10
+      },
+      "local_flare_from_source": -1.378453383686416e-10,
+      "relative_null_mismatch": 1.0000361353283813,
+      "log_length_change_needed_if_gravity_frozen": 20001.21827653526,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "36",
+        "--qmax",
+        "48",
+        "--cells",
+        "8192",
+        "--order",
+        "16",
+        "--eta",
+        "3.814697265625e-06"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        1.0000036481963264,
+        9.5367431640625e-07,
+        0.9999996670266178,
+        9.536332737406194e-07
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 32,
+      "qmax": 48.0,
+      "cells": 8192,
+      "quadrature_order": 16,
+      "local_addback": [
+        2.578721091669363e-09,
+        5.567554827003765e-09
+      ],
+      "partial_remainder": [
+        -1.7059324515543177e-09,
+        -3.903418657586836e-09
+      ],
+      "finite_cutoff": {
+        "rho": -3.518004462536625e-05,
+        "pr": 3.518091741400636e-05,
+        "pt": 3.518170876153566e-05,
+        "radial_null": 8.727886401150453e-10,
+        "angular_null": 1.6641361694169296e-09,
+        "trace": 0.00014072437956244392
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -1.8044074807505382e-13,
+          7.071170733256767e-16
+        ],
+        [
+          -7.243799157253501e-13,
+          1.4385019554311914e-15
+        ]
+      ],
+      "estimate": {
+        "rho": -3.518004503177036e-05,
+        "pr": 3.518091764067684e-05,
+        "pt": 3.518170844499836e-05,
+        "radial_null": 8.726089064840435e-10,
+        "angular_null": 1.6634132280031596e-09,
+        "trace": 0.00014072437956244392
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": 0.00015816705567435214,
+        "epsilon": 0.0031415926535897933,
+        "eta": 9.5367431640625e-07,
+        "normalized_N0": 9.534259021076379e-07,
+        "mass_slip": 0.0
+      },
+      "geometry_required_8piGa2": {
+        "rho": -4.685126410590278e-06,
+        "pr": 2.777777777777778e-06,
+        "pt": 1.824092864995287e-06,
+        "radial_null": -1.9073486328125e-06
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7777050182086605e-06,
+        "pr": 2.7777739166462914e-06,
+        "pt": 2.7778363560527876e-06,
+        "radial_null": 6.889843763091751e-11
+      },
+      "local_flare_from_source": -3.4449218815458755e-11,
+      "relative_null_mismatch": 1.0000361226240686,
+      "log_length_change_needed_if_gravity_frozen": 20000.855601984334,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "32",
+        "--qmax",
+        "48",
+        "--cells",
+        "8192",
+        "--order",
+        "16",
+        "--eta",
+        "9.5367431640625e-07"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        1.0000050787157482,
+        2.384185791015625e-07,
+        1.0000082501056324,
+        2.3841104690960966e-07
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 32,
+      "qmax": 48.0,
+      "cells": 8192,
+      "quadrature_order": 16,
+      "local_addback": [
+        6.446832664112089e-10,
+        4.123633736854546e-09
+      ],
+      "partial_remainder": [
+        -4.2644632194426394e-10,
+        -2.7574467319418685e-09
+      ],
+      "finite_cutoff": {
+        "rho": -3.518040756451374e-05,
+        "pr": 3.5180625801458206e-05,
+        "pt": 3.5181773751518655e-05,
+        "radial_null": 2.182369444669449e-10,
+        "angular_null": 1.3661870049126774e-09,
+        "trace": 0.00014072458086900925
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -5.1895579838637384e-14,
+          4.362612300200846e-16
+        ],
+        [
+          -6.163583949158386e-13,
+          1.1139915260634205e-15
+        ]
+      ],
+      "estimate": {
+        "rho": -3.518040788500077e-05,
+        "pr": 3.518062607048592e-05,
+        "pt": 3.518177345676128e-05,
+        "radial_null": 2.181854851483363e-10,
+        "angular_null": 1.3655717605092877e-09,
+        "trace": 0.00014072458086900925
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": 0.00016245854962103085,
+        "epsilon": 0.0031415926535897933,
+        "eta": 2.384185791015625e-07,
+        "normalized_N0": 2.383618910988919e-07,
+        "mass_slip": 4.440892098500626e-16
+      },
+      "geometry_required_8piGa2": {
+        "rho": -3.254614935980903e-06,
+        "pr": 2.777777777777778e-06,
+        "pt": 2.5393565494984294e-06,
+        "radial_null": -4.76837158203125e-07
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.777733667951379e-06,
+        "pr": 2.7777508951867748e-06,
+        "pt": 2.7778414891758393e-06,
+        "radial_null": 1.7227235395790696e-11
+      },
+      "local_flare_from_source": -8.613617697895348e-12,
+      "relative_null_mismatch": 1.0000361281311647,
+      "log_length_change_needed_if_gravity_frozen": 20000.765109087813,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "32",
+        "--qmax",
+        "48",
+        "--cells",
+        "8192",
+        "--order",
+        "16",
+        "--eta",
+        "2.384185791015625e-07"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        1.0000055257530676,
+        1.4901161193847656e-08,
+        1.0000109323270574,
+        1.4900743722467613e-08
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 32,
+      "qmax": 48.0,
+      "cells": 8192,
+      "quadrature_order": 16,
+      "local_addback": [
+        4.0292755571912305e-11,
+        3.6724035457779533e-09
+      ],
+      "partial_remainder": [
+        -2.7075896260562637e-11,
+        -2.4000343297761245e-09
+      ],
+      "finite_cutoff": {
+        "rho": -3.5180521455538145e-05,
+        "pr": 3.518053467239745e-05,
+        "pt": 3.518179382475415e-05,
+        "radial_null": 1.3216859311349668e-11,
+        "angular_null": 1.2723692160018288e-09,
+        "trace": 0.0001407246437774439
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          -1.1725708984877015e-14,
+          3.5161820964469617e-16
+        ],
+        [
+          -5.826022498846286e-13,
+          1.0125811105507428e-15
+        ]
+      ],
+      "estimate": {
+        "rho": -3.51805217491765e-05,
+        "pr": 3.518053495466172e-05,
+        "pt": 3.518179353680284e-05,
+        "radial_null": 1.3205485220574436e-11,
+        "angular_null": 1.2717876263330548e-09,
+        "trace": 0.0001407246437774439
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": 0.00016379964821129248,
+        "epsilon": 0.0031415926535897933,
+        "eta": 1.4901161193847656e-08,
+        "normalized_N0": 1.4897176350403775e-08,
+        "mass_slip": -1.1102230246251565e-16
+      },
+      "geometry_required_8piGa2": {
+        "rho": -2.8075801001654732e-06,
+        "pr": 2.777777777777778e-06,
+        "pt": 2.7628764509750503e-06,
+        "radial_null": -2.9802322387695312e-08
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7777426583063384e-06,
+        "pr": 2.777743700969659e-06,
+        "pt": 2.7778430746323716e-06,
+        "radial_null": 1.0426633204120155e-12
+      },
+      "local_flare_from_source": -5.213316602060077e-13,
+      "relative_null_mismatch": 1.0000349859754836,
+      "log_length_change_needed_if_gravity_frozen": 20000.713963009974,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "32",
+        "--qmax",
+        "48",
+        "--cells",
+        "8192",
+        "--order",
+        "16",
+        "--eta",
+        "1.4901161193847656e-08"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        1.0000055536929,
+        9.313225746154785e-10,
+        1.0000110999660423,
+        9.312966908205283e-10
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 26,
+      "qmax": 32.0,
+      "cells": 4096,
+      "quadrature_order": 14,
+      "local_addback": [
+        2.51829478945861e-12,
+        3.6442015803262556e-09
+      ],
+      "partial_remainder": [
+        -5.925906567649501e-12,
+        -2.3831581589720026e-09
+      ],
+      "finite_cutoff": {
+        "rho": -3.518053225749804e-05,
+        "pr": 3.518052884988626e-05,
+        "pt": 3.518179330091939e-05,
+        "radial_null": -3.407611778190891e-12,
+        "angular_null": 1.261043421354253e-09,
+        "trace": 0.00014072464770922306
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          2.458322362160082e-13,
+          2.0517984722968685e-15
+        ],
+        [
+          -4.514841063023689e-13,
+          4.0997046001493194e-15
+        ]
+      ],
+      "estimate": {
+        "rho": -3.5180532419219225e-05,
+        "pr": 3.518052925949148e-05,
+        "pt": 3.518179301525618e-05,
+        "radial_null": -3.1597277435025858e-12,
+        "angular_null": 1.2605960369525507e-09,
+        "trace": 0.00014072464770922306
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": 0.00016388346669050246,
+        "epsilon": 0.0031415926535897933,
+        "eta": 9.313225746154785e-10,
+        "normalized_N0": 9.310316770390771e-10,
+        "mass_slip": 4.440892098500626e-16
+      },
+      "geometry_required_8piGa2": {
+        "rho": -2.779640422927009e-06,
+        "pr": 2.777777777777778e-06,
+        "pt": 2.7768464448034613e-06,
+        "radial_null": -1.862645149230957e-09
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.777743500779143e-06,
+        "pr": 2.777743251297041e-06,
+        "pt": 2.7778430334526976e-06,
+        "radial_null": -2.4948210274813816e-13
+      },
+      "local_flare_from_source": 1.2474105137406908e-13,
+      "relative_null_mismatch": 0.9998660603159699,
+      "log_length_change_needed_if_gravity_frozen": 19997.333692621993,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "26",
+        "--qmax",
+        "32",
+        "--cells",
+        "4096",
+        "--order",
+        "14",
+        "--eta",
+        "9.313225746154785e-10"
+      ]
+    },
+    {
+      "case": "shot",
+      "jets": [
+        1.0000055536929,
+        9.313225746154785e-10,
+        1.0000110999660423,
+        9.312966908205283e-10
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 40,
+      "qmax": 48.0,
+      "cells": 16384,
+      "quadrature_order": 18,
+      "local_addback": [
+        2.51829478945861e-12,
+        3.6442015803262556e-09
+      ],
+      "partial_remainder": [
+        -1.6520866653247747e-12,
+        -2.377223871803937e-09
+      ],
+      "finite_cutoff": {
+        "rho": -3.5180528221899474e-05,
+        "pr": 3.51805290881076e-05,
+        "pt": 3.5181795199608e-05,
+        "radial_null": 8.662081241338352e-13,
+        "angular_null": 1.2669777085223188e-09,
+        "trace": 0.00014072464770922306
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          1.2424234340747076e-13,
+          4.0726612853485226e-16
+        ],
+        [
+          -1.5855327566291358e-13,
+          7.898054207329884e-16
+        ]
+      ],
+      "estimate": {
+        "rho": -3.518052826961881e-05,
+        "pr": 3.518052926047654e-05,
+        "pt": 3.518179508956386e-05,
+        "radial_null": 9.908577336698407e-13,
+        "angular_null": 1.2668199450520766e-09,
+        "trace": 0.00014072464770922306
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "metric": {
+        "d": 0.00016388346669050246,
+        "epsilon": 0.0031415926535897933,
+        "eta": 9.313225746154785e-10,
+        "normalized_N0": 9.310316770390771e-10,
+        "mass_slip": 4.440892098500626e-16
+      },
+      "geometry_required_8piGa2": {
+        "rho": -2.779640422927009e-06,
+        "pr": 2.777777777777778e-06,
+        "pt": 2.7768464448034613e-06,
+        "radial_null": -1.862645149230957e-09
+      },
+      "computed_source_8piGa2": {
+        "rho": -2.7777431731398273e-06,
+        "pr": 2.777743251374818e-06,
+        "pt": 2.777843197233468e-06,
+        "radial_null": 7.82349907926503e-14
+      },
+      "local_flare_from_source": -3.911749539632515e-14,
+      "relative_null_mismatch": 1.0000420020908571,
+      "log_length_change_needed_if_gravity_frozen": 20000.852530316894,
+      "command_arguments": [
+        "--case",
+        "shot",
+        "--count",
+        "40",
+        "--qmax",
+        "48",
+        "--cells",
+        "16384",
+        "--order",
+        "18",
+        "--eta",
+        "9.313225746154785e-10"
+      ]
+    },
+    {
+      "case": "bridge",
+      "jets": [
+        0.75,
+        1.25,
+        -9.9375,
+        -9.6875
+      ],
+      "subtraction_length_over_a": 0.4204482076268573,
+      "l_count": 26,
+      "qmax": 32.0,
+      "cells": 2048,
+      "quadrature_order": 14,
+      "local_addback": [
+        -0.000662725909470515,
+        -0.000654157227215647
+      ],
+      "partial_remainder": [
+        8.960543410205441e-05,
+        0.0002907657642088401
+      ],
+      "finite_cutoff": {
+        "rho": -0.0008065153298956915,
+        "pr": 0.00023339485452723093,
+        "pt": 0.0004431238668888847,
+        "radial_null": -0.0005731204753684606,
+        "angular_null": -0.00036339146300680685,
+        "trace": 0.001926157918200692
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          4.13213750308478e-08,
+          -1.7384976884733763e-10
+        ],
+        [
+          1.035761837970314e-07,
+          -2.9870364067236946e-10
+        ]
+      ],
+      "estimate": {
+        "rho": -0.0008064534042742979,
+        "pr": 0.00023337407643109925,
+        "pt": 0.0004431652187476474,
+        "radial_null": -0.0005730793278431987,
+        "angular_null": -0.0003632881855266505,
+        "trace": 0.001926157918200692
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "command_arguments": [
+        "--case",
+        "bridge",
+        "--count",
+        "26",
+        "--qmax",
+        "32",
+        "--cells",
+        "2048",
+        "--order",
+        "14"
+      ]
+    },
+    {
+      "case": "bridge",
+      "jets": [
+        0.75,
+        1.25,
+        -9.9375,
+        -9.6875
+      ],
+      "subtraction_length_over_a": 0.4204482076268573,
+      "l_count": 48,
+      "qmax": 64.0,
+      "cells": 8192,
+      "quadrature_order": 18,
+      "local_addback": [
+        -0.000662725909470515,
+        -0.000654157227215647
+      ],
+      "partial_remainder": [
+        8.963476013575862e-05,
+        0.0002908385517521134
+      ],
+      "finite_cutoff": {
+        "rho": -0.0008064716046156288,
+        "pr": 0.0002333804552808724,
+        "pt": 0.0004431529291520953,
+        "radial_null": -0.0005730911493347564,
+        "angular_null": -0.00036331867546353353,
+        "trace": 0.001926157918200692
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          1.1831432729566723e-08,
+          -1.046047897862923e-11
+        ],
+        [
+          3.050866693959991e-08,
+          -1.9401001810270932e-11
+        ]
+      ],
+      "estimate": {
+        "rho": -0.0008064534047395974,
+        "pr": 0.00023337407637709156,
+        "pt": 0.00044316521854200164,
+        "radial_null": -0.0005730793283625058,
+        "angular_null": -0.0003632881861975957,
+        "trace": 0.001926157918200692
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "command_arguments": [
+        "--case",
+        "bridge",
+        "--count",
+        "48",
+        "--qmax",
+        "64",
+        "--cells",
+        "8192",
+        "--order",
+        "18"
+      ]
+    },
+    {
+      "case": "optical-ern",
+      "jets": [
+        0.0,
+        0.5,
+        0.0,
+        -0.5
+      ],
+      "subtraction_length_over_a": 1.0,
+      "l_count": 48,
+      "qmax": 64.0,
+      "cells": 8192,
+      "quadrature_order": 18,
+      "local_addback": [
+        -0.00020187980664339446,
+        -0.0005310852415153385
+      ],
+      "partial_remainder": [
+        8.963476013575862e-05,
+        0.0002908385517521134
+      ],
+      "finite_cutoff": {
+        "rho": -0.00018776319386880968,
+        "pr": 7.551814736117383e-05,
+        "pt": -5.248349589441538e-05,
+        "radial_null": -0.00011224504650763584,
+        "angular_null": -0.00024024668976322506,
+        "trace": 0.00015831434944115277
+      },
+      "added_complement_kminus5_kminus7": [
+        [
+          1.1831432729566723e-08,
+          -1.046047897862923e-11
+        ],
+        [
+          3.050866693959991e-08,
+          -1.9401001810270932e-11
+        ]
+      ],
+      "estimate": {
+        "rho": -0.00018774499399277814,
+        "pr": 7.551176845739288e-05,
+        "pt": -5.247120650450914e-05,
+        "radial_null": -0.00011223322553538526,
+        "angular_null": -0.00024021620049728728,
+        "trace": 0.00015831434944115277
+      },
+      "convention": "Unit throat radius and local proper clock; a^4 <T>/hbar per scalar, zero extra finite curvature tensors; log(2 sigma/ell^2). UV completion by two leading powers, not a certified infinite sum.",
+      "command_arguments": [
+        "--case",
+        "optical-ern",
+        "--count",
+        "48",
+        "--qmax",
+        "64",
+        "--cells",
+        "8192",
+        "--order",
+        "18"
+      ]
+    }
+  ],
+  "bridge_independent_conformal_check": {
+    "rho": -0.0008067927388716006,
+    "pr": 0.00023361390386859323,
+    "pt": 0.0004431424804503495,
+    "radial_null": -0.0005731788350030073,
+    "angular_null": -0.0003636502584212511
+  },
+  "bridge_direct_minus_conformal": {
+    "rho": 3.393341320032323e-07,
+    "pr": -2.398274915016668e-07,
+    "pt": 2.2738091652162867e-08,
+    "radial_null": 9.950664050151128e-08,
+    "angular_null": 3.6207222365539516e-07
+  },
+  "bridge_single_component_half_stroke_in_a4_over_hbar": 4.2646567881484895e-06,
+  "status": "Numerical exclusions of the sampled static scalar shoots in the fixed scheme. No interval enclosure of the infinite mode sum or physical traversal test."
+}

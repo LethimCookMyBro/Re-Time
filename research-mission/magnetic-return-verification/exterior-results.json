@@ -1,0 +1,3676 @@
+{
+  "model": "Massless charged Weyl pair; static flat opposite point-monopole Maxwell exterior, d=1. Local frozen chiral ports (not RN matched), symmetric absorbing layer to approximate exterior. No true-loop holonomy fixed.",
+  "definitions": "Real returned=unit source to receiving LLL flux in the leading finite-domain model; far absorption is numerical, not for unconverged fringe. Force ratios conditional on AP closure of these chiral modes alone.",
+  "controls": [
+    {
+      "E": [
+        0.25,
+        0.0
+      ],
+      "cayley_residual": 2.7880541330005276e-15,
+      "continuum_error": 4.949825892667475e-09
+    },
+    {
+      "E": [
+        0.9,
+        0.0
+      ],
+      "cayley_residual": 1.1080698796311317e-14,
+      "continuum_error": 2.3093871800642401e-07
+    },
+    {
+      "E": [
+        0.0,
+        0.33
+      ],
+      "cayley_residual": 8.326672684688674e-15,
+      "continuum_error": 1.031572960386029e-08
+    },
+    {
+      "E": [
+        0.0,
+        0.8
+      ],
+      "cayley_residual": 1.1102230246251565e-16,
+      "continuum_error": 1.2771844881687144e-07
+    }
+  ],
+  "grid": [
+    {
+      "q": 16,
+      "m": 8.5,
+      "n": 48,
+      "nx": 192,
+      "b": 4.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        48,
+        192
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            0.9999999999997029,
+            0.0
+          ],
+          "returned": 0.9999999999994058,
+          "left_flux": 1.0000000000000018,
+          "right_flux": 0.9999999999994078,
+          "far_absorption": 5.917781059431384e-13,
+          "bulk_dwell": 2.0661998094437384,
+          "flux_error": 2.1912122313203946e-15,
+          "linear_residual": 7.580741590018647e-16,
+          "threshold": 223.71057877873707,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.3322676295501878e-15,
+          "boundary_evanescent_norm": [
+            5.841361011804658e-05,
+            5.841361011826862e-05
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.9523415233547579,
+            0.30503380614887854
+          ],
+          "returned": 0.9999999999993323,
+          "left_flux": 1.0000000000000022,
+          "right_flux": 0.9999999999993344,
+          "far_absorption": 6.704438594434482e-13,
+          "bulk_dwell": 2.067078797002198,
+          "flux_error": -2.6447101314165523e-15,
+          "linear_residual": 1.9582314619467853e-15,
+          "threshold": 223.71057877873707,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.967397163063965e-15,
+          "boundary_evanescent_norm": [
+            5.8413685495750656e-05,
+            5.8413685495750656e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.7493405112722982,
+            0.6621848670612764
+          ],
+          "returned": 0.9999999999987894,
+          "left_flux": 1.0000000000000024,
+          "right_flux": 0.9999999999987915,
+          "far_absorption": 1.2073484745438505e-12,
+          "bulk_dwell": 2.0710257626211277,
+          "flux_error": 3.571778414807726e-15,
+          "linear_residual": 1.5988669996463434e-15,
+          "threshold": 223.71057877873707,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.6905523389740094e-15,
+          "boundary_evanescent_norm": [
+            5.841401989670203e-05,
+            5.8414019896479985e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.11959785442266029,
+            0.9928224177532671
+          ],
+          "returned": 0.9999999999759466,
+          "left_flux": 1.000000000000002,
+          "right_flux": 0.999999999975949,
+          "far_absorption": 2.4053592643981897e-11,
+          "bulk_dwell": 2.0861280508983886,
+          "flux_error": -6.108154778809003e-16,
+          "linear_residual": 2.2837852903602223e-15,
+          "threshold": 223.71057877873707,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.357141339963036e-15,
+          "boundary_evanescent_norm": [
+            5.841524021699129e-05,
+            5.8415240216103115e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            -0.4873953124345433,
+            0.873181429736086
+          ],
+          "returned": 0.9999999998191214,
+          "left_flux": 1.0000000000000024,
+          "right_flux": 0.9999999998191239,
+          "far_absorption": 1.8087974321376876e-10,
+          "bulk_dwell": 2.108827144604911,
+          "flux_error": -1.208841116097886e-15,
+          "linear_residual": 1.5481789440714545e-15,
+          "threshold": 223.71057877873707,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.0235750533041806e-15,
+          "boundary_evanescent_norm": [
+            5.8416910984959713e-05,
+            5.841691097474566e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.7804211534857057,
+            0.0
+          ],
+          "returned": 0.6090571768079595,
+          "left_flux": 0.9999999687087774,
+          "right_flux": 0.6090571959138273,
+          "far_absorption": 4.154748764636367e-13,
+          "bulk_dwell": 1.6289282199772337,
+          "flux_error": -1.5543122344752192e-15,
+          "linear_residual": 1.2563734774762025e-15,
+          "threshold": 223.71057877873707,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.1094237467877974e-15,
+          "boundary_evanescent_norm": [
+            5.8340570173953665e-05,
+            3.562172104465411e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.4854805146700024,
+            0.0
+          ],
+          "returned": 0.23569133012425042,
+          "left_flux": 0.9999999089529473,
+          "right_flux": 0.23569135174034092,
+          "far_absorption": 1.4358719606831921e-13,
+          "bulk_dwell": 1.0918693674463762,
+          "flux_error": -4.440892098500626e-16,
+          "linear_residual": 1.4662750180693962e-15,
+          "threshold": 223.71057877873707,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.2212453270876722e-15,
+          "boundary_evanescent_norm": [
+            5.820062332739795e-05,
+            1.381780356710105e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 8.5,
+      "n": 96,
+      "nx": 384,
+      "b": 4.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        96,
+        384
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            0.9999999999996498,
+            0.0
+          ],
+          "returned": 0.9999999999992997,
+          "left_flux": 0.9999999999999976,
+          "right_flux": 0.9999999999993003,
+          "far_absorption": 6.992814685355894e-13,
+          "bulk_dwell": 2.0663217181091804,
+          "flux_error": -2.061409070991131e-15,
+          "linear_residual": 1.7763568394002505e-15,
+          "threshold": 224.614767242514,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.9984014443252818e-15,
+          "boundary_evanescent_norm": [
+            5.789198492678338e-05,
+            5.7891984929447915e-05
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.9523359526989421,
+            0.30505119766394695
+          ],
+          "returned": 0.9999999999992102,
+          "left_flux": 0.9999999999999997,
+          "right_flux": 0.9999999999992105,
+          "far_absorption": 7.891788598328041e-13,
+          "bulk_dwell": 2.0672002200779582,
+          "flux_error": -3.23339292428343e-17,
+          "linear_residual": 2.722130648614571e-15,
+          "threshold": 224.614767242514,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.440892098500626e-16,
+          "boundary_evanescent_norm": [
+            5.789205812267717e-05,
+            5.7892058123343304e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.7493124802160753,
+            0.6622165861642617
+          ],
+          "returned": 0.9999999999986153,
+          "left_flux": 1.0000000000000009,
+          "right_flux": 0.9999999999986158,
+          "far_absorption": 1.3839524836379113e-12,
+          "bulk_dwell": 2.0711445496670664,
+          "flux_error": 1.1617618844340134e-15,
+          "linear_residual": 2.5717472924822097e-15,
+          "threshold": 224.614767242514,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.5700924586837751e-15,
+          "boundary_evanescent_norm": [
+            5.789238284403808e-05,
+            5.789238284359399e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.11951684613643623,
+            0.9928321728636648
+          ],
+          "returned": 0.9999999999835865,
+          "left_flux": 1.000000000000004,
+          "right_flux": 0.9999999999835868,
+          "far_absorption": 1.6414411192933472e-11,
+          "bulk_dwell": 2.0862297135379717,
+          "flux_error": 2.789739106105335e-15,
+          "linear_residual": 2.2753520518581522e-15,
+          "threshold": 224.614767242514,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.5752926739483194e-15,
+          "boundary_evanescent_norm": [
+            5.7893567905642485e-05,
+            5.789356790120159e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            -0.4874879842371211,
+            0.8731296944346317
+          ],
+          "returned": 0.999999998079085,
+          "left_flux": 0.9999999999999992,
+          "right_flux": 0.9999999980790857,
+          "far_absorption": 1.920914270729049e-09,
+          "bulk_dwell": 2.108881036639093,
+          "flux_error": -7.313851773650219e-16,
+          "linear_residual": 2.63695473261271e-15,
+          "threshold": 224.614767242514,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 8.688869536365456e-16,
+          "boundary_evanescent_norm": [
+            5.7895190571422006e-05,
+            5.789519046128788e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.7804097279029573,
+            0.0
+          ],
+          "returned": 0.6090393434055678,
+          "left_flux": 0.9999999691128639,
+          "right_flux": 0.6090393622639745,
+          "far_absorption": 5.009430744849299e-13,
+          "bulk_dwell": 1.6290025285349552,
+          "flux_error": -7.216449660063518e-16,
+          "linear_residual": 1.650589387391932e-15,
+          "threshold": 224.614767242514,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.551115123125783e-16,
+          "boundary_evanescent_norm": [
+            5.781987149533485e-05,
+            3.53024241011024e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.4854596763574479,
+            0.0
+          ],
+          "returned": 0.23567109736907807,
+          "left_flux": 0.9999999101278868,
+          "right_flux": 0.23567111870379803,
+          "far_absorption": 1.816915842517874e-13,
+          "bulk_dwell": 1.0918982734627207,
+          "flux_error": 2.6645352591003757e-15,
+          "linear_residual": 1.886638340873236e-15,
+          "threshold": 224.614767242514,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.885780586188048e-16,
+          "boundary_evanescent_norm": [
+            5.768170276398976e-05,
+            1.369305004916832e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 8.5,
+      "n": 128,
+      "nx": 640,
+      "b": 4.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        128,
+        640
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            0.9999999999996808,
+            0.0
+          ],
+          "returned": 0.9999999999993616,
+          "left_flux": 1.0000000000000007,
+          "right_flux": 0.9999999999993623,
+          "far_absorption": 6.391526807289992e-13,
+          "bulk_dwell": 2.0663438289943747,
+          "flux_error": -7.744415695341805e-16,
+          "linear_residual": 1.1345091532888318e-15,
+          "threshold": 224.74691185713564,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.4424906541753444e-15,
+          "boundary_evanescent_norm": [
+            5.782244972718509e-05,
+            5.782244972718509e-05
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.9523349353535364,
+            0.3050543736851714
+          ],
+          "returned": 0.9999999999992766,
+          "left_flux": 0.9999999999999999,
+          "right_flux": 0.9999999999992776,
+          "far_absorption": 7.244708322536728e-13,
+          "bulk_dwell": 2.0672226984785067,
+          "flux_error": -2.1597324325459756e-15,
+          "linear_residual": 1.7940012796654e-15,
+          "threshold": 224.74691185713564,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 6.206335383118183e-16,
+          "boundary_evanescent_norm": [
+            5.7822522525174946e-05,
+            5.782252252628517e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.7493072029962714,
+            0.6622225574054432
+          ],
+          "returned": 0.999999999998701,
+          "left_flux": 1.000000000000001,
+          "right_flux": 0.9999999999987017,
+          "far_absorption": 1.2993203459351825e-12,
+          "bulk_dwell": 2.0711686089975747,
+          "flux_error": 8.468208610068505e-17,
+          "linear_residual": 2.8241296378291397e-15,
+          "threshold": 224.74691185713564,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.2037297810228127e-15,
+          "boundary_evanescent_norm": [
+            5.7822845492161434e-05,
+            5.78228454914953e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.11949976536698839,
+            0.9928342288911435
+          ],
+          "returned": 0.9999999999806366,
+          "left_flux": 1.0000000000000013,
+          "right_flux": 0.9999999999806375,
+          "far_absorption": 1.9367132526649345e-11,
+          "bulk_dwell": 2.086258754117008,
+          "flux_error": -3.288664952139479e-15,
+          "linear_residual": 1.8468836601096204e-15,
+          "threshold": 224.74691185713564,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.5021383168150947e-15,
+          "boundary_evanescent_norm": [
+            5.782402413534449e-05,
+            5.7824024133790175e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            -0.4875112041428252,
+            0.8731167298992728
+          ],
+          "returned": 0.9999999981947871,
+          "left_flux": 0.9999999999999999,
+          "right_flux": 0.9999999981947877,
+          "far_absorption": 1.8052163477678868e-09,
+          "bulk_dwell": 2.108914201472715,
+          "flux_error": -4.145823813737124e-15,
+          "linear_residual": 2.0743487801069136e-15,
+          "threshold": 224.74691185713564,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.148135544450461e-15,
+          "boundary_evanescent_norm": [
+            5.7825637988395684e-05,
+            5.7825637884700853e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.7804076646834117,
+            0.0
+          ],
+          "returned": 0.6090361230966164,
+          "left_flux": 0.9999999691681054,
+          "right_flux": 0.6090361419212019,
+          "far_absorption": 4.575723866127304e-13,
+          "bulk_dwell": 1.6290159468601917,
+          "flux_error": -1.1102230246251565e-16,
+          "linear_residual": 2.2767161420023108e-15,
+          "threshold": 224.74691185713564,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.4432899320127035e-15,
+          "boundary_evanescent_norm": [
+            5.775041439259887e-05,
+            3.525984065588794e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.48545603561306894,
+            0.0
+          ],
+          "returned": 0.23566756251315726,
+          "left_flux": 0.9999999102886415,
+          "right_flux": 0.23566758380941474,
+          "far_absorption": 1.6539168291424875e-13,
+          "bulk_dwell": 1.0919033235415179,
+          "flux_error": -1.1102230246251565e-15,
+          "linear_residual": 1.7015468894987507e-15,
+          "threshold": 224.74691185713564,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.551115123125783e-16,
+          "boundary_evanescent_norm": [
+            5.761239634538562e-05,
+            1.3676404321483204e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 8.5,
+      "n": 92,
+      "nx": 480,
+      "b": 3.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        92,
+        480
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            0.9999999999996059,
+            0.0
+          ],
+          "returned": 0.9999999999992117,
+          "left_flux": 0.9999999999999992,
+          "right_flux": 0.9999999999992113,
+          "far_absorption": 7.886324929851907e-13,
+          "bulk_dwell": 2.0035134333612574,
+          "flux_error": -7.07212408717116e-16,
+          "linear_residual": 2.6849829436014427e-15,
+          "threshold": 82.50786051382545,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 1.5543122344752192e-15,
+          "boundary_evanescent_norm": [
+            0.00038898600151027196,
+            0.00038898600151027196
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.9551673861560757,
+            0.29606631760956303
+          ],
+          "returned": 0.9999999999991163,
+          "left_flux": 0.9999999999999993,
+          "right_flux": 0.9999999999991158,
+          "far_absorption": 8.847813969445756e-13,
+          "bulk_dwell": 2.0043935136869107,
+          "flux_error": -1.2659139478759788e-15,
+          "linear_residual": 4.973737279734172e-15,
+          "threshold": 82.50786051382545,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 5.4412255833659475e-15,
+          "boundary_evanescent_norm": [
+            0.0003889926322957482,
+            0.00038899263229552616
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.7636860475362707,
+            0.6455878102914534
+          ],
+          "returned": 0.9999999999984848,
+          "left_flux": 0.9999999999999991,
+          "right_flux": 0.9999999999984842,
+          "far_absorption": 1.5140454087172976e-12,
+          "bulk_dwell": 2.0083449333451284,
+          "flux_error": 8.539083837285203e-16,
+          "linear_residual": 4.4780145104283116e-15,
+          "threshold": 82.50786051382545,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 7.021666937153402e-16,
+          "boundary_evanescent_norm": [
+            0.00038902203200974483,
+            0.0003890220320095228
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.16302676765662547,
+            0.9866216463309789
+          ],
+          "returned": 0.9999999999814186,
+          "left_flux": 0.9999999999999993,
+          "right_flux": 0.9999999999814181,
+          "far_absorption": 1.8581006554498256e-11,
+          "bulk_dwell": 2.023457279988532,
+          "flux_error": 2.4109714067596745e-16,
+          "linear_residual": 2.3332160130301607e-15,
+          "threshold": 82.50786051382545,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 1.0681389886409907e-15,
+          "boundary_evanescent_norm": [
+            0.00038912907827781673,
+            0.0003891290782707113
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            -0.431749298849238,
+            0.9019936485440101
+          ],
+          "returned": 0.9999999990705437,
+          "left_flux": 0.9999999999999993,
+          "right_flux": 0.9999999990705433,
+          "far_absorption": 9.294534350565494e-10,
+          "bulk_dwell": 2.046149684358473,
+          "flux_error": 2.632609929296184e-15,
+          "linear_residual": 2.6000835944890232e-15,
+          "threshold": 82.50786051382545,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 1.9100999153570945e-15,
+          "boundary_evanescent_norm": [
+            0.00038927498015861595,
+            0.0003892749797969053
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.7863135048102904,
+            0.0
+          ],
+          "returned": 0.6182889278470426,
+          "left_flux": 0.9999994362915409,
+          "right_flux": 0.6182892784163709,
+          "far_absorption": 5.715375235690922e-13,
+          "bulk_dwell": 1.5904589911441769,
+          "flux_error": -4.052314039881821e-15,
+          "linear_residual": 1.959199827519464e-15,
+          "threshold": 82.50786051382545,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 1.3322676295501878e-15,
+          "boundary_evanescent_norm": [
+            0.00038785140659869377,
+            0.00024120454112297463
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.49624937060059454,
+            0.0
+          ],
+          "returned": 0.24626343782148621,
+          "left_flux": 0.9999983651233,
+          "right_flux": 0.2462638473217726,
+          "far_absorption": 2.148574312721519e-13,
+          "bulk_dwell": 1.0767635968590177,
+          "flux_error": 2.220446049250313e-16,
+          "linear_residual": 1.9899821478511745e-15,
+          "threshold": 82.50786051382545,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 5.551115123125783e-17,
+          "boundary_evanescent_norm": [
+            0.00038566634661640897,
+            9.660133210090405e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 8.5,
+      "n": 112,
+      "nx": 640,
+      "b": 5.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        112,
+        640
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            0.9999999999996292,
+            0.0
+          ],
+          "returned": 0.9999999999992584,
+          "left_flux": 0.999999999999996,
+          "right_flux": 0.9999999999992548,
+          "far_absorption": 7.311188571209643e-13,
+          "bulk_dwell": 2.0894640665068165,
+          "flux_error": 1.0066034118790205e-14,
+          "linear_residual": 9.259086553026208e-16,
+          "threshold": 611.1171842183169,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 5.10702591327572e-15,
+          "boundary_evanescent_norm": [
+            8.10326724809407e-06,
+            8.103267248316115e-06
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.9512712829318919,
+            0.30835522740548615
+          ],
+          "returned": 0.9999999999991764,
+          "left_flux": 0.9999999999999961,
+          "right_flux": 0.9999999999991728,
+          "far_absorption": 8.226914420109366e-13,
+          "bulk_dwell": 2.0903428976185356,
+          "flux_error": 6.499530510794927e-16,
+          "linear_residual": 1.6642517123106397e-15,
+          "threshold": 611.1171842183169,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 4.2276033262255756e-15,
+          "boundary_evanescent_norm": [
+            8.103268033465838e-06,
+            8.103268034131972e-06
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.7439240410103951,
+            0.6682641851882651
+          ],
+          "returned": 0.9999999999985718,
+          "left_flux": 0.9999999999999961,
+          "right_flux": 0.9999999999985684,
+          "far_absorption": 1.4264843663057464e-12,
+          "bulk_dwell": 2.0942886623704715,
+          "flux_error": 1.2624433622048988e-15,
+          "linear_residual": 1.8245500223917947e-15,
+          "threshold": 611.1171842183169,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 4.712893470324691e-15,
+          "boundary_evanescent_norm": [
+            8.103271521786581e-06,
+            8.10327152223067e-06
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.10341692083507942,
+            0.9946380952216555
+          ],
+          "returned": 0.999999999981172,
+          "left_flux": 0.9999999999999952,
+          "right_flux": 0.9999999999811684,
+          "far_absorption": 1.8826053522377838e-11,
+          "bulk_dwell": 2.1093786592748325,
+          "flux_error": 7.7546230817945e-16,
+          "linear_residual": 1.9576342776437295e-15,
+          "threshold": 611.1171842183169,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 3.90516115821561e-15,
+          "boundary_evanescent_norm": [
+            8.103284283134116e-06,
+            8.103284284022294e-06
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            -0.5075654633812314,
+            0.8616131953796924
+          ],
+          "returned": 0.9999999980698082,
+          "left_flux": 0.9999999999999954,
+          "right_flux": 0.9999999980698046,
+          "far_absorption": 1.930193279529499e-09,
+          "bulk_dwell": 2.1320351408316696,
+          "flux_error": -2.383524952274194e-15,
+          "linear_residual": 1.9305962550281782e-15,
+          "threshold": 611.1171842183169,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 2.401779625492033e-15,
+          "boundary_evanescent_norm": [
+            8.103301845974187e-06,
+            8.103301831319243e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.7782455022101963,
+            0.0
+          ],
+          "returned": 0.6056660617104006,
+          "left_flux": 0.9999999984096136,
+          "right_flux": 0.6056660626745686,
+          "far_absorption": 5.241284975182944e-13,
+          "bulk_dwell": 1.643058065560513,
+          "flux_error": -2.1649348980190553e-15,
+          "linear_residual": 1.857048586087484e-15,
+          "threshold": 611.1171842183169,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 3.1086244689504383e-15,
+          "boundary_evanescent_norm": [
+            8.099360183644322e-06,
+            4.910241058753151e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.48154356460824044,
+            0.0
+          ],
+          "returned": 0.23188420461561063,
+          "left_flux": 0.9999999953656682,
+          "right_flux": 0.23188420569326443,
+          "far_absorption": 1.9224715238245733e-13,
+          "bulk_dwell": 1.0973082709603,
+          "flux_error": 1.5543122344752192e-15,
+          "linear_residual": 1.3788612179127524e-15,
+          "threshold": 611.1171842183169,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 2.1649348980190553e-15,
+          "boundary_evanescent_norm": [
+            8.091875060012299e-06,
+            1.8816636961627164e-06
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 14.5,
+      "n": 48,
+      "nx": 192,
+      "b": 4.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        48,
+        192
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            0.999999999999998,
+            0.0
+          ],
+          "returned": 0.999999999999996,
+          "left_flux": 0.9999999999999998,
+          "right_flux": 0.9999999999999951,
+          "far_absorption": 4.12265715598842e-29,
+          "bulk_dwell": 1.1213178614437633,
+          "flux_error": 4.6629367034256164e-15,
+          "linear_residual": 9.753482743679598e-16,
+          "threshold": 221.41887316012412,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.6653345369377348e-15,
+          "boundary_evanescent_norm": [
+            2.434722169120107e-05,
+            2.434722169075698e-05
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.985887925574628,
+            0.16740668507009893
+          ],
+          "returned": 1.0000000000000022,
+          "left_flux": 0.9999999999999983,
+          "right_flux": 1.0000000000000018,
+          "far_absorption": 4.3158501854653566e-29,
+          "bulk_dwell": 1.1213367999985706,
+          "flux_error": -3.4416913763380283e-15,
+          "linear_residual": 1.0092911631281093e-15,
+          "threshold": 221.41887316012412,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.4697356992414397e-15,
+          "boundary_evanescent_norm": [
+            2.434725592848075e-05,
+            2.4347255929590972e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.923965901864793,
+            0.3824748517107789
+          ],
+          "returned": 1.0000000000000027,
+          "left_flux": 1.0000000000000004,
+          "right_flux": 1.000000000000002,
+          "far_absorption": 5.309889855156799e-29,
+          "bulk_dwell": 1.1214210840082894,
+          "flux_error": -1.5543122344752722e-15,
+          "linear_residual": 1.1132361730158194e-15,
+          "threshold": 221.41887316012412,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.5700924586837752e-16,
+          "boundary_evanescent_norm": [
+            2.4347408012825866e-05,
+            2.43474080114936e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.7073747671142563,
+            0.7068386936565179
+          ],
+          "returned": 1.0000000000000009,
+          "left_flux": 0.9999999999999988,
+          "right_flux": 1.0000000000000002,
+          "far_absorption": 1.2092818120066842e-28,
+          "bulk_dwell": 1.1217324176678194,
+          "flux_error": -1.4432899320128244e-15,
+          "linear_residual": 1.077270349442125e-15,
+          "threshold": 221.41887316012412,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.510833468576701e-16,
+          "boundary_evanescent_norm": [
+            2.4347965648319203e-05,
+            2.4347965648763292e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.4342414344190696,
+            0.9007965234356046
+          ],
+          "returned": 1.0000000000000027,
+          "left_flux": 0.9999999999999999,
+          "right_flux": 1.0000000000000022,
+          "far_absorption": 4.779495237247948e-28,
+          "bulk_dwell": 1.1221686663651533,
+          "flux_error": -2.3314683517133068e-15,
+          "linear_residual": 1.6954631411216142e-15,
+          "threshold": 221.41887316012412,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 7.447602459741819e-16,
+          "boundary_evanescent_norm": [
+            2.434873621859346e-05,
+            2.434873621814937e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.8741024662683031,
+            0.0
+          ],
+          "returned": 0.76405512153633,
+          "left_flux": 0.999999986821802,
+          "right_flux": 0.7640551316298039,
+          "far_absorption": 3.4660975006214323e-29,
+          "bulk_dwell": 0.9831035632999919,
+          "flux_error": 8.326672684688674e-17,
+          "linear_residual": 1.4719128693663208e-15,
+          "threshold": 221.41887316012412,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.551115123125783e-16,
+          "boundary_evanescent_norm": [
+            2.4317508196869397e-05,
+            1.8625321853926735e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.6754006064739306,
+            0.0
+          ],
+          "returned": 0.4561659792253533,
+          "left_flux": 0.9999999616536435,
+          "right_flux": 0.4561659968426193,
+          "far_absorption": 2.1306154237171047e-29,
+          "bulk_dwell": 0.7769056640157482,
+          "flux_error": 4.440892098500626e-16,
+          "linear_residual": 8.630249292984615e-16,
+          "threshold": 221.41887316012412,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.4432899320127035e-15,
+          "boundary_evanescent_norm": [
+            2.4260560317124202e-05,
+            1.1145904461273837e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 14.5,
+      "n": 96,
+      "nx": 384,
+      "b": 4.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        96,
+        384
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            1.0000000000000004,
+            0.0
+          ],
+          "returned": 1.0000000000000009,
+          "left_flux": 1.0000000000000007,
+          "right_flux": 1.000000000000001,
+          "far_absorption": 2.776069268845698e-28,
+          "bulk_dwell": 1.1213202328099519,
+          "flux_error": -4.440892098503402e-16,
+          "linear_residual": 1.0937431516033769e-15,
+          "threshold": 222.24365326915313,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.1102230246251565e-15,
+          "boundary_evanescent_norm": [
+            2.41511160070651e-05,
+            2.4151116006398965e-05
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.9858878630669716,
+            0.16740705318845178
+          ],
+          "returned": 1.0000000000000009,
+          "left_flux": 1.0000000000000004,
+          "right_flux": 1.0000000000000009,
+          "far_absorption": 2.92272797927145e-28,
+          "bulk_dwell": 1.1213395288777028,
+          "flux_error": -4.440892098503549e-16,
+          "linear_residual": 1.3125680502446194e-15,
+          "threshold": 222.24365326915313,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.025966904339278e-15,
+          "boundary_evanescent_norm": [
+            2.415114937504015e-05,
+            2.415114937459606e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.9239654977474627,
+            0.3824758279581656
+          ],
+          "returned": 1.0000000000000009,
+          "left_flux": 0.9999999999999991,
+          "right_flux": 1.000000000000001,
+          "far_absorption": 3.6839039367472134e-28,
+          "bulk_dwell": 1.1214254013305163,
+          "flux_error": -1.99840144432565e-15,
+          "linear_residual": 1.2513668541808879e-15,
+          "threshold": 222.24365326915313,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.6699540590904642e-15,
+          "boundary_evanescent_norm": [
+            2.4151297589813936e-05,
+            2.415129759092416e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.7073723112232492,
+            0.7068411514015568
+          ],
+          "returned": 0.9999999999999998,
+          "left_flux": 0.999999999999999,
+          "right_flux": 0.9999999999999999,
+          "far_absorption": 8.986960353051256e-28,
+          "bulk_dwell": 1.1217425653613347,
+          "flux_error": -8.88178419701024e-16,
+          "linear_residual": 1.7307208084166139e-15,
+          "threshold": 222.24365326915313,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.965068306494546e-16,
+          "boundary_evanescent_norm": [
+            2.4151841056863077e-05,
+            2.41518410579733e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.43423453563684905,
+            0.9007998490565206
+          ],
+          "returned": 1.0,
+          "left_flux": 1.0000000000000027,
+          "right_flux": 1.0000000000000004,
+          "far_absorption": 3.5505908260421886e-27,
+          "bulk_dwell": 1.1221868860240813,
+          "flux_error": 2.2204460492467624e-15,
+          "linear_residual": 2.576263124555828e-15,
+          "threshold": 222.24365326915313,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.942097114741681e-15,
+          "boundary_evanescent_norm": [
+            2.415259205790221e-05,
+            2.4152592055681765e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.8741022256662166,
+            0.0
+          ],
+          "returned": 0.7640547009146336,
+          "left_flux": 0.9999999869762531,
+          "right_flux": 0.764054710889742,
+          "far_absorption": 2.345493308002664e-28,
+          "bulk_dwell": 0.9831053170271274,
+          "flux_error": 5.828670879282072e-16,
+          "linear_residual": 1.0308594255992176e-15,
+          "threshold": 222.24365326915313,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.3306690738754696e-16,
+          "boundary_evanescent_norm": [
+            2.4121720288983184e-05,
+            1.8475233731773955e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.6754001996235054,
+            0.0
+          ],
+          "returned": 0.45616542965147094,
+          "left_flux": 0.9999999621028275,
+          "right_flux": 0.4561654470620224,
+          "far_absorption": 1.4265289852400838e-28,
+          "bulk_dwell": 0.7769064500582895,
+          "flux_error": 2.4424906541753444e-15,
+          "linear_residual": 9.95297594341693e-16,
+          "threshold": 222.24365326915313,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.440892098500626e-16,
+          "boundary_evanescent_norm": [
+            2.4065382812521463e-05,
+            1.1056013025423361e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 14.5,
+      "n": 128,
+      "nx": 640,
+      "b": 4.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        128,
+        640
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            0.9999999999999989,
+            0.0
+          ],
+          "returned": 0.9999999999999978,
+          "left_flux": 0.9999999999999998,
+          "right_flux": 0.9999999999999973,
+          "far_absorption": 5.480776825781371e-28,
+          "bulk_dwell": 1.1213208763422617,
+          "flux_error": 2.442490654174796e-15,
+          "linear_residual": 1.3340023530261647e-15,
+          "threshold": 222.36416971836397,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.440892098500626e-16,
+          "boundary_evanescent_norm": [
+            2.41251133379361e-05,
+            2.412511333749201e-05
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.9858878462180376,
+            0.16740715241458626
+          ],
+          "returned": 1.0000000000000013,
+          "left_flux": 0.9999999999999999,
+          "right_flux": 1.000000000000001,
+          "far_absorption": 5.7462412038402e-28,
+          "bulk_dwell": 1.1213402552688703,
+          "flux_error": -1.2212453270882469e-15,
+          "linear_residual": 1.7718352343899903e-15,
+          "threshold": 222.36416971836397,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.613217783960923e-16,
+          "boundary_evanescent_norm": [
+            2.4125146553366505e-05,
+            2.4125146553366505e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.9239653914942993,
+            0.3824760846390042
+          ],
+          "returned": 0.9999999999999964,
+          "left_flux": 0.9999999999999986,
+          "right_flux": 0.9999999999999959,
+          "far_absorption": 7.107403245024382e-28,
+          "bulk_dwell": 1.1214264959488034,
+          "flux_error": 2.664535259099665e-15,
+          "linear_residual": 1.6659898879647151e-15,
+          "threshold": 222.36416971836397,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.9691980252969e-15,
+          "boundary_evanescent_norm": [
+            2.4125294089349936e-05,
+            2.412529409001607e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.7073716953472711,
+            0.7068417677398029
+          ],
+          "returned": 1.0000000000000018,
+          "left_flux": 0.9999999999999978,
+          "right_flux": 1.0000000000000013,
+          "far_absorption": 1.6124635644943614e-27,
+          "bulk_dwell": 1.1217450127193758,
+          "flux_error": -3.552713678802113e-15,
+          "linear_residual": 2.317555455891165e-15,
+          "threshold": 222.36416971836397,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.434909185329438e-15,
+          "boundary_evanescent_norm": [
+            2.4125835063726342e-05,
+            2.4125835065280654e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.4342328508360838,
+            0.9008006612202084
+          ],
+          "returned": 0.9999999999999973,
+          "left_flux": 0.9999999999999992,
+          "right_flux": 0.9999999999999968,
+          "far_absorption": 5.7589131461657594e-27,
+          "bulk_dwell": 1.122191209302616,
+          "flux_error": 2.4424906541695853e-15,
+          "linear_residual": 3.619902963278494e-15,
+          "threshold": 222.36416971836397,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.37661150723213e-15,
+          "boundary_evanescent_norm": [
+            2.4126582613748226e-05,
+            2.412658261397027e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.8741021600372576,
+            0.0
+          ],
+          "returned": 0.7640545861817996,
+          "left_flux": 0.9999999869973055,
+          "right_flux": 0.7640545961407857,
+          "far_absorption": 4.647588116807623e-28,
+          "bulk_dwell": 0.9831057952355092,
+          "flux_error": -2.4424906541753444e-15,
+          "linear_residual": 2.002955093449721e-15,
+          "threshold": 222.36416971836397,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.6653345369377348e-15,
+          "boundary_evanescent_norm": [
+            2.4095741720575603e-05,
+            1.845534520616976e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.6754000830897642,
+            0.0
+          ],
+          "returned": 0.45616527223766035,
+          "left_flux": 0.9999999621641118,
+          "right_flux": 0.45616528962008035,
+          "far_absorption": 2.8794036123899904e-28,
+          "bulk_dwell": 0.7769066750629042,
+          "flux_error": -1.4432899320127035e-15,
+          "linear_residual": 1.5747832109391753e-15,
+          "threshold": 222.36416971836397,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.7763568394002505e-15,
+          "boundary_evanescent_norm": [
+            2.4039450871038426e-05,
+            1.1044116054292896e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 14.5,
+      "n": 92,
+      "nx": 480,
+      "b": 3.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        92,
+        480
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            0.9999999999999994,
+            0.0
+          ],
+          "returned": 0.9999999999999989,
+          "left_flux": 0.9999999999999978,
+          "right_flux": 0.9999999999999967,
+          "far_absorption": 5.027866909735924e-28,
+          "bulk_dwell": 1.061474764229256,
+          "flux_error": 1.1102230246246538e-15,
+          "linear_residual": 1.0840937522682559e-15,
+          "threshold": 80.21395654218158,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 1.7763568394002505e-15,
+          "boundary_evanescent_norm": [
+            0.0001606510057996502,
+            0.0001606510057996502
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.987350857319102,
+            0.1585505741119681
+          ],
+          "returned": 1.0000000000000004,
+          "left_flux": 0.9999999999999974,
+          "right_flux": 0.9999999999999981,
+          "far_absorption": 5.272951250874331e-28,
+          "bulk_dwell": 1.0614941590692042,
+          "flux_error": -6.661338147756212e-16,
+          "linear_residual": 1.7673916974944038e-15,
+          "threshold": 80.21395654218158,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 1.1620938331323894e-15,
+          "boundary_evanescent_norm": [
+            0.0001606537503293648,
+            0.00016065375032958684
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.9317732755015145,
+            0.3630407181862381
+          ],
+          "returned": 1.0000000000000004,
+          "left_flux": 0.9999999999999963,
+          "right_flux": 0.9999999999999986,
+          "far_absorption": 6.5300287686917885e-28,
+          "bulk_dwell": 1.0615804706624348,
+          "flux_error": -2.2204460492509663e-15,
+          "linear_residual": 1.6120114496642597e-15,
+          "threshold": 80.21395654218158,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 2.7716690571155507e-15,
+          "boundary_evanescent_norm": [
+            0.0001606659407500377,
+            0.00016066594075181406
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.7363526803934141,
+            0.676597908714943
+          ],
+          "returned": 0.9999999999999998,
+          "left_flux": 0.9999999999999976,
+          "right_flux": 0.9999999999999971,
+          "far_absorption": 1.4844908483389305e-27,
+          "bulk_dwell": 1.0618992506906317,
+          "flux_error": 4.4408920984857813e-16,
+          "linear_residual": 1.763491212104853e-15,
+          "threshold": 80.21395654218158,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 7.447602459741819e-16,
+          "boundary_evanescent_norm": [
+            0.00016071063529299323,
+            0.00016071063529299323
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.48733084876165594,
+            0.8732174092660107
+          ],
+          "returned": 0.9999999999999996,
+          "left_flux": 0.9999999999999964,
+          "right_flux": 0.9999999999999973,
+          "far_absorption": 5.216120046400201e-27,
+          "bulk_dwell": 1.06234581964323,
+          "flux_error": -8.881784197053414e-16,
+          "linear_residual": 1.2031583003011434e-15,
+          "threshold": 80.21395654218158,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 2.8887141192996264e-15,
+          "boundary_evanescent_norm": [
+            0.00016077238511380543,
+            0.00016077238511535974
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.8804019489623809,
+            0.0
+          ],
+          "returned": 0.7751075917367587,
+          "left_flux": 0.9999997603893749,
+          "right_flux": 0.7751077784425525,
+          "far_absorption": 4.290180709773531e-28,
+          "bulk_dwell": 0.9370499247784381,
+          "flux_error": -2.7755575615628914e-15,
+          "linear_residual": 1.8059555587091047e-15,
+          "threshold": 80.21395654218158,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 1.5543122344752192e-15,
+          "boundary_evanescent_norm": [
+            0.00016022642576785096,
+            0.00012484933023038103
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.6896958598410539,
+            0.0
+          ],
+          "returned": 0.4756803790818906,
+          "left_flux": 0.999999304713335,
+          "right_flux": 0.47568071493971864,
+          "far_absorption": 2.6841361803270838e-28,
+          "bulk_dwell": 0.7490265568194499,
+          "flux_error": 1.4432899320127035e-15,
+          "linear_residual": 1.9246756965962675e-15,
+          "threshold": 80.21395654218158,
+          "euclidean_distance": 0.9051482536448664,
+          "midplane_gram_error": 1.2212453270876722e-15,
+          "boundary_evanescent_norm": [
+            0.0001594074052757577,
+            7.700183232345337e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 14.5,
+      "n": 112,
+      "nx": 640,
+      "b": 5.0,
+      "r_cap": 7.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        112,
+        640
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            1.0000000000000013,
+            0.0
+          ],
+          "returned": 1.0000000000000027,
+          "left_flux": 1.000000000000001,
+          "right_flux": 1.0000000000000033,
+          "far_absorption": 6.721998412120173e-28,
+          "bulk_dwell": 1.144041726445733,
+          "flux_error": -2.220446049250985e-15,
+          "linear_residual": 1.579899405745877e-15,
+          "threshold": 608.7292525813582,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 2.220446049250313e-15,
+          "boundary_evanescent_norm": [
+            3.379785931567625e-06,
+            3.3797859311235356e-06
+          ]
+        },
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.9853115795489528,
+            0.1707661887106059
+          ],
+          "returned": 0.9999999999999984,
+          "left_flux": 1.0000000000000009,
+          "right_flux": 0.999999999999999,
+          "far_absorption": 7.04639682703588e-28,
+          "bulk_dwell": 1.1440610802498081,
+          "flux_error": 1.8873791418620617e-15,
+          "linear_residual": 1.921778423916195e-15,
+          "threshold": 608.7292525813582,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 3.3306690738754696e-16,
+          "boundary_evanescent_norm": [
+            3.379786288837394e-06,
+            3.3797862886153496e-06
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.9208946650036953,
+            0.38981151338528863
+          ],
+          "returned": 0.9999999999999971,
+          "left_flux": 0.9999999999999997,
+          "right_flux": 0.9999999999999979,
+          "far_absorption": 8.706268161173353e-28,
+          "bulk_dwell": 1.1441472092967189,
+          "flux_error": 1.7763568393993798e-15,
+          "linear_residual": 2.122449749622134e-15,
+          "threshold": 608.7292525813582,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 0.0,
+          "boundary_evanescent_norm": [
+            3.3797878746799626e-06,
+            3.37978787601223e-06
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.6960408154341842,
+            0.7180022167442874
+          ],
+          "returned": 0.9999999999999947,
+          "left_flux": 1.0,
+          "right_flux": 0.9999999999999951,
+          "far_absorption": 1.956158495359468e-27,
+          "bulk_dwell": 1.1444653161387666,
+          "flux_error": 4.8849813083487324e-15,
+          "linear_residual": 1.8001200663567892e-15,
+          "threshold": 608.7292525813582,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 1.4936523181711914e-15,
+          "boundary_evanescent_norm": [
+            3.3797936991319943e-06,
+            3.3797936995760836e-06
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.41365600848207734,
+            0.9104332521644196
+          ],
+          "returned": 1.0000000000000062,
+          "left_flux": 1.0000000000000007,
+          "right_flux": 1.0000000000000064,
+          "far_absorption": 6.725694597669814e-27,
+          "bulk_dwell": 1.144910944710187,
+          "flux_error": -5.77315972805754e-15,
+          "linear_residual": 1.905894443523615e-15,
+          "threshold": 608.7292525813582,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 2.9546328455357126e-15,
+          "boundary_evanescent_norm": [
+            3.3798017575747963e-06,
+            3.3798017573527517e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.8717221749512989,
+            0.0
+          ],
+          "returned": 0.759899550301823,
+          "left_flux": 0.9999999993340619,
+          "right_flux": 0.7598995508083555,
+          "far_absorption": 5.683307057071308e-28,
+          "bulk_dwell": 1.0004185355237838,
+          "flux_error": -1.6653345369377348e-15,
+          "linear_residual": 1.9683690441474333e-15,
+          "threshold": 608.7292525813582,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 9.992007221626409e-16,
+          "boundary_evanescent_norm": [
+            3.378166123280124e-06,
+            2.5695290432059537e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.6700504134474232,
+            0.0
+          ],
+          "returned": 0.4489675565610628,
+          "left_flux": 0.9999999980594627,
+          "right_flux": 0.4489675574347408,
+          "far_absorption": 3.494792565601209e-28,
+          "bulk_dwell": 0.7871892008924631,
+          "flux_error": -2.220446049250313e-15,
+          "linear_residual": 1.785138876997383e-15,
+          "threshold": 608.7292525813582,
+          "euclidean_distance": 0.9866142981514303,
+          "midplane_gram_error": 9.992007221626409e-16,
+          "boundary_evanescent_norm": [
+            3.3750627774775666e-06,
+            1.5195364937437006e-06
+          ]
+        }
+      ]
+    },
+    {
+      "q": 64,
+      "m": 32.5,
+      "n": 144,
+      "nx": 528,
+      "b": 4.0,
+      "r_cap": 8.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        144,
+        528
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            1.0,
+            0.0
+          ],
+          "returned": 1.0,
+          "left_flux": 0.9999999999999994,
+          "right_flux": 0.9999999999999994,
+          "far_absorption": 2.918392504128031e-41,
+          "bulk_dwell": 2.160576061822014,
+          "flux_error": -2.918392504128031e-41,
+          "linear_residual": 1.106753577673203e-15,
+          "threshold": 439.09876803286375,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.440892098500626e-16,
+          "boundary_evanescent_norm": [
+            5.021121689940955e-05,
+            5.021121689940955e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.7274099632177216,
+            0.6862031371333088
+          ],
+          "returned": 1.0000000000000013,
+          "left_flux": 0.9999999999999974,
+          "right_flux": 1.0000000000000009,
+          "far_absorption": 3.2642481756400095e-41,
+          "bulk_dwell": 2.161045557967229,
+          "flux_error": -3.4416913763379853e-15,
+          "linear_residual": 1.3629606547475186e-15,
+          "threshold": 439.09876803286375,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.890025172686938e-15,
+          "boundary_evanescent_norm": [
+            5.021124262438725e-05,
+            5.02112426266077e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.05792170964739192,
+            0.9983211284709557
+          ],
+          "returned": 0.9999999999999991,
+          "left_flux": 0.9999999999999987,
+          "right_flux": 0.9999999999999987,
+          "far_absorption": 4.5821849440382774e-41,
+          "bulk_dwell": 2.1624601265608097,
+          "flux_error": -4.5821849440382774e-41,
+          "linear_residual": 1.5206157448703795e-15,
+          "threshold": 439.09876803286375,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.074341573090826e-15,
+          "boundary_evanescent_norm": [
+            5.021131980642579e-05,
+            5.0211319807091925e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            -0.5572438160083838,
+            0.8303489203463895
+          ],
+          "returned": 1.0,
+          "left_flux": 0.9999999999999977,
+          "right_flux": 0.9999999999999994,
+          "far_absorption": 7.396365641609249e-41,
+          "bulk_dwell": 2.164438492852432,
+          "flux_error": -1.7763568394002505e-15,
+          "linear_residual": 1.707074554316114e-15,
+          "threshold": 439.09876803286375,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.070725159912542e-15,
+          "boundary_evanescent_norm": [
+            5.0211426913415735e-05,
+            5.021142691541414e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.771617023122967,
+            0.0
+          ],
+          "returned": 0.5953928303731494,
+          "left_flux": 0.9999999862887331,
+          "right_flux": 0.5953928385487232,
+          "far_absorption": 2.2225083951380826e-41,
+          "bulk_dwell": 1.6858631155833799,
+          "flux_error": -1.2212453270876722e-15,
+          "linear_residual": 1.5595164049031496e-15,
+          "threshold": 439.09876803286375,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.3306690738754696e-16,
+          "boundary_evanescent_norm": [
+            5.017439570043081e-05,
+            2.991733634283289e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.46947183050733404,
+            0.0
+          ],
+          "returned": 0.22040379963990697,
+          "left_flux": 0.999999960065015,
+          "right_flux": 0.220403808479473,
+          "far_absorption": 1.2256721967378553e-41,
+          "bulk_dwell": 1.1137087879793508,
+          "flux_error": -3.4416913763379853e-15,
+          "linear_residual": 1.2600597648626533e-15,
+          "threshold": 439.09876803286375,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 6.106226635438361e-16,
+          "boundary_evanescent_norm": [
+            5.010389080650768e-05,
+            1.1090444421768542e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 128,
+      "m": 64.5,
+      "n": 144,
+      "nx": 528,
+      "b": 4.0,
+      "r_cap": 8.0,
+      "cap_strength": 4.0,
+      "far": 0,
+      "actual_grid": [
+        144,
+        528
+      ],
+      "rows": [
+        {
+          "E": [
+            0.0,
+            0.0
+          ],
+          "amplitude": [
+            1.0000000000000013,
+            0.0
+          ],
+          "returned": 1.0000000000000027,
+          "left_flux": 1.000000000000002,
+          "right_flux": 1.000000000000003,
+          "far_absorption": 8.396844845656035e-77,
+          "bulk_dwell": 2.179488842404159,
+          "flux_error": -1.1102230246251565e-15,
+          "linear_residual": 1.0269562977782698e-15,
+          "threshold": 617.2983052568879,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 8.881784197001252e-16,
+          "boundary_evanescent_norm": [
+            4.772775135908347e-05,
+            4.77277513577512e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.722879360479989,
+            0.690974261598826
+          ],
+          "returned": 1.0000000000000009,
+          "left_flux": 0.9999999999999969,
+          "right_flux": 1.0000000000000016,
+          "far_absorption": 8.716287576576948e-77,
+          "bulk_dwell": 2.1796158496564435,
+          "flux_error": -4.6629367034256575e-15,
+          "linear_residual": 1.9985287819686193e-15,
+          "threshold": 617.2983052568879,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.324172596470543e-15,
+          "boundary_evanescent_norm": [
+            4.7727764203475687e-05,
+            4.7727764207250445e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            0.045020265647916544,
+            0.9989860738173436
+          ],
+          "returned": 1.0,
+          "left_flux": 0.9999999999999984,
+          "right_flux": 1.0000000000000009,
+          "far_absorption": 9.751843496749481e-77,
+          "bulk_dwell": 2.1799973797157906,
+          "flux_error": -2.4424906541753444e-15,
+          "linear_residual": 1.683125230192319e-15,
+          "threshold": 617.2983052568879,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.752054267269359e-15,
+          "boundary_evanescent_norm": [
+            4.772780275308364e-05,
+            4.772780275530408e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            -0.5720792191937993,
+            0.8201983704974125
+          ],
+          "returned": 0.9999999999999978,
+          "left_flux": 0.9999999999999999,
+          "right_flux": 0.9999999999999988,
+          "far_absorption": 1.1403027917948334e-76,
+          "bulk_dwell": 2.180528118308307,
+          "flux_error": 1.1102230246251565e-15,
+          "linear_residual": 1.2516156247427085e-15,
+          "threshold": 617.2983052568879,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.1401849173675503e-16,
+          "boundary_evanescent_norm": [
+            4.772785624984621e-05,
+            4.772785625073439e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.7698665634397475,
+            0.0
+          ],
+          "returned": 0.5926945255025267,
+          "left_flux": 0.999999990727313,
+          "right_flux": 0.5926945310043104,
+          "far_absorption": 6.43616616464666e-77,
+          "bulk_dwell": 1.6971060821791824,
+          "flux_error": -1.0547118733938987e-15,
+          "linear_residual": 2.6946760794954727e-15,
+          "threshold": 617.2983052568879,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.3306690738754696e-16,
+          "boundary_evanescent_norm": [
+            4.770209827231753e-05,
+            2.8303188842615512e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.4663558487799875,
+            0.0
+          ],
+          "returned": 0.21748777769130256,
+          "left_flux": 0.9999999729825211,
+          "right_flux": 0.21748778358573007,
+          "far_absorption": 3.772673743399861e-77,
+          "bulk_dwell": 1.1178745562811296,
+          "flux_error": 3.3306690738754696e-16,
+          "linear_residual": 1.2212453270876722e-15,
+          "threshold": 617.2983052568879,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.551115123125783e-17,
+          "boundary_evanescent_norm": [
+            4.765296500042204e-05,
+            1.0396490966901872e-05
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 3.5,
+      "n": 64,
+      "nx": 288,
+      "b": 4.0,
+      "r_cap": 6.0,
+      "cap_strength": 5.0,
+      "far": 10,
+      "actual_grid": [
+        124,
+        406
+      ],
+      "rows": [
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.6813760565508116,
+            0.7291158114602467
+          ],
+          "returned": 0.9958831969620686,
+          "left_flux": 0.9999999999999998,
+          "right_flux": 0.9958831969620685,
+          "far_absorption": 0.004116803037932343,
+          "bulk_dwell": 5.514715935503178,
+          "flux_error": -1.0711917464156784e-15,
+          "linear_residual": 3.33203748198657e-15,
+          "threshold": 226.26711055432506,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.1102230246251565e-15,
+          "boundary_evanescent_norm": [
+            4.191377378970351e-05,
+            4.174122270306224e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            -0.3826643367777776,
+            0.9147882131047196
+          ],
+          "returned": 0.9832694694769022,
+          "left_flux": 0.9999999999999996,
+          "right_flux": 0.983269469476902,
+          "far_absorption": 0.016730530523097063,
+          "bulk_dwell": 6.069800465783892,
+          "flux_error": 5.238864897449957e-16,
+          "linear_residual": 2.0859232911800314e-15,
+          "threshold": 226.26711055432506,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.1443916996305594e-15,
+          "boundary_evanescent_norm": [
+            4.1914004971221885e-05,
+            4.1212760988562636e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            -0.28154423070221835,
+            -0.4507369944836309
+          ],
+          "returned": 0.28243099203784067,
+          "left_flux": 1.0000000000000027,
+          "right_flux": 0.28243099203784067,
+          "far_absorption": 0.7175690079621544,
+          "bulk_dwell": 10.348089165132372,
+          "flux_error": 7.549516567451064e-15,
+          "linear_residual": 2.8975013051891523e-15,
+          "threshold": 226.26711055432506,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.5895974606912448e-15,
+          "boundary_evanescent_norm": [
+            4.1914728666547774e-05,
+            1.1838054286505972e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.19054804837572992,
+            -0.131166085992383
+          ],
+          "returned": 0.05351310085436072,
+          "left_flux": 0.9999999999999986,
+          "right_flux": 0.0535131008543607,
+          "far_absorption": 0.9464868991456377,
+          "bulk_dwell": 10.591762095970044,
+          "flux_error": 2.220446049250313e-16,
+          "linear_residual": 1.916432276110532e-15,
+          "threshold": 226.26711055432506,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 7.816041058999314e-16,
+          "boundary_evanescent_norm": [
+            4.191559859978433e-05,
+            2.2430542283916055e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.5215026982848985,
+            0.0
+          ],
+          "returned": 0.27196506431842987,
+          "left_flux": 0.999999977800979,
+          "right_flux": 0.2719650703711539,
+          "far_absorption": 0.0011261881031244259,
+          "bulk_dwell": 3.0287863305279146,
+          "flux_error": 1.3322676295501878e-15,
+          "linear_residual": 1.2108369862318114e-15,
+          "threshold": 226.26711055432506,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 8.881784197001252e-16,
+          "boundary_evanescent_norm": [
+            4.1860455443076816e-05,
+            1.141355768624619e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.1564032536354909,
+            0.0
+          ],
+          "returned": 0.024461977747767698,
+          "left_flux": 0.9999999354107383,
+          "right_flux": 0.02446197933950422,
+          "far_absorption": 9.202878933129075e-05,
+          "bulk_dwell": 1.393494181831293,
+          "flux_error": -2.220446049250313e-15,
+          "linear_residual": 1.3016931282860966e-15,
+          "threshold": 226.26711055432506,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.942890293094024e-16,
+          "boundary_evanescent_norm": [
+            4.1758419337289965e-05,
+            1.0290939848854597e-06
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 3.5,
+      "n": 80,
+      "nx": 352,
+      "b": 4.0,
+      "r_cap": 8.0,
+      "cap_strength": 5.0,
+      "far": 14,
+      "actual_grid": [
+        164,
+        518
+      ],
+      "rows": [
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.6821157074359696,
+            0.7307202420675681
+          ],
+          "returned": 0.9992339104981588,
+          "left_flux": 0.9999999999999954,
+          "right_flux": 0.9992339104981572,
+          "far_absorption": 0.000766089501840255,
+          "bulk_dwell": 5.526963291223426,
+          "flux_error": -2.047515802738875e-15,
+          "linear_residual": 5.922787884480792e-13,
+          "threshold": 226.5144843551429,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 6.707437923744493e-15,
+          "boundary_evanescent_norm": [
+            4.180613906501485e-05,
+            4.1774111762205024e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            -0.39029632961491856,
+            0.9154918777725498
+          ],
+          "returned": 0.9904566031783866,
+          "left_flux": 0.9999999999999989,
+          "right_flux": 0.9904566031783849,
+          "far_absorption": 0.009543396821615369,
+          "bulk_dwell": 6.19977153273472,
+          "flux_error": -1.3877787807814457e-15,
+          "linear_residual": 8.937845392979016e-14,
+          "threshold": 226.5144843551429,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.865207723429512e-15,
+          "boundary_evanescent_norm": [
+            4.180636903616808e-05,
+            4.1407394023695865e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            -0.2545823213306624,
+            -0.5015586989405414
+          ],
+          "returned": 0.31637328681703725,
+          "left_flux": 0.9999999999999962,
+          "right_flux": 0.31637328681703675,
+          "far_absorption": 0.6836267131829601,
+          "bulk_dwell": 12.706558773063115,
+          "flux_error": -6.661338147750939e-16,
+          "linear_residual": 2.7164498111335025e-13,
+          "threshold": 226.5144843551429,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.213000162292041e-15,
+          "boundary_evanescent_norm": [
+            4.180709215773071e-05,
+            1.3226683709899323e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.18095674967362943,
+            -0.14081989746430795
+          ],
+          "returned": 0.052575588774302795,
+          "left_flux": 0.9999999999999997,
+          "right_flux": 0.05257558877430272,
+          "far_absorption": 0.9474244112256968,
+          "bulk_dwell": 13.791459830477905,
+          "flux_error": 2.220446049250313e-16,
+          "linear_residual": 1.972482617891159e-13,
+          "threshold": 226.5144843551429,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.4288057044435644e-15,
+          "boundary_evanescent_norm": [
+            4.180795401298454e-05,
+            2.198098392310055e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.5219447842971999,
+            0.0
+          ],
+          "returned": 0.27242635785505054,
+          "left_flux": 0.9999999778821668,
+          "right_flux": 0.2724263638958375,
+          "far_absorption": 0.00014703517480620679,
+          "bulk_dwell": 3.030944078381361,
+          "flux_error": -3.552713678800501e-15,
+          "linear_residual": 3.789016569321165e-13,
+          "threshold": 226.5144843551429,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.3306690738754696e-16,
+          "boundary_evanescent_norm": [
+            4.175305375997418e-05,
+            1.1403531096521036e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.15641072653663884,
+            0.0
+          ],
+          "returned": 0.02446431537571922,
+          "left_flux": 0.9999999356466918,
+          "right_flux": 0.02446431696177133,
+          "far_absorption": 6.3483856614011375e-06,
+          "bulk_dwell": 1.3936132432846529,
+          "flux_error": 2.1094237467877974e-15,
+          "linear_residual": 2.708632118324537e-13,
+          "threshold": 226.5144843551429,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.1102230246251565e-16,
+          "boundary_evanescent_norm": [
+            4.1651463291048074e-05,
+            1.026542555848664e-06
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 3.5,
+      "n": 96,
+      "nx": 416,
+      "b": 4.0,
+      "r_cap": 12.0,
+      "cap_strength": 5.0,
+      "far": 18,
+      "actual_grid": [
+        222,
+        666
+      ],
+      "rows": [
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.6822198554136275,
+            0.7310919146619602
+          ],
+          "returned": 0.9999193188046818,
+          "left_flux": 0.999999999999998,
+          "right_flux": 0.9999193188046814,
+          "far_absorption": 8.068119531764358e-05,
+          "bulk_dwell": 5.530463479603657,
+          "flux_error": -1.0759893410289267e-15,
+          "linear_residual": 2.114586068248013e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.7105374255538066e-15,
+          "boundary_evanescent_norm": [
+            4.174777346599434e-05,
+            4.174440520088307e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            -0.39233750609492357,
+            0.9107664137370841
+          ],
+          "returned": 0.9834241790802937,
+          "left_flux": 0.9999999999999958,
+          "right_flux": 0.9834241790802934,
+          "far_absorption": 0.016575820919708207,
+          "bulk_dwell": 6.449185128462873,
+          "flux_error": -5.873773689657469e-15,
+          "linear_residual": 1.8039120073751555e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.288783399261119e-15,
+          "boundary_evanescent_norm": [
+            4.1748002852726174e-05,
+            4.105599502768342e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            -0.26016545528804025,
+            -0.5017745308256452
+          ],
+          "returned": 0.3194637439105295,
+          "left_flux": 0.9999999999999988,
+          "right_flux": 0.31946374391052956,
+          "far_absorption": 0.6805362560894644,
+          "bulk_dwell": 17.31226763042212,
+          "flux_error": 4.773959005888173e-15,
+          "linear_residual": 2.635055890156644e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.551115123125783e-16,
+          "boundary_evanescent_norm": [
+            4.174872302464827e-05,
+            1.3337239539612522e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.18098913356077878,
+            -0.1501809789635888
+          ],
+          "returned": 0.055311392909543323,
+          "left_flux": 0.9999999999999999,
+          "right_flux": 0.05531139290954331,
+          "far_absorption": 0.9446886070904547,
+          "bulk_dwell": 20.1057355475965,
+          "flux_error": 1.887379141862766e-15,
+          "linear_residual": 1.1701906235932946e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.537321149972477e-15,
+          "boundary_evanescent_norm": [
+            4.17495831390724e-05,
+            2.3092487405201867e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.521993690863327,
+            0.0
+          ],
+          "returned": 0.27247741330111863,
+          "left_flux": 0.999999977926211,
+          "right_flux": 0.2724774193309931,
+          "far_absorption": 6.141969572231841e-06,
+          "bulk_dwell": 3.0313184026068596,
+          "flux_error": -6.661338147750939e-16,
+          "linear_residual": 1.789269324320935e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 3.3306690738754696e-16,
+          "boundary_evanescent_norm": [
+            4.169481132265673e-05,
+            1.1389731519706459e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.15639633023826022,
+            0.0
+          ],
+          "returned": 0.024459812111994945,
+          "left_flux": 0.9999999357746854,
+          "right_flux": 0.024459813694590327,
+          "far_absorption": 6.372659673689966e-08,
+          "bulk_dwell": 1.3936286547907144,
+          "flux_error": -1.7763568394002505e-15,
+          "linear_residual": 1.6768890067566132e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.551115123125783e-17,
+          "boundary_evanescent_norm": [
+            4.159345639620504e-05,
+            1.0249172327711498e-06
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 3.5,
+      "n": 96,
+      "nx": 416,
+      "b": 4.0,
+      "r_cap": 12.0,
+      "cap_strength": 8.0,
+      "far": 18,
+      "actual_grid": [
+        222,
+        666
+      ],
+      "rows": [
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            0.682218986277817,
+            0.7310789011939938
+          ],
+          "returned": 0.9998991050089494,
+          "left_flux": 0.9999999999999996,
+          "right_flux": 0.9998991050089491,
+          "far_absorption": 0.00010089499104911097,
+          "bulk_dwell": 5.530277354052081,
+          "flux_error": 1.3709736471079204e-15,
+          "linear_residual": 1.9255954008044396e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.9860273225978185e-15,
+          "boundary_evanescent_norm": [
+            4.1747773467992744e-05,
+            4.174356131880774e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            -0.3933049004685211,
+            0.9109234484350852
+          ],
+          "returned": 0.9844702736414208,
+          "left_flux": 0.9999999999999966,
+          "right_flux": 0.9844702736414201,
+          "far_absorption": 0.015529726358582234,
+          "bulk_dwell": 6.4382140117813815,
+          "flux_error": -5.821731985378165e-15,
+          "linear_residual": 9.26746707667013e-13,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.899893189269637e-15,
+          "boundary_evanescent_norm": [
+            4.174800291512071e-05,
+            4.1099667473565304e-05
+          ]
+        },
+        {
+          "E": [
+            0.7,
+            0.0
+          ],
+          "amplitude": [
+            -0.26031155333316414,
+            -0.5016154540965178
+          ],
+          "returned": 0.31938016858718044,
+          "left_flux": 1.0000000000000022,
+          "right_flux": 0.3193801685871805,
+          "far_absorption": 0.6806198314128153,
+          "bulk_dwell": 16.574753848259952,
+          "flux_error": 6.439293542825908e-15,
+          "linear_residual": 2.6904814909265494e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.2232198742534223e-15,
+          "boundary_evanescent_norm": [
+            4.17487230173208e-05,
+            1.3333750367106045e-05
+          ]
+        },
+        {
+          "E": [
+            1.0,
+            0.0
+          ],
+          "amplitude": [
+            0.18169577052099378,
+            -0.1500262205617261
+          ],
+          "returned": 0.055521219881253324,
+          "left_flux": 0.999999999999998,
+          "right_flux": 0.055521219881253296,
+          "far_absorption": 0.9444787801187388,
+          "bulk_dwell": 19.07794892215828,
+          "flux_error": 5.995204332975845e-15,
+          "linear_residual": 1.5796987313980422e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.8013347191190246e-15,
+          "boundary_evanescent_norm": [
+            4.1749583166827975e-05,
+            2.3180089464003295e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.521992616828251,
+            0.0
+          ],
+          "returned": 0.27247629202320534,
+          "left_flux": 0.9999999779262113,
+          "right_flux": 0.2724762980530551,
+          "far_absorption": 8.672142824091257e-06,
+          "bulk_dwell": 3.0313125322097165,
+          "flux_error": 1.1102230246251565e-16,
+          "linear_residual": 1.886260875757381e-12,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.1102230246251565e-16,
+          "boundary_evanescent_norm": [
+            4.169481132310082e-05,
+            1.1389684649587561e-05
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.15639632159434066,
+            0.0
+          ],
+          "returned": 0.024459809408240427,
+          "left_flux": 0.999999935774686,
+          "right_flux": 0.024459810990835627,
+          "far_absorption": 9.602231680685192e-08,
+          "bulk_dwell": 1.3936286125164783,
+          "flux_error": -1.1102230246251565e-15,
+          "linear_residual": 8.792581850248185e-13,
+          "threshold": 226.64949801548482,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.7755575615628914e-17,
+          "boundary_evanescent_norm": [
+            4.1593456396871176e-05,
+            1.02491711947289e-06
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 0.5,
+      "n": 64,
+      "nx": 288,
+      "b": 4.0,
+      "r_cap": 18.0,
+      "cap_strength": 5.0,
+      "far": 10,
+      "actual_grid": [
+        144,
+        446
+      ],
+      "rows": [
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            -0.11816179413844097,
+            0.025894601638208142
+          ],
+          "returned": 0.014632739988016792,
+          "left_flux": 0.9999999999999946,
+          "right_flux": 0.014632739988016749,
+          "far_absorption": 0.9853672600119807,
+          "bulk_dwell": 29.723024523884586,
+          "flux_error": -2.886579864025407e-15,
+          "linear_residual": 6.298907604323076e-14,
+          "threshold": 227.7491340572808,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 8.045527044939629e-16,
+          "boundary_evanescent_norm": [
+            1.2835650270215382e-05,
+            1.878208995675229e-07
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            0.0029597767974751618,
+            -0.037562217457910316
+          ],
+          "returned": 0.0014196804590462147,
+          "left_flux": 0.9999999999999968,
+          "right_flux": 0.0014196804590462099,
+          "far_absorption": 0.9985803195409559,
+          "bulk_dwell": 28.85515467266253,
+          "flux_error": -5.329070518200751e-15,
+          "linear_residual": 2.9219474008250066e-14,
+          "threshold": 227.7491340572808,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.1450658451944204e-16,
+          "boundary_evanescent_norm": [
+            1.2835702611901922e-05,
+            1.8222681540374513e-08
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.0641646968715234,
+            0.0
+          ],
+          "returned": 0.004117108324614485,
+          "left_flux": 0.9999999932458538,
+          "right_flux": 0.004117108352493122,
+          "far_absorption": 0.0011789952884109652,
+          "bulk_dwell": 4.1445995400206215,
+          "flux_error": 5.551115123125783e-16,
+          "linear_residual": 4.7589621777074504e-14,
+          "threshold": 227.7491340572808,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.551115123125783e-17,
+          "boundary_evanescent_norm": [
+            1.2819236543615276e-05,
+            5.291316674139318e-08
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.004083501346421233,
+            0.0
+          ],
+          "returned": 1.667498324622402e-05,
+          "left_flux": 0.9999999803486982,
+          "right_flux": 1.667498357635739e-05,
+          "far_absorption": 3.1651509592669546e-08,
+          "bulk_dwell": 1.4285475338765843,
+          "flux_error": 3.219646771412954e-15,
+          "linear_residual": 1.2022717890691759e-14,
+          "threshold": 227.7491340572808,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.474514954580286e-17,
+          "boundary_evanescent_norm": [
+            1.2787830188099036e-05,
+            2.1483011806053515e-10
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 0.5,
+      "n": 80,
+      "nx": 352,
+      "b": 4.0,
+      "r_cap": 28.0,
+      "cap_strength": 5.0,
+      "far": 14,
+      "actual_grid": [
+        192,
+        574
+      ],
+      "rows": [
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            -0.1639660822780914,
+            0.0016574668223846302
+          ],
+          "returned": 0.02688762333389314,
+          "left_flux": 0.9999999999999999,
+          "right_flux": 0.026887623333893138,
+          "far_absorption": 0.9731123766661031,
+          "bulk_dwell": 45.20976934449012,
+          "flux_error": 3.6637359812630166e-15,
+          "linear_residual": 9.248871795555556e-14,
+          "threshold": 227.9154588707123,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.313914385962899e-15,
+          "boundary_evanescent_norm": [
+            1.2818355462185238e-05,
+            3.4465541622757945e-07
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            -0.004979360302338345,
+            -0.034949138542745006
+          ],
+          "returned": 0.0012462363139004878,
+          "left_flux": 0.9999999999999981,
+          "right_flux": 0.0012462363139004878,
+          "far_absorption": 0.9987537636861014,
+          "bulk_dwell": 44.888178851925574,
+          "flux_error": -3.774758283725532e-15,
+          "linear_residual": 2.2261156356769048e-14,
+          "threshold": 227.9154588707123,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 8.264937945345264e-16,
+          "boundary_evanescent_norm": [
+            1.2818407298720302e-05,
+            1.597483856915355e-08
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.06421447212360626,
+            0.0
+          ],
+          "returned": 0.004123498430113406,
+          "left_flux": 0.9999999932598741,
+          "right_flux": 0.004123498457977345,
+          "far_absorption": 3.96472942472266e-05,
+          "bulk_dwell": 4.149320197948576,
+          "flux_error": -8.659739592076221e-15,
+          "linear_residual": 1.5577209661055136e-13,
+          "threshold": 227.9154588707123,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.5265566588595902e-16,
+          "boundary_evanescent_norm": [
+            1.2801971819964564e-05,
+            5.292385433716684e-08
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.004061839129419222,
+            0.0
+          ],
+          "returned": 1.6498537113281105e-05,
+          "left_flux": 0.9999999803894637,
+          "right_flux": 1.649853743924255e-05,
+          "far_absorption": 7.670978542550399e-12,
+          "bulk_dwell": 1.4285478312062165,
+          "flux_error": 1.9984014443252818e-15,
+          "linear_residual": 1.7957857423311907e-14,
+          "threshold": 227.9154588707123,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 6.418476861114186e-17,
+          "boundary_evanescent_norm": [
+            1.2770623259328318e-05,
+            2.122701253763897e-10
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 1.5,
+      "n": 64,
+      "nx": 288,
+      "b": 4.0,
+      "r_cap": 8.0,
+      "cap_strength": 5.0,
+      "far": 10,
+      "actual_grid": [
+        124,
+        406
+      ],
+      "rows": [
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            -0.23601935117970746,
+            0.7565919599365076
+          ],
+          "returned": 0.628136527971856,
+          "left_flux": 1.000000000000005,
+          "right_flux": 0.6281365279718566,
+          "far_absorption": 0.3718634720281451,
+          "bulk_dwell": 12.527395896687176,
+          "flux_error": 3.3861802251067274e-15,
+          "linear_residual": 1.5941258710735816e-14,
+          "threshold": 227.091635855068,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 4.163336342344337e-15,
+          "boundary_evanescent_norm": [
+            2.4164367576906542e-05,
+            1.517852104970796e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            -0.061128057542003726,
+            -0.13846276393320403
+          ],
+          "returned": 0.0229085764148807,
+          "left_flux": 1.0000000000000013,
+          "right_flux": 0.022908576414880737,
+          "far_absorption": 0.9770914235851165,
+          "bulk_dwell": 14.060261431003653,
+          "flux_error": 4.107825191113079e-15,
+          "linear_residual": 2.708951645073661e-15,
+          "threshold": 227.091635855068,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.0649111228190897e-15,
+          "boundary_evanescent_norm": [
+            2.4164473045207302e-05,
+            5.535757457465762e-07
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.22532549959620407,
+            0.0
+          ],
+          "returned": 0.05077158076827896,
+          "left_flux": 0.99999998724795,
+          "right_flux": 0.050771581417378704,
+          "far_absorption": 0.020901303319805106,
+          "bulk_dwell": 3.8680295937948435,
+          "flux_error": 3.774758283725532e-15,
+          "linear_residual": 8.499494510982863e-15,
+          "threshold": 227.091635855068,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.220446049250313e-16,
+          "boundary_evanescent_norm": [
+            2.413343555529579e-05,
+            1.2284300390658087e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.02696346751117025,
+            0.0
+          ],
+          "returned": 0.0007270285802259336,
+          "left_flux": 0.9999999628977541,
+          "right_flux": 0.0007270286074021945,
+          "far_absorption": 0.0001739365559144179,
+          "bulk_dwell": 1.42728428247777,
+          "flux_error": -1.5543122344752192e-15,
+          "linear_residual": 6.1871081175057796e-15,
+          "threshold": 227.091635855068,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 6.245004513516506e-17,
+          "boundary_evanescent_norm": [
+            2.407425357175974e-05,
+            1.7633657742864052e-08
+          ]
+        }
+      ]
+    },
+    {
+      "q": 16,
+      "m": 1.5,
+      "n": 80,
+      "nx": 352,
+      "b": 4.0,
+      "r_cap": 18.0,
+      "cap_strength": 5.0,
+      "far": 14,
+      "actual_grid": [
+        192,
+        574
+      ],
+      "rows": [
+        {
+          "E": [
+            0.15,
+            0.0
+          ],
+          "amplitude": [
+            -0.38811179853687044,
+            0.5931000055751682
+          ],
+          "returned": 0.5023983847767888,
+          "left_flux": 0.9999999999999966,
+          "right_flux": 0.5023983847767872,
+          "far_absorption": 0.49760161522321306,
+          "bulk_dwell": 25.10394156691157,
+          "flux_error": -3.7192471324942744e-15,
+          "linear_residual": 3.194638970683946e-14,
+          "threshold": 227.34173123937646,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.2183634043813167e-15,
+          "boundary_evanescent_norm": [
+            2.4100807879401387e-05,
+            1.21082072519485e-05
+          ]
+        },
+        {
+          "E": [
+            0.35,
+            0.0
+          ],
+          "amplitude": [
+            -0.15586743108032391,
+            -0.1551231754307163
+          ],
+          "returned": 0.0483578556272883,
+          "left_flux": 0.9999999999999963,
+          "right_flux": 0.04835785562728817,
+          "far_absorption": 0.9516421443727099,
+          "bulk_dwell": 29.390876211629035,
+          "flux_error": -1.7763568394002505e-15,
+          "linear_residual": 2.653752826541587e-14,
+          "threshold": 227.34173123937646,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 2.0358293740687926e-15,
+          "boundary_evanescent_norm": [
+            2.4100910371194217e-05,
+            1.1654708969091598e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.12
+          ],
+          "amplitude": [
+            0.23175855420443725,
+            0.0
+          ],
+          "returned": 0.05371202744693108,
+          "left_flux": 0.9999999872954876,
+          "right_flux": 0.05371202813105992,
+          "far_absorption": 0.0002463351544721876,
+          "bulk_dwell": 3.9418401000414818,
+          "flux_error": -1.1102230246251565e-16,
+          "linear_residual": 1.9393605373962258e-14,
+          "threshold": 227.34173123937646,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 5.551115123125783e-16,
+          "boundary_evanescent_norm": [
+            2.407001079496318e-05,
+            1.2961534316749401e-06
+          ]
+        },
+        {
+          "E": [
+            0.0,
+            0.35
+          ],
+          "amplitude": [
+            0.026910517329996175,
+            0.0
+          ],
+          "returned": 0.0007241759429680245,
+          "left_flux": 0.9999999630359154,
+          "right_flux": 0.00072417596993648,
+          "far_absorption": 1.4882688910005704e-08,
+          "bulk_dwell": 1.4275368174046992,
+          "flux_error": 7.771561172376096e-16,
+          "linear_residual": 1.1541155943255166e-14,
+          "threshold": 227.34173123937646,
+          "euclidean_distance": 0.9640275800758169,
+          "midplane_gram_error": 1.0755285551056204e-16,
+          "boundary_evanescent_norm": [
+            2.4011092791376143e-05,
+            1.751814834719586e-08
+          ]
+        }
+      ]
+    }
+  ],
+  "timings": [
+    {
+      "q": 16,
+      "m": 3.5,
+      "real_phase_delay": 5.435719067124103,
+      "euclidean_delay": 5.43570536486968,
+      "zero_energy_return": {
+        "E": [
+          0.0,
+          0.0
+        ],
+        "amplitude": [
+          0.9999506746692293,
+          0.0
+        ],
+        "returned": 0.9999013517714468,
+        "left_flux": 1.0000000000000004,
+        "right_flux": 0.999901351771447,
+        "far_absorption": 9.864822854638734e-05,
+        "bulk_dwell": 5.43556559362366,
+        "flux_error": 7.045579397679802e-15,
+        "linear_residual": 1.5581551758164412e-15,
+        "threshold": 226.64953905122695,
+        "euclidean_distance": 0.9640275800758169,
+        "midplane_gram_error": 1.7763568394002505e-15,
+        "boundary_evanescent_norm": [
+          4.1749051212569555e-05,
+          4.174493273323421e-05
+        ]
+      },
+      "point_completed_delay": 5.472350344901572,
+      "dipole_arc": 5.587688688468341
+    },
+    {
+      "q": 16,
+      "m": 8.5,
+      "real_phase_delay": 2.0663265411585097,
+      "euclidean_delay": 2.066326437179218,
+      "zero_energy_return": {
+        "E": [
+          0.0,
+          0.0
+        ],
+        "amplitude": [
+          0.999999999999998,
+          0.0
+        ],
+        "returned": 0.999999999999996,
+        "left_flux": 0.9999999999999998,
+        "right_flux": 0.9999999999999964,
+        "far_absorption": 3.3576827078454722e-15,
+        "bulk_dwell": 2.066326231427107,
+        "flux_error": -2.7013633970002613e-17,
+        "linear_residual": 1.6279933523704326e-15,
+        "threshold": 224.614767242514,
+        "euclidean_distance": 0.9640275800758169,
+        "midplane_gram_error": 3.3306690738754696e-16,
+        "boundary_evanescent_norm": [
+          5.789824342605776e-05,
+          5.789824342650185e-05
+        ]
+      },
+      "point_completed_delay": 2.102957818935978,
+      "dipole_arc": 2.04971295834543
+    },
+    {
+      "q": 16,
+      "m": 14.5,
+      "real_phase_delay": 1.1213206281364991,
+      "euclidean_delay": 1.1213206258474608,
+      "zero_energy_return": {
+        "E": [
+          0.0,
+          0.0
+        ],
+        "amplitude": [
+          1.0000000000000018,
+          0.0
+        ],
+        "returned": 1.0000000000000036,
+        "left_flux": 0.9999999999999997,
+        "right_flux": 1.0000000000000036,
+        "far_absorption": 2.5544905335605065e-32,
+        "bulk_dwell": 1.1213205183164952,
+        "flux_error": -3.885780586188048e-15,
+        "linear_residual": 7.927686285214008e-16,
+        "threshold": 222.24365326915313,
+        "euclidean_distance": 0.9640275800758169,
+        "midplane_gram_error": 0.0,
+        "boundary_evanescent_norm": [
+          2.4153654330394403e-05,
+          2.4153654330616448e-05
+        ]
+      },
+      "point_completed_delay": 1.1579519059139676,
+      "dipole_arc": 1.0861040544203673
+    }
+  ],
+  "conditional_force_trials": [
+    {
+      "q": 16,
+      "m": 3.5,
+      "T_over_d": 8.0,
+      "n": 112,
+      "nx": 336,
+      "d_over_port_radius": 54.598150033144236,
+      "reference_arc": 5.587688688468341,
+      "unit_chiral_gain_force_ratio": 0.4510975136605148,
+      "ideal_arc_force_ratio": 0.43522636099059964,
+      "normalized_max_tail": 1.1475033013063068e-09,
+      "k": [
+        0.02468448329311115,
+        0.12835669159605273,
+        0.3080276008750288,
+        0.5524508380103293,
+        0.8462738366494045,
+        1.171036010776485,
+        1.506331922957272,
+        1.8310940970843526,
+        2.1249170957234274,
+        2.3693403328587284,
+        2.5490112421377047,
+        2.652683450440646
+      ],
+      "transmission": [
+        0.874003562741583,
+        0.4989430959669828,
+        0.1937961169323807,
+        0.058036733086228566,
+        0.015473370759542613,
+        0.004109789040905561,
+        0.0011744905131556762,
+        0.0003812008980282476,
+        0.00014625254309527506,
+        6.83651704914492e-05,
+        3.981770525769492e-05,
+        2.933823606255773e-05
+      ]
+    },
+    {
+      "q": 16,
+      "m": 3.5,
+      "T_over_d": 8.0,
+      "n": 180,
+      "nx": 528,
+      "d_over_port_radius": 54.598150033144236,
+      "reference_arc": 5.587688688468341,
+      "unit_chiral_gain_force_ratio": 0.4507439372173674,
+      "ideal_arc_force_ratio": 0.43522636099059964,
+      "normalized_max_tail": 1.1475033013063068e-09,
+      "k": [
+        0.014188798390457986,
+        0.07419652797583019,
+        0.17987735501059016,
+        0.32743619690147574,
+        0.5115429449771385,
+        0.7255442500611162,
+        0.9617058084259019,
+        1.2114922432954518,
+        1.4658756904383055,
+        1.7156621253078552,
+        1.9518236836726406,
+        2.1658249887566186,
+        2.349931736832281,
+        2.497490578723167,
+        2.603171405757927,
+        2.663179135343299
+      ],
+      "transmission": [
+        0.9257327292866093,
+        0.6684351007358733,
+        0.3788701053827581,
+        0.1754275133012408,
+        0.07048164962400878,
+        0.026196438484815794,
+        0.009505082716059262,
+        0.0035065137940722647,
+        0.0013557809515162933,
+        0.0005623829001029424,
+        0.00025494091338343025,
+        0.00012820443494660963,
+        7.238877016768318e-05,
+        4.633477667793322e-05,
+        3.386582444692591e-05,
+        2.8404097093646417e-05
+      ]
+    },
+    {
+      "q": 16,
+      "m": 8.5,
+      "T_over_d": 8.0,
+      "n": 64,
+      "nx": 256,
+      "d_over_port_radius": 54.598150033144236,
+      "reference_arc": 2.04971295834543,
+      "unit_chiral_gain_force_ratio": 0.7933853098099127,
+      "ideal_arc_force_ratio": 0.7956078382205579,
+      "normalized_max_tail": 1.1475033013063068e-09,
+      "k": [
+        0.02468448329311115,
+        0.12835669159605273,
+        0.3080276008750288,
+        0.5524508380103293,
+        0.8462738366494045,
+        1.171036010776485,
+        1.506331922957272,
+        1.8310940970843526,
+        2.1249170957234274,
+        2.3693403328587284,
+        2.5490112421377047,
+        2.652683450440646
+      ],
+      "transmission": [
+        0.9502742594740977,
+        0.7670584445346773,
+        0.5293578611339861,
+        0.3200254194560359,
+        0.1753411680599574,
+        0.0907087645249303,
+        0.04631121895768855,
+        0.024368536697176486,
+        0.013743990732890878,
+        0.008587642271535887,
+        0.006099473060503511,
+        0.005013656859583414
+      ]
+    },
+    {
+      "q": 16,
+      "m": 8.5,
+      "T_over_d": 8.0,
+      "n": 96,
+      "nx": 384,
+      "d_over_port_radius": 54.598150033144236,
+      "reference_arc": 2.04971295834543,
+      "unit_chiral_gain_force_ratio": 0.7932595592736823,
+      "ideal_arc_force_ratio": 0.7956078382205579,
+      "normalized_max_tail": 1.1475033013063068e-09,
+      "k": [
+        0.014188798390457986,
+        0.07419652797583019,
+        0.17987735501059016,
+        0.32743619690147574,
+        0.5115429449771385,
+        0.7255442500611162,
+        0.9617058084259019,
+        1.2114922432954518,
+        1.4658756904383055,
+        1.7156621253078552,
+        1.9518236836726406,
+        2.1658249887566186,
+        2.349931736832281,
+        2.497490578723167,
+        2.603171405757927,
+        2.663179135343299
+      ],
+      "transmission": [
+        0.9711070313381313,
+        0.8578649339593516,
+        0.6896238018326394,
+        0.5085788803784757,
+        0.3480895387901446,
+        0.2243898210094949,
+        0.13860418596457091,
+        0.08359717719668196,
+        0.050196553741335165,
+        0.030580882154701092,
+        0.019239208637748112,
+        0.012698112474829517,
+        0.008912274919290298,
+        0.006726020864826864,
+        0.0055050627377063585,
+        0.004915478386763542
+      ]
+    },
+    {
+      "q": 16,
+      "m": 14.5,
+      "T_over_d": 8.0,
+      "n": 64,
+      "nx": 256,
+      "d_over_port_radius": 54.598150033144236,
+      "reference_arc": 1.0861040544203673,
+      "unit_chiral_gain_force_ratio": 0.9658389045632763,
+      "ideal_arc_force_ratio": 0.9733094858799051,
+      "normalized_max_tail": 1.1475033013063068e-09,
+      "k": [
+        0.02468448329311115,
+        0.12835669159605273,
+        0.3080276008750288,
+        0.5524508380103293,
+        0.8462738366494045,
+        1.171036010776485,
+        1.506331922957272,
+        1.8310940970843526,
+        2.1249170957234274,
+        2.3693403328587284,
+        2.5490112421377047,
+        2.652683450440646
+      ],
+      "transmission": [
+        0.9727003747931697,
+        0.8659498875315502,
+        0.7079448970920204,
+        0.5382532650175262,
+        0.38721618906305566,
+        0.2691049365833872,
+        0.18486606081389517,
+        0.12853723246182075,
+        0.09254448069794696,
+        0.07042934946787463,
+        0.0576281073590734,
+        0.05133215940322317
+      ]
+    },
+    {
+      "q": 16,
+      "m": 14.5,
+      "T_over_d": 8.0,
+      "n": 96,
+      "nx": 384,
+      "d_over_port_radius": 54.598150033144236,
+      "reference_arc": 1.0861040544203673,
+      "unit_chiral_gain_force_ratio": 0.9658194119523061,
+      "ideal_arc_force_ratio": 0.9733094858799051,
+      "normalized_max_tail": 1.1475033013063068e-09,
+      "k": [
+        0.014188798390457986,
+        0.07419652797583019,
+        0.17987735501059016,
+        0.32743619690147574,
+        0.5115429449771385,
+        0.7255442500611162,
+        0.9617058084259019,
+        1.2114922432954518,
+        1.4658756904383055,
+        1.7156621253078552,
+        1.9518236836726406,
+        2.1658249887566186,
+        2.349931736832281,
+        2.497490578723167,
+        2.603171405757927,
+        2.663179135343299
+      ],
+      "transmission": [
+        0.9842157110186157,
+        0.9201689731352769,
+        0.8173413403638208,
+        0.6927051483004731,
+        0.5635127513408498,
+        0.4433220780087249,
+        0.34023199034521706,
+        0.2571829917673478,
+        0.19343221513386433,
+        0.14625698880006346,
+        0.11230414147528459,
+        0.08841058039528524,
+        0.07197457863846363,
+        0.06104139811402938,
+        0.05424993932293497,
+        0.05073654648839186
+      ]
+    }
+  ],
+  "passive_floor": [
+    {
+      "d0_over_D": 0.0,
+      "minimum_stationary_T_over_D": 1.0
+    },
+    {
+      "d0_over_D": 0.01,
+      "minimum_stationary_T_over_D": 1.0293597829392624
+    },
+    {
+      "d0_over_D": 0.1,
+      "minimum_stationary_T_over_D": 1.2550864875411512
+    },
+    {
+      "d0_over_D": 1.0,
+      "minimum_stationary_T_over_D": 2.6775809346654587
+    },
+    {
+      "d0_over_D": 10.0,
+      "minimum_stationary_T_over_D": 12.375055774881666
+    }
+  ],
+  "max_discrete_flux_error": 1.0066034118790205e-14,
+  "caveat": "No exact 3D radiation bound for the real edge branches, no physical seam phase, no fully self-consistent Casimir pressure profile on a driven mouth."
+}

@@ -210,6 +210,21 @@ alongside the script, and place the [1995 arXiv PDF](https://arxiv.org/pdf/gr-qc
 `Anderson_Hiscock_Loranz_1995.pdf`. The extracted [figure data](research-mission/dressed-rn-reference-verification/figure-results.json)
 record the input hashes. The optional Ward identity calculation uses SymPy; these diagnostics are not physical experiments.
 
+## Scalar source and magnetic-return checkpoint
+
+- [Dressed RN reference](chronos/chronos_next_drive/DRESSED_RN_REFERENCE.md) and [trace shoot](research-mission/optical-rn-gate-verification/TRACE_SHOOT.md): a trace-matched trial does not establish convergence of both Einstein equations.
+- [Scalar throat source](chronos/chronos_next_drive/THROAT_SOURCE.md): the sampled neutral-scalar ground states miss the opening requirement on the prescribed backgrounds. [Sweep data](research-mission/throat-source-verification/results.json).
+- [Spinful magnetic return](chronos/chronos_next_drive/MAGNETIC_RETURN.md): the central channel has near-unit modeled transmission, but the outer real channels are not all converged. The [passive NEC bound](research-mission/magnetic-return-verification/ANALYTIC.md) applies to the stated fixed chiral geometry. These are not a self-consistent clock drive or an observation of earlier receipt.
+
+Run from the repository root using Python 3.11+, NumPy, and SciPy for the numerical return. Optional independent solvers and package versions are documented with each result.
+
+    python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_magnetic_return.py'
+    python -B research-mission/magnetic-return-verification/clock_gate.py
+
+[Exterior data](research-mission/magnetic-return-verification/exterior-results.json) |
+[Source manifest](PAPER/magnetic-return/MANIFEST.json) |
+[Next gate](research-mission/NEXT_EXPERIMENT.md).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

@@ -1,0 +1,149 @@
+{
+  "geometry": "Fast-falloff global AdS2(L=1/sqrt(n)) times S2(a=1), not two asymptotically flat scattering regions.",
+  "center_ADS2_inverse_radius_squared": 1.0000055555555556,
+  "BR_exact_one_crossing_lower_bound": 0.0,
+  "proper_crossing_window": 3.141583926979894,
+  "runs": [
+    {
+      "ell_max": 0,
+      "radial_modes_per_ell": 8,
+      "lower_bound": -1.8502623415808632e-13,
+      "example_pure_state_average": -1.3373019507624864e-13,
+      "example_energy_above_vacuum": 3.362431788974312e-12,
+      "max_k_squared": 4.689313672101799e-12,
+      "maximum_clock_frequency": 8.000020370341222,
+      "loop_parameter_at_band_edge": 0.20106295375607974,
+      "example_samples": null,
+      "same_example_at_shot_duration": null
+    },
+    {
+      "ell_max": 4,
+      "radial_modes_per_ell": 16,
+      "lower_bound": -1.1706741915280487e-10,
+      "example_pure_state_average": -1.0229376785918433e-10,
+      "example_energy_above_vacuum": 3.1194626587956517e-09,
+      "max_k_squared": 7.699388579692653e-11,
+      "maximum_clock_frequency": 20.000043004055428,
+      "loop_parameter_at_band_edge": 1.2566424654907116,
+      "example_samples": null,
+      "same_example_at_shot_duration": null
+    },
+    {
+      "ell_max": 16,
+      "radial_modes_per_ell": 32,
+      "lower_bound": -2.191160714774555e-08,
+      "example_pure_state_average": -1.9502608618989066e-08,
+      "example_energy_above_vacuum": 6.59184576658581e-07,
+      "max_k_squared": 5.702954828379859e-10,
+      "maximum_clock_frequency": 48.00008748584929,
+      "loop_parameter_at_band_edge": 7.238255859005466,
+      "example_samples": null,
+      "same_example_at_shot_duration": null
+    },
+    {
+      "ell_max": 32,
+      "radial_modes_per_ell": 64,
+      "lower_bound": -6.350993692103289e-07,
+      "example_pure_state_average": -5.592056842922031e-07,
+      "example_energy_above_vacuum": 1.8928075573844995e-05,
+      "max_k_squared": 2.2892090077997237e-09,
+      "maximum_clock_frequency": 96.0001763815214,
+      "loop_parameter_at_band_edge": 28.95302428640851,
+      "example_samples": null,
+      "same_example_at_shot_duration": null
+    },
+    {
+      "ell_max": 64,
+      "radial_modes_per_ell": 128,
+      "lower_bound": -1.931463244436055e-05,
+      "example_pure_state_average": -1.6897700061649063e-05,
+      "example_energy_above_vacuum": 0.0005722963894926951,
+      "max_k_squared": 9.173824671085475e-09,
+      "maximum_clock_frequency": 192.0003541625859,
+      "loop_parameter_at_band_edge": 115.81209883400615,
+      "example_samples": null,
+      "same_example_at_shot_duration": null
+    },
+    {
+      "ell_max": 160,
+      "radial_modes_per_ell": 320,
+      "lower_bound": -0.0018285932194504388,
+      "example_pure_state_average": -0.0015925219583393653,
+      "example_energy_above_vacuum": 0.053957567399192004,
+      "max_k_squared": 5.740203101711237e-08,
+      "maximum_clock_frequency": 480.0008874973251,
+      "loop_parameter_at_band_edge": 723.8256240184363,
+      "example_samples": [
+        [
+          0.0,
+          -0.0003894547568523187
+        ],
+        [
+          0.15,
+          -0.00046128388237026685
+        ],
+        [
+          0.3,
+          -0.0006956486668132
+        ],
+        [
+          0.45,
+          0.010235374262082604
+        ],
+        [
+          0.49,
+          21.58057262063687
+        ],
+        [
+          0.5,
+          2672.276997253009
+        ]
+      ],
+      "same_example_at_shot_duration": 0.994533037319795
+    }
+  ],
+  "loop_scale_cuts": [
+    {
+      "max_epsilon_omega_squared": 0.01,
+      "modes": 1,
+      "lower_bound": -1.2412288513400372e-26,
+      "lower_bounds_at_other_durations": [
+        -5.1915841396968495e-22,
+        -3.6930781775156965e-19,
+        -3.5456392767479497e-19
+      ]
+    },
+    {
+      "max_epsilon_omega_squared": 0.1,
+      "modes": 55,
+      "lower_bound": -2.577044410834069e-12,
+      "lower_bounds_at_other_durations": [
+        -1.4932036166954365e-07,
+        -0.00010595634403297614,
+        -0.0001007484467302143
+      ]
+    },
+    {
+      "max_epsilon_omega_squared": 1.0,
+      "modes": 1785,
+      "lower_bound": -8.814480153411851e-10,
+      "lower_bounds_at_other_durations": [
+        -5.004454848974483e-05,
+        -0.035064320172570794,
+        -0.031209441030496447
+      ]
+    }
+  ],
+  "alternative_durations": [
+    3.1427800093739755,
+    3.110168087710095,
+    3.172999766249693
+  ],
+  "alternative_durations_definition": [
+    "R=2 to R=2 on saved shot, center-normalized time, but evaluate state on the product",
+    "product window minus 1%",
+    "product window plus 1%"
+  ],
+  "comparison_required_per_field": -0.0007730192843806288,
+  "scope": "Solid-angle mean and symmetric radial nulls at center, any finite-band state with remaining modes in invariant product vacuum. Numerical evaluation of the analytic bound; not a proof as cutoffs increase, not a dynamical state on the actual shoot."
+}

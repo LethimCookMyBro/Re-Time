@@ -1,0 +1,153 @@
+{
+  "units": "Q=1; dimensionless coefficients per epsilon=nG*hbar/Q^2; asymptotic clock. Fixed finite couplings as in 2025 reference.",
+  "folded": {
+    "mu_conf_2": -0.0007300170783708838,
+    "mu_min_2": -0.0011432304853852477,
+    "mu_ADM": -0.0023004842099848427,
+    "psi_conf_inf_minus_2": -0.0006964729722344317,
+    "psi_min_inf_minus_2": 0.0001299538417942961,
+    "psi_min_inf_horizon_gauge": -0.006428031836729624,
+    "wick_square_2": 0.00013152991255635854,
+    "fractional_bcrit_shift_vs_4Q": -0.0021565071289761993,
+    "fractional_bcrit_shift_vs_equal_ADM_Q_RN": 0.0024444612909934856,
+    "mass_stroke_scale": 1.5630783508350662e-05,
+    "bcrit_stroke_scale": 3.204310619211885e-05
+  },
+  "mapped_stress_vs_outer_figure": {
+    "tt": {
+      "max_absolute": 3.992134990894817e-08,
+      "r_at_max": 2.2663855421686745,
+      "max_in_combined_half_strokes": 0.10784465277103579
+    },
+    "rr": {
+      "max_absolute": 2.5435944778421742e-08,
+      "r_at_max": 2.779156626506024,
+      "max_in_combined_half_strokes": 0.08676986065744861
+    },
+    "angular": {
+      "max_absolute": 2.3841932270941012e-08,
+      "r_at_max": 2.779156626506024,
+      "max_in_combined_half_strokes": 0.0813321918637316
+    }
+  },
+  "transit": [
+    {
+      "seed_areal_endpoints": [
+        2.5,
+        3.5
+      ],
+      "fixed_optical_radii": [
+        4.166666666666667,
+        4.9
+      ],
+      "zeroth_order_one_way_time": 2.288317914198648,
+      "conformal_correction_vs_equal_ADM_RN": 0.019752570914941012,
+      "minimal_independent_profiles_vs_equal_ADM_RN": 0.019744869411294257,
+      "abs_difference": 7.701503646755092e-06
+    },
+    {
+      "seed_areal_endpoints": [
+        3.0,
+        5.0
+      ],
+      "fixed_optical_radii": [
+        4.5,
+        6.25
+      ],
+      "zeroth_order_one_way_time": 3.636294361119891,
+      "conformal_correction_vs_equal_ADM_RN": 0.007399800674727227,
+      "minimal_independent_profiles_vs_equal_ADM_RN": 0.007400603920583567,
+      "abs_difference": 8.032458563402359e-07
+    }
+  ],
+  "complete_conformal_bridges": [
+    {
+      "p": 3,
+      "throat_radius": 2.5198420997897464,
+      "stress_mixed_t_r_angular_at_throat": [
+        1.2875259354688977e-05,
+        4.615603269108219e-06,
+        2.604967583393743e-06
+      ],
+      "quantum_half_opening_per_nGhbar_over_M2": 0.0003669366376016855,
+      "required_opening": 1.0,
+      "required_nGhbar_over_M2_from_opening": 2725.2661564024934,
+      "required_nGhbar_over_M2_from_throat_pressure": -1143.826119760459,
+      "throat_radial_stroke_scale": 1.0577688549672244e-07,
+      "opening_stroke_scale": 1.1295701609699225e-05
+    },
+    {
+      "p": 4,
+      "throat_radius": 2.378414230005442,
+      "stress_mixed_t_r_angular_at_throat": [
+        2.5212273089737522e-05,
+        7.300434495893539e-06,
+        1.3848202514073423e-05
+      ],
+      "quantum_half_opening_per_nGhbar_over_M2": 0.0002969560917065584,
+      "required_opening": 1.0,
+      "required_nGhbar_over_M2_from_opening": 3367.5012162679086,
+      "required_nGhbar_over_M2_from_throat_pressure": -793.1477544698181,
+      "throat_radial_stroke_scale": 1.3327052462964032e-07,
+      "opening_stroke_scale": 1.2844781226790264e-05
+    },
+    {
+      "p": 8,
+      "throat_radius": 2.1810154653305154,
+      "stress_mixed_t_r_angular_at_throat": [
+        0.00020218965998102908,
+        2.489284518715174e-05,
+        0.00019334795684997766
+      ],
+      "quantum_half_opening_per_nGhbar_over_M2": -0.00011808323021546002,
+      "required_opening": 1.0,
+      "required_nGhbar_over_M2_from_opening": -8468.60301988144,
+      "required_nGhbar_over_M2_from_throat_pressure": -265.3823203045543,
+      "throat_radial_stroke_scale": 1.8847298339581494e-07,
+      "opening_stroke_scale": 1.5120039927851121e-05
+    }
+  ],
+  "exterior_minimal": {
+    "areal_interval": [
+      1.2696534672561326,
+      1.5393069345122652
+    ],
+    "reference_mass_flare": [
+      -0.0003540559511022763,
+      0.0011405502806871824
+    ],
+    "state_difference": [
+      0.00012284949052469073,
+      -0.0022502977983243594
+    ],
+    "total_mass_flare": [
+      -0.00023120646057758556,
+      -0.001109747517637177
+    ],
+    "reference_visual_scales": [
+      0.0001254352264467331,
+      0.00019578295417987173
+    ],
+    "omitted_mode_bounds": {
+      "mass": 5.260069305915883e-07,
+      "flare": 1.1996016965753316e-05,
+      "angular": [
+        5.257141341600419e-07,
+        1.1988835840423407e-05
+      ],
+      "frequency": [
+        2.927964315464069e-10,
+        7.1811253299082935e-09
+      ]
+    }
+  },
+  "far": {
+    "U_coefficients_equal_M_Q_nGhbar_1": [
+      -4,
+      0,
+      -0.06366197723675814
+    ],
+    "geometry": "fixed-ERN optical geometry instead has U=1-4M/s exactly"
+  },
+  "scope": "Graph reconstruction and vacuum-stress calculation, not measured effects, not a coupled two-ended solver. Transit is a difference of positive external light travel times, not earlier receipt."
+}

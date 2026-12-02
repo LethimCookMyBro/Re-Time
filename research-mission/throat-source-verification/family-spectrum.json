@@ -1,0 +1,21 @@
+{
+  "epsilon_over_pi": "1/1000",
+  "eta_interval_positive_open_at_zero": [
+    "0",
+    "1/8192"
+  ],
+  "d_inclusive_bracket": [
+    "-1/250",
+    "1/250"
+  ],
+  "gamma": "1/10000",
+  "intervals": 32,
+  "rational_lower_margins": {
+    "H_at_0_inward": "8807651717997295589225907486782584087/8813069224990646683608023040000000000",
+    "H_at_11over10_inward": "1845524076255810349138546655294584087/8813069224990646683608023040000000000",
+    "w_coefficient": "2451767559408032282032512803087357356291/26439207674971940050824069120000000000000000",
+    "V0_minus_fxx_over_f_div_n2w3": "7458461984486210066116891145106377933917/82622523984287312658825216000000000000000000"
+  },
+  "proof": "By the Riccati comparison the shoot H stays in [0,11/10]. Since F and Fw and L are affine in eta,d, corner Bernstein enclosures cover every intermediate value. f=(N/Ncenter)^(-gamma)>0 and the residual V0-f_xx/f is strictly positive throughout both open halves. The scalar quadratic form integral f\u00b2 |(u/f)_X|\u00b2 + (V0-f_xx/f)|u|\u00b2 is nonnegative. eta=0 itself is not a traversable geometry.",
+  "not_tested": "No exact mass root enclosure; no bound on renormalized mode-sum tail, no coupled gravity stability test."
+}

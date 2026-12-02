@@ -1,0 +1,154 @@
+{
+  "checked_local_date": "2026-12-02",
+  "scope": "Primary references used for the conformal-scalar far field, trace/counterterms, and light-ring prior art; PDFs are versioned public arXiv deposits, not all journal typesets.",
+  "dedup": {
+    "existing_pdfs": 278,
+    "existing_json_markdown_catalogues": 74,
+    "method": "Normalized filenames, embedded PDF metadata, first-page full text and catalogues searched against title, arXiv ID and journal DOI; all prior PDFs also hashed. Sources fetched from official version-pinned URL; first-page title and arXiv version, physical page count and text throughout verified. Byte-identical local PDFs not recopied."
+  },
+  "new_files": 3,
+  "reused_files": 2,
+  "papers": [
+    {
+      "status": "reused byte-identical local archival copy",
+      "title_in_archived_preprint": "Semiclassical Gravity in the Far Field Limit of Stars, Black Holes, and Wormholes",
+      "authors": [
+        "Eric D. Carlson",
+        "Paul R. Anderson",
+        "Alessandro Fabbri",
+        "Serena Fagnocchi",
+        "William H. Hirsch",
+        "Sarah A. Klyap"
+      ],
+      "arxiv_id_and_version": "1008.1433v2",
+      "version_date": "2011-01-11",
+      "abstract_url": "https://arxiv.org/abs/1008.1433v2",
+      "pdf_url": "https://arxiv.org/pdf/1008.1433v2",
+      "journal_dois": [
+        "10.1103/PhysRevD.82.124070"
+      ],
+      "path_relative_to_workspace": "PAPER/optical-ellis-source/arxiv-1008.1433v2.pdf",
+      "physical_pdf_pages": 43,
+      "byte_count": 433677,
+      "sha256": "6a83455c96071de26a936c8edb704735a47052fa13ab623485ff0b03e36c6ad6",
+      "content_role": "Asymptotic conformal-scalar stress and two-function backreaction control.",
+      "prior_pdf_id_title_or_doi_matches": [
+        "PAPER/optical-ellis-source/arxiv-1008.1433v2.pdf"
+      ],
+      "prior_catalogue_matches": [
+        "PAPER/optical-ellis-source/MANIFEST.json"
+      ]
+    },
+    {
+      "status": "reused byte-identical local archival copy",
+      "title_in_archived_preprint": "The renormalized stress-energy tensor for scalar fields in the Boulware state with applications to extremal black holes",
+      "authors": [
+        "Julio Arrechea",
+        "Cormac Breen",
+        "Adrian Ottewill",
+        "Lorenzo Pisani",
+        "Peter Taylor"
+      ],
+      "arxiv_id_and_version": "2409.04528v2",
+      "version_date": "2025-04-14",
+      "abstract_url": "https://arxiv.org/abs/2409.04528v2",
+      "pdf_url": "https://arxiv.org/pdf/2409.04528v2",
+      "journal_dois": [
+        "10.1103/PhysRevD.111.085009"
+      ],
+      "path_relative_to_workspace": "PAPER/open-neck-vacuum/Arrechea_et_al_2025_RN_Boulware_arXiv_2409.04528v2.pdf",
+      "physical_pdf_pages": 23,
+      "byte_count": 862058,
+      "sha256": "d006843acf11ba90f791621b1160450a1b111cb591481e4dbe6fec99993d9bb9",
+      "content_role": "Semiclassical field equation, finite local counterterms and extremal reference.",
+      "prior_pdf_id_title_or_doi_matches": [
+        "PAPER/open-neck-vacuum/Arrechea_et_al_2025_RN_Boulware_arXiv_2409.04528v2.pdf"
+      ],
+      "prior_catalogue_matches": [
+        "PAPER/open-neck-vacuum/MANIFEST.json"
+      ]
+    },
+    {
+      "status": "new unique PDF saved",
+      "title_in_archived_preprint": "Complementarity of the Maldacena and Randall-Sundrum Pictures",
+      "authors": [
+        "M. J. Duff",
+        "James T. Liu"
+      ],
+      "arxiv_id_and_version": "hep-th/0003237v3",
+      "version_date": "2000-06-29",
+      "abstract_url": "https://arxiv.org/abs/hep-th/0003237v3",
+      "pdf_url": "https://arxiv.org/pdf/hep-th/0003237v3",
+      "journal_dois": [
+        "10.1103/PhysRevLett.85.2052",
+        "10.1088/0264-9381/18/16/310"
+      ],
+      "path_relative_to_workspace": "PAPER/optical-rn-gate/arxiv-hep-th-0003237v3.pdf",
+      "physical_pdf_pages": 8,
+      "byte_count": 125608,
+      "sha256": "5ac6381eca242f7db081bce4a2cc54a4a8d4742e33f7941b181cc9c85d0d27f6",
+      "content_role": "Independent one-real-scalar, weak-field Newtonian potential coefficient.",
+      "prior_pdf_id_title_or_doi_matches": [],
+      "prior_catalogue_matches": []
+    },
+    {
+      "status": "new unique PDF saved",
+      "title_in_archived_preprint": "Light rings, timelike circular orbits and curvature of traversable wormholes",
+      "authors": [
+        "Boris Bermúdez-Cárdenas",
+        "Oscar Lasso Andino"
+      ],
+      "arxiv_id_and_version": "2504.10732v2",
+      "version_date": "2025-05-13",
+      "abstract_url": "https://arxiv.org/abs/2504.10732v2",
+      "pdf_url": "https://arxiv.org/pdf/2504.10732v2",
+      "journal_dois": [
+        "10.1016/j.nuclphysb.2026.117611"
+      ],
+      "path_relative_to_workspace": "PAPER/optical-rn-gate/arxiv-2504.10732v2.pdf",
+      "physical_pdf_pages": 19,
+      "byte_count": 396369,
+      "sha256": "2cf4c3ee3dc8e64b57e89a8f3f41135e10811a6621487bffdb9d5d60bc8380de",
+      "content_role": "Optical-curvature classification; Morris-Thorne and Damour-Solodukhin examples.",
+      "prior_pdf_id_title_or_doi_matches": [],
+      "prior_catalogue_matches": [],
+      "journal_title_of_work": "Light rings, timelike circular orbits and massive particle surfaces of traversable wormholes",
+      "journal_reference": "Nuclear Physics B 1030 (2026), 117611",
+      "identifier_crosscheck": [
+        "https://api.crossref.org/works/10.1016/j.nuclphysb.2026.117611",
+        "https://inspirehep.net/api/arxiv/2504.10732"
+      ]
+    },
+    {
+      "status": "new unique PDF saved",
+      "title_in_archived_preprint": "Circular light orbits of a general, static, and spherical symmetrical wormhole with Z2 symmetry",
+      "authors": [
+        "Naoki Tsukamoto"
+      ],
+      "arxiv_id_and_version": "2401.07846v4",
+      "version_date": "2025-02-10",
+      "abstract_url": "https://arxiv.org/abs/2401.07846v4",
+      "pdf_url": "https://arxiv.org/pdf/2401.07846v4",
+      "journal_dois": [
+        "10.1140/epjc/s10052-024-13696-4"
+      ],
+      "path_relative_to_workspace": "PAPER/optical-rn-gate/arxiv-2401.07846v4.pdf",
+      "physical_pdf_pages": 12,
+      "byte_count": 318887,
+      "sha256": "3ccda5b899669de1c06326ddc7e233a44d23ea4b5aca0c24bfa35ab45513781c",
+      "content_role": "Reflection-symmetric throat classification; charged RN-like worked example in section III.C.",
+      "prior_pdf_id_title_or_doi_matches": [],
+      "prior_catalogue_matches": []
+    }
+  ],
+  "link_only": [
+    {
+      "title": "Trace anomaly of a conformally invariant quantum field in curved spacetime",
+      "author": "Robert M. Wald",
+      "doi": "10.1103/PhysRevD.17.1477",
+      "url": "https://doi.org/10.1103/PhysRevD.17.1477",
+      "reason": "Publisher abstract checked; no verified OA repository copy identified. No PDF, file hash or page-count verification claimed.",
+      "oa_check": "https://api.openalex.org/works/https://doi.org/10.1103/PhysRevD.17.1477"
+    }
+  ]
+}

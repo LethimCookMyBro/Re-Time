@@ -1,0 +1,17 @@
+{
+  "epsilon": "pi/1000",
+  "eta": "1/32768",
+  "d_interval": [
+    "-1/250",
+    "1/250"
+  ],
+  "w_intervals": 32,
+  "proof": "F/u>0, 0<=H<=11/10 by Riccati comparison, V0/(N\u00b2w\u00b3)>0 on both open ends by reflection. Includes every d in bracket since F,Fw and L are affine in d. Exact rational arithmetic.",
+  "lower_margins": {
+    "H0_inward": "140931036256727948109786149671404983767/141009107599850346937728368640000000000",
+    "H11over10_inward": "3560290289343940225923674714975091311/17000519338330722769305600000000000000",
+    "V0_scaled": "98125103628926796755486400393408271/4131126199214365632941260800000000000000",
+    "F_over_u": "1/16384"
+  },
+  "note": "Covers the continuous reduced-trace solution, not proof of a mass root from an interval ODE solver or of positive-energy gravity perturbations."
+}

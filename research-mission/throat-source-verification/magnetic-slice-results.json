@@ -1,0 +1,462 @@
+{
+  "model": "Opposite point-monopole background with d=1, no gravitational redshift; exact transverse zero-mode on each frozen axial slice |z|<1/2.",
+  "normalizable_modes": "q-1 per Weyl field at a frozen interior slice (m=3/2,...,q-1/2), Aharonov-Casher integer-flux control.",
+  "caution": "No gap to the transverse continuum. Norms and projector derivatives are not a return probability. No handling of RN collar matching or the axial scattering at infinity.",
+  "rows": [
+    {
+      "q": 36,
+      "m": 1.5,
+      "flux_fraction_m_over_q": 0.041666666666666664,
+      "guiding_radius_midplane_over_d": 11.989578808281799,
+      "magnetic_length_over_curvature_radius_midplane": 2.447362525931402,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        0.9937621787676724,
+        0.5367767014560773,
+        0.2640400495422983
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          5.551115123125782e-07
+        ],
+        [
+          0.25,
+          4.093581948810023e-05,
+          4.1633363423443363e-05
+        ],
+        [
+          0.4,
+          0.00010588192496127005,
+          0.00010547118733938986
+        ]
+      ]
+    },
+    {
+      "q": 36,
+      "m": 3.5,
+      "flux_fraction_m_over_q": 0.09722222222222222,
+      "guiding_radius_midplane_over_d": 5.118493879241894,
+      "magnetic_length_over_curvature_radius_midplane": 1.5959708693685535,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        0.7194801124798507,
+        0.010267403592674995,
+        0.0005877955022744824
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.0020082882864650934,
+          0.0020072832285222826
+        ],
+        [
+          0.4,
+          0.0053384231456943204,
+          0.005337952302397752
+        ]
+      ]
+    },
+    {
+      "q": 36,
+      "m": 9.5,
+      "flux_fraction_m_over_q": 0.2638888888888889,
+      "guiding_radius_midplane_over_d": 1.8275742668441752,
+      "magnetic_length_over_curvature_radius_midplane": 0.9388270334999995,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        0.000402836600869812,
+        8.960667321629799e-13,
+        4.844360912415263e-17
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.23894382987452834,
+          0.2389433095828508
+        ],
+        [
+          0.4,
+          0.7806018833037953,
+          0.780602249506046
+        ]
+      ]
+    },
+    {
+      "q": 36,
+      "m": 18.5,
+      "flux_fraction_m_over_q": 0.5138888888888888,
+      "guiding_radius_midplane_over_d": 0.8346714360368789,
+      "magnetic_length_over_curvature_radius_midplane": 0.5983429319915664,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        3.1161248827275297e-15,
+        1.2254797547142746e-34,
+        1.7223866000913109e-43
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          1.1102230246251563e-06
+        ],
+        [
+          0.25,
+          6.155935466032304,
+          6.1559352060314145
+        ],
+        [
+          0.4,
+          44.539224727999255,
+          44.53922425318168
+        ]
+      ]
+    },
+    {
+      "q": 36,
+      "m": 35.5,
+      "flux_fraction_m_over_q": 0.9861111111111112,
+      "guiding_radius_midplane_over_d": 0.08421310382465763,
+      "magnetic_length_over_curvature_radius_midplane": 0.0836262457771815,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        1.9563645845698565e-52,
+        2.8336893850559313e-92,
+        8.426724024502944e-110
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          9.782119541829395,
+          9.782119558821021
+        ],
+        [
+          0.4,
+          82.53821827914356,
+          82.53821792703063
+        ]
+      ]
+    },
+    {
+      "q": 512,
+      "m": 1.5,
+      "flux_fraction_m_over_q": 0.0029296875,
+      "guiding_radius_midplane_over_d": 170.66593424322,
+      "magnetic_length_over_curvature_radius_midplane": 2.4494792306910695,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        1.0,
+        0.9999999997966467,
+        0.26424012361837595
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          1.0149233704363772e-09,
+          0.0
+        ],
+        [
+          0.4,
+          2.5983358820085395e-09,
+          0.0
+        ]
+      ]
+    },
+    {
+      "q": 512,
+      "m": 3.5,
+      "flux_fraction_m_over_q": 0.0068359375,
+      "guiding_radius_midplane_over_d": 73.14114813851644,
+      "magnetic_length_over_curvature_radius_midplane": 1.603529983650042,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        1.0,
+        0.9999991386214714,
+        0.0005941531452016575
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          4.995960611386561e-08,
+          0.0
+        ],
+        [
+          0.4,
+          1.2792004666820693e-07,
+          0.0
+        ]
+      ]
+    },
+    {
+      "q": 512,
+      "m": 128.5,
+      "flux_fraction_m_over_q": 0.2509765625,
+      "guiding_radius_midplane_over_d": 1.9284533067796372,
+      "magnetic_length_over_curvature_radius_midplane": 0.25617808867688363,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        2.135356771232821e-38,
+        2.0428347106318693e-159,
+        0.0
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          5.551115123125782e-07
+        ],
+        [
+          0.25,
+          2.416519175407079,
+          2.4165192069602877
+        ],
+        [
+          0.4,
+          7.507226159636046,
+          7.507225951997042
+        ]
+      ]
+    },
+    {
+      "q": 512,
+      "m": 256.5,
+      "flux_fraction_m_over_q": 0.5009765625,
+      "guiding_radius_midplane_over_d": 0.8637737923565775,
+      "magnetic_length_over_curvature_radius_midplane": 0.16211567061993204,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        2.0460182620161987e-192,
+        0.0,
+        0.0
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          80.24947912299643,
+          80.24947872886655
+        ],
+        [
+          0.4,
+          552.5728185218957,
+          552.5727592159412
+        ]
+      ]
+    },
+    {
+      "q": 512,
+      "m": 511.5,
+      "flux_fraction_m_over_q": 0.9990234375,
+      "guiding_radius_midplane_over_d": 0.022113286463076445,
+      "magnetic_length_over_curvature_radius_midplane": 0.005860806734902248,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          11.84154799937948,
+          11.841548297475411
+        ],
+        [
+          0.4,
+          96.14612118911764,
+          96.14611967689866
+        ]
+      ]
+    },
+    {
+      "q": 4096,
+      "m": 1.5,
+      "flux_fraction_m_over_q": 0.0003662109375,
+      "guiding_radius_midplane_over_d": 1365.3332417805957,
+      "magnetic_length_over_curvature_radius_midplane": 2.4494895785320856,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        1.0,
+        1.0,
+        0.2642411021253933
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          -1.1102230246251563e-06
+        ],
+        [
+          0.25,
+          2.478015016867309e-13,
+          0.0
+        ],
+        [
+          0.4,
+          6.343723480634883e-13,
+          0.0
+        ]
+      ]
+    },
+    {
+      "q": 4096,
+      "m": 3.5,
+      "flux_fraction_m_over_q": 0.0008544921875,
+      "guiding_radius_midplane_over_d": 585.1426435197714,
+      "magnetic_length_over_curvature_radius_midplane": 1.603566866046521,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        1.0,
+        1.0,
+        0.0005941843226941547
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          1.219822565031237e-11,
+          0.0
+        ],
+        [
+          0.4,
+          3.122754713047435e-11,
+          5.551115123125782e-07
+        ]
+      ]
+    },
+    {
+      "q": 4096,
+      "m": 1024.5,
+      "flux_fraction_m_over_q": 0.2501220703125,
+      "guiding_radius_midplane_over_d": 1.935483559517218,
+      "magnetic_length_over_curvature_radius_midplane": 0.09074793900071666,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        9.496964159903372e-293,
+        0.0,
+        0.0
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          18.862197066704834,
+          18.862197359581497
+        ],
+        [
+          0.4,
+          58.41327858218324,
+          58.41327782585281
+        ]
+      ]
+    },
+    {
+      "q": 4096,
+      "m": 2048.5,
+      "flux_fraction_m_over_q": 0.5001220703125,
+      "guiding_radius_midplane_over_d": 0.8657435518129745,
+      "magnetic_length_over_curvature_radius_midplane": 0.05739823686197246,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          637.8075524972978,
+          637.8074715596148
+        ],
+        [
+          0.4,
+          4374.711386412145,
+          4374.707573695512
+        ]
+      ]
+    },
+    {
+      "q": 4096,
+      "m": 4095.5,
+      "flux_fraction_m_over_q": 0.9998779296875,
+      "guiding_radius_midplane_over_d": 0.007813215339420917,
+      "magnetic_length_over_curvature_radius_midplane": 0.0007324442291294746,
+      "transverse_probability_outside_midplane_R_over_d_5_20_q": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projector_metric": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          11.995568448992957,
+          11.995567872347122
+        ],
+        [
+          0.4,
+          97.1618527548288,
+          97.16185106478646
+        ]
+      ]
+    }
+  ],
+  "midplane_projector_trace_outside_cutoff": [
+    {
+      "q": 36,
+      "R_over_d": 20.0,
+      "missing_projector_trace": 0.6559109408163195,
+      "missing_fraction": 0.018740312594751986
+    },
+    {
+      "q": 512,
+      "R_over_d": 20.0,
+      "missing_projector_trace": 12.545521221213539,
+      "missing_fraction": 0.02455092215501671
+    },
+    {
+      "q": 4096,
+      "R_over_d": 20.0,
+      "missing_projector_trace": 102.11754501052977,
+      "missing_fraction": 0.0249371294287008
+    }
+  ]
+}

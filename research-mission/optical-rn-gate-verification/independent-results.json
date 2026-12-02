@@ -1,0 +1,337 @@
+{
+  "method": "Exact rational optical-coordinate curvature at five radii; JSON samples rounded.",
+  "source": "Carlson et al., Eq. (93), https://arxiv.org/html/1008.1433v2",
+  "normalization": "Unit end clock; k=n*G*hbar*M/(30*pi), e=Q_geom^2.",
+  "observable": "R^5[G^a_b-diag(-e,-e,e,e)/R^4], order (t,r,theta).",
+  "frozen_optical": "Exact U=(ds/dl_opt)^2=1-4*M_opt/s; nonzero k requires a cubic term.",
+  "lapse": "R=s*N; ends with Q^2=M^2 need N=(1+sqrt(1-4*M/s))/2-2*k/(3*s^3)+o(s^-3).",
+  "zero_mode": "Weighted l=0 Wronskian on the scalar-flat optical metric is -1 (z normalization).",
+  "limitations": "Regular AF derivative expansion, standard static scalar ground state and Einstein branch. Tests no subleading RSET, global solution, stability, or return signal.",
+  "cases": [
+    {
+      "M": "1",
+      "charge_squared": "1",
+      "k": "1/10",
+      "optical_cubic_shift": "0",
+      "lapse_cubic_shift": "0",
+      "predicted_coefficients": [
+        "0",
+        "0",
+        "0"
+      ],
+      "wanted_coefficients": [
+        "2/5",
+        "1/5",
+        "-3/10"
+      ],
+      "matches_source": false,
+      "data": [
+        {
+          "s": 1000,
+          "scaled_coefficients": [
+            0.11979989980431621,
+            -0.07993998399161957,
+            0.1597098617345524
+          ],
+          "max_abs_error": 0.1597098617345524
+        },
+        {
+          "s": 10000,
+          "scaled_coefficients": [
+            0.011997999899980403,
+            -0.007999399983999195,
+            0.015997099861973407
+          ],
+          "max_abs_error": 0.015997099861973407
+        },
+        {
+          "s": 100000,
+          "scaled_coefficients": [
+            0.001199979999899998,
+            -0.0007999939999839999,
+            0.0015999709998619973
+          ],
+          "max_abs_error": 0.0015999709998619973
+        },
+        {
+          "s": 1000000,
+          "scaled_coefficients": [
+            0.0001199997999999,
+            -7.9999939999984e-05,
+            0.000159999709999862
+          ],
+          "max_abs_error": 0.000159999709999862
+        },
+        {
+          "s": 10000000,
+          "scaled_coefficients": [
+            1.19999979999999e-05,
+            -7.999999399999985e-06,
+            1.599999709999986e-05
+          ],
+          "max_abs_error": 1.599999709999986e-05
+        }
+      ]
+    },
+    {
+      "M": "1",
+      "charge_squared": "1",
+      "k": "1/10",
+      "optical_cubic_shift": "0",
+      "lapse_cubic_shift": "1/30",
+      "predicted_coefficients": [
+        "2/5",
+        "-2/5",
+        "3/5"
+      ],
+      "wanted_coefficients": [
+        "2/5",
+        "1/5",
+        "-3/10"
+      ],
+      "matches_source": false,
+      "data": [
+        {
+          "s": 1000,
+          "scaled_coefficients": [
+            0.5172029008304705,
+            -0.47827418405207467,
+            0.7559808631124383
+          ],
+          "max_abs_error": 0.15598086311243833
+        },
+        {
+          "s": 10000,
+          "scaled_coefficients": [
+            0.411738029900998,
+            -0.4078327419840622,
+            0.6156238098633382
+          ],
+          "max_abs_error": 0.015623809863338195
+        },
+        {
+          "s": 100000,
+          "scaled_coefficients": [
+            0.40117398029990103,
+            -0.40078332741998407,
+            0.6015626380998633
+          ],
+          "max_abs_error": 0.0015626380998633607
+        },
+        {
+          "s": 1000000,
+          "scaled_coefficients": [
+            0.4001173998029999,
+            -0.4000783332742,
+            0.6001562663809998
+          ],
+          "max_abs_error": 0.00015626638099986337
+        },
+        {
+          "s": 10000000,
+          "scaled_coefficients": [
+            0.40001173999803,
+            -0.400007833332742,
+            0.60001562666381
+          ],
+          "max_abs_error": 1.5626663809999863e-05
+        }
+      ]
+    },
+    {
+      "M": "1",
+      "charge_squared": "1",
+      "k": "1/10",
+      "optical_cubic_shift": "-3/5",
+      "lapse_cubic_shift": "-1/15",
+      "predicted_coefficients": [
+        "2/5",
+        "1/5",
+        "-3/10"
+      ],
+      "wanted_coefficients": [
+        "2/5",
+        "1/5",
+        "-3/10"
+      ],
+      "matches_source": true,
+      "data": [
+        {
+          "s": 1000,
+          "scaled_coefficients": [
+            0.5231969104111636,
+            0.11612660860074434,
+            -0.13252912650600393
+          ],
+          "max_abs_error": 0.16747087349399606
+        },
+        {
+          "s": 10000,
+          "scaled_coefficients": [
+            0.4123379699106411,
+            0.19160726600858805,
+            -0.28322629012618267
+          ],
+          "max_abs_error": 0.01677370987381735
+        },
+        {
+          "s": 100000,
+          "scaled_coefficients": [
+            0.40123397969991065,
+            0.1991606726600086,
+            -0.29832236290012615
+          ],
+          "max_abs_error": 0.0016776370998738497
+        },
+        {
+          "s": 1000000,
+          "scaled_coefficients": [
+            0.4001233997969999,
+            0.1999160667266,
+            -0.29983223362900013
+          ],
+          "max_abs_error": 0.00016776637099987385
+        },
+        {
+          "s": 10000000,
+          "scaled_coefficients": [
+            0.40001233999797,
+            0.199991606667266,
+            -0.29998322333629
+          ],
+          "max_abs_error": 1.6776663709999873e-05
+        }
+      ]
+    },
+    {
+      "M": "7/6",
+      "charge_squared": "3/4",
+      "k": "1/10",
+      "optical_cubic_shift": "-3/5",
+      "lapse_cubic_shift": "-1/15",
+      "predicted_coefficients": [
+        "2/5",
+        "1/5",
+        "-3/10"
+      ],
+      "wanted_coefficients": [
+        "2/5",
+        "1/5",
+        "-3/10"
+      ],
+      "matches_source": true,
+      "data": [
+        {
+          "s": 1000,
+          "scaled_coefficients": [
+            0.7439485226187211,
+            -0.04385567000669332,
+            0.18705762972283
+          ],
+          "max_abs_error": 0.48705762972283
+        },
+        {
+          "s": 10000,
+          "scaled_coefficients": [
+            0.43443815680645925,
+            0.17560538791783564,
+            -0.2512278046876025
+          ],
+          "max_abs_error": 0.04877219531239753
+        },
+        {
+          "s": 100000,
+          "scaled_coefficients": [
+            0.4034442482396215,
+            0.19756044832379746,
+            -0.2951221169278956
+          ],
+          "max_abs_error": 0.004877883072104415
+        },
+        {
+          "s": 1000000,
+          "scaled_coefficients": [
+            0.40034442914906776,
+            0.1997560439276826,
+            -0.29951220505815995
+          ],
+          "max_abs_error": 0.0004877949418400211
+        },
+        {
+          "s": 10000000,
+          "scaled_coefficients": [
+            0.4000344429581574,
+            0.19997560438372128,
+            -0.2999512204394705
+          ],
+          "max_abs_error": 4.8779560529519185e-05
+        }
+      ]
+    },
+    {
+      "M": "1",
+      "charge_squared": "1",
+      "k": "0",
+      "optical_cubic_shift": "0",
+      "lapse_cubic_shift": "0",
+      "predicted_coefficients": [
+        "0",
+        "0",
+        "0"
+      ],
+      "wanted_coefficients": [
+        "0",
+        "0",
+        "0"
+      ],
+      "matches_source": true,
+      "data": [
+        {
+          "s": 1000,
+          "scaled_coefficients": [
+            0.11979989980431621,
+            -0.07993998399161957,
+            0.1597098617345524
+          ],
+          "max_abs_error": 0.1597098617345524
+        },
+        {
+          "s": 10000,
+          "scaled_coefficients": [
+            0.011997999899980403,
+            -0.007999399983999195,
+            0.015997099861973407
+          ],
+          "max_abs_error": 0.015997099861973407
+        },
+        {
+          "s": 100000,
+          "scaled_coefficients": [
+            0.001199979999899998,
+            -0.0007999939999839999,
+            0.0015999709998619973
+          ],
+          "max_abs_error": 0.0015999709998619973
+        },
+        {
+          "s": 1000000,
+          "scaled_coefficients": [
+            0.0001199997999999,
+            -7.9999939999984e-05,
+            0.000159999709999862
+          ],
+          "max_abs_error": 0.000159999709999862
+        },
+        {
+          "s": 10000000,
+          "scaled_coefficients": [
+            1.19999979999999e-05,
+            -7.999999399999985e-06,
+            1.599999709999986e-05
+          ],
+          "max_abs_error": 1.599999709999986e-05
+        }
+      ]
+    }
+  ]
+}

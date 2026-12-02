@@ -1,0 +1,95 @@
+{
+  "units": "a=M=1, nG*hbar/a\u00b2=pi/1000, delta=Q\u00b2/a\u00b2\u22121=1/360000, b=1/30000",
+  "proof": "Exact rational Sturm root count, including endpoints after known factors removed. Positive V on open line excludes negative spectrum of the self-adjoint scalar spatial operator, not metric instabilities. A sign-changing V proves neither instability nor a bound state.",
+  "runs": [
+    {
+      "eta": "1/4096",
+      "nu": "-5561/11520000",
+      "t": "0",
+      "sturm_root_counts_A_F_over_u_P_over_w": [
+        0,
+        0,
+        0
+      ],
+      "positive_supersolution": null,
+      "numerator_degree": 18,
+      "positive_potential_sufficient": true,
+      "reduced_potential_at_center": "16747/1621295865853378560000",
+      "optical_curvature_K": "-23023253/23040000",
+      "lapse_at_center": "1/4096",
+      "field": "ell=0; ell>0 adds A*ell*(ell+1)/R\u00b2"
+    },
+    {
+      "eta": "1/32768",
+      "nu": "-5113/92160000",
+      "t": "0",
+      "sturm_root_counts_A_F_over_u_P_over_w": [
+        0,
+        0,
+        0
+      ],
+      "positive_supersolution": null,
+      "numerator_degree": 18,
+      "positive_potential_sufficient": true,
+      "reduced_potential_at_center": "15851/53126622932283508654080000",
+      "optical_curvature_K": "-184304149/184320000",
+      "lapse_at_center": "1/32768",
+      "field": "ell=0; ell>0 adds A*ell*(ell+1)/R\u00b2"
+    },
+    {
+      "eta": "1/262144",
+      "nu": "-1529/737280000",
+      "t": "0",
+      "sturm_root_counts_A_F_over_u_P_over_w": [
+        0,
+        0,
+        0
+      ],
+      "positive_supersolution": null,
+      "numerator_degree": 18,
+      "positive_potential_sufficient": true,
+      "reduced_potential_at_center": "8683/1740853180245066011576893440000",
+      "optical_curvature_K": "-1474551317/1474560000",
+      "lapse_at_center": "1/262144",
+      "field": "ell=0; ell>0 adds A*ell*(ell+1)/R\u00b2"
+    },
+    {
+      "eta": "1/1048576",
+      "nu": "10759/2949120000",
+      "t": "0",
+      "sturm_root_counts_A_F_over_u_P_over_w": [
+        0,
+        0,
+        1
+      ],
+      "positive_supersolution": {
+        "k": 2,
+        "coefficient": "1",
+        "sturm_roots": 0
+      },
+      "numerator_degree": 18,
+      "positive_potential_sufficient": false,
+      "reduced_potential_at_center": "-15893/1782633656570947595854738882560000",
+      "optical_curvature_K": "-5898255893/5898240000",
+      "lapse_at_center": "1/1048576",
+      "field": "ell=0; ell>0 adds A*ell*(ell+1)/R\u00b2"
+    },
+    {
+      "eta": "1/32768",
+      "nu": "-11094654678118869/200000000000000000000",
+      "t": "-10282111129589211/25000000000000000000",
+      "sturm_root_counts_A_F_over_u_P_over_w": [
+        0,
+        0,
+        0
+      ],
+      "positive_supersolution": null,
+      "numerator_degree": 18,
+      "positive_potential_sufficient": true,
+      "reduced_potential_at_center": "17198170303118869/57646075230342348800000000000000000000",
+      "optical_curvature_K": "-199982801829696881131/200000000000000000000",
+      "lapse_at_center": "1/32768",
+      "field": "ell=0; ell>0 adds A*ell*(ell+1)/R\u00b2"
+    }
+  ]
+}

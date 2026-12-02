@@ -1,0 +1,227 @@
+{
+  "convention": "Right-handed H=sigma.p, exp(-i omega t). m is half-odd-integer in regular free gauge. Axial incoming/outgoing ratio refers to sigma_z characteristics, with a factor i in the lower Hankel basis; radial ratio to sigma_x in the physical rotated spin basis.",
+  "retarded_branch": "p=sqrt(omega-b)*sqrt(omega+b); real propagating sign(p)=sign(omega), evanescent Im(p)>0. Reverse Weyl chirality requires changing the characteristics.",
+  "validity": "Cap is an infinite flat half-space; side is the exterior of an infinite cylinder with full longitudinal Fourier transform. Independent face symbols do not exactly close a finite cylinder at its edges. Neither continuum response nor normalized Gaussian trace is the charged magnetic two-mouth return matrix.",
+  "max_axial_eigen_error": 1.3323750022832966e-15,
+  "max_dispersion_error": 7.105955758140639e-15,
+  "max_axial_current_error": 2.220446049250313e-16,
+  "max_regular_J_recurrence_error": 2.2250200271654863e-16,
+  "max_radial_passivity_excess": 0.0,
+  "max_radial_Wronskian_current_error": 9.624301355870557e-12,
+  "max_independent_derivative_error": 2.674410977551564e-15,
+  "gaussian_cap": [
+    {
+      "omega_a": 0.1,
+      "propagating_spectral_weight": 0.009950166250831949,
+      "net_flux_over_upper_characteristic": 0.00769265365933499
+    },
+    {
+      "omega_a": 0.3,
+      "propagating_spectral_weight": 0.08606881472877181,
+      "net_flux_over_upper_characteristic": 0.06690439996016295
+    },
+    {
+      "omega_a": 1.0,
+      "propagating_spectral_weight": 0.6321205588285577,
+      "net_flux_over_upper_characteristic": 0.5199444904436118
+    },
+    {
+      "omega_a": 3.0,
+      "propagating_spectral_weight": 0.9998765901959134,
+      "net_flux_over_upper_characteristic": 0.9680769334839151
+    },
+    {
+      "omega_a": 10.0,
+      "propagating_spectral_weight": 1.0,
+      "net_flux_over_upper_characteristic": 0.9974745176081943
+    }
+  ],
+  "gaussian_propagation": [
+    {
+      "L_over_a": 1.0,
+      "omega_a": [
+        0.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        0.4543586392349531,
+        0.0
+      ],
+      "quadrature_error": 5.551115123125783e-17
+    },
+    {
+      "L_over_a": 1.0,
+      "omega_a": [
+        0.0,
+        0.2
+      ],
+      "top_to_top_overlap": [
+        0.4371255677633395,
+        0.0
+      ],
+      "quadrature_error": 5.551115123125783e-17
+    },
+    {
+      "L_over_a": 1.0,
+      "omega_a": [
+        1.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        0.6260564014594053,
+        0.412632233454666
+      ],
+      "quadrature_error": 4.577566798522237e-16
+    },
+    {
+      "L_over_a": 1.0,
+      "omega_a": [
+        -1.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        0.6260564014594053,
+        -0.412632233454666
+      ],
+      "quadrature_error": 4.577566798522237e-16
+    },
+    {
+      "L_over_a": 1.0,
+      "omega_a": [
+        1.0,
+        0.1
+      ],
+      "top_to_top_overlap": [
+        0.5473148203660763,
+        0.3944866078691802
+      ],
+      "quadrature_error": 5.551115123125783e-17
+    },
+    {
+      "L_over_a": 4.0,
+      "omega_a": [
+        0.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        0.09464590003765072,
+        0.0
+      ],
+      "quadrature_error": 1.3877787807814457e-16
+    },
+    {
+      "L_over_a": 4.0,
+      "omega_a": [
+        0.0,
+        0.2
+      ],
+      "top_to_top_overlap": [
+        0.07406949315232617,
+        0.0
+      ],
+      "quadrature_error": 5.551115123125783e-17
+    },
+    {
+      "L_over_a": 4.0,
+      "omega_a": [
+        1.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        -0.39686706175645103,
+        0.0448542098304949
+      ],
+      "quadrature_error": 5.0895734351719815e-16
+    },
+    {
+      "L_over_a": 4.0,
+      "omega_a": [
+        -1.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        -0.39686706175645103,
+        -0.0448542098304949
+      ],
+      "quadrature_error": 5.0895734351719815e-16
+    },
+    {
+      "L_over_a": 4.0,
+      "omega_a": [
+        1.0,
+        0.1
+      ],
+      "top_to_top_overlap": [
+        -0.26525396947781815,
+        0.008433482102976952
+      ],
+      "quadrature_error": 1.2653972470436706e-16
+    },
+    {
+      "L_over_a": 10.0,
+      "omega_a": [
+        0.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        0.018905692684612285,
+        0.0
+      ],
+      "quadrature_error": 1.97758476261356e-16
+    },
+    {
+      "L_over_a": 10.0,
+      "omega_a": [
+        0.0,
+        0.2
+      ],
+      "top_to_top_overlap": [
+        0.007488937622703686,
+        0.0
+      ],
+      "quadrature_error": 3.469446951953614e-18
+    },
+    {
+      "L_over_a": 10.0,
+      "omega_a": [
+        1.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        -0.14425293693640817,
+        0.12409232744091687
+      ],
+      "quadrature_error": 4.1725779438208954e-16
+    },
+    {
+      "L_over_a": 10.0,
+      "omega_a": [
+        -1.0,
+        0.0
+      ],
+      "top_to_top_overlap": [
+        -0.14425293693640817,
+        -0.12409232744091687
+      ],
+      "quadrature_error": 4.1725779438208954e-16
+    },
+    {
+      "L_over_a": 10.0,
+      "omega_a": [
+        1.0,
+        0.1
+      ],
+      "top_to_top_overlap": [
+        -0.05692526592337569,
+        0.04029142996422634
+      ],
+      "quadrature_error": 5.082473352521763e-16
+    }
+  ],
+  "max_analytic_vs_quadrature": 5.0895734351719815e-16,
+  "math_sources": [
+    "https://dlmf.nist.gov/10.5.E2",
+    "https://dlmf.nist.gov/10.6.E2",
+    "https://dlmf.nist.gov/10.22.v"
+  ]
+}
