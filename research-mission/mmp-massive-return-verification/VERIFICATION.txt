@@ -1,0 +1,24 @@
+CHRONOS-X / matched massive magnetic return
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: current tree, same fixture, OPENBLAS_NUM_THREADS=1, with five added regressions for the geometry, source and signal.
+Output: Ran 316 tests in 60.778s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_mmp_massive_return.py'
+Output: Ran 5 tests in 0.501s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_massive_return.py --output research-mission/mmp-massive-return-verification/results.json
+Input: ell/r_e=256, d/r_e=160, rho_cut=12, rb/r_e=12, nu=1.2, one free Dirac mode, NS winding comparator and P/AP test packet.
+Output: open T=0.9996305632201996 at m*r_e=.08; winding magnitude fraction=7.027198605079194e-11; refined B/A peak=924.8708033715787/1118.0751556938515 r_e/c; both prefronts 0.0. Exit: 0. Full stdout in experiment.log.
+Command: python -B research-mission/mmp-massive-return-verification/scale_oracle.py
+Input: results.json; two-sided energy bounds, late-scale slope, unit flux and causal prefront checks.
+Output:
+m r_e=0.25: slopes of |E_w| ell^2 = [0.49835296790204575, 0.49694137251669307]; predicted +0.50
+m r_e=0.5: slopes of |E_w| ell^2 = [-0.003976827354060115, -0.006852458147145109]; predicted +0.00
+m r_e=0.75: slopes of |E_w| ell^2 = [-0.5062210131732698, -0.5105284382447046]; predicted -0.50
+massive carrier above higher-mode threshold for all q <= 5; subgap q >= 8028
+All 30 energy pairs satisfy both analytic bounds; packet timing and spectral cutoff checks passed.
+Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_massive_return.py --output research-mission/mmp-massive-return-verification/replay-results.json
+Output: byte-identical results.json; SHA256 7eafabd7c3047c4298854ed14821faa1d561db2e1046621878cc35e28cd52d59; Exit: 0.

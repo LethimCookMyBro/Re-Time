@@ -1,0 +1,101 @@
+[
+  {
+    "file": "../02_Morris_Thorne_Yurtsever_1988_Wormhole_Time_Machine.pdf",
+    "url": "https://doi.org/10.1103/PhysRevLett.61.1446",
+    "title": "Wormholes, Time Machines, and the Weak Energy Condition",
+    "authors": [
+      "Michael S. Morris",
+      "Kip S. Thorne",
+      "Ulvi Yurtsever"
+    ],
+    "year": 1988,
+    "doi": "10.1103/PhysRevLett.61.1446",
+    "role": "Classical time-machine construction prior art",
+    "local_validation": "rendered first page inspected",
+    "bytes": 693612,
+    "pages": 4,
+    "sha256": "91b89ce751282da914aa97f02b472f307afd862c11f5ba9b9a4fd2582fa080b9"
+  },
+  {
+    "file": "../04_Poisson_Visser_1995_Thin_Shell_Stability.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/9506083v1",
+    "title": "Thin-shell wormholes: Linearization stability",
+    "authors": [
+      "Eric Poisson",
+      "Matt Visser"
+    ],
+    "year": 1995,
+    "doi": "10.1103/PhysRevD.52.7318",
+    "role": "Ordinary symmetric throat Israel signs",
+    "local_validation": "extractable text",
+    "bytes": 101796,
+    "pages": 4,
+    "sha256": "6d143be2ca99db3be37f5e81b7ccbc127f7c267308c4f25267497d8e114362eb"
+  },
+  {
+    "file": "../05_Kay_Radzikowski_Wald_1997_Compact_Cauchy_Horizon.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/9603012v2",
+    "title": "Quantum Field Theory on Spacetimes with a Compactly Generated Cauchy Horizon",
+    "authors": [
+      "Bernard S. Kay",
+      "Marek J. Radzikowski",
+      "Robert M. Wald"
+    ],
+    "year": 1997,
+    "doi": "10.1007/s002200050042",
+    "role": "Conditional QFT restriction at base points",
+    "local_validation": "extractable text",
+    "bytes": 338425,
+    "pages": 37,
+    "sha256": "c792b86e657f495288127559714ca62167a01ed47bf4b308e84ecc6b1dd74788"
+  },
+  {
+    "file": "../17_Frolov_Krtous_Zelnikov_2023_Ring_Wormholes_Time_Machines.pdf",
+    "url": "https://arxiv.org/pdf/2305.03887",
+    "title": "Ring wormholes and time machines",
+    "authors": [
+      "Valeri P. Frolov",
+      "Pavel Krtouš",
+      "Andrei Zelnikov"
+    ],
+    "year": 2023,
+    "doi": "10.1103/PhysRevD.108.024034",
+    "role": "Common-exterior weak-field ring comparator",
+    "local_validation": "extractable text",
+    "bytes": 1767597,
+    "pages": 25,
+    "sha256": "d1f21761bcdee8a948447541b014606a83542ff5ec7f8c030e43020d73cd2e56"
+  },
+  {
+    "file": "../mmp-clock-budget/arxiv-gr-qc-0507063v2.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/0507063v2",
+    "title": "Stability analysis of dynamic thin shells",
+    "authors": [
+      "Francisco S. N. Lobo",
+      "Paulo Crawford"
+    ],
+    "year": 2005,
+    "doi": "10.1088/0264-9381/22/22/012",
+    "role": "Oriented shells and conservation",
+    "local_validation": "extractable text",
+    "bytes": 410344,
+    "pages": 19,
+    "sha256": "126e0f9f3d26b2669b0a9a0232fc162fe9ebd3e3207d0a1206f1d742331f9530"
+  },
+  {
+    "file": "Fewster_Smith_arxiv-gr-qc-0702056v3.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/0702056v3",
+    "title": "Absolute quantum energy inequalities in curved spacetime",
+    "authors": [
+      "Christopher J. Fewster",
+      "Calvin J. Smith"
+    ],
+    "year": 2008,
+    "doi": "10.1007/s00023-008-0361-0",
+    "role": "Conditioned smooth curved QEI for next test",
+    "local_validation": "extractable text",
+    "bytes": 375690,
+    "pages": 31,
+    "sha256": "29888fd77205f36ff17fb060169cdac62a6dedeb9878bb4cc82362f1251c4e50"
+  }
+]

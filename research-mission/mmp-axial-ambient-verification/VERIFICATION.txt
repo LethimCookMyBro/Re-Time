@@ -1,0 +1,23 @@
+CHRONOS-X / axial mouth and ambient threshold matching
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: working tree, same fixture, OPENBLAS_NUM_THREADS=1, five new regressions.
+Output: Ran 326 tests in 69.175s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_mmp_axial_ambient.py'
+Output: Ran 5 tests in 0.089s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_axial_ambient.py --output research-mission/mmp-axial-ambient-verification/results.json
+Input: q=524288, g=.3, l=2; Sadhukhan Eqs. (7.18),(7.19),(9.2),(9.4), original RN reference and clipped dipole geometry; scalar passive load only.
+Output: even DC 0.0, odd DC 8.355878227744203e-08, positive toroidal energy coefficient 0.5567046296913317; cut reference/throat ratio 2237137.76789174; angular orbital frequency/conditional scalar root ratio 658.7108803323122. Exit: 0.
+Command: python -B research-mission/mmp-axial-ambient-verification/ambient_oracle.py
+Input: results, direct cylindrical quadrature, finite-difference Ampere and logarithmic-tail/conormal checks.
+Output:
+Direct cylindrical energy, 96/192/384 nodes: [0.5567860969163303, 0.5567609272342658, 0.55673774036186].
+Finite-difference Ampere check passed for three axisymmetric points.
+Tail logarithm coefficient 3.45032007 versus analytic 3.45043250.
+Opposite conormal, parity, and frozen-root discriminators passed.
+Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_axial_ambient.py --output research-mission/mmp-axial-ambient-verification/replay-results.json
+Output: byte-identical JSON; SHA256 5d8a65080d8428017af279774835ad842df9e6f514ba16087287552dc6e84d7b; Exit: 0.

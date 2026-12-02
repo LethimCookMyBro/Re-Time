@@ -1,0 +1,23 @@
+CHRONOS-X / neutral magnetic return readout
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: working tree, same fixture, OPENBLAS_NUM_THREADS=1, five new regressions.
+Output: Ran 321 tests in 115.318s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_mmp_neutral_readout.py'
+Output: Ran 5 tests in 0.016s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_neutral_readout.py --output research-mission/mmp-neutral-readout-verification/results.json
+Input: q=524288, g=.3, leading stationary MMP, retained nu>=.2, compact carrier=.65/d, band edge=.95/d, p=3/7/11 angular tapers and two time bin widths.
+Output (p=7, fine): fixed singlet 0.03692929255278856, encoded singlet 2.70651178347275e-30, ideal relative recovery 0.7281529136476306, station peak +132.1026115662191 d/c and exact zero prefront. Drift powers [1.574969878289217e-07, 6.206054424887609e-07, 2.4034798014671347e-06]. Exit: 0.
+Command: python -B research-mission/mmp-neutral-readout-verification/transfer_oracle.py
+Input: results, independent three-delay algebra and carrier-error/causal/drift/gap checks.
+Output:
+Independent triplet algebra: stationary residual 0; 1% stretch magnitude=0.008896680638.
+Recorded drift power order=1.965864; coarse/fine carrier error ratio=3.999928.
+Reduced encoded recovery=0.7281529136; late station peak 132.1026116 d/c.
+All causal, rank, tail and gap-tradeoff checks passed.
+Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_neutral_readout.py --output research-mission/mmp-neutral-readout-verification/replay-results.json
+Output: byte-identical JSON; SHA256 4c66a058255e2e2d6781b4a494b6728a9e7db46a119e0e8c149bfce0b7430db7; Exit: 0.

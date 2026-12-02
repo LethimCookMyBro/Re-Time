@@ -1,0 +1,91 @@
+[
+  {
+    "file": "../12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+    "url": "https://arxiv.org/pdf/1807.04726v3",
+    "title": "Traversable wormholes in four dimensions",
+    "authors": [
+      "Juan Maldacena",
+      "Alexey Milekhin",
+      "Fedor Popov"
+    ],
+    "year": 2023,
+    "doi": "10.1088/1361-6382/acde30",
+    "role": "Finite-distance throat and radiation",
+    "bytes": 1145190,
+    "pages": 40,
+    "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53"
+  },
+  {
+    "file": "../26_Tomasevic_2023_On_the_Inaccessibility_of_Time_Machines.pdf",
+    "url": "https://inspirehep.net/files/831ad8fac6e502ac6acffe5b571dab7c",
+    "title": "On the Inaccessibility of Time Machines",
+    "authors": [
+      "Marija Tomašević"
+    ],
+    "year": 2023,
+    "doi": "10.3390/universe9040159",
+    "role": "Separate geometric shortcut and chronology horizon",
+    "bytes": 389886,
+    "pages": 17,
+    "sha256": "6ccece88d473d03e444ea0f9581395c62af29ca2faefcc91b47313cb42b0b4dd"
+  },
+  {
+    "file": "../30_Maeda_2026_Driven_Quantum_Wormhole_Preprint.pdf",
+    "url": "https://zenodo.org/records/23917339",
+    "title": "Response of a quantum-supported traversable wormhole to a driven time shift between its mouths",
+    "authors": [
+      "Yukie Maeda"
+    ],
+    "year": 2026,
+    "doi": "10.5281/zenodo.23917339",
+    "role": "Driven JT comparator",
+    "bytes": 547190,
+    "pages": 14,
+    "sha256": "05c186fccc3c2502a528dc42fde426012c5624a1d53bbcb04cf557a70b208691"
+  },
+  {
+    "file": "arxiv-1111.5378v2.pdf",
+    "url": "https://arxiv.org/pdf/1111.5378v2",
+    "title": "The First Law of Binary Black Hole Mechanics in General Relativity and Post-Newtonian Theory",
+    "authors": [
+      "Alexandre Le Tiec",
+      "Luc Blanchet",
+      "Bernard F. Whiting"
+    ],
+    "year": 2012,
+    "doi": "10.1103/PhysRevD.85.064039",
+    "role": "Eq. (35) redshift definition; not charged interior",
+    "bytes": 861697,
+    "pages": 43,
+    "sha256": "88e7750a00995344cd089f72d437a64780235dda7b6f10036ccc561f6b88598f"
+  },
+  {
+    "file": "arxiv-gr-qc-0507063v2.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/0507063v2",
+    "title": "Stability analysis of dynamic thin shells",
+    "authors": [
+      "Francisco S. N. Lobo",
+      "Paulo Crawford"
+    ],
+    "year": 2005,
+    "doi": "10.1088/0264-9381/22/22/012",
+    "role": "Junction orientation, pressure and surface conservation",
+    "bytes": 410344,
+    "pages": 19,
+    "sha256": "126e0f9f3d26b2669b0a9a0232fc162fe9ebd3e3207d0a1206f1d742331f9530"
+  },
+  {
+    "file": "Tsai_Hexagon_2611.00646v4.pdf",
+    "url": "https://hexagonmath.org/pdf/2611.00646v4",
+    "title": "Can moving the mouths of a self-supporting wormhole make a shortcut? A no-shortcut theorem in a two-dimensional loop model",
+    "authors": [
+      "MengHan Tsai"
+    ],
+    "year": 2026,
+    "doi": null,
+    "role": "Hexagon v4; AI-generated preprint, not arXiv or primary evidence for the four-dimensional result",
+    "bytes": 344514,
+    "pages": 19,
+    "sha256": "7eac958a5aa6c472527b4191333f2e49fb91d50dde9c37aa8c13bdbcf5906720"
+  }
+]

@@ -142,6 +142,30 @@ Run from the repository root with Python 3.11+ and NumPy (POSIX shell):
 
 Complete-suite replay also needs the ignored fixture described in the [Maeda replication instructions](chronos/maeda_replication/README.md). Paper metadata and download links are in the [ramp](PAPER/galileon-ramp-domain/MANIFEST.json), [pulse](PAPER/galileon-pulse/MANIFEST.json), [process clock](PAPER/process-clock/MANIFEST.json), [Dirac loading](PAPER/dirac-loading/MANIFEST.json), and [Dirac winding](PAPER/dirac-winding/MANIFEST.json) manifests. These are analytical and numerical benchmarks, not physical demonstrations of backward signaling.
 
+## Reproduce the MMP and compensated shell-loop checkpoint
+
+| Benchmark | Result and limit |
+| --- | --- |
+| [Massive magnetic return](chronos/chronos_next_drive/MMP_MASSIVE_RETURN.md) | High transmission does not imply appreciable winding stress. |
+| [Neutral readout](chronos/chronos_next_drive/MMP_NEUTRAL_READOUT.md) | Stationary first-return coding is a forward control, not a driven clock offset. |
+| [Axial ambient audit](chronos/chronos_next_drive/MMP_AXIAL_AMBIENT.md) | The isolated leading operator is nonnegative; the full co-rotating matching is not solved. |
+| [Orbital clock budget and shell cycle](chronos/chronos_next_drive/MMP_CLOCK_BUDGET.md) | The modeled shell cycle gives a calibrated one-way phase but no persistent same-clock echo offset. |
+| [Compensated shell loop](chronos/chronos_next_drive/COMPENSATED_SHELL_LOOP.md) | A preassigned thin-shell geometry has an earlier null return on the same outside clock, but requires negative stress and fails the tested barotropic radial stability gate. |
+
+From the repository root, with Python and NumPy:
+
+```sh
+python -B -m unittest discover -s chronos/chronos_next_drive -p test_compensated_shell_loop.py
+python -B chronos/chronos_next_drive/compensated_shell_loop.py --output compensated-loop-replay.json
+```
+
+[Shell-loop reference results](research-mission/compensated-shell-loop-verification/results.json) |
+[Verification notes](research-mission/compensated-shell-loop-verification/VERIFICATION.txt) |
+[Primary-source metadata](PAPER/compensated-shell-loop/MANIFEST.json) |
+[Full research log](research-mission/RESEARCH_LOG.md).
+
+This is a classical calculation with exotic supports, not experimental backward signaling.
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

@@ -1,0 +1,84 @@
+[
+  {
+    "file": "../12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+    "title": "Traversable wormholes in four dimensions",
+    "authors": [
+      "Juan Maldacena",
+      "Alexey Milekhin",
+      "Fedor Popov"
+    ],
+    "year": 2023,
+    "doi": "10.1088/1361-6382/acde30",
+    "pdf_url": "https://arxiv.org/pdf/1807.04726v3",
+    "pages": 40,
+    "bytes": 1145190,
+    "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53",
+    "note": "Reuse canonical copy; Eqs. 2.10, 5.25-27, 5.44-49, Appendix D",
+    "arxiv": "1807.04726v3",
+    "role": "Leading branch, dipole lengths, gauge KK constraints"
+  },
+  {
+    "arxiv": "2606.12528v2",
+    "authors": [
+      "Ben Freivogel",
+      "Alessandro Fumagalli",
+      "Marija Tomašević"
+    ],
+    "title": "How traversable is a traversable wormhole?",
+    "year": 2026,
+    "doi": "10.48550/arXiv.2606.12528",
+    "role": "Collective Schwinger mode and free relative modes in shared-Maxwell truncation",
+    "url": "https://arxiv.org/pdf/2606.12528v2",
+    "file": "../dirac-winding/arxiv-2606.12528v2.pdf",
+    "sha256": "8f7cc61b97695c4e1c324657bd4adfbeda34aaecfe7f319da3a96962440761c0",
+    "bytes": 874038,
+    "pages": 69
+  },
+  {
+    "arxiv": "2609.33511v2",
+    "authors": [
+      "Abhishake Sadhukhan"
+    ],
+    "title": "Polar-metric/axial-gauge perturbations of the Maldacena-Milekhin-Popov wormhole",
+    "year": 2026,
+    "doi": "10.48550/arXiv.2609.33511",
+    "role": "Conserved matter response and complementary perturbation parity",
+    "url": "https://arxiv.org/pdf/2609.33511v2",
+    "file": "../mmp-massive-return/arxiv-2609.33511v2.pdf",
+    "sha256": "ce6e053dbad8aab48c5e80ab5d13ff9e846bbc95da505029ab91bb2af18b56fa",
+    "bytes": 840176,
+    "pages": 65
+  },
+  {
+    "file": "../mmp-passive-mixer/sadhukhan-2610.09847v2.pdf",
+    "title": "Axial-metric/polar-gauge perturbations of the Maldacena-Milekhin-Popov wormhole",
+    "authors": [
+      "Abhishake Sadhukhan"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arXiv.2610.09847",
+    "pdf_url": "https://arxiv.org/pdf/2610.09847v2",
+    "pages": 52,
+    "bytes": 716406,
+    "sha256": "a83242af965401815a564ef7ac029fb5e61ab7e1b0566827b7b2b8a50ccb925d",
+    "note": "Axial sector gauge/Schwinger response, constitutive and higher mode limitations",
+    "arxiv": "2610.09847v2",
+    "role": "Neutral threshold and unsolved ambient/mouth stability match"
+  },
+  {
+    "arxiv": "2602.15025v3",
+    "title": "3d Conformal Field Theories via Fuzzy Sphere Algebra",
+    "authors": [
+      "Luisa Eck",
+      "Zhenghan Wang"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arXiv.2602.15025",
+    "url": "https://arxiv.org/pdf/2602.15025v3",
+    "file": "arxiv-2602.15025v3.pdf",
+    "pages": 26,
+    "bytes": 480983,
+    "sha256": "e10478e60bb3132049783b645bdce03018283d94787d21e1f3eafed66961648c",
+    "role": "Projected LLL density multipoles and fuzzy-sphere baseline"
+  }
+]

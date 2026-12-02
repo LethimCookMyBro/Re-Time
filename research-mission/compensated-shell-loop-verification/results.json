@@ -1,0 +1,221 @@
+{
+  "short": {
+    "hold": 600.0,
+    "dt": 0.5,
+    "added": 0.15,
+    "base_loop": 98.88101786713784,
+    "phase_after": -7.737203513050228,
+    "one_way_arrival_at_B": 1356.263647062754,
+    "emitted": 1275.1198327086447,
+    "returned_same_clock": 1366.263647062754,
+    "final_loop": 91.14381435410928,
+    "min_loop": 91.14381435409405,
+    "reverse_min": 98.88101786713736,
+    "reflector_control": 88.88101786714356,
+    "radial_null_equal": null,
+    "radial_direct_tie": null,
+    "pre_drive_control": 98.88101786713773,
+    "decomposition_error": 3.4077629607054405e-11,
+    "last_phase_error": 2.1671553440683056e-11,
+    "min_local_optical_correction": 0.0,
+    "max_abs_pressure_over_density": 0.08067847502213468,
+    "min_actuator_sigma_G": 1.3765388976779985e-05,
+    "conservation_relative": 8.681924417479594e-05,
+    "shield_proper_mass_each": -1.1650824113926284,
+    "throat_proper_mass": -7.745966692414834,
+    "initial_radial_stress": {
+      "affine_ANEC_times_G": -0.031237976933506904,
+      "raychaudhuri_times_G": -0.03123797693350691,
+      "contributions_times_G": [
+        -4.57848456500153e-05,
+        1.3954584552808694e-05,
+        -0.03117431641131249,
+        1.3954584552808694e-05,
+        -4.578484565001529e-05
+      ],
+      "E_out_over_in": 0.9999999999999999,
+      "incoming_lower_cost": 0.015549215543989412,
+      "shell_pressure_over_density": 0.0193037266052706,
+      "shell_energy_ratio": 1.3765388976779985e-05
+    },
+    "hold_radial_stress": {
+      "affine_ANEC_times_G": -0.031461495202292376,
+      "raychaudhuri_times_G": -0.031461495202292376,
+      "contributions_times_G": [
+        -4.57848456500153e-05,
+        9.91325865143063e-05,
+        -0.031482697811947465,
+        1.409262556942302e-05,
+        -4.623775677862257e-05
+      ],
+      "E_out_over_in": 1.0098921623995278,
+      "incoming_lower_cost": 0.015549215543989412,
+      "shell_pressure_over_density": 0.0546038495400857,
+      "shell_energy_ratio": 9.149639883181957e-05
+    },
+    "hold_slope": 0.9902047339628582,
+    "hold_frequency_gain": 1.0098921623995278,
+    "windings_for_1000x_eikonal_gain": 702
+  },
+  "long": {
+    "hold": 18000.0,
+    "dt": 0.5,
+    "added": 0.15,
+    "base_loop": 98.88101786713784,
+    "phase_after": -192.39936751545878,
+    "one_way_arrival_at_B": 20023.786130449105,
+    "emitted": 20127.30448008902,
+    "returned_same_clock": 20033.786130449105,
+    "final_loop": -93.51834963991496,
+    "min_loop": -93.51834964052614,
+    "reverse_min": 98.88101786713736,
+    "reflector_control": 88.88101786679181,
+    "radial_null_equal": {
+      "emission_time": 10384.849210898747,
+      "shell_proper_time": 9635.21603489822,
+      "in_constant_hold": true,
+      "return_map_slope": 0.990204733964164
+    },
+    "radial_direct_tie": {
+      "emission_time": 8343.046576241977,
+      "shell_proper_time": 7750.693550763656,
+      "in_constant_hold": true,
+      "return_map_slope": 0.9902047339708795
+    },
+    "pre_drive_control": 98.88101786713773,
+    "decomposition_error": 9.38459265853453e-09,
+    "last_phase_error": 8.405976359426859e-09,
+    "min_local_optical_correction": 0.0,
+    "max_abs_pressure_over_density": 0.08067847502213468,
+    "min_actuator_sigma_G": 1.3765388976779985e-05,
+    "conservation_relative": 8.681924417479594e-05,
+    "shield_proper_mass_each": -1.1650824113926284,
+    "throat_proper_mass": -7.745966692414834,
+    "initial_radial_stress": {
+      "affine_ANEC_times_G": -0.031237976933506904,
+      "raychaudhuri_times_G": -0.03123797693350691,
+      "contributions_times_G": [
+        -4.57848456500153e-05,
+        1.3954584552808694e-05,
+        -0.03117431641131249,
+        1.3954584552808694e-05,
+        -4.578484565001529e-05
+      ],
+      "E_out_over_in": 0.9999999999999999,
+      "incoming_lower_cost": 0.015549215543989412,
+      "shell_pressure_over_density": 0.0193037266052706,
+      "shell_energy_ratio": 1.3765388976779985e-05
+    },
+    "hold_radial_stress": {
+      "affine_ANEC_times_G": -0.031461495202292376,
+      "raychaudhuri_times_G": -0.031461495202292376,
+      "contributions_times_G": [
+        -4.57848456500153e-05,
+        9.91325865143063e-05,
+        -0.031482697811947465,
+        1.409262556942302e-05,
+        -4.623775677862257e-05
+      ],
+      "E_out_over_in": 1.0098921623995278,
+      "incoming_lower_cost": 0.015549215543989412,
+      "shell_pressure_over_density": 0.0546038495400857,
+      "shell_energy_ratio": 9.149639883181957e-05
+    },
+    "hold_slope": 0.9902047339628582,
+    "hold_frequency_gain": 1.0098921623995278,
+    "windings_for_1000x_eikonal_gain": 702
+  },
+  "fine": {
+    "hold": 18000.0,
+    "dt": 0.25,
+    "added": 0.15,
+    "base_loop": 98.88101786713784,
+    "phase_after": -192.39936751583716,
+    "one_way_arrival_at_B": 20023.78613047252,
+    "emitted": 20127.304480109793,
+    "returned_same_clock": 20033.78613047252,
+    "final_loop": -93.51834963727379,
+    "min_loop": -93.51834963743386,
+    "reverse_min": 98.88101786713605,
+    "reflector_control": 88.88101786719562,
+    "radial_null_equal": {
+      "emission_time": 10384.849211390749,
+      "shell_proper_time": 9635.21603535695,
+      "in_constant_hold": true,
+      "return_map_slope": 0.9902047339675217
+    },
+    "radial_direct_tie": {
+      "emission_time": 8343.046576734198,
+      "shell_proper_time": 7750.693551222589,
+      "in_constant_hold": true,
+      "return_map_slope": 0.9902047339675217
+    },
+    "pre_drive_control": 98.88101786713901,
+    "decomposition_error": 1.1566143598429335e-08,
+    "last_phase_error": 1.1425527191022411e-08,
+    "min_local_optical_correction": 0.0,
+    "max_abs_pressure_over_density": 0.08067961560191207,
+    "min_actuator_sigma_G": 1.3765388976779985e-05,
+    "conservation_relative": 2.1710883786375765e-05,
+    "shield_proper_mass_each": -1.1650824113926284,
+    "throat_proper_mass": -7.745966692414834,
+    "initial_radial_stress": {
+      "affine_ANEC_times_G": -0.031237976933506904,
+      "raychaudhuri_times_G": -0.03123797693350691,
+      "contributions_times_G": [
+        -4.57848456500153e-05,
+        1.3954584552808694e-05,
+        -0.03117431641131249,
+        1.3954584552808694e-05,
+        -4.578484565001529e-05
+      ],
+      "E_out_over_in": 0.9999999999999999,
+      "incoming_lower_cost": 0.015549215543989412,
+      "shell_pressure_over_density": 0.0193037266052706,
+      "shell_energy_ratio": 1.3765388976779985e-05
+    },
+    "hold_radial_stress": {
+      "affine_ANEC_times_G": -0.031461495202292376,
+      "raychaudhuri_times_G": -0.031461495202292376,
+      "contributions_times_G": [
+        -4.57848456500153e-05,
+        9.91325865143063e-05,
+        -0.031482697811947465,
+        1.409262556942302e-05,
+        -4.623775677862257e-05
+      ],
+      "E_out_over_in": 1.0098921623995278,
+      "incoming_lower_cost": 0.015549215543989412,
+      "shell_pressure_over_density": 0.0546038495400857,
+      "shell_energy_ratio": 9.149639883181957e-05
+    },
+    "hold_slope": 0.9902047339628582,
+    "hold_frequency_gain": 1.0098921623995278,
+    "windings_for_1000x_eikonal_gain": 702
+  },
+  "hold_scan": [
+    {
+      "added": 0.15,
+      "settled_critical_hold": 9188.128371220586,
+      "positive_actuator_energy_density": 1.3765388976779985e-05,
+      "throat_negative_proper_mass": -7.745966692414834
+    },
+    {
+      "added": 0.05,
+      "settled_critical_hold": 28288.34691386491,
+      "positive_actuator_energy_density": 4.580232518972384e-06,
+      "throat_negative_proper_mass": -7.745966692414834
+    },
+    {
+      "added": 0.015,
+      "settled_critical_hold": 95139.3238274778,
+      "positive_actuator_energy_density": 1.3732097329478392e-06,
+      "throat_negative_proper_mass": -7.745966692414834
+    }
+  ],
+  "throat_local_growth_proper": {
+    "0.0": 0.18618986725025255,
+    "1.0": 0.2581988897471611
+  },
+  "scope": "exact ideal Israel history, not a controlled bit protocol or a supported physical wormhole"
+}

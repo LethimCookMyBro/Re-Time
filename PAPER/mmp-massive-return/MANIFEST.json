@@ -1,0 +1,115 @@
+[
+  {
+    "arxiv": "0704.3820v1",
+    "authors": [
+      "Jean Clairambault",
+      "Stéphane Gaubert",
+      "Benoît Perthame"
+    ],
+    "title": "An inequality for the Perron and Floquet eigenvalues of monotone differential systems and age structured equations",
+    "year": 2007,
+    "doi": "10.1016/j.crma.2007.10.001",
+    "role": "Known Floquet comparison, Theorem II.1",
+    "url": "https://arxiv.org/pdf/0704.3820v1",
+    "file": "arxiv-0704.3820v1.pdf",
+    "sha256": "b87479e2930d421aabbd3dfdd4eff9a4d5d6a35ddaf52f28d165bee776150b13",
+    "bytes": 100667,
+    "pages": 7
+  },
+  {
+    "arxiv": "1804.00491v3",
+    "authors": [
+      "Juan Maldacena",
+      "Xiao-Liang Qi"
+    ],
+    "title": "Eternal traversable wormhole",
+    "year": 2018,
+    "doi": "10.48550/arXiv.1804.00491",
+    "role": "Prior exponent comparison with external coupling, section 4",
+    "url": "https://arxiv.org/pdf/1804.00491v3",
+    "file": "arxiv-1804.00491v3.pdf",
+    "sha256": "e52c439b490201ae6bdcb0dc143e896dc7233fb74332062d9139fa448003ba5d",
+    "bytes": 1828285,
+    "pages": 75
+  },
+  {
+    "arxiv": "2208.08252v1",
+    "authors": [
+      "David Serrano Blanco"
+    ],
+    "title": "Dirac field in AdS2 and representations of the universal cover of SL(2,R)",
+    "year": 2023,
+    "doi": "10.1063/5.0135971",
+    "role": "Prior massive AdS2 scaling dimensions; preprint posted 2022",
+    "url": "https://arxiv.org/pdf/2208.08252v1",
+    "file": "arxiv-2208.08252v1.pdf",
+    "sha256": "aba890f04f8fe1dccce7963e54b2a49441ff02405fae1ddf8efe59a6418948d4",
+    "bytes": 490305,
+    "pages": 33
+  },
+  {
+    "arxiv": "2609.33511v2",
+    "authors": [
+      "Abhishake Sadhukhan"
+    ],
+    "title": "Polar-metric/axial-gauge perturbations of the Maldacena-Milekhin-Popov wormhole",
+    "year": 2026,
+    "doi": "10.48550/arXiv.2609.33511",
+    "role": "Massless matter response, local matching and perturbations, not whole-system stability",
+    "url": "https://arxiv.org/pdf/2609.33511v2",
+    "file": "arxiv-2609.33511v2.pdf",
+    "sha256": "ce6e053dbad8aab48c5e80ab5d13ff9e846bbc95da505029ab91bb2af18b56fa",
+    "bytes": 840176,
+    "pages": 65
+  },
+  {
+    "arxiv": "1807.04726v3",
+    "authors": [
+      "Juan Maldacena",
+      "Alexey Milekhin",
+      "Fedor Popov"
+    ],
+    "title": "Traversable wormholes in four dimensions",
+    "year": 2023,
+    "doi": "10.1088/1361-6382/acde30",
+    "role": "Throat-RN matching, magnetic dipole and massless equilibrium",
+    "url": "https://arxiv.org/pdf/1807.04726v3",
+    "file": "../12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+    "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53",
+    "bytes": 1145190,
+    "pages": 40
+  },
+  {
+    "arxiv": "2606.12528v2",
+    "authors": [
+      "Ben Freivogel",
+      "Alessandro Fumagalli",
+      "Marija Tomašević"
+    ],
+    "title": "How traversable is a traversable wormhole?",
+    "year": 2026,
+    "doi": "10.48550/arXiv.2606.12528",
+    "role": "Massless LLL transport control and angular reduction",
+    "url": "https://arxiv.org/pdf/2606.12528v2",
+    "file": "../dirac-winding/arxiv-2606.12528v2.pdf",
+    "sha256": "8f7cc61b97695c4e1c324657bd4adfbeda34aaecfe7f319da3a96962440761c0",
+    "bytes": 874038,
+    "pages": 69
+  },
+  {
+    "arxiv": "2511.22671v3",
+    "authors": [
+      "Rajdeep Mondal",
+      "Abhishake Sadhukhan"
+    ],
+    "title": "Echoes of the Maldacena-Milekhin-Popov traversable wormhole",
+    "year": 2026,
+    "doi": "10.48550/arXiv.2511.22671",
+    "role": "Complementary scattering work; consult arXiv for exact bibliographic record",
+    "url": "https://arxiv.org/pdf/2511.22671v3",
+    "file": "../mmp-passive-mixer/mondal-sadhukhan-2511.22671v3.pdf",
+    "sha256": "e4c85bc14716736fc8e967d1de61d9b580fa64cd4e02d4a3e9815e3f0aa91957",
+    "bytes": 1499318,
+    "pages": 34
+  }
+]

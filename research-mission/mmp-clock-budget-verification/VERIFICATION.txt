@@ -1,0 +1,35 @@
+CHRONOS-X / integrated MMP clock budget and one-mouth dynamical shell
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: working tree, same fixture, OPENBLAS_NUM_THREADS=1, nine new regressions.
+Output: Ran 335 tests in 45.054s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_mmp_clock_budget.py'
+Output: Ran 5 tests in 0.077s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_mmp_*phase.py'
+Output: Ran 4 tests in 0.138s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/mmp_clock_budget.py --output research-mission/mmp-clock-budget-verification/results.json
+Input: fixed/adaptive 10% binding budget, g=.3, q=2^19 and 2^48 with actual stationary branch and final return threshold.
+Output: adaptive ratios to final loop 7.678246126219426e-15, 4.2611694105347947e-19. Exit: 0.
+Command: python -B chronos/chronos_next_drive/mmp_shell_phase.py --output research-mission/mmp-clock-budget-verification/shell-results.json
+Input: fixed-charge neutral shell with q-normalized inner mass .98, added .15 and 8e-10, 30->12->30 r_e, outer/inner receivers at 45 and 5 r_e, dt=.5/.25.
+Output: phase -7.760523714994948; before/after proper echo 88.10405571407819/88.10405571406366; max |p|/sigma 0.0752606149808942. Exit: 0.
+Command: python -B research-mission/mmp-clock-budget-verification/clock_oracle.py
+Output:
+short: PN limit relative factor 1.00000000001; adaptive/loop 7.67824613e-15.
+short: illustrative r_e=5.00649e-29 m, T=6.00305e-18 s; shell energy/(hbar*c/R)=229676.
+short: binding_i/cumulative radiated energy=1.68943e-10.
+wide_to_short: PN limit relative factor 1; adaptive/loop 4.26116941e-19.
+wide_to_short: illustrative r_e=2.68784e-20 m, T=2.70002e+27 s; shell energy/(hbar*c/R)=0.000141778.
+wide_to_short: binding_i/cumulative radiated energy=1.18646e-19.
+Inspiral, finite-branch envelope, shell stress and SI controls passed.
+Exit: 0
+Command: python -B research-mission/mmp-clock-budget-verification/shell_oracle.py
+Output:
+fine: independent decimal phase -7.76052371528; static proper echo 88.1040557141; order maintained.
+tiny: independent decimal phase -4.01686995619e-08; static proper echo 87.8385261996; order maintained.
+Conservation residual coarse/fine 3.999845; exact positive-lapse radar controls passed.
+Exit: 0
+Replay: same two solver commands with replay-results.json and shell-replay-results.json; exit 0 both, byte-identical SHA256 ea70f7a8cffe6660abc75ee560f8e84288dc4218d07fdc9e30f3ab025df97bfb and 8466936f3030116659d268d561a61eb2b539c8763556946fd81cbc35d1b044dd.

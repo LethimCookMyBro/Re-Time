@@ -1,0 +1,21 @@
+CHRONOS-X / exact compensated two-mouth shell loop
+Historical local computation; commands are relative to the repository root.
+Local backup operations and machine paths are not part of the public snapshot.
+See this checkpoint's README for complete-suite fixture setup notes.
+
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Input: actual current tree with six added regressions, same fixture and OPENBLAS_NUM_THREADS=1.
+Output: Ran 341 tests in 33.658s; OK; Exit: 0
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_compensated_shell_loop.py'
+Output: Ran 6 tests in 0.037s; OK; Exit: 0
+Command: python -B chronos/chronos_next_drive/compensated_shell_loop.py --output research-mission/compensated-shell-loop-verification/results.json
+Input: M0=1, M1=1.15, a=5, b=45, separation 100, moving shell 30->12->30; held 600 / 18,000; two sample resolutions.
+Output: A send 20127.304480109793; same-clock arrival 20033.78613047252; return interval -93.51834963727379; positive reflector 88.88101786719562. G times affine held stress -0.031461495202292376; held slope 0.9902047339628582. Exit: 0.
+Command: python -B research-mission/compensated-shell-loop-verification/loop_oracle.py
+Output:
+radial_direct_tie: independent hold formula gives external t=8343.0465764767
+radial_null_equal: independent hold formula gives external t=10384.8492109497
+Independent settled return -93.518349648516; held ray slope 0.990204733963.
+Both crossing times, affine gain, negative null cost and positive controls passed.
+Exit: 0
+Replay: same solver command with replay-results.json; exit 0; byte-identical SHA256 4c50fb9cb22f15e0c0088856bd59e93ab58e734baba52ae39938d87c5163db60.

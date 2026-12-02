@@ -1,0 +1,80 @@
+[
+  {
+    "file": "../12_Maldacena_Milekhin_Popov_2023_Four_Dimensional_Wormholes.pdf",
+    "title": "Traversable wormholes in four dimensions",
+    "authors": [
+      "Juan Maldacena",
+      "Alexey Milekhin",
+      "Fedor Popov"
+    ],
+    "year": 2023,
+    "doi": "10.1088/1361-6382/acde30",
+    "pdf_url": "https://arxiv.org/pdf/1807.04726v3",
+    "pages": 40,
+    "bytes": 1145190,
+    "sha256": "933dff89c513aafc198119d6f5ac4f4642d36fa57896169d8669f8cb469d6f53",
+    "note": "Reuse canonical copy; Eqs. 2.10, 5.25-27, 5.44-49, Appendix D",
+    "arxiv": "1807.04726v3",
+    "role": "Leading branch, dipole lengths, gauge KK constraints"
+  },
+  {
+    "arxiv": "2609.33511v2",
+    "authors": [
+      "Abhishake Sadhukhan"
+    ],
+    "title": "Polar-metric/axial-gauge perturbations of the Maldacena-Milekhin-Popov wormhole",
+    "year": 2026,
+    "doi": "10.48550/arXiv.2609.33511",
+    "role": "Conserved matter response and complementary perturbation parity",
+    "url": "https://arxiv.org/pdf/2609.33511v2",
+    "file": "../mmp-massive-return/arxiv-2609.33511v2.pdf",
+    "sha256": "ce6e053dbad8aab48c5e80ab5d13ff9e846bbc95da505029ab91bb2af18b56fa",
+    "bytes": 840176,
+    "pages": 65
+  },
+  {
+    "file": "../mmp-passive-mixer/sadhukhan-2610.09847v2.pdf",
+    "title": "Axial-metric/polar-gauge perturbations of the Maldacena-Milekhin-Popov wormhole",
+    "authors": [
+      "Abhishake Sadhukhan"
+    ],
+    "year": 2026,
+    "doi": "10.48550/arXiv.2610.09847",
+    "pdf_url": "https://arxiv.org/pdf/2610.09847v2",
+    "pages": 52,
+    "bytes": 716406,
+    "sha256": "a83242af965401815a564ef7ac029fb5e61ab7e1b0566827b7b2b8a50ccb925d",
+    "note": "Axial sector gauge/Schwinger response, constitutive and higher mode limitations",
+    "arxiv": "2610.09847v2",
+    "role": "Neutral threshold and unsolved ambient/mouth stability match"
+  },
+  {
+    "file": "arxiv-1907.03035v1.pdf",
+    "url": "https://arxiv.org/pdf/1907.03035v1",
+    "title": "Analyticity of the spectrum and Dirichlet-to-Neumann operator technique for quantum graphs",
+    "authors": [
+      "Peter Kuchment",
+      "Jia Zhao"
+    ],
+    "year": 2019,
+    "doi": "10.1063/1.5110193",
+    "bytes": 272142,
+    "pages": 9,
+    "sha256": "f51e22b072c456d8c45e607f31e232756319a6b6936851aabc1c06fbf0188173",
+    "local_validation": "extractable text"
+  },
+  {
+    "file": "Simon_1976_weakly_coupled_Schrodinger.pdf",
+    "url": "https://math.caltech.edu/SimonPapers/70.pdf",
+    "title": "The bound state of weakly coupled Schrödinger operators in one and two dimensions",
+    "authors": [
+      "Barry Simon"
+    ],
+    "year": 1976,
+    "doi": "10.1016/0003-4916(76)90038-5",
+    "bytes": 337926,
+    "pages": 6,
+    "sha256": "61e8323c05311e55d7125631a27c698bd51bcf7350f3699f5f27073ec7b1fef1",
+    "local_validation": "first page rendered and title inspected (scan)"
+  }
+]

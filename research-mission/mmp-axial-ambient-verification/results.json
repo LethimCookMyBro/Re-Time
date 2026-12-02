@@ -1,0 +1,81 @@
+{
+  "q": 524288,
+  "l": 2,
+  "g": 0.3,
+  "alpha": 4.3482334746410366e-09,
+  "S": 1195.2333164131646,
+  "d": 11363123.310996646,
+  "ell": 338126090.7416327,
+  "throat_weight": -1.1633670857431882e-17,
+  "mouth_form": [
+    9382403.175261594,
+    9312374.523290414,
+    70028.65197117881
+  ],
+  "cut_loads": [
+    {
+      "rb": 664.0474110603046,
+      "reference_two_ports": 3.3963115251931726e-09,
+      "ratio_to_abs_throat": 291938079.28849244
+    },
+    {
+      "rb": 3370.923213453051,
+      "reference_two_ports": 2.6026124454382345e-11,
+      "ratio_to_abs_throat": 2237137.76789174
+    },
+    {
+      "rb": 17111.915688147634,
+      "reference_two_ports": 1.9905227002226618e-13,
+      "ratio_to_abs_throat": 17110.013895150434
+    }
+  ],
+  "static_toroid": 0.5567046296913302,
+  "static_toroid_fine": 0.5567046296913317,
+  "toroid_cut_compare": [
+    0.5370337806456484,
+    0.5547155053794202,
+    0.5567046296913302
+  ],
+  "raw_even_dc": 0.0,
+  "odd_dc": 8.355878227744203e-08,
+  "frozen_trials": [
+    {
+      "mouth_over_abs_throat": -1.0,
+      "root": 1.121390532769886e-13
+    },
+    {
+      "mouth_over_abs_throat": 0.0,
+      "root": 7.926629865296453e-14
+    },
+    {
+      "mouth_over_abs_throat": 1.0,
+      "root": null
+    },
+    {
+      "mouth_over_abs_throat": 2.0,
+      "root": null
+    }
+  ],
+  "frozen_to_no_connector": 0.7574334332853889,
+  "orbit_to_frozen_root": 658.7108803323122,
+  "aperture_weight_rotating": 0.004226294494666293,
+  "projected_dynamic_l2_l4": 0.9468954422473808,
+  "tail": [
+    {
+      "kappa_d": 0.001,
+      "unclipped": 17.21909003843695,
+      "cutoff": 17.209258469767057
+    },
+    {
+      "kappa_d": 1e-05,
+      "unclipped": 33.08217032183818,
+      "cutoff": 32.128364490985625
+    },
+    {
+      "kappa_d": 1e-07,
+      "unclipped": 48.97148144060405,
+      "cutoff": 34.790409771912365
+    }
+  ],
+  "tail_expected_log_slope": 3.450432495376183
+}
