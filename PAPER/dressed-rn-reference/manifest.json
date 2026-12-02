@@ -1,0 +1,86 @@
+{
+  "collection": "Dressed RN reference: additional primary papers",
+  "retrieved_date_local": "2026-12-02",
+  "sources": [
+    {
+      "file": "2007_Anderson_Mottola_Vaulin_ERN_anomaly_comparison.pdf",
+      "title": "Stress Tensor from the Trace Anomaly in Reissner-Nordstrom Spacetimes",
+      "authors": [
+        "Anderson, Paul R.",
+        "Mottola, Emil",
+        "Vaulin, Ruslan"
+      ],
+      "arxiv": "0707.3751v2",
+      "doi_url": "https://doi.org/10.48550/arXiv.0707.3751",
+      "url": "https://arxiv.org/pdf/0707.3751v2",
+      "sha256": "e1680107d4affe3276f0330c6fca3aea9560e4bd61b8caccc370eaece56c8119",
+      "bytes": 442444,
+      "pages": 43,
+      "use": "Independent conformal stress numerical curve vs anomaly approximation, Fig. 5."
+    },
+    {
+      "file": "2018_Bhattacharjee_et_al_ERN_scalar_inversion.pdf",
+      "title": "On Late Time Tails in an Extreme Reissner-Nordstr\\\"om Black Hole: Frequency Domain Analysis",
+      "authors": [
+        "Bhattacharjee, Srijit",
+        "Chakrabarty, Bidisha",
+        "Chow, David D. K.",
+        "Paul, Partha",
+        "Virmani, Amitabh"
+      ],
+      "arxiv": "1805.10655v1",
+      "doi_url": "https://doi.org/10.48550/arXiv.1805.10655",
+      "url": "https://arxiv.org/pdf/1805.10655v1",
+      "sha256": "7ae07a65fc4ce1c8ff8d9c8cd283b19833cbc5a151f3741e8dab3a4199dbf371",
+      "bytes": 591850,
+      "pages": 22,
+      "use": "Conformal inversion and wave dynamics in the extreme exterior."
+    },
+    {
+      "file": "1995_Anderson_Hiscock_Loranz_ERN_vacuum.pdf",
+      "title": "Semiclassical Stability of the Extreme Reissner-Nordstrom Black Hole",
+      "authors": [
+        "Anderson, Paul R.",
+        "Hiscock, William A.",
+        "Loranz, Daniel J."
+      ],
+      "arxiv": "gr-qc/9504019v1",
+      "doi_url": "https://doi.org/10.48550/arXiv.gr-qc/9504019",
+      "url": "https://arxiv.org/pdf/gr-qc/9504019v1",
+      "sha256": "3d79da317adaae196c1cee549b40f9ad0bb3fa6425515dbff2e8da7f66356fe9",
+      "bytes": 119068,
+      "pages": 14,
+      "use": "Historical direct numerical regularity analysis."
+    },
+    {
+      "file": "2001_Anderson_Hiscock_Taylor_zero_temperature.pdf",
+      "title": "Zero temperature black holes in semiclassical gravity",
+      "authors": [
+        "Anderson, Paul R.",
+        "Hiscock, William A.",
+        "Taylor, Brett E."
+      ],
+      "arxiv": "gr-qc/0102111v3",
+      "doi_url": "https://doi.org/10.48550/arXiv.gr-qc/0102111",
+      "url": "https://arxiv.org/pdf/gr-qc/0102111v3",
+      "sha256": "b13dea6d3f90e14a8b104f8d3a513abb9172dd9c60847dd884084738bf2c4ae8",
+      "bytes": 80927,
+      "pages": 5,
+      "use": "Fixed-charge radius; perturbative horizon qualification."
+    },
+    {
+      "file": "2008_Pinamonti_conformal_Wick_products.pdf",
+      "title": "Conformal generally covariant quantum field theory: The scalar field and its Wick products",
+      "authors": [
+        "Pinamonti, Nicola"
+      ],
+      "arxiv": "0806.0803v2",
+      "doi_url": "https://doi.org/10.1007/s00220-009-0780-x",
+      "url": "https://arxiv.org/pdf/0806.0803v2",
+      "sha256": "58d76eedcc2ad5e25619b02e2a329d11ba1ca1f8d457960c9398f8a5baf5f867",
+      "bytes": 248343,
+      "pages": 21,
+      "use": "Wick square transformation on conformally related scalar-flat metrics; horizon flux and fixed-sphere check."
+    }
+  ]
+}

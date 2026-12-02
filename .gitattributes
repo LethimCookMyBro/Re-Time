@@ -1,2 +1,13 @@
 # The RN reference result records a SHA-256 of these exact source bytes.
 chronos/chronos_next_drive/open_neck_vacuum.py text eol=lf
+research-mission/curved-core-vacuum-verification/center_oracle.py text eol=lf
+research-mission/curved-core-vacuum-verification/cap_oracle.py text eol=lf
+chronos/chronos_next_drive/curved_core_vacuum.py text eol=lf
+research-mission/moving-rn-overlap-verification/joint_gate.py text eol=lf
+research-mission/moving-rn-overlap-verification/scalar_oracle.py text eol=lf
+research-mission/moving-rn-overlap-verification/trace_oracle.py text eol=lf
+chronos/chronos_next_drive/moving_rn_overlap.py text eol=lf
+research-mission/dressed-rn-reference-verification/conformal_gate.py text eol=lf
+research-mission/dressed-rn-reference-verification/exterior_oracle.py text eol=lf
+research-mission/dressed-rn-reference-verification/figure_oracle.py text eol=lf
+research-mission/dressed-rn-reference-verification/ward_symbolic.py text eol=lf

@@ -1,0 +1,206 @@
+{
+  "metric": "(1+z^-p)^(2/p) g_ERN, a=2 M 2^(1/p), z=r_RN/M-1, p>=3; asymptotic RN fixes |Q|=M when no additional 1/r^4 source",
+  "throat_convention": "a^2 times orthonormal Einstein-minus-Maxwell, order (energy, radial pressure, tangential pressure); trace and radial null use the same units",
+  "complete_halfspace": "integrals use N R^2 dy per solid angle and Killing time; conformal trace anomaly 1/(2880*pi^2) [K-Ricci^2+scheme-dependent BoxR], no cosmological constant, vanishing BoxR flux",
+  "source": "Ottewill & Taylor (4.18)-(4.19), https://arxiv.org/pdf/1209.6080",
+  "identity": "for arbitrary smooth reflection-symmetric static Omega with RN falloff, a^2(-R_scalar+3 G_kk)=-3 at throat; integral Weyl^2=4/(5M) and integral Euler=0",
+  "required_epsilon": "n G hbar/a^2 = 225*pi*(1-2*I/Omega(1)^2) on frozen geometry, I=int_1^infty z^2 Omega_z^2 dz",
+  "uniform_p_ge_3_lower": 424.11500823462205,
+  "limit_p_infinity": 706.8583470577034,
+  "asymptotic_trace": {
+    "leading_minus_R": "6(p-1) M^p / R^(p+2)",
+    "leading_rhs": "2 n G hbar M^2 /(15*pi*R^6); BoxR subleading",
+    "only_matching_power": 4,
+    "p4_required_epsilon_at_infinity": 74.97364958142242,
+    "p4_required_epsilon_integral": 635.1865694013982,
+    "scaled_curvature_checks": [
+      {
+        "p": 3,
+        "x": 3.3333333333333334e-08,
+        "minus_R_times_areal_radius_p_plus_2_over_M_p": 12.000001200000042,
+        "K_minus_Ricci2_times_areal_radius_6_over_M2": 47.999996800000154
+      },
+      {
+        "p": 3.5,
+        "x": 2.857142857142857e-08,
+        "minus_R_times_areal_radius_p_plus_2_over_M_p": 15.000001500000055,
+        "K_minus_Ricci2_times_areal_radius_6_over_M2": 47.99999725714297
+      },
+      {
+        "p": 4,
+        "x": 2.5e-08,
+        "minus_R_times_areal_radius_p_plus_2_over_M_p": 18.000001800000074,
+        "K_minus_Ricci2_times_areal_radius_6_over_M2": 47.99999760000009
+      },
+      {
+        "p": 5,
+        "x": 2e-08,
+        "minus_R_times_areal_radius_p_plus_2_over_M_p": 24.000002400000106,
+        "K_minus_Ricci2_times_areal_radius_6_over_M2": 47.99999808000006
+      },
+      {
+        "p": 12,
+        "x": 8.333333333333334e-09,
+        "minus_R_times_areal_radius_p_plus_2_over_M_p": 66.00000660000033,
+        "K_minus_Ricci2_times_areal_radius_6_over_M2": 47.999999200000005
+      }
+    ]
+  },
+  "scope": "No exact prescribed p>=3 member can meet both the local far trace and the complete half-space trace at positive finite coupling. Does not exclude different conformal factors or deformed metrics.",
+  "runs": [
+    {
+      "p": 3,
+      "M": 1,
+      "a": 2.5198420997897464,
+      "charge_over_a_squared": 0.15749013123685912,
+      "throat_Einstein_minus_Maxwell": [
+        -1.157490131236859,
+        -0.8425098687631409,
+        1.342509868763141
+      ],
+      "throat_trace": 3.0,
+      "throat_radial_null": -2.0,
+      "integrated_Weyl2": 0.7999999999999827,
+      "integrated_Euler": -2.0376888652980096e-14,
+      "integrated_K_minus_Ricci2": 1.1999999999999844,
+      "dirichlet_energy": 0.10923712000437763,
+      "integrated_minus_R": 4.106780435878284,
+      "integrated_minus_R_by_parts": 4.106780435878332,
+      "required_epsilon": 609.5733288981153,
+      "p_dependent_integrated_lower_bound": 528.7412049073241,
+      "epsilon_refinement_delta": 1.5916157281026244e-12
+    },
+    {
+      "p": 4,
+      "M": 1,
+      "a": 2.378414230005442,
+      "charge_over_a_squared": 0.17677669529663692,
+      "throat_Einstein_minus_Maxwell": [
+        -1.676776695296637,
+        -0.823223304703363,
+        1.823223304703363
+      ],
+      "throat_trace": 4.5,
+      "throat_radial_null": -2.5,
+      "integrated_Weyl2": 0.7999999999999827,
+      "integrated_Euler": -3.0623317466907385e-14,
+      "integrated_K_minus_Ricci2": 1.1999999999999895,
+      "dirichlet_energy": 0.07169696759106747,
+      "integrated_minus_R": 3.8124588815728786,
+      "integrated_minus_R_by_parts": 3.81245888157288,
+      "required_epsilon": 635.1865694013982,
+      "p_dependent_integrated_lower_bound": 564.0513954740417,
+      "epsilon_refinement_delta": 5.684341886080801e-13
+    },
+    {
+      "p": 6,
+      "M": 1,
+      "a": 2.244924096618746,
+      "charge_over_a_squared": 0.19842513149602492,
+      "throat_Einstein_minus_Maxwell": [
+        -2.698425131496025,
+        -0.8015748685039751,
+        2.801574868503975
+      ],
+      "throat_trace": 7.5,
+      "throat_radial_null": -3.5,
+      "integrated_Weyl2": 0.7999999999999827,
+      "integrated_Euler": -5.120933516643278e-14,
+      "integrated_K_minus_Ricci2": 1.1999999999999997,
+      "dirichlet_energy": 0.04186544392160655,
+      "integrated_minus_R": 3.528570486155055,
+      "integrated_minus_R_by_parts": 3.5285704861549805,
+      "required_epsilon": 659.88248536903,
+      "p_dependent_integrated_lower_bound": 604.8521939929851,
+      "epsilon_refinement_delta": 6.707523425575346e-12
+    },
+    {
+      "p": 12,
+      "M": 1,
+      "a": 2.1189261887185906,
+      "charge_over_a_squared": 0.2227246795350848,
+      "throat_Einstein_minus_Maxwell": [
+        -5.722724679535085,
+        -0.7772753204649152,
+        5.777275320464915
+      ],
+      "throat_trace": 16.5,
+      "throat_radial_null": -6.5,
+      "integrated_Weyl2": 0.7999999999999827,
+      "integrated_Euler": -1.1174879923324388e-13,
+      "integrated_K_minus_Ricci2": 1.20000000000003,
+      "dirichlet_energy": 0.018348986593445804,
+      "integrated_minus_R": 3.2572922253677152,
+      "integrated_minus_R_by_parts": 3.2572922253674443,
+      "required_epsilon": 683.7481949538706,
+      "p_dependent_integrated_lower_bound": 652.0984170315724,
+      "epsilon_refinement_delta": 2.4556356947869062e-11
+    },
+    {
+      "p": 30,
+      "M": 1,
+      "a": 2.04674778399355,
+      "charge_over_a_squared": 0.23871040097760413,
+      "throat_Einstein_minus_Maxwell": [
+        -14.738710400977604,
+        -0.7612895990223959,
+        14.761289599022396
+      ],
+      "throat_trace": 43.5,
+      "throat_radial_null": -15.5,
+      "integrated_Weyl2": 0.7999999999999826,
+      "integrated_Euler": -2.9181843573533595e-13,
+      "integrated_K_minus_Ricci2": 1.2000000000001199,
+      "dirichlet_energy": 0.0067841258319965665,
+      "integrated_minus_R": 3.101177613470721,
+      "integrated_minus_R_by_parts": 3.101177613469901,
+      "required_epsilon": 697.7006217018861,
+      "p_dependent_integrated_lower_bound": 683.9791010291596,
+      "epsilon_refinement_delta": 7.923972589196637e-11
+    },
+    {
+      "p": 100,
+      "M": 1,
+      "a": 2.0139111001134378,
+      "charge_over_a_squared": 0.24655817612333975,
+      "throat_Einstein_minus_Maxwell": [
+        -49.74655817612334,
+        -0.7534418238766603,
+        49.75344182387666
+      ],
+      "throat_trace": 148.5,
+      "throat_radial_null": -50.5,
+      "integrated_Weyl2": 0.7999999999999823,
+      "integrated_Euler": -9.889155466735744e-13,
+      "integrated_K_minus_Ricci2": 1.2000000000004687,
+      "dirichlet_energy": 0.0019620117728752634,
+      "integrated_minus_R": 3.030106368735753,
+      "integrated_minus_R_by_parts": 3.0301063687328362,
+      "required_epsilon": 704.12280500475,
+      "p_dependent_integrated_lower_bound": 699.8520473661213,
+      "epsilon_refinement_delta": 2.927436071331613e-10
+    },
+    {
+      "p": 300,
+      "M": 1,
+      "a": 2.0046263236843456,
+      "charge_over_a_squared": 0.2488474197758073,
+      "throat_Einstein_minus_Maxwell": [
+        -149.7488474197758,
+        -0.7511525802241927,
+        149.7511525802242
+      ],
+      "throat_trace": 448.5,
+      "throat_radial_null": -150.5,
+      "integrated_Weyl2": 0.799999999999979,
+      "integrated_Euler": -2.868096385388874e-12,
+      "integrated_K_minus_Ricci2": 1.2000000000014026,
+      "dirichlet_energy": 0.0006471988621355265,
+      "integrated_minus_R": 3.0100118300420293,
+      "integrated_minus_R_by_parts": 3.0100118300333483,
+      "required_epsilon": 705.9476094631104,
+      "p_dependent_integrated_lower_bound": 704.5090999683906,
+      "epsilon_refinement_delta": 8.923279892769642e-10
+    }
+  ]
+}

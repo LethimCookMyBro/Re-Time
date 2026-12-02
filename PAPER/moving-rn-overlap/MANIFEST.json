@@ -1,0 +1,60 @@
+{
+  "scope": "Primary matching, formation, thermodynamic no-go and measured information-front controls for the moving overlap",
+  "retrieval_utc_date_reference": "2026-12-02",
+  "deduplication": "269 pre-existing PAPER PDF first pages and metadata parsed: zero title/ID matches for these four sources and no parse failures.",
+  "source_access": "Open arXiv preprints from version-pinned public endpoints, no relicensing or publication asserted.",
+  "papers": [
+    {
+      "file": "de_Cesare_Oliveri_Porfyriadis_2025_BR_ERN_Connection_v2.pdf",
+      "title": "Connecting Gravitational Perturbations: from Bertotti-Robinson to Extreme Reissner-Nordstrom",
+      "authors": "Marco de Cesare; Roberto Oliveri; Achilleas P. Porfyriadis",
+      "version": "2410.23446v2",
+      "doi": "10.1103/PhysRevD.111.044028",
+      "url": "https://arxiv.org/pdf/2410.23446v2",
+      "pages": 23,
+      "bytes": 287764,
+      "sha256": "16345355df5de6827240266fda70498bb7ab7e546ed2019df9e25265e45feb64",
+      "publication_year": 2025,
+      "openalex": "https://openalex.org/W4407305085"
+    },
+    {
+      "file": "Horowitz_et_al_2019_Creating_a_Traversable_Wormhole_v2.pdf",
+      "title": "Creating a Traversable Wormhole",
+      "authors": "Gary T. Horowitz; Don Marolf; Jorge E. Santos; Diandian Wang",
+      "version": "1904.02187v2",
+      "doi": "10.1088/1361-6382/ab436f",
+      "url": "https://arxiv.org/pdf/1904.02187v2",
+      "pages": 25,
+      "bytes": 609077,
+      "sha256": "d74b1cdd6782936e052502228633f573680546598547a1af74cc804eeb1d9cdd",
+      "publication_year": 2019,
+      "openalex": "https://openalex.org/W2925681857"
+    },
+    {
+      "file": "Wall_2013_GSL_Quantum_Singularity_Theorem_v5.pdf",
+      "title": "The Generalized Second Law implies a Quantum Singularity Theorem",
+      "authors": "Aron C. Wall",
+      "version": "1010.5513v5",
+      "doi": "10.1088/0264-9381/30/16/165003",
+      "url": "https://arxiv.org/pdf/1010.5513v5",
+      "pages": 48,
+      "bytes": 948626,
+      "sha256": "5f823943185b4d05de11a9c2b42478d76728fbf2492536333aa53c30fd1341c6",
+      "publication_year": 2013,
+      "openalex": "https://openalex.org/W2109609496"
+    },
+    {
+      "file": "Brunner_et_al_2004_Optical_Fiber_Signal_Velocity_v2.pdf",
+      "title": "Direct measurement of superluminal group velocity and of signal velocity in an optical fiber",
+      "authors": "Nicolas Brunner; Valerio Scarani; Mark Wegmuller; Matthieu Legre; Nicolas Gisin",
+      "version": "quant-ph/0407155v2",
+      "doi": "10.1103/PhysRevLett.93.203902",
+      "url": "https://arxiv.org/pdf/quant-ph/0407155v2",
+      "pages": 5,
+      "bytes": 193080,
+      "sha256": "84c42a286ef64e6e34fa6cbf84b5228c46829dcdbccc57d7369157422cb4b4a6",
+      "publication_year": 2004,
+      "openalex": "https://openalex.org/W2007183424"
+    }
+  ]
+}

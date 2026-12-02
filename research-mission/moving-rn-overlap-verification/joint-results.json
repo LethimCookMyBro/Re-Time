@@ -1,0 +1,767 @@
+{
+  "dispersive_controls": [
+    {
+      "theta": 0.125,
+      "alpha": 0.015625,
+      "group": "small_static_defect",
+      "bracket": [
+        0.027473383628407767,
+        0.03189566979558279
+      ],
+      "direct": 0.027763069826012097
+    },
+    {
+      "theta": 0.0625,
+      "alpha": 0.00390625,
+      "group": "small_static_defect",
+      "bracket": [
+        0.02690065277492651,
+        0.02776649929459819
+      ],
+      "direct": 0.026965544241133423
+    },
+    {
+      "theta": 0.03125,
+      "alpha": 0.0009765625,
+      "group": "small_static_defect",
+      "bracket": [
+        0.026688642617425234,
+        0.026882536822333537
+      ],
+      "direct": 0.026704100845977814
+    },
+    {
+      "theta": 0.25,
+      "alpha": 0.015625,
+      "group": "finite_static_defect",
+      "bracket": [
+        0.03127351269207584,
+        0.04733343426057157
+      ],
+      "direct": 0.0318777239253579
+    },
+    {
+      "theta": 0.125,
+      "alpha": 0.001953125,
+      "group": "finite_static_defect",
+      "bracket": [
+        0.030985170243557448,
+        0.03325063629001706
+      ],
+      "direct": 0.031101080915087873
+    },
+    {
+      "theta": 0.0625,
+      "alpha": 0.000244140625,
+      "group": "finite_static_defect",
+      "bracket": [
+        0.03095114510980573,
+        0.03138417448043731
+      ],
+      "direct": 0.030977164908090844
+    },
+    {
+      "theta": 0.03125,
+      "alpha": 3.0517578125e-05,
+      "group": "finite_static_defect",
+      "bracket": [
+        0.030947230052293266,
+        0.03104199720649491
+      ],
+      "direct": 0.03095341986919299
+    },
+    {
+      "theta": 0.25,
+      "alpha": 0.00390625,
+      "group": "large_static_defect",
+      "bracket": [
+        0.044139237257867996,
+        0.057267257005713904
+      ],
+      "direct": 0.04456439723398189
+    },
+    {
+      "theta": 0.125,
+      "alpha": 0.000244140625,
+      "group": "large_static_defect",
+      "bracket": [
+        0.06184847322599885,
+        0.06387684902825899
+      ],
+      "direct": 0.06194513614117408
+    },
+    {
+      "theta": 0.0625,
+      "alpha": 1.52587890625e-05,
+      "group": "large_static_defect",
+      "bracket": [
+        0.09724266592315822,
+        0.09765000273542881
+      ],
+      "direct": 0.09726638722692459
+    },
+    {
+      "theta": 0.03125,
+      "alpha": 9.5367431640625e-07,
+      "group": "large_static_defect",
+      "bracket": [
+        0.16798877024792017,
+        0.168080492021759
+      ],
+      "direct": 0.16799467606563484
+    },
+    {
+      "theta": 0.125,
+      "alpha": 0.015625,
+      "group": "phase_matched",
+      "bracket": [
+        0.0,
+        0.004981138872852552
+      ],
+      "direct": 0.00030512128163741645
+    },
+    {
+      "theta": 0.0625,
+      "alpha": 0.00390625,
+      "group": "phase_matched",
+      "bracket": [
+        0.0,
+        0.0009189782787377485
+      ],
+      "direct": 6.740828447868753e-05
+    },
+    {
+      "theta": 0.03125,
+      "alpha": 0.0009765625,
+      "group": "phase_matched",
+      "bracket": [
+        0.0,
+        0.00019974038010302575
+      ],
+      "direct": 1.5801774179953157e-05
+    },
+    {
+      "theta": 0.015625,
+      "alpha": 0.000244140625,
+      "group": "phase_matched",
+      "bracket": [
+        0.0,
+        4.678408019130406e-05
+      ],
+      "direct": 3.833572634342441e-06
+    },
+    {
+      "theta": 0.0625,
+      "alpha": 0.000244140625,
+      "group": "phase_matched_other_powers",
+      "bracket": [
+        0.0,
+        0.00043673753609989086
+      ],
+      "direct": 2.620341506380148e-05
+    },
+    {
+      "theta": 0.0625,
+      "alpha": 1.52587890625e-05,
+      "group": "phase_matched_other_powers",
+      "bracket": [
+        0.0,
+        0.0004080637425828938
+      ],
+      "direct": 2.3750165278284634e-05
+    }
+  ],
+  "trace_rows": [
+    {
+      "family": "extremal",
+      "theta": 0.125,
+      "alpha": 0.015625,
+      "trace_epsilon": -3.56800591836865,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.005306203484180615,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 0.005320831231238796,
+      "unit_strip_design_epsilon": 1811.9064438790663,
+      "required_F3_per_epsilon": 0.031039252925546358,
+      "required_f3_per_epsilon": -0.03156707672076817
+    },
+    {
+      "family": "extremal",
+      "theta": 0.0625,
+      "alpha": 0.00390625,
+      "trace_epsilon": -3.541280609369633,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.0007488262730719177,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 0.0007516346924001019,
+      "unit_strip_design_epsilon": 3620.055847789461,
+      "required_F3_per_epsilon": 0.03163309055620267,
+      "required_f3_per_epsilon": -0.031765022597653604
+    },
+    {
+      "family": "extremal",
+      "theta": 0.03125,
+      "alpha": 0.0009765625,
+      "trace_epsilon": -1.370465929735436,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.00010093745474054443,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 0.00010135832796284324,
+      "unit_strip_design_epsilon": 7238.641492881898,
+      "required_F3_per_epsilon": 0.031781515223990905,
+      "required_f3_per_epsilon": -0.03181449748691635
+    },
+    {
+      "family": "extremal",
+      "theta": 0.015625,
+      "alpha": 0.000244140625,
+      "trace_epsilon": -0.3884391044289886,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 1.3158400808064349e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 1.3215693386140405e-05,
+      "unit_strip_design_epsilon": 14476.65031106487,
+      "required_F3_per_epsilon": 0.031818620304822944,
+      "required_f3_per_epsilon": -0.03182686584719369
+    },
+    {
+      "family": "extremal",
+      "theta": 0.25,
+      "alpha": 0.015625,
+      "trace_epsilon": -2.2243458768602307,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.0008226857638617855,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 0.0008514356053401548,
+      "unit_strip_design_epsilon": 227.83242976733752,
+      "required_F3_per_epsilon": 0.031038106482106937,
+      "required_f3_per_epsilon": -0.03156669457295502
+    },
+    {
+      "family": "extremal",
+      "theta": 0.125,
+      "alpha": 0.001953125,
+      "trace_epsilon": -0.2671847787117671,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 1.4069991824927977e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 1.6589958568651114e-05,
+      "unit_strip_design_epsilon": 226.48830548488328,
+      "required_F3_per_epsilon": 0.03173202165677498,
+      "required_f3_per_epsilon": -0.03179799963117771
+    },
+    {
+      "family": "extremal",
+      "theta": 0.0625,
+      "alpha": 0.000244140625,
+      "trace_epsilon": -0.018076697909169926,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 2.2563401940681876e-07,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 3.951961463634813e-07,
+      "unit_strip_design_epsilon": 226.25349048684132,
+      "required_F3_per_epsilon": 0.03181861998949304,
+      "required_f3_per_epsilon": -0.03182686574208373
+    },
+    {
+      "family": "extremal",
+      "theta": 0.03125,
+      "alpha": 3.0517578125e-05,
+      "trace_epsilon": -0.0011500809971660493,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 3.5493404044843746e-09,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 1.4338333935181761e-08,
+      "unit_strip_design_epsilon": 226.2075466525593,
+      "required_F3_per_epsilon": 0.03182944257480444,
+      "required_f3_per_epsilon": -0.03183047327052086
+    },
+    {
+      "family": "extremal",
+      "theta": 0.015625,
+      "alpha": 3.814697265625e-06,
+      "trace_epsilon": -7.219669501047156e-05,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 5.555266056195274e-11,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 7.328635947371066e-10,
+      "unit_strip_design_epsilon": 226.1976611103886,
+      "required_F3_per_epsilon": 0.031830795363479755,
+      "required_f3_per_epsilon": -0.0318309242000793
+    },
+    {
+      "family": "extremal",
+      "theta": 0.25,
+      "alpha": 0.00390625,
+      "trace_epsilon": 0.1032248526590761,
+      "joint_swave_at_positive_epsilon": [
+        0.0018122942860151969,
+        0.0032079444675089394
+      ],
+      "all_mode_upper_at_positive_epsilon": 153.14384795825887,
+      "extra_anomaly_over_extremal_RN": 1.867672250911289e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 1.4797066872207923e-05,
+      "unit_strip_design_epsilon": 56.95810744183438,
+      "required_F3_per_epsilon": 0.031632768084311036,
+      "required_f3_per_epsilon": -0.03176491510702306
+    },
+    {
+      "family": "extremal",
+      "theta": 0.125,
+      "alpha": 0.000244140625,
+      "trace_epsilon": 0.009406832028149138,
+      "joint_swave_at_positive_epsilon": [
+        0.00033226729328952436,
+        0.0003514214928892974
+      ],
+      "all_mode_upper_at_positive_epsilon": 20.593352295119587,
+      "extra_anomaly_over_extremal_RN": 5.6094893881395574e-08,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -6.490168400143932e-07,
+      "unit_strip_design_epsilon": 28.31103818561041,
+      "required_F3_per_epsilon": 0.031818617748178554,
+      "required_f3_per_epsilon": -0.0318268649949789
+    },
+    {
+      "family": "extremal",
+      "theta": 0.0625,
+      "alpha": 1.52587890625e-05,
+      "trace_epsilon": 0.0003973692091159082,
+      "joint_swave_at_positive_epsilon": [
+        2.8100814410305425e-05,
+        2.826275628270783e-05
+      ],
+      "all_mode_upper_at_positive_epsilon": 1.4496937681019528,
+      "extra_anomaly_over_extremal_RN": 2.400208907495094e-10,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -5.939176609814063e-08,
+      "unit_strip_design_epsilon": 14.140843155427582,
+      "required_F3_per_epsilon": 0.031830215579073694,
+      "required_f3_per_epsilon": -0.031830730938610614
+    },
+    {
+      "family": "extremal",
+      "theta": 0.03125,
+      "alpha": 9.5367431640625e-07,
+      "trace_epsilon": 1.4037866564800106e-05,
+      "joint_swave_at_positive_epsilon": [
+        1.9858388312904726e-06,
+        1.9871264878300237e-06
+      ],
+      "all_mode_upper_at_positive_epsilon": 0.092383883235279,
+      "extra_anomaly_over_extremal_RN": 1.4105817208731608e-12,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -4.2126703035297966e-09,
+      "unit_strip_design_epsilon": 7.068985832892478,
+      "required_F3_per_epsilon": 0.031830940304517365,
+      "required_f3_per_epsilon": -0.0318309725137585
+    },
+    {
+      "family": "extremal",
+      "theta": 0.015625,
+      "alpha": 5.960464477539063e-08,
+      "trace_epsilon": 4.6397807542930066e-07,
+      "joint_swave_at_positive_epsilon": [
+        1.3127720543928939e-07,
+        1.3128731540126768e-07
+      ],
+      "all_mode_upper_at_positive_epsilon": 0.0057774908642724354,
+      "extra_anomaly_over_extremal_RN": 9.80942757577985e-15,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -2.785690727197541e-10,
+      "unit_strip_design_epsilon": 3.534338454849822,
+      "required_F3_per_epsilon": 0.03183098559877127,
+      "required_f3_per_epsilon": -0.03183098761184314
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.125,
+      "alpha": 0.015625,
+      "trace_epsilon": -1.1053037594156643,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.022805559252864337,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 0.023562522342278798,
+      "unit_strip_design_epsilon": 36.3988656630554,
+      "required_F3_per_epsilon": 0.031031296594358767,
+      "required_f3_per_epsilon": -0.03156442461037231
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.0625,
+      "alpha": 0.00390625,
+      "trace_epsilon": -0.6706630842233277,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.0023567976224070997,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 0.0024376020299592565,
+      "unit_strip_design_epsilon": 37.173819102712535,
+      "required_F3_per_epsilon": 0.03163259718440317,
+      "required_f3_per_epsilon": -0.031764858140387105
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.03125,
+      "alpha": 0.0009765625,
+      "trace_epsilon": -0.1469681340162094,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.0002733265462505942,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 0.0002827221857166315,
+      "unit_strip_design_epsilon": 37.46912176594143,
+      "required_F3_per_epsilon": 0.031781484447197715,
+      "required_f3_per_epsilon": -0.031814487227985286
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.015625,
+      "alpha": 0.000244140625,
+      "trace_epsilon": -0.019789212418711382,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 3.307289631485641e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 3.4207392263971474e-05,
+      "unit_strip_design_epsilon": 37.59246528956123,
+      "required_F3_per_epsilon": 0.03181861838218131,
+      "required_f3_per_epsilon": -0.03182686520631315
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.25,
+      "alpha": 0.015625,
+      "trace_epsilon": 0.12881530318713783,
+      "joint_swave_at_positive_epsilon": [
+        0.004028507019156552,
+        0.006097270685163984
+      ],
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.002631006578520059,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 0.0026118587926459887,
+      "unit_strip_design_epsilon": 31.975941105374535,
+      "required_F3_per_epsilon": 0.03103012697638469,
+      "required_f3_per_epsilon": -0.031564034737714276
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.125,
+      "alpha": 0.001953125,
+      "trace_epsilon": 0.10137515465256035,
+      "joint_swave_at_positive_epsilon": [
+        0.003141126425376547,
+        0.003370788396196515
+      ],
+      "all_mode_upper_at_positive_epsilon": 213.01957719957025,
+      "extra_anomaly_over_extremal_RN": 3.6303640561921764e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 2.95239289375453e-05,
+      "unit_strip_design_epsilon": 32.27350349020347,
+      "required_F3_per_epsilon": 0.031731898422706344,
+      "required_f3_per_epsilon": -0.03179795855315483
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.0625,
+      "alpha": 0.000244140625,
+      "trace_epsilon": 0.007629718748697915,
+      "joint_swave_at_positive_epsilon": [
+        0.00023614853213795457,
+        0.00023945242444579917
+      ],
+      "all_mode_upper_at_positive_epsilon": 15.388653921543167,
+      "extra_anomaly_over_extremal_RN": 5.524560828069555e-07,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 5.120287186525291e-08,
+      "unit_strip_design_epsilon": 32.30898231559087,
+      "required_F3_per_epsilon": 0.03181861806675337,
+      "required_f3_per_epsilon": -0.0318268651011705
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.03125,
+      "alpha": 3.0517578125e-05,
+      "trace_epsilon": 0.0004950350209859905,
+      "joint_swave_at_positive_epsilon": [
+        1.5319962678395272e-05,
+        1.5366875738564268e-05
+      ],
+      "all_mode_upper_at_positive_epsilon": 0.9886078952051747,
+      "extra_anomaly_over_extremal_RN": 8.577745945828608e-09,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -2.393235597491862e-08,
+      "unit_strip_design_epsilon": 32.31306964501327,
+      "required_F3_per_epsilon": 0.03182944254476708,
+      "required_f3_per_epsilon": -0.031830473260508405
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.015625,
+      "alpha": 3.814697265625e-06,
+      "trace_epsilon": 3.1220037553293485e-05,
+      "joint_swave_at_positive_epsilon": [
+        9.6616094322729e-07,
+        9.668528297107973e-07
+      ],
+      "all_mode_upper_at_positive_epsilon": 0.062194749725961555,
+      "extra_anomaly_over_extremal_RN": 1.3381805906431676e-10,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -1.9164392693848153e-09,
+      "unit_strip_design_epsilon": 32.313495771220545,
+      "required_F3_per_epsilon": 0.03183079536301043,
+      "required_f3_per_epsilon": -0.03183092419992286
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.25,
+      "alpha": 0.00390625,
+      "trace_epsilon": 0.4696086018391568,
+      "joint_swave_at_positive_epsilon": [
+        0.020728165494914207,
+        0.026893196493616964
+      ],
+      "all_mode_upper_at_positive_epsilon": 1287.6681975281822,
+      "extra_anomaly_over_extremal_RN": 4.8123481771396824e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": 3.139436947148363e-06,
+      "unit_strip_design_epsilon": 22.65557952797986,
+      "required_F3_per_epsilon": 0.03163227310130697,
+      "required_f3_per_epsilon": -0.031764750112688374
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.125,
+      "alpha": 0.000244140625,
+      "trace_epsilon": 0.01595932729102265,
+      "joint_swave_at_positive_epsilon": [
+        0.0009870600266637672,
+        0.0010194315399612273
+      ],
+      "all_mode_upper_at_positive_epsilon": 52.928321499124415,
+      "extra_anomaly_over_extremal_RN": 1.2622313728255508e-07,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -1.968507884156784e-06,
+      "unit_strip_design_epsilon": 16.16854786933748,
+      "required_F3_per_epsilon": 0.03181861582474192,
+      "required_f3_per_epsilon": -0.031826864353833355
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.0625,
+      "alpha": 1.52587890625e-05,
+      "trace_epsilon": 0.0005008874329381053,
+      "joint_swave_at_positive_epsilon": [
+        4.8707629306308486e-05,
+        4.89116591965479e-05
+      ],
+      "all_mode_upper_at_positive_epsilon": 2.3814719308634746,
+      "extra_anomaly_over_extremal_RN": 4.4084663307006333e-10,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -1.0291997444467981e-07,
+      "unit_strip_design_epsilon": 10.283551880305364,
+      "required_F3_per_epsilon": 0.03183021557156408,
+      "required_f3_per_epsilon": -0.03183073093610741
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.03125,
+      "alpha": 9.5367431640625e-07,
+      "trace_epsilon": 1.5656883022725314e-05,
+      "joint_swave_at_positive_epsilon": [
+        2.6301805249031645e-06,
+        2.6316166019867963e-06
+      ],
+      "all_mode_upper_at_positive_epsilon": 0.1202960595005896,
+      "extra_anomaly_over_extremal_RN": 2.0569015241056476e-12,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -5.579359527384245e-09,
+      "unit_strip_design_epsilon": 5.952778858516472,
+      "required_F3_per_epsilon": 0.03183094030448803,
+      "required_f3_per_epsilon": -0.03183097251374872
+    },
+    {
+      "family": "extremal_minus_one",
+      "theta": 0.015625,
+      "alpha": 5.960464477539063e-08,
+      "trace_epsilon": 4.892757274002327e-07,
+      "joint_swave_at_positive_epsilon": [
+        1.514133193736666e-07,
+        1.5142398048360377e-07
+      ],
+      "all_mode_upper_at_positive_epsilon": 0.0066313628664373785,
+      "extra_anomaly_over_extremal_RN": 1.2065869137156682e-14,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": -3.212969771763015e-10,
+      "unit_strip_design_epsilon": 3.231391593712899,
+      "required_F3_per_epsilon": 0.03183098559877115,
+      "required_f3_per_epsilon": -0.0318309876118431
+    },
+    {
+      "family": "matched",
+      "theta": 0.125,
+      "alpha": 0.015625,
+      "trace_epsilon": -3.788775643180661,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.005165763241447543,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.031035531015257176,
+      "required_f3_per_epsilon": -0.03156324551339435
+    },
+    {
+      "family": "matched",
+      "theta": 0.0625,
+      "alpha": 0.00390625,
+      "trace_epsilon": -3.6164169489013407,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.0007427292440371062,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03163285282948073,
+      "required_f3_per_epsilon": -0.031764781454015026
+    },
+    {
+      "family": "matched",
+      "theta": 0.03125,
+      "alpha": 0.0009765625,
+      "trace_epsilon": -1.3835548916401856,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.00010065458110430784,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.031781500205976934,
+      "required_f3_per_epsilon": -0.03181448236211051
+    },
+    {
+      "family": "matched",
+      "theta": 0.015625,
+      "alpha": 0.000244140625,
+      "trace_epsilon": -0.39027142075656635,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 1.3144139091407318e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03181861936119158,
+      "required_f3_per_epsilon": -0.031826864900224974
+    },
+    {
+      "family": "matched",
+      "theta": 0.25,
+      "alpha": 0.015625,
+      "trace_epsilon": -3.404913086956536,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 0.000715761118275851,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.031035531015257176,
+      "required_f3_per_epsilon": -0.03156324551339435
+    },
+    {
+      "family": "matched",
+      "theta": 0.125,
+      "alpha": 0.001953125,
+      "trace_epsilon": -0.38456032248409944,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 1.30077967085869e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.031731981437127826,
+      "required_f3_per_epsilon": -0.03179794574939497
+    },
+    {
+      "family": "matched",
+      "theta": 0.0625,
+      "alpha": 0.000244140625,
+      "trace_epsilon": -0.025926506415504494,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 2.1177797935667889e-07,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03181861936119158,
+      "required_f3_per_epsilon": -0.031826864900224974
+    },
+    {
+      "family": "matched",
+      "theta": 0.03125,
+      "alpha": 3.0517578125e-05,
+      "trace_epsilon": -0.0016484841671205587,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 3.3439985494196356e-09,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03182944256498785,
+      "required_f3_per_epsilon": -0.03183047325736703
+    },
+    {
+      "family": "matched",
+      "theta": 0.015625,
+      "alpha": 3.814697265625e-06,
+      "trace_epsilon": -0.00010346913996409222,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 5.238824651865315e-11,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03183079536332637,
+      "required_f3_per_epsilon": -0.03183092419987377
+    },
+    {
+      "family": "matched",
+      "theta": 0.25,
+      "alpha": 0.00390625,
+      "trace_epsilon": -0.36717445494891227,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 1.2597590003474938e-05,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03163285282948073,
+      "required_f3_per_epsilon": -0.031764781454015026
+    },
+    {
+      "family": "matched",
+      "theta": 0.125,
+      "alpha": 0.000244140625,
+      "trace_epsilon": -0.006474856606689582,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 2.6173343293904583e-08,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03181861936119158,
+      "required_f3_per_epsilon": -0.031826864900224974
+    },
+    {
+      "family": "matched",
+      "theta": 0.0625,
+      "alpha": 1.52587890625e-05,
+      "trace_epsilon": -0.00010312641503259237,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 5.112059950698744e-11,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03183021559538907,
+      "required_f3_per_epsilon": -0.031830730941578664
+    },
+    {
+      "family": "matched",
+      "theta": 0.03125,
+      "alpha": 9.5367431640625e-07,
+      "trace_epsilon": -1.6173237811078118e-06,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 9.767056954879116e-14,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.03183094030465932,
+      "required_f3_per_epsilon": -0.03183097251379617
+    },
+    {
+      "family": "matched",
+      "theta": 0.015625,
+      "alpha": 5.960464477539063e-08,
+      "trace_epsilon": -2.529072639788728e-08,
+      "joint_swave_at_positive_epsilon": null,
+      "all_mode_upper_at_positive_epsilon": null,
+      "extra_anomaly_over_extremal_RN": 1.8171228410857054e-16,
+      "dressed_subtracted_curvature_change_per_epsilon_for_unit_strip": null,
+      "unit_strip_design_epsilon": null,
+      "required_F3_per_epsilon": 0.031830985598772434,
+      "required_f3_per_epsilon": -0.031830987611843484
+    }
+  ]
+}

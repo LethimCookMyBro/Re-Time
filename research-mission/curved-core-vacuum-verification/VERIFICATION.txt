@@ -1,0 +1,16 @@
+Historical local test counts (with the external Maeda fixture). See README for replay.
+
+BASELINE
+Ran 360 tests in 38.117s
+OK
+Exit: 0
+
+MODIFIED
+Ran 367 tests in 44.080s
+OK
+Exit: 0
+
+ROLLBACK
+Ran 360 tests in 55.371s
+OK
+Exit: 0

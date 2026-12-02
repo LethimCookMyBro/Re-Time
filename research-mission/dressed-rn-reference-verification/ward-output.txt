@@ -1,0 +1,10 @@
+ward inputs: (5*z**4 + 2*z**3 + 150*z**2 + 2*z + 5)/(3*(z + 1)**6) z*(5*z**3 - 65*z**2 + 137*z - 21)/(3*(z + 1)**5) -4*z**2*(2*z**2 - 11*z + 2)/(3*(z + 1)**4)
+D * 2880 pi^2: (z**4 - 40*z**3 - 72*z**2*log(z) + 40*z - 1)/(z + 1)**6
+mirror consistency: 0
+horizon defect: -1
+plain/log: (z - 1)*(z**2 - 40*z + 1)/(z + 1)**5 -72*z**2/(z + 1)**6
+D_r normalized: (z**4 - 16*z**3 - 24*z**2*log(z) + 16*z - 1)/(z + 1)**6
+D_theta normalized: (z**4 + 28*z**3 + 48*z**2*log(z) - 28*z - 1)/(z + 1)**6
+radial-temporal defect: 24*z*(z**2 + 2*z*log(z) - 1)/(z + 1)**6
+mass moment: 19/80 + 12*log(2)/5
+lapse moment: -9 + 12*log(2)

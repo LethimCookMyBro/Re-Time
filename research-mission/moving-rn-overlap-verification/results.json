@@ -1,0 +1,971 @@
+{
+  "units": "a=1; kick is change in proper r_y/N on the half core; time in a/c",
+  "quadrature": "binary64, analytic inequalities not directed-rounded",
+  "shape_integral": [
+    12.143894643294757,
+    12.320506668662738
+  ],
+  "dressed_reference_per_epsilon": {
+    "sphere_radius_fraction": -0.0004420970641441537,
+    "ads2_radius_fraction": -0.0013262911924324613,
+    "scalar_curvature_times_charge2": -0.00353677651315323,
+    "integrated_RN_trace_rhs": 0.002122065907891938
+  },
+  "rows": [
+    {
+      "alpha": 0.015625,
+      "theta": 0.125,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 6.979182936654572,
+      "d": 8.0,
+      "static_gap": 1.0208170633454277,
+      "proper_gap_proxy": 0.1253261152098951,
+      "swave_kick_per_epsilon": [
+        0.027473383628407767,
+        0.03189566979558279
+      ],
+      "causal_crossing_minimum": 185.06192982974676,
+      "required_active_Komar_mass": 0.001051518327683576,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.015625,
+      "theta": 0.125,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 7.979182936654572,
+      "d": 8.0,
+      "static_gap": 0.020817063345427655,
+      "proper_gap_proxy": 0.1253261152098951,
+      "swave_kick_per_epsilon": [
+        0.0005519048753196796,
+        0.005520995754602848
+      ],
+      "causal_crossing_minimum": 185.06192982974676,
+      "required_active_Komar_mass": -0.022939897108091134,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.015625,
+      "theta": 0.125,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.00012207776399023043,
+      "end": 8.0,
+      "d": 8.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.1253261152098951,
+      "swave_kick_per_epsilon": [
+        0.0,
+        0.004981138872852552
+      ],
+      "causal_crossing_minimum": 185.06192982974676,
+      "required_active_Komar_mass": -0.023986491024722265,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 709.3133201686605,
+      "komar_analytic_upper": -0.013971063060246754
+    },
+    {
+      "alpha": 0.015625,
+      "theta": 0.125,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0001907530566455598,
+      "end": 8.011839754226363,
+      "d": 8.0,
+      "static_gap": -0.011839754226363297,
+      "proper_gap_proxy": 0.1253261152098951,
+      "swave_kick_per_epsilon": [
+        -0.00031374428697845936,
+        0.00467425902921843
+      ],
+      "causal_crossing_minimum": 185.06192982974676,
+      "required_active_Komar_mass": -0.02457921103784419,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.001953125,
+      "theta": 0.125,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 62.83346349323658,
+      "d": 64.0,
+      "static_gap": 1.1665365067634212,
+      "proper_gap_proxy": 0.015665764401236886,
+      "swave_kick_per_epsilon": [
+        0.030985170243557448,
+        0.03325063629001706
+      ],
+      "causal_crossing_minimum": 1480.495438637974,
+      "required_active_Komar_mass": 0.00013555177628096597,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 2101.2996520660813
+    },
+    {
+      "alpha": 0.001953125,
+      "theta": 0.125,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 63.83346349323658,
+      "d": 64.0,
+      "static_gap": 0.16653650676342124,
+      "proper_gap_proxy": 0.015665764401236886,
+      "swave_kick_per_epsilon": [
+        0.0044152390025574365,
+        0.006743839669664055
+      ],
+      "causal_crossing_minimum": 1480.495438637974,
+      "required_active_Komar_mass": -0.000305278764375385,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 896.8080566838557
+    },
+    {
+      "alpha": 0.001953125,
+      "theta": 0.125,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -1.907350451805373e-06,
+      "end": 64.0,
+      "d": 64.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.015665764401236886,
+      "swave_kick_per_epsilon": [
+        0.0,
+        0.0023392101971012615
+      ],
+      "causal_crossing_minimum": 1480.495438637974,
+      "required_active_Komar_mass": -0.00044029285427634075,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.9454488494987,
+      "komar_analytic_upper": -0.0002416603786775559
+    },
+    {
+      "alpha": 0.001953125,
+      "theta": 0.125,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -2.9802366796748646e-06,
+      "end": 64.0947180338109,
+      "d": 64.0,
+      "static_gap": -0.09471803381090638,
+      "proper_gap_proxy": 0.015665764401236886,
+      "swave_kick_per_epsilon": [
+        -0.002509954295827675,
+        -0.00016469776302042776
+      ],
+      "causal_crossing_minimum": 1480.495438637974,
+      "required_active_Komar_mass": -0.0005167641602967649,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.125,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 509.66770794589263,
+      "d": 512.0,
+      "static_gap": 2.33229205410737,
+      "proper_gap_proxy": 0.0019582205501546108,
+      "swave_kick_per_epsilon": [
+        0.06184847322599885,
+        0.06387684902825899
+      ],
+      "causal_crossing_minimum": 11843.963509103793,
+      "required_active_Komar_mass": 1.7019694308936144e-05,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 3316.4506582240065
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.125,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 510.66770794589263,
+      "d": 512.0,
+      "static_gap": 1.33229205410737,
+      "proper_gap_proxy": 0.0019582205501546108,
+      "swave_kick_per_epsilon": [
+        0.03532191202045949,
+        0.037358112894723614
+      ],
+      "causal_crossing_minimum": 11843.963509103793,
+      "required_active_Komar_mass": 9.976672249733826e-06,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 2189.1910298276557
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.125,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -2.9802322831784536e-08,
+      "end": 512.0,
+      "d": 512.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.0019582205501546108,
+      "swave_kick_per_epsilon": [
+        0.0,
+        0.002046649939856056
+      ],
+      "causal_crossing_minimum": 11843.963509103793,
+      "required_active_Komar_mass": -7.03348065674925e-06,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.9155465582713,
+      "komar_analytic_upper": -3.827191825895423e-06
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.125,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -4.656612981497615e-08,
+      "end": 512.7577442704873,
+      "d": 512.0,
+      "static_gap": -0.757744270487251,
+      "proper_gap_proxy": 0.0019582205501546108,
+      "swave_kick_per_epsilon": [
+        -0.0200796343666214,
+        -0.018027029373586797
+      ],
+      "causal_crossing_minimum": 11843.963509103793,
+      "required_active_Komar_mass": -1.6667971607909086e-05,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.00390625,
+      "theta": 0.0625,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 14.989585367649331,
+      "d": 16.0,
+      "static_gap": 1.0104146323506686,
+      "proper_gap_proxy": 0.06254070865547481,
+      "swave_kick_per_epsilon": [
+        0.02690065277492651,
+        0.02776649929459819
+      ],
+      "causal_crossing_minimum": 772.247719318987,
+      "required_active_Komar_mass": 0.00013352245508047034,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.00390625,
+      "theta": 0.0625,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 15.989585367649331,
+      "d": 16.0,
+      "static_gap": 0.01041463235066864,
+      "proper_gap_proxy": 0.06254070865547481,
+      "swave_kick_per_epsilon": [
+        0.0002762388322297947,
+        0.0011946529315045734
+      ],
+      "causal_crossing_minimum": 772.247719318987,
+      "required_active_Komar_mass": -0.006405605770374384,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.00390625,
+      "theta": 0.0625,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -7.629423635302503e-06,
+      "end": 16.0,
+      "d": 16.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.06254070865547481,
+      "swave_kick_per_epsilon": [
+        0.0,
+        0.0009189782787377485
+      ],
+      "causal_crossing_minimum": 772.247719318987,
+      "required_active_Komar_mass": -0.006537870951234467,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 706.4572014278597,
+      "komar_analytic_upper": -0.0036815698939877527
+    },
+    {
+      "alpha": 0.00390625,
+      "theta": 0.0625,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -1.1921000010198748e-05,
+      "end": 16.005874367590877,
+      "d": 16.0,
+      "static_gap": -0.0058743675908772275,
+      "proper_gap_proxy": 0.06254070865547481,
+      "swave_kick_per_epsilon": [
+        -0.0001558028927272941,
+        0.0007634937630700892
+      ],
+      "causal_crossing_minimum": 772.247719318987,
+      "required_active_Komar_mass": -0.00661239724124299,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.0625,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 254.8333658823893,
+      "d": 256.0,
+      "static_gap": 1.1666341176106982,
+      "proper_gap_proxy": 0.003908794290967176,
+      "swave_kick_per_epsilon": [
+        0.03095114510980573,
+        0.03138417448043731
+      ],
+      "causal_crossing_minimum": 12355.963509103793,
+      "required_active_Komar_mass": 8.496924991709728e-06,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 2016.9359354392177
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.0625,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 255.8333658823893,
+      "d": 256.0,
+      "static_gap": 0.16663411761069824,
+      "proper_gap_proxy": 0.003908794290967176,
+      "swave_kick_per_epsilon": [
+        0.004419821315676715,
+        0.004856028169510119
+      ],
+      "causal_crossing_minimum": 12355.963509103793,
+      "required_active_Komar_mass": -1.9496882486987055e-05,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 891.1914571114969
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.0625,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -2.9802322831784536e-08,
+      "end": 256.0,
+      "d": 256.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.003908794290967176,
+      "swave_kick_per_epsilon": [
+        0.0,
+        0.00043673753609989086
+      ],
+      "causal_crossing_minimum": 12355.963509103793,
+      "required_active_Komar_mass": -2.798448189983557e-05,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.9153363227117,
+      "komar_analytic_upper": -1.5219300300400162e-05
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.0625,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -4.656612981497615e-08,
+      "end": 256.09398988145404,
+      "d": 256.0,
+      "static_gap": -0.09398988145403564,
+      "proper_gap_proxy": 0.003908794290967176,
+      "swave_kick_per_epsilon": [
+        -0.0024928462836367057,
+        -0.0020558092646402746
+      ],
+      "causal_crossing_minimum": 12355.963509103793,
+      "required_active_Komar_mass": -3.276695586199377e-05,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 1.52587890625e-05,
+      "theta": 0.0625,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 4092.333854118229,
+      "d": 4096.0,
+      "static_gap": 3.666145881771172,
+      "proper_gap_proxy": 0.0002442996431854485,
+      "swave_kick_per_epsilon": [
+        0.09724266592315822,
+        0.09765000273542881
+      ],
+      "causal_crossing_minimum": 197695.41614566068,
+      "required_active_Komar_mass": 5.317023452875455e-07,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 4754.505252595853
+    },
+    {
+      "alpha": 1.52587890625e-05,
+      "theta": 0.0625,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 4093.333854118229,
+      "d": 4096.0,
+      "static_gap": 2.666145881771172,
+      "proper_gap_proxy": 0.0002442996431854485,
+      "swave_kick_per_epsilon": [
+        0.07071714105082744,
+        0.07112467608043556
+      ],
+      "causal_crossing_minimum": 197695.41614566068,
+      "required_active_Komar_mass": 4.2169167155357043e-07,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 3648.2287375192504
+    },
+    {
+      "alpha": 1.52587890625e-05,
+      "theta": 0.0625,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -1.1641532183371108e-10,
+      "end": 4096.0,
+      "d": 4096.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.0002442996431854485,
+      "swave_kick_per_epsilon": [
+        0.0,
+        0.0004080637425828938
+      ],
+      "causal_crossing_minimum": 197695.41614566068,
+      "required_active_Komar_mass": -1.0997302319043067e-07,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.9134489264522,
+      "komar_analytic_upper": -5.966776731429302e-08
+    },
+    {
+      "alpha": 1.52587890625e-05,
+      "theta": 0.0625,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -1.8189894037112926e-10,
+      "end": 4097.503838103265,
+      "d": 4096.0,
+      "static_gap": -1.5038381032645702,
+      "proper_gap_proxy": 0.0002442996431854485,
+      "swave_kick_per_epsilon": [
+        -0.03988554053818729,
+        -0.039477178423526584
+      ],
+      "causal_crossing_minimum": 197695.41614566068,
+      "required_active_Komar_mass": -4.095480353486446e-07,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.0009765625,
+      "theta": 0.03125,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 30.994791920973906,
+      "d": 32.0,
+      "static_gap": 1.0052080790260938,
+      "proper_gap_proxy": 0.03125508684257011,
+      "swave_kick_per_epsilon": [
+        0.026688642617425234,
+        0.026882536822333537
+      ],
+      "causal_crossing_minimum": 3152.990877275948,
+      "required_active_Komar_mass": 1.68425120095142e-05,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.0009765625,
+      "theta": 0.03125,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 31.994791920973906,
+      "d": 32.0,
+      "static_gap": 0.00520807902609377,
+      "proper_gap_proxy": 0.03125508684257011,
+      "swave_kick_per_epsilon": [
+        0.00013814746882869497,
+        0.00033785709303362323
+      ],
+      "causal_crossing_minimum": 3152.990877275948,
+      "required_active_Komar_mass": -0.0016966737263752855,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 713.1176974245035
+    },
+    {
+      "alpha": 0.0009765625,
+      "theta": 0.03125,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -4.768372718900169e-07,
+      "end": 32.0,
+      "d": 32.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.03125508684257011,
+      "swave_kick_per_epsilon": [
+        0.0,
+        0.00019974038010302575
+      ],
+      "causal_crossing_minimum": 3152.990877275948,
+      "required_active_Komar_mass": -0.0017134022432929268,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 706.036419002897,
+      "komar_analytic_upper": -0.0009472877984736485
+    },
+    {
+      "alpha": 0.0009765625,
+      "theta": 0.03125,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -7.450583372483458e-07,
+      "end": 32.002931557469395,
+      "d": 32.0,
+      "static_gap": -0.0029315574693953295,
+      "proper_gap_proxy": 0.03125508684257011,
+      "swave_kick_per_epsilon": [
+        -7.776075747014756e-05,
+        0.00012199693684978621
+      ],
+      "causal_crossing_minimum": 3152.990877275948,
+      "required_active_Komar_mass": -0.001722816060136887,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 3.0517578125e-05,
+      "theta": 0.03125,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 1022.833341471165,
+      "d": 1024.0,
+      "static_gap": 1.1666585288350007,
+      "proper_gap_proxy": 0.000976721463830316,
+      "swave_kick_per_epsilon": [
+        0.030947230052293266,
+        0.03104199720649491
+      ],
+      "causal_crossing_minimum": 100895.70807283034,
+      "required_active_Komar_mass": 5.314568961614337e-07,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 1997.0463771151096
+    },
+    {
+      "alpha": 3.0517578125e-05,
+      "theta": 0.03125,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 1023.833341471165,
+      "d": 1024.0,
+      "static_gap": 0.16665852883500065,
+      "proper_gap_proxy": 0.000976721463830316,
+      "swave_kick_per_epsilon": [
+        0.004420719002518239,
+        0.004515665218865594
+      ],
+      "causal_crossing_minimum": 100895.70807283034,
+      "required_active_Komar_mass": -1.2252109647996551e-06,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 889.8635480231067
+    },
+    {
+      "alpha": 3.0517578125e-05,
+      "theta": 0.03125,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -4.656612874161595e-10,
+      "end": 1024.0,
+      "d": 1024.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.000976721463830316,
+      "swave_kick_per_epsilon": [
+        0.0,
+        9.497607557678973e-05
+      ],
+      "causal_crossing_minimum": 100895.70807283034,
+      "required_active_Komar_mass": -1.7565184371081321e-06,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.9132451253556,
+      "komar_analytic_upper": -9.530544041466486e-07
+    },
+    {
+      "alpha": 3.0517578125e-05,
+      "theta": 0.03125,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -7.275957616830404e-10,
+      "end": 1024.0938098390207,
+      "d": 1024.0,
+      "static_gap": -0.09380983902065054,
+      "proper_gap_proxy": 0.000976721463830316,
+      "swave_kick_per_epsilon": [
+        -0.002488344239044722,
+        -0.0023933513539743934
+      ],
+      "causal_crossing_minimum": 100895.70807283034,
+      "required_active_Komar_mass": -2.0555069440604534e-06,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 9.5367431640625e-07,
+      "theta": 0.03125,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 32761.66692707728,
+      "d": 32768.0,
+      "static_gap": 6.333072922720021,
+      "proper_gap_proxy": 3.0522545744697375e-05,
+      "swave_kick_per_epsilon": [
+        0.16798877024792017,
+        0.168080492021759
+      ],
+      "causal_crossing_minimum": 3228662.658330571,
+      "required_active_Komar_mass": 1.6613251585947616e-08,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 7683.269992244616
+    },
+    {
+      "alpha": 9.5367431640625e-07,
+      "theta": 0.03125,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 32762.66692707728,
+      "d": 32768.0,
+      "static_gap": 5.333072922720021,
+      "proper_gap_proxy": 3.0522545744697375e-05,
+      "swave_kick_per_epsilon": [
+        0.14146300808058365,
+        0.14155473544767375
+      ],
+      "causal_crossing_minimum": 3228662.658330571,
+      "required_active_Komar_mass": 1.4895081767924204e-08,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 6581.048680640064
+    },
+    {
+      "alpha": 9.5367431640625e-07,
+      "theta": 0.03125,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -4.547473508865675e-13,
+      "end": 32768.0,
+      "d": 32768.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 3.0522545744697375e-05,
+      "swave_kick_per_epsilon": [
+        0.0,
+        9.175719918983872e-05
+      ],
+      "causal_crossing_minimum": 3228662.658330571,
+      "required_active_Komar_mass": -1.7180226555220434e-09,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.9131254481964,
+      "komar_analytic_upper": -9.315973778969976e-10
+    },
+    {
+      "alpha": 9.5367431640625e-07,
+      "theta": 0.03125,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -7.105427357603526e-13,
+      "end": 32771.00191484866,
+      "d": 32768.0,
+      "static_gap": -3.0019148486608174,
+      "proper_gap_proxy": 3.0522545744697375e-05,
+      "swave_kick_per_epsilon": [
+        -0.0796270156494311,
+        -0.07953524165601875
+      ],
+      "causal_crossing_minimum": 3228662.658330571,
+      "required_active_Komar_mass": -1.106689793813756e-08,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.015625,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 62.99739586512229,
+      "d": 64.0,
+      "static_gap": 1.002604134877707,
+      "proper_gap_proxy": 0.01562563580098712,
+      "swave_kick_per_epsilon": [
+        0.026601075303185354,
+        0.02664717205223216
+      ],
+      "causal_crossing_minimum": 12739.963509103793,
+      "required_active_Komar_mass": 2.1155758890417653e-06,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 1896.5523524544103
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.015625,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 63.99739586512229,
+      "d": 64.0,
+      "static_gap": 0.002604134877707054,
+      "proper_gap_proxy": 0.01562563580098712,
+      "swave_kick_per_epsilon": [
+        6.907675315163721e-05,
+        0.00011585903423688656
+      ],
+      "causal_crossing_minimum": 12739.963509103793,
+      "required_active_Komar_mass": -0.00043692641228726056,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 709.1196675126989
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.015625,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -2.9802322831784536e-08,
+      "end": 64.0,
+      "d": 64.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.01562563580098712,
+      "swave_kick_per_epsilon": [
+        0.0,
+        4.678408019130406e-05
+      ],
+      "causal_crossing_minimum": 12739.963509103793,
+      "required_active_Komar_mass": -0.0004390336461783731,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.9431564233818,
+      "komar_analytic_upper": -0.00024040448693640965
+    },
+    {
+      "alpha": 0.000244140625,
+      "theta": 0.015625,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -4.656612981497615e-08,
+      "end": 64.0014650773683,
+      "d": 64.0,
+      "static_gap": -0.0014650773682944873,
+      "proper_gap_proxy": 0.01562563580098712,
+      "swave_kick_per_epsilon": [
+        -3.8862308006628105e-05,
+        7.922784387296038e-06
+      ],
+      "causal_crossing_minimum": 12739.963509103793,
+      "required_active_Komar_mass": -0.0004402190920966137,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 3.814697265625e-06,
+      "theta": 0.015625,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 4094.8333353678267,
+      "d": 4096.0,
+      "static_gap": 1.1666646321732514,
+      "proper_gap_proxy": 0.00024415055939042374,
+      "swave_kick_per_epsilon": [
+        0.03094682194337614,
+        0.030968983559367995
+      ],
+      "causal_crossing_minimum": 815357.6645826427,
+      "required_active_Komar_mass": 3.3222328890301564e-08,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 1992.1420536344122
+    },
+    {
+      "alpha": 3.814697265625e-06,
+      "theta": 0.015625,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 4095.8333353678267,
+      "d": 4096.0,
+      "static_gap": 0.16666463217325145,
+      "proper_gap_proxy": 0.00024415055939042374,
+      "swave_kick_per_epsilon": [
+        0.004420912201704781,
+        0.004443084455810282
+      ],
+      "causal_crossing_minimum": 815357.6645826427,
+      "required_active_Komar_mass": -7.668024508495556e-08,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 889.5361006604205
+    },
+    {
+      "alpha": 3.814697265625e-06,
+      "theta": 0.015625,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -7.275957614209896e-12,
+      "end": 4096.0,
+      "d": 4096.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 0.00024415055939042374,
+      "swave_kick_per_epsilon": [
+        0.0,
+        2.2174027355284594e-05
+      ],
+      "causal_crossing_minimum": 815357.6645826427,
+      "required_active_Komar_mass": -1.0990022462651424e-07,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.913063036737,
+      "komar_analytic_upper": -5.959494728747734e-08
+    },
+    {
+      "alpha": 3.814697265625e-06,
+      "theta": 0.015625,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -1.1368683772226226e-11,
+      "end": 4096.093764951571,
+      "d": 4096.0,
+      "static_gap": -0.09376495157084719,
+      "proper_gap_proxy": 0.00024415055939042374,
+      "swave_kick_per_epsilon": [
+        -0.0024871877124241987,
+        -0.0024650126874129464
+      ],
+      "causal_crossing_minimum": 815357.6645826427,
+      "required_active_Komar_mass": -1.285884637320441e-07,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    },
+    {
+      "alpha": 5.960464477539063e-08,
+      "theta": 0.015625,
+      "lam": 0.0,
+      "offset": 1.0,
+      "mass_minus_charge": -0.0,
+      "end": 262132.3334635409,
+      "d": 262144.0,
+      "static_gap": 11.666536459088093,
+      "proper_gap_proxy": 3.814852490475371e-06,
+      "swave_kick_per_epsilon": [
+        0.3094641955328573,
+        0.30948598510740627
+      ],
+      "causal_crossing_minimum": 52182890.533289135,
+      "required_active_Komar_mass": 5.191403952812767e-10,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 13553.427025029701
+    },
+    {
+      "alpha": 5.960464477539063e-08,
+      "theta": 0.015625,
+      "lam": 0.0,
+      "offset": 0.0,
+      "mass_minus_charge": -0.0,
+      "end": 262133.3334635409,
+      "d": 262144.0,
+      "static_gap": 10.666536459088093,
+      "proper_gap_proxy": 3.814852490475371e-06,
+      "swave_kick_per_epsilon": [
+        0.282938380909106,
+        0.2829601706498582
+      ],
+      "causal_crossing_minimum": 52182890.533289135,
+      "required_active_Komar_mass": 4.922980890935172e-10,
+      "required_moment_over_alpha2": 1.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 12452.077307589912
+    },
+    {
+      "alpha": 5.960464477539063e-08,
+      "theta": 0.015625,
+      "lam": 1.0,
+      "offset": 0.0,
+      "mass_minus_charge": -1.776356839400252e-15,
+      "end": 262144.0,
+      "d": 262144.0,
+      "static_gap": 0.0,
+      "proper_gap_proxy": 3.814852490475371e-06,
+      "swave_kick_per_epsilon": [
+        0.0,
+        2.1791513604653123e-05
+      ],
+      "causal_crossing_minimum": 52182890.533289135,
+      "required_active_Komar_mass": -2.6841731375954912e-11,
+      "required_moment_over_alpha2": 0.0,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric",
+      "all_mode_kick_upper_per_epsilon": 705.913055370453,
+      "komar_analytic_upper": -1.45530440131469e-11
+    },
+    {
+      "alpha": 5.960464477539063e-08,
+      "theta": 0.015625,
+      "lam": 1.25,
+      "offset": 0.0,
+      "mass_minus_charge": -2.775557561562895e-15,
+      "end": 262150.00095690053,
+      "d": 262144.0,
+      "static_gap": -6.00095690053422,
+      "proper_gap_proxy": 3.814852490475371e-06,
+      "swave_kick_per_epsilon": [
+        -0.15918001359514872,
+        -0.15915822108411162
+      ],
+      "causal_crossing_minimum": 52182890.533289135,
+      "required_active_Komar_mass": -3.1888914467284235e-10,
+      "required_moment_over_alpha2": -0.5625,
+      "source_model": "neutral, real, massless minimal ground state on frozen metric"
+    }
+  ]
+}

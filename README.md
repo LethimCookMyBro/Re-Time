@@ -186,6 +186,30 @@ With Python and NumPy, from the repository root:
 [Sources](research-mission/open-neck-vacuum-verification/PRIMARY_SOURCES.md) ·
 [Next experiment and physical gates](research-mission/NEXT_EXPERIMENT.md).
 
+## RN checkpoint: curved core, moving overlap and reference diagnostics
+
+The [curved-core calculation](chronos/chronos_next_drive/CURVED_CORE_VACUUM.md) and
+[moving matching-region tests](chronos/chronos_next_drive/MOVING_RN_OVERLAP.md) are complete
+for the prescribed geometries. They do not establish a self-consistent traversable throat.
+
+The [dressed Reissner–Nordström reference notes](research-mission/dressed-rn-reference-verification/PRIMARY_SOURCES.md)
+and accompanying scripts are a **work-in-progress checkpoint**, not a completed solver.
+The [conformal trace check](research-mission/dressed-rn-reference-verification/conformal-results.json) tests
+one prescribed metric family; the [exterior state difference](research-mission/dressed-rn-reference-verification/exterior-results.json)
+is restricted to a common Reissner–Nordström patch. No earlier signal arrival was observed.
+
+From the repository root, using Python and NumPy:
+
+    python -B -m unittest discover -s chronos/chronos_next_drive -p test_curved_core_vacuum.py
+    python -B -m unittest discover -s chronos/chronos_next_drive -p test_moving_rn_overlap.py
+    python -B research-mission/dressed-rn-reference-verification/conformal_gate.py
+
+To rerun the optional vector-figure extraction, install PyMuPDF and NumPy. Place the
+three original figure PDFs named in figure_oracle.py from the [authors' versioned source](https://arxiv.org/src/2409.04528v2)
+alongside the script, and place the [1995 arXiv PDF](https://arxiv.org/pdf/gr-qc/9504019) there as
+`Anderson_Hiscock_Loranz_1995.pdf`. The extracted [figure data](research-mission/dressed-rn-reference-verification/figure-results.json)
+record the input hashes. The optional Ward identity calculation uses SymPy; these diagnostics are not physical experiments.
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

@@ -1,0 +1,52 @@
+[
+  {
+    "file": "Ottewill_Taylor_2012_Bertotti_Robinson_v1.pdf",
+    "bytes": 1566878,
+    "sha256": "24a5f738c51433b222084404a3351c10044c2ba2b83691cded3ae6843cd9c4d0",
+    "pages": 15,
+    "title": "Quantum field theory on the Bertotti-Robinson space-time",
+    "authors": [
+      "Adrian C. Ottewill",
+      "Peter Taylor"
+    ],
+    "year": 2012,
+    "doi": "10.1103/physrevd.86.104067",
+    "preprint": "1209.6080v1",
+    "url": "https://arxiv.org/pdf/1209.6080v1",
+    "openalex": "https://openalex.org/W2065096821"
+  },
+  {
+    "file": "Kanai_Maeda_Yoshida_2025_Near_Horizon_Wormhole_Perturbations_v1.pdf",
+    "bytes": 615688,
+    "sha256": "39cac6c0cfeb1bdac64e8ff9ce56dcaaa62da5025b46c5e74d7b6508756080e0",
+    "pages": 30,
+    "title": "Wormholes as perturbations of near-horizon black hole geometries: No-go theorems within effective field theories",
+    "authors": [
+      "Takamasa Kanai",
+      "Kengo Maeda",
+      "Daisuke Yoshida"
+    ],
+    "year": 2026,
+    "doi": "10.1103/dsnv-gq47",
+    "preprint": "2511.21017v1",
+    "url": "https://arxiv.org/pdf/2511.21017v1",
+    "openalex": "https://openalex.org/W7125646401"
+  },
+  {
+    "file": "Hadar_Lupsasca_Porfyriadis_2021_Extreme_Black_Hole_Anabasis.pdf",
+    "bytes": 354941,
+    "sha256": "53fdde4b353a89ca66a092cb39b7431aaded38b4344512037b3d6b0930acc7d1",
+    "pages": 18,
+    "title": "Extreme black hole anabasis",
+    "authors": [
+      "Shahar Hadar",
+      "Alexandru Lupsasca",
+      "Achilleas P. Porfyriadis"
+    ],
+    "year": 2021,
+    "doi": "10.1007/JHEP03(2021)223",
+    "preprint": "2012.06562",
+    "url": "https://link.springer.com/content/pdf/10.1007/JHEP03(2021)223.pdf",
+    "openalex": "https://openalex.org/W3112865743"
+  }
+]

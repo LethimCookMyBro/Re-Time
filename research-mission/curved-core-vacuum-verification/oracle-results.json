@@ -1,0 +1,314 @@
+{
+  "method": "independent RK4 Riccati, BR fast hypergeometric at join, exact center Darboux checks; empirical refinements, no directed error bound",
+  "units": "a=d=1; hbar/a^4, unit-frame k=e_t+e_x; D=8,L=4",
+  "reference_tensor": "Ottewill-Taylor Eq. (4.30), https://arxiv.org/pdf/1209.6080#page=9 ; renormalized G,Lambda fixed",
+  "jet_convention": "geometric Maxwell charge Q: 8*pi*G*rho_EM=Q^2/r^4; proper distance y; symmetric point r=a,r_y=N_y=0; one-loop first-order coefficients per epsilon=n*G*hbar/a^2; Q^2/a^2 and a^2 N_yy/N have zeroth-order value 1",
+  "rows": {
+    "baseline": {
+      "ell_max": 10,
+      "frequency_max": 4.0,
+      "nodes_per_panel": 8,
+      "step": 0.0625,
+      "outer_z": 16.0,
+      "br_center_max_relative_error": 1.3710429525026768e-07,
+      "monopole_open_join_zero_load": 0.47379424595498204,
+      "partials": [
+        -0.001604092292451496,
+        -0.0017162468987096861,
+        -0.000606392356217983,
+        -0.0001498303467955498,
+        -3.142450493860454e-05,
+        -6.023067300803929e-06,
+        -1.0918775862790608e-06,
+        -1.906889075318414e-07,
+        -3.243462394388185e-08,
+        -5.410743379467252e-09,
+        -8.894631592437027e-10
+      ],
+      "total": -0.004115330767738417,
+      "higher_modes_total": -0.0025112384752869208,
+      "absolute_center_tensor": {
+        "rho": -0.0031691933465190446,
+        "pr": -0.0009461374212193719,
+        "pt": 0.004744392517884349,
+        "br_mixed_constant": 3.5180966542478396e-05,
+        "gradient_difference": {
+          "time": 0.0026515461674726623,
+          "radial": -0.006766876935211079,
+          "both_angular": -0.002152693992214716
+        },
+        "trace": 0.011711840961068372
+      },
+      "center_jet_per_epsilon": {
+        "Q_squared_over_a_squared_minus_one": -0.023779026974313364,
+        "a_r_yy": 0.05171477162807621,
+        "a_squared_N_yy_over_N_minus_one": 0.04374579083706524,
+        "fixed_Q_radius_fraction": 0.011889513487156682
+      }
+    },
+    "mesh": {
+      "ell_max": 10,
+      "frequency_max": 4.0,
+      "nodes_per_panel": 8,
+      "step": 0.03125,
+      "outer_z": 16.0,
+      "br_center_max_relative_error": 7.513669464387362e-09,
+      "monopole_open_join_zero_load": 0.4737953655997411,
+      "partials": [
+        -0.0016040978411330999,
+        -0.001716253316007958,
+        -0.0006063948218814944,
+        -0.00014983038722074458,
+        -3.1424089148691666e-05,
+        -6.0228051546997195e-06,
+        -1.0917686309286535e-06,
+        -1.9065189432416874e-07,
+        -3.2423521695375803e-08,
+        -5.407687213775023e-09,
+        -8.886734905494136e-10
+      ],
+      "total": -0.004115344400954342,
+      "higher_modes_total": -0.002511246559821241,
+      "absolute_center_tensor": {
+        "rho": -0.0031692035110983236,
+        "pr": -0.0009461408898560172,
+        "pt": 0.00474440761097817,
+        "br_mixed_constant": 3.5180966542478396e-05,
+        "gradient_difference": {
+          "time": 0.002651554443958522,
+          "radial": -0.006766898844912862,
+          "both_angular": -0.0021527006881573497
+        },
+        "trace": 0.011711877843198645
+      },
+      "center_jet_per_epsilon": {
+        "Q_squared_over_a_squared_minus_one": -0.023779114150660585,
+        "a_r_yy": 0.05171494294812018,
+        "a_squared_N_yy_over_N_minus_one": 0.043745911671495386,
+        "fixed_Q_radius_fraction": 0.011889557075330293
+      }
+    },
+    "outer": {
+      "ell_max": 10,
+      "frequency_max": 4.0,
+      "nodes_per_panel": 8,
+      "step": 0.03125,
+      "outer_z": 32.0,
+      "br_center_max_relative_error": 7.513669464387362e-09,
+      "monopole_open_join_zero_load": 0.4737955335187153,
+      "partials": [
+        -0.0016040980083923016,
+        -0.0017162533164048197,
+        -0.0006063948218817927,
+        -0.00014983038722074475,
+        -3.1424089148691666e-05,
+        -6.0228051546997195e-06,
+        -1.0917686309286535e-06,
+        -1.9065189432416874e-07,
+        -3.2423521695375803e-08,
+        -5.407687213775023e-09,
+        -8.886734905494136e-10
+      ],
+      "total": -0.004115344568610704,
+      "higher_modes_total": -0.002511246560218401,
+      "absolute_center_tensor": {
+        "rho": -0.0031692035950802236,
+        "pr": -0.0009461409735304793,
+        "pt": 0.004744407702572788,
+        "br_mixed_constant": 3.5180966542478396e-05,
+        "gradient_difference": {
+          "time": 0.002651554451724958,
+          "radial": -0.006766899020335661,
+          "both_angular": -0.0021527006884647874
+        },
+        "trace": 0.011711878026695322
+      },
+      "center_jet_per_epsilon": {
+        "Q_squared_over_a_squared_minus_one": -0.02377911625362919,
+        "a_r_yy": 0.05171494505495216,
+        "a_squared_N_yy_over_N_minus_one": 0.04374590976371865,
+        "fixed_Q_radius_fraction": 0.011889558126814595
+      }
+    },
+    "frequency_quadrature": {
+      "ell_max": 10,
+      "frequency_max": 4.0,
+      "nodes_per_panel": 16,
+      "step": 0.03125,
+      "outer_z": 32.0,
+      "br_center_max_relative_error": 7.518819566953994e-09,
+      "monopole_open_join_zero_load": 0.4737955335187153,
+      "partials": [
+        -0.0016040980086589759,
+        -0.0017162533163896667,
+        -0.0006063948218826445,
+        -0.00014983038722119363,
+        -3.142408914890639e-05,
+        -6.022805154750492e-06,
+        -1.0917686309325797e-06,
+        -1.906518943227819e-07,
+        -3.2423521694791324e-08,
+        -5.407687213657448e-09,
+        -8.886734905350158e-10
+      ],
+      "total": -0.004115344568863793,
+      "higher_modes_total": -0.0025112465602048165,
+      "absolute_center_tensor": {
+        "rho": -0.003169203595204293,
+        "pr": -0.000946140973659498,
+        "pt": 0.004744407702457069,
+        "br_mixed_constant": 3.5180966542478396e-05,
+        "gradient_difference": {
+          "time": 0.0026515544514826954,
+          "radial": -0.0067668990203464865,
+          "both_angular": -0.002152700688459838
+        },
+        "trace": 0.011711878026458934
+      },
+      "center_jet_per_epsilon": {
+        "Q_squared_over_a_squared_minus_one": -0.023779116256871784,
+        "a_r_yy": 0.05171494505813256,
+        "a_squared_N_yy_over_N_minus_one": 0.04374590975438732,
+        "fixed_Q_radius_fraction": 0.011889558128435892
+      }
+    },
+    "frequency_cutoff": {
+      "ell_max": 10,
+      "frequency_max": 6.0,
+      "nodes_per_panel": 16,
+      "step": 0.03125,
+      "outer_z": 32.0,
+      "br_center_max_relative_error": 7.908509624954263e-09,
+      "monopole_open_join_zero_load": 0.4737955335187153,
+      "partials": [
+        -0.0016040980086589759,
+        -0.0017162533163896667,
+        -0.0006063948218826446,
+        -0.0001498303872211937,
+        -3.142408914890656e-05,
+        -6.022805154750727e-06,
+        -1.0917686309328315e-06,
+        -1.9065189432300184e-07,
+        -3.242352169495282e-08,
+        -5.407687213759657e-09,
+        -8.886734905918936e-10
+      ],
+      "total": -0.004115344568863794,
+      "higher_modes_total": -0.0025112465602048174,
+      "absolute_center_tensor": {
+        "rho": -0.0031692035952042945,
+        "pr": -0.0009461409736594984,
+        "pt": 0.00474440770245709,
+        "br_mixed_constant": 3.5180966542478396e-05,
+        "gradient_difference": {
+          "time": 0.002651554451482715,
+          "radial": -0.006766899020346508,
+          "both_angular": -0.002152700688459839
+        },
+        "trace": 0.011711878026458976
+      },
+      "center_jet_per_epsilon": {
+        "Q_squared_over_a_squared_minus_one": -0.023779116256871794,
+        "a_r_yy": 0.05171494505813259,
+        "a_squared_N_yy_over_N_minus_one": 0.043745909754387795,
+        "fixed_Q_radius_fraction": 0.011889558128435897
+      }
+    },
+    "angular_cutoff": {
+      "ell_max": 16,
+      "frequency_max": 6.0,
+      "nodes_per_panel": 16,
+      "step": 0.03125,
+      "outer_z": 32.0,
+      "br_center_max_relative_error": 1.9810452611679352e-08,
+      "monopole_open_join_zero_load": 0.4737955335187153,
+      "partials": [
+        -0.0016040980086589759,
+        -0.0017162533163896667,
+        -0.0006063948218826446,
+        -0.0001498303872211937,
+        -3.142408914890656e-05,
+        -6.022805154750727e-06,
+        -1.0917686309328315e-06,
+        -1.9065189432300184e-07,
+        -3.242352169495282e-08,
+        -5.407687213759657e-09,
+        -8.886734905918936e-10,
+        -1.443775958932084e-10,
+        -2.3245747979509093e-11,
+        -3.7159479097757285e-12,
+        -5.90595127966947e-13,
+        -9.342925139146094e-14,
+        -1.472410215731248e-14
+      ],
+      "total": -0.004115344740901834,
+      "higher_modes_total": -0.002511246732242858,
+      "absolute_center_tensor": {
+        "rho": -0.0031692037669421224,
+        "pr": -0.0009461409739597106,
+        "pt": 0.004744407797849505,
+        "br_mixed_constant": 3.5180966542478396e-05,
+        "gradient_difference": {
+          "time": 0.00265155446085611,
+          "radial": -0.0067668992017579435,
+          "both_angular": -0.002152700859897455
+        },
+        "trace": 0.011711878388681422
+      },
+      "center_jet_per_epsilon": {
+        "Q_squared_over_a_squared_minus_one": -0.023779116264416946,
+        "a_r_yy": 0.051714947220026355,
+        "a_squared_N_yy_over_N_minus_one": 0.04374590998242177,
+        "fixed_Q_radius_fraction": 0.011889558132208473
+      }
+    },
+    "fine": {
+      "ell_max": 16,
+      "frequency_max": 6.0,
+      "nodes_per_panel": 16,
+      "step": 0.015625,
+      "outer_z": 48.0,
+      "br_center_max_relative_error": 1.1189216220230946e-09,
+      "monopole_open_join_zero_load": 0.47379560705315277,
+      "partials": [
+        -0.0016040983517710183,
+        -0.0017162536997949094,
+        -0.0006063949615946759,
+        -0.00014983038474824864,
+        -3.142406294760549e-05,
+        -6.022789452839797e-06,
+        -1.0917622754218395e-06,
+        -1.9064977815718517e-07,
+        -3.242289783797038e-08,
+        -5.407518187398757e-09,
+        -8.886304686879741e-10,
+        -1.4436716223318241e-10,
+        -2.3243313414962452e-11,
+        -3.715397490806169e-12,
+        -5.904739173595455e-13,
+        -9.340314580396387e-14,
+        -1.4718585473062598e-14
+      ],
+      "total": -0.004115345553433838,
+      "higher_modes_total": -0.0025112472016628213,
+      "absolute_center_tensor": {
+        "rho": -0.0031692043668063393,
+        "pr": -0.0009461411866275004,
+        "pt": 0.004744408701526134,
+        "br_mixed_constant": 3.5180966542478396e-05,
+        "gradient_difference": {
+          "time": 0.0026515549582667363,
+          "radial": -0.006766900511700576,
+          "both_angular": -0.002152701247093882
+        },
+        "trace": 0.011711880583231107
+      },
+      "center_jet_per_epsilon": {
+        "Q_squared_over_a_squared_minus_one": -0.023779121609341477,
+        "a_r_yy": 0.05171495743060469,
+        "a_squared_N_yy_over_N_minus_one": 0.043745917138789774,
+        "fixed_Q_radius_fraction": 0.011889560804670738
+      }
+    }
+  }
+}
