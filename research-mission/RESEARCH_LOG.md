@@ -586,3 +586,75 @@ OFF/ON หลัก 6.6024510290/6.6026271041. ที่ระยะคงที
 ต่อจาก finite-aperture ที่ผ่าน 430 tests. ซ่อม caveat ของ box truncation เดิมด้วย 3+1 continuum causal log; ปั๊มและ field แลก stress divergence แบบตรงข้าม. Pair spectrum ให้ Gaussian coefficient 0.212961201500; retarded 1+1 radial image solution ให้ pump loss 0.212961201498; relative defect 8.25e-12. หา geometric bound จาก spherical constraints และ retarded bubble, ไม่ตัดหางใส่ flat cap. First-order quantum Weyl เป็นศูนย์ แม้ matched Tkk เฉลี่ยมีเครื่องหมายลบที่ช่วงแคบ. Vacuum RMS reference ใหญ่กว่าค่า mean ของตัวอย่าง sigma=.001 อย่างมาก; ไม่ได้ใช้เป็น full stochastic geometry.
 
 Compact-shell late interior ให้ exact cancellation ของ Wick-square order g; ใช้เป็นสถานที่ทดสอบ second Born ที่ไม่มี local RV,V² หรือ pump cross term. [Derivation](../chronos/chronos_next_drive/CLOSED_SCALAR_PUMP.md) · [Verification and runs](closed-scalar-pump-verification/VERIFICATION.txt) · [Council](closed-scalar-pump-verification/COUNCIL.md) · [PDF manifest](../PAPER/closed-scalar-pump/MANIFEST.json). ไม่พบข้อมูลรับก่อนเลือกและไม่มี push.
+
+## 2026-12-03 — ปั๊มทรงกลมมี late Ricci แต่ไม่เปิด CTC; Brill echo ผ่านเฉพาะสถานีทดสอบ
+
+[Compact pulse](../chronos/chronos_next_drive/LATE_SCALAR_STRESS.md): real W1 หายเมื่อปลายทั้งคู่อยู่ใน late ball; coincidence-first damping สร้างสัญญาณปลอม −1.04513e−3. รวม 11+02+20 ก่อนเอา regulator ออกแล้วได้ nonzero minimal trace ที่ (2,0) และ (2,0.35). Compact pair work 0.0143094894986 และ retarded recoil 0.0143094920730 ต่อ λ²/L; ไม่ระบุเครื่องหมาย Weyl ที่ split audit ยังเปลี่ยนตามการละเอียด. ต่อให้ curvature ใหญ่ขึ้น smooth spherical regular-center class เดิมก็ stably causal จาก simply connected 2D double; ปิดทางนี้สำหรับสัญญาณตาม metric cones ไม่ใช่ no-go ทั่วไป.
+
+[Brill–Taub–NUT](../chronos/chronos_next_drive/COMPACT_HORIZON_STATION.md): exact source-free Einstein–Maxwell, compact S³ preparation, selected one-sided continuation. สอง null legs กลับถึงเหตุการณ์คนละจุดบน station clock ด้วย Δτ/n=−12.5801881746 ใน fixture; D=P คือเกณฑ์ของ one-wrap echo ไม่ใช่ onset ของ CTC. ข้อขัดแย้งเมื่อใส่สถานีจริง: ที่ actual compactly generated horizon, fluid core ที่มี positive enthalpy ให้ Tkk>0 แต่ Einstein + NCC horizon rigidity ต้องให้ Tkk=0. ไม่ได้คำนวณ nonlinear fate ของ H, device ที่สร้างหลัง H, หรือช่องบิตจาก common preparation. ไม่มีผลสังเกตการส่งย้อนหลัง. [Results](late-scalar-stress-verification/results.json) · [Council](late-scalar-stress-verification/COUNCIL.md).
+
+## 2026-12-03 — Slit: บิตในสมการกลับถึงสถานีเดิม แต่ไม่มีเสถียรภาพหรือแหล่งสสารปกติ
+
+[Exact slit station](../chronos/chronos_next_drive/SLIT_SOURCE.md): ใน \(Q_e\times S^2\) ที่ cap เรียบ, two-leg ray give −3/16; uncut +29/16. ทำต่อถึงสอง scalar \(l=0\) ที่มี reciprocal local relay ตัวเดิม, zero prep และ source \(b J_A\) อยู่ในอนาคตท้องถิ่นของจุดเลือก. Fixed-background equations มีคำตอบ smooth เดียวสำหรับ b=0,1 ที่ทดสอบ: อ่าน [0,1] ที่ proper offset −17/32; relay off [0,0]. วงปิดบังคับ net source moment ศูนย์ก่อนลดเป็น Volterra; numerical relay converges. Arbitrarily small common prep perturbation ทำให้ one-sided ∂uA ที่ H ต่างกัน ε/2 จึงไม่ใช่ช่องที่ทน noise หรือควบคุมทุก feedback policy.
+
+ใน complete spherical NCC factor รัศมีต้องคงที่และ radial NEC อิ่มตัว. Regular Maxwell/Born–Infeld ไม่ให้ p_perp ที่แปรตาม K; electric square-root Lagrangian ให้ exact support แต่ D_E=0 และให้ coupled evolutions ที่ curvature ต่างกันจากข้อมูลเดียวแม้บน uncut globally hyperbolic product. เพิ่ม Maxwell kinetic ใด ๆ คืน flux rigidity. Canonical signal stress ไม่เข้ากับ saturation เดิมเมื่อส่วนอื่นยัง NEC. ไม่อ้าง finite physical controller หรือผลสังเกตย้อนหลัง. [ผลคำนวณ](slit-source-verification/results.json) · [Council](slit-source-verification/COUNCIL.md).
+
+
+## Finite Gott: incoming-sheet screen and endpoint comparators
+
+คงข้อมูลงานเดิมและเพิ่ม [finite-ribbon derivation](../chronos/chronos_next_drive/FINITE_GOTT.md), [replay data](finite-gott-verification/results.json) และ [source matrix](finite-gott-verification/PRIMARY_SOURCES.md). Exact NG ใน flat spacetime รักษาปลายปิดและสี่โมเมนตัม; finite positive ribbon ใน GR ขาเข้าเป็นโมเดลแยก. Green-centroid, perimeter และ flux affinity ให้ strict exclusion ที่ \(\alpha=1.08\); kick ที่ inherited witness เหลือน้อยกว่าครึ่งอย่างมีขอบเชิงวิเคราะห์. High-density analytic existence อยู่คนละ regime กับ numerical candidates \(\alpha=1.45\) (sample residual \(2.64317436\cdot 10^{-6}\)) และ \(1.50\) (\(1.88643911\cdot10^{-7}\)). Pilot ที่ไม่ลู่เข้าไม่ตัด surface. ตรวจอิสระ normalization, geometric assumptions และ fixed-point proof. ไม่มีผล postcollision, matched EAH หรือสถานีรับบิตก่อนเลือก. ไปต่อที่ smooth characteristic collision และ optical escape gate.
+
+
+## Cross-ribbon: local nonlinear vacuum evolution and calibrated forward echo
+
+[รันและสมการ](../chronos/chronos_next_drive/CROSS_RIBBON.md), [ข้อมูล](cross-ribbon-verification/results.json), [การตรวจคัดค้าน](cross-ribbon-verification/COUNCIL.md). Recenter affine pp ในโดเมนแยกก่อนชน; cap estimate ให้ vacuum clearance ≥.0125L สำหรับกล่องใหญ่สุดที่ α1.50, และ incoming Jacobi error bound <.028. Corrected mixed-jet reflection หลัง blind check และรันซ้ำ 12 เคส. ที่ finest: echo .599063304ℓ / .598700872ℓ สำหรับ α1.08/1.50 เทียบ .600000000ℓ flat, ความต่างอธิบายได้ถึง 1% ด้วย leading tidal term. ตรวจ direct Ricci off-axis และ box convergence; ไม่ extrapolate beyond domain. ไม่มีข้อมูลย้อนหลังและไม่ติดตาม matter หลังชน.
+
+
+## AF ribbon: true constraints, calibrated energy and pp–Kerr junction obstruction
+
+[Derivation](../chronos/chronos_next_drive/AF_RIBBON.md) · [Results](af-ribbon-verification/results.json) · [Primary sources](af-ribbon-verification/PRIMARY_SOURCES.md). Smooth compact canonical massless Vlasov solves maximal AF constraints uniquely within the stated conformal family; not exact pp exterior or an evolution. Green barriers give strong finite-amplitude and thin-limit line diagnostics; cutoff of two-beam floor derived independently from −Δlogψ. Adversarial check covers ADM scaling, actual source aperture Tkk>0, direct non-null Weyl and null no-impulse rank. Three new arXiv PDFs and two existing reference copies verified. No collapse, outgoing global connector or past-bit data.
+
+
+## 2026-12-03 — Exact Kerr clock witness and compact-spectrum scalar gate
+
+ต่อจาก AF ribbon: จับ finite-\(u\) infall ด้วย horizon-regular charts, บังคับ test station ผ่านรอบ ring และประกอบ same-station loop; independent referee ตรวจ finite-\(v\) station route ด้วย inequalities ใน ingoing chart. ทั้งสองใช้ analytic extension ที่เลือกเอง. Scalar ODE แยกตัวแปรและ Wronskian, 3 spins, ควบคุม \(\omega\to0\); พิสูจน์ divergence แบบ one-sided Fourier–Laplace ของ proper-time stress integral สำหรับ strict-band data ไม่อาศัยการ extrapolate cutoff. สถานี/ผู้ส่งสารเป็น test curves; ไม่ได้แก้ nonlinear collapse, semiclassical stress หรือแสดง late-bit intervention.
+
+[Derivation](../chronos/chronos_next_drive/KERR_PACKET_GATE.md) · [Numbers](kerr-packet-verification/results.json) · [Reproduction](kerr-packet-verification/VERIFICATION.txt) · [Primary-source notes](kerr-packet-verification/PRIMARY_SOURCES.md) · [Council](kerr-packet-verification/COUNCIL.md) · [PDF archive](../PAPER/kerr-packet/MANIFEST.json)
+
+
+## 2026-12-03 — Retarded first-jet notch vs approach dose; incoming corner gate
+
+ต่อจาก exact Kerr strict-band: เปลี่ยนเป็น \(C_c^\infty(v)\), derive sharp causal offset และ Laplace transfer; derivative notch ตัด horizon growth แต่ไม่ตัด real-\(\omega\) reflection และ proper-time exposure สำหรับ late translated test observers. ตรวจ constraint discriminators ของ Kerr inner corner และคำนวณจริงใน one-ended Israel/Maxwell control: รากล่างถูกข้ามที่ \(v=.594995377051\), field/clock forward, ตรวจ launch threshold \(v_{\rm crit}=.514692455288\) ที่ \(r=.399\). ไม่ใช้ spherical root เป็น Cauchy-boundary crossing, ไม่ใช้ fixed scalar test เป็น nonlinear result. [Derivation](../chronos/chronos_next_drive/FINITE_V_RETARDED_GATE.md) · [Results](finite-v-collapse-verification/results.json) · [Verification](finite-v-collapse-verification/VERIFICATION.txt) · [Primary sources](finite-v-collapse-verification/PRIMARY_SOURCES.md) · [Council](finite-v-collapse-verification/COUNCIL.md) · [PDFs](../PAPER/finite-v-collapse/MANIFEST.json)
+
+
+## 2026-12-03 — True incoming Kerr corners and signed spin-profile obstruction
+
+ผ่านด่านเรขาคณิตของ exact finite-v sheet ด้วย analytical proof and ray/Jacobi RK4 across both horizons; distinct outgoing branch, Komar and Raychaudhuri vacuum controls. Derived an all-tilt diameter bound on the selected inner collar; derived per-ray affine/shape shear budget and rejected artificial half lengths. One prescribed chiral free-sheet control matches total \(C_Y/(8\pi)=.05\) while failing boost/diffeomorphism-invariant polar normal curvature at the fixed exterior Kerr cut. Positive/negative density integrals on an inner cut tend to opposite \(O(M^2)\) values as net spin vanishes. Still no physical collapse matched, no metric perturbation evolution or earlier bit. [Derivation](../chronos/chronos_next_drive/INCOMING_KERR_CORNER.md) · [Data](incoming-kerr-verification/results.json) · [Verified replay](incoming-kerr-verification/VERIFICATION.txt) · [Sources](incoming-kerr-verification/PRIMARY_SOURCES.md) · [Council](incoming-kerr-verification/COUNCIL.md) · [PDFs](../PAPER/incoming-kerr/MANIFEST.json)
+
+
+### 2026-12-03 — Regular-vertex cap gate (exact Kerr cut)
+
+The deep cut \(a/M=.05, r=.9r_-\) has \(m_H/M=-19.2871325371\), not an ADM mass. Independent re-derivation compared the integrated cross-focusing relation and per-ray area concavity, obtaining a nonnegative finite-cut Hawking mass for a regular embedded outgoing cone in vacuum/DEC with nonpositive inward expansion at the end only. Equality would force zero normal-bundle curvature, excluding rotating Kerr equality. The negative mass is robust to the quadrature; the unique mass-sign crossing leaves a radial (not proper-distance) layer of width \(2.0766321\times 10^{-7}M\). The signed axis-average inverse converges, yet the \(0.1\) belt needs \(0.9627170 M^2\) versus a capacity of \(0.1462659 M^2\) for the specified family of closed low modes. The half-shoulder passes the sign test only. No simulated or physical information returned before its choice.
+
+[Derivation](../chronos/chronos_next_drive/INNER_VERTEX_CAP.md) · [Numerical ledger](inner-cap-verification/results.json) · [Council](inner-cap-verification/COUNCIL.md) · [Replays](inner-cap-verification/VERIFICATION.txt) · [PDF archive](../PAPER/inner-cap/MANIFEST.json).
+
+
+### 2026-12-03 — Exact outgoing Kerr half-shoulder recuts
+
+Positive terminal Hawking mass does not certify a finite past Kerr overlap. The true outgoing cut at \(r=.999833r_-\) has \(m_H/M=-.000146665409\) and strictly negative inward expansion; an analytic full-sphere lower bound \(\alpha>1.0056\) excludes this connected exact overlap under the regular-vertex vacuum/DEC hypotheses. For shorter overlaps, weighted cross-focusing rejects homothetic Kerr-shape transport, and endpoint Hodge torsion gives a normalized affine rate floor \(3.0263\times10^6\); slow-spin endpoint coexact action scales \(2\pi^2(a/M)^{-3}\). The constant boost to BL unit normals fails even at the half-shoulder, and frozen inner-horizon evolution amplifies incoming mismatch. These are necessary discriminators, not an actual cap, one-ended prep, selected extension or earlier unconditional signal.
+
+[Derivation](../chronos/chronos_next_drive/KERR_SHOULDER.md) · [replay](kerr-shoulder-verification/results.json) · [verification](kerr-shoulder-verification/VERIFICATION.txt) · [papers](../PAPER/kerr-shoulder/MANIFEST.json).
+
+
+### 2026-12-03 — Affine vacuum intrinsic shooting and thin-pulse limit
+
+A smooth chiral trial, evolved from a flat regular vertex with exact tip data and no inserted torsion, matches the target cut area and total \(J\). The best-resolved pulse has outgoing \(\theta_L>0\) but integrated inward expansion \(+11250.5157\) instead of \(-19.18098\), torsion action \(5637.8242\), and a distinct signed axial profile. Cross-focusing and weighted identities agree independently with the integration. In the fixed-profile thin scaling, focus and torsion produce a Cauchy–Schwarz bound \(I_\zeta\ge (8\pi J/R_f^2)^2/(4\int h)\); the analytic lower bound is \(81.1859\), exceeding the Kerr limit \(6.2845\). This does not reject diffuse multi-stage control, different initial data or one-ended constructions by other methods. Neither a Kerr overlap nor a physical time-travel signal was realized.
+
+[Derivation](../chronos/chronos_next_drive/KERR_NULL_SHOOT.md) · [numerical replay](kerr-null-shoot-verification/results.json) · [verification](kerr-null-shoot-verification/VERIFICATION.txt) · [papers](../PAPER/kerr-null-shoot/MANIFEST.json).
+
+
+### 2026-12-03 — Distributed WKB spin and stored torsion
+
+Joint tail averaging of stored mean torsion and fast shear production gives a whole-axis charge floor \(22.2210106\) at the positive \(a=.05M\) subinner cut, vs conservative upper \(6.2852784\). This covers arbitrary smooth axially symmetric moving reference (including meridional axial shift) in the prescribed single-phase nonstationary WKB limit, not general finite-amplitude vacuum data. A signed equatorial belt floor \(343.2553\) includes upper-bounded angular drift; a separate exact conformally axisymmetric final interval of \(1.1\times10^{-4}\) costs at least \(6.6192292\). A moving-base WKB trial fits \(J=.05M^2\) but fails full cross-focusing. The fixed smooth reference comparator resolves non-averaged vacuum optical and torsion transport toward the limit. This closes a construction class, not chronologically earlier information transfer or all regular preparations.
+
+[Proof](../chronos/chronos_next_drive/KERR_DISTRIBUTED_GATE.md) · [results](kerr-distributed-verification/results.json) · [verification](kerr-distributed-verification/VERIFICATION.txt) · [PDFs](../PAPER/kerr-distributed/MANIFEST.json).

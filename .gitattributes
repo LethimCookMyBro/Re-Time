@@ -66,3 +66,80 @@ research-mission/closed-scalar-pump-verification/symbolic.py text eol=lf
 research-mission/closed-scalar-pump-verification/verify_pump.py text eol=lf
 research-mission/finite-aperture-source-verification/symbolic.py text eol=lf
 research-mission/finite-aperture-source-verification/verify_source.py text eol=lf
+PAPER/af-ribbon/MANIFEST.json -text
+PAPER/finite-gott/MANIFEST.json -text
+PAPER/finite-v-collapse/MANIFEST.json -text
+PAPER/incoming-kerr/MANIFEST.json -text
+PAPER/inner-cap/MANIFEST.json -text
+PAPER/kerr-distributed/MANIFEST.json -text
+PAPER/kerr-null-shoot/MANIFEST.json -text
+PAPER/kerr-packet/MANIFEST.json -text
+PAPER/kerr-shoulder/MANIFEST.json -text
+PAPER/late-scalar-stress/MANIFEST.json -text
+PAPER/slit-source/MANIFEST.json -text
+chronos/chronos_next_drive/af_ribbon.py text eol=lf
+chronos/chronos_next_drive/collapse_shell_gate.py text eol=lf
+chronos/chronos_next_drive/compact_horizon_station.py text eol=lf
+chronos/chronos_next_drive/cross_ribbon.cpp text eol=lf
+chronos/chronos_next_drive/cross_ribbon.py text eol=lf
+chronos/chronos_next_drive/finite_gott.py text eol=lf
+chronos/chronos_next_drive/incoming_kerr_gate.py text eol=lf
+chronos/chronos_next_drive/inner_cap_gate.py text eol=lf
+chronos/chronos_next_drive/kerr_distributed_gate.py text eol=lf
+chronos/chronos_next_drive/kerr_null_shoot.py text eol=lf
+chronos/chronos_next_drive/kerr_packet_gate.py text eol=lf
+chronos/chronos_next_drive/kerr_retarded_gate.py text eol=lf
+chronos/chronos_next_drive/kerr_shoulder_gate.py text eol=lf
+chronos/chronos_next_drive/late_scalar_stress.py text eol=lf
+chronos/chronos_next_drive/slit_source.py text eol=lf
+chronos/chronos_next_drive/test_af_ribbon.py text eol=lf
+chronos/chronos_next_drive/test_compact_horizon_station.py text eol=lf
+chronos/chronos_next_drive/test_cross_ribbon.py text eol=lf
+chronos/chronos_next_drive/test_finite_gott.py text eol=lf
+chronos/chronos_next_drive/test_finite_v_gate.py text eol=lf
+chronos/chronos_next_drive/test_incoming_kerr_gate.py text eol=lf
+chronos/chronos_next_drive/test_inner_cap_gate.py text eol=lf
+chronos/chronos_next_drive/test_kerr_distributed_gate.py text eol=lf
+chronos/chronos_next_drive/test_kerr_null_shoot.py text eol=lf
+chronos/chronos_next_drive/test_kerr_packet_gate.py text eol=lf
+chronos/chronos_next_drive/test_kerr_shoulder_gate.py text eol=lf
+chronos/chronos_next_drive/test_late_scalar_stress.py text eol=lf
+chronos/chronos_next_drive/test_slit_source.py text eol=lf
+research-mission/af-ribbon-verification/replay.py text eol=lf
+research-mission/af-ribbon-verification/results.json -text
+research-mission/af-ribbon-verification/symbolic.py text eol=lf
+research-mission/cross-ribbon-verification/replay.py text eol=lf
+research-mission/cross-ribbon-verification/results.json -text
+research-mission/finite-gott-verification/results.json -text
+research-mission/finite-gott-verification/symbolic.py text eol=lf
+research-mission/finite-gott-verification/verify_gott.py text eol=lf
+research-mission/finite-v-collapse-verification/replay.py text eol=lf
+research-mission/finite-v-collapse-verification/results.json -text
+research-mission/incoming-kerr-verification/replay.py text eol=lf
+research-mission/incoming-kerr-verification/results.json -text
+research-mission/incoming-kerr-verification/symbolic.py text eol=lf
+research-mission/inner-cap-verification/replay.py text eol=lf
+research-mission/inner-cap-verification/results.json -text
+research-mission/inner-cap-verification/symbolic.py text eol=lf
+research-mission/kerr-distributed-verification/finite_wkb.py text eol=lf
+research-mission/kerr-distributed-verification/replay.py text eol=lf
+research-mission/kerr-distributed-verification/results.json -text
+research-mission/kerr-distributed-verification/symbolic.py text eol=lf
+research-mission/kerr-null-shoot-verification/replay.py text eol=lf
+research-mission/kerr-null-shoot-verification/results.json -text
+research-mission/kerr-null-shoot-verification/scaffold.py text eol=lf
+research-mission/kerr-null-shoot-verification/symbolic.py text eol=lf
+research-mission/kerr-packet-verification/replay.py text eol=lf
+research-mission/kerr-packet-verification/results.json -text
+research-mission/kerr-packet-verification/symbolic.py text eol=lf
+research-mission/kerr-shoulder-verification/replay.py text eol=lf
+research-mission/kerr-shoulder-verification/results.json -text
+research-mission/kerr-shoulder-verification/symbolic.py text eol=lf
+research-mission/late-scalar-stress-verification/compact_work.py text eol=lf
+research-mission/late-scalar-stress-verification/replay.py text eol=lf
+research-mission/late-scalar-stress-verification/results.json -text
+research-mission/late-scalar-stress-verification/symbolic.py text eol=lf
+research-mission/late-scalar-stress-verification/verify_late.py text eol=lf
+research-mission/slit-source-verification/results.json -text
+research-mission/slit-source-verification/symbolic.py text eol=lf
+research-mission/slit-source-verification/verify_slit.py text eol=lf

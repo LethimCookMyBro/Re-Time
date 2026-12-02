@@ -1,0 +1,120 @@
+[
+  {
+    "file": "Eardley_Giddings_2002_Classical_BH.pdf",
+    "title": "Classical black hole production in high-energy collisions",
+    "authors": [
+      "Douglas M. Eardley",
+      "Steven B. Giddings"
+    ],
+    "year": 2002,
+    "date_parts": [
+      2002,
+      8,
+      20
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.66.044011",
+    "arxiv": "gr-qc/0201034v2",
+    "url": "https://arxiv.org/pdf/gr-qc/0201034v2",
+    "pages": 17,
+    "bytes": 193001,
+    "sha256": "f4524f89d67f760cca1d99e43ab0bb5d05029140dc32f32388b9f9c6a577ea71",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2103982528"
+  },
+  {
+    "file": "Kohlprath_Veneziano_2002_Beam_collisions.pdf",
+    "title": "Black holes from high-energy beam--beam collisions",
+    "authors": [
+      "Emmanuel Kohlprath",
+      "Gabriele Veneziano"
+    ],
+    "year": 2002,
+    "date_parts": [
+      2002,
+      6,
+      27
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/1126-6708/2002/06/057",
+    "arxiv": "gr-qc/0203093v2",
+    "url": "https://arxiv.org/pdf/gr-qc/0203093v2",
+    "pages": 17,
+    "bytes": 168707,
+    "sha256": "5d23d80f426d4664f626a5644d3c3986d800b4121e42b0170e7d9cb5434b190c",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2100515142"
+  },
+  {
+    "file": "Shlaer_Tye_2005_Cosmic_String_Lensing.pdf",
+    "title": "Cosmic string lensing and closed timelike curves",
+    "authors": [
+      "Benjamin Shlaer",
+      "S.-H. Henry Tye"
+    ],
+    "year": 2005,
+    "date_parts": [
+      2005,
+      8,
+      31
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.72.043532",
+    "arxiv": "hep-th/0502242v2",
+    "url": "https://arxiv.org/pdf/hep-th/0502242v2",
+    "pages": 26,
+    "bytes": 240162,
+    "sha256": "5fc82a298be9390dd9397105851295758d63bac34c201733ee300dbc75b933ab",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2101096171"
+  },
+  {
+    "file": "Helfer_et_al_2019_Cosmic_String_Loop.pdf",
+    "title": "Cosmic string loop collapse in full general relativity",
+    "authors": [
+      "Thomas Helfer",
+      "Josu C. Aurrekoetxea",
+      "Eugene A. Lim"
+    ],
+    "year": 2019,
+    "date_parts": [
+      2019,
+      5,
+      13
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.99.104028",
+    "arxiv": "1808.06678v3",
+    "url": "https://arxiv.org/pdf/1808.06678v3",
+    "pages": 10,
+    "bytes": 6549424,
+    "sha256": "c749a3c625ef8816c6849772baf5853ec5658bef84fc272de21f530cadab228f",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2888719568"
+  },
+  {
+    "file": "Carroll_et_al_1994_Gott_Restrictions.pdf",
+    "title": "Energy-momentum restrictions on the creation of Gott time machines",
+    "authors": [
+      "Sean M. Carroll",
+      "Edward Farhi",
+      "Alan H. Guth",
+      "Ken D. Olum"
+    ],
+    "year": 1994,
+    "date_parts": [
+      1994,
+      11,
+      15
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.50.6190",
+    "arxiv": "gr-qc/9404065v1",
+    "url": "https://arxiv.org/pdf/gr-qc/9404065v1",
+    "pages": 21,
+    "bytes": 261228,
+    "sha256": "64454951189c51a333a6de549d35fc841d196451446e7ecc99399ad88974592d",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2078730307"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "file": "Dafermos_Shlapentokh_Rothman_2017_Blueshift.pdf",
+    "title": "Time-Translation Invariance of Scattering Maps and Blue-Shift Instabilities on Kerr Black Hole Spacetimes",
+    "authors": [
+      "Mihalis Dafermos",
+      "Yakov Shlapentokh-Rothman"
+    ],
+    "year": 2017,
+    "date_parts": [
+      2017,
+      3
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1007/s00220-016-2771-z",
+    "arxiv": "1512.08260v1",
+    "url": "https://arxiv.org/pdf/1512.08260v1",
+    "pages": 26,
+    "bytes": 399018,
+    "sha256": "b26fd03fc0a2892b800d39078db499ab89d9f0344711fec6d529979f4ad0ba03",
+    "source": "Versioned arXiv download",
+    "crossref_online_date": [
+      2016,
+      10,
+      18
+    ],
+    "crossref_print_date": [
+      2017,
+      3
+    ],
+    "openalex": "https://openalex.org/W2283184565"
+  },
+  {
+    "file": "Luk_Sbierski_2016_Scalar_Instability.pdf",
+    "title": "Instability results for the wave equation in the interior of Kerr black holes",
+    "authors": [
+      "Jonathan Luk",
+      "Jan Sbierski"
+    ],
+    "year": 2016,
+    "date_parts": [
+      2016,
+      10
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1016/j.jfa.2016.06.013",
+    "arxiv": "1512.08259v2",
+    "url": "https://arxiv.org/pdf/1512.08259v2",
+    "pages": 38,
+    "bytes": 770059,
+    "sha256": "74a012732259566eaafa1890d4401970d6a6a31f75b4e7e7d346481293d111c6",
+    "source": "Versioned arXiv download",
+    "crossref_online_date": [
+      2016,
+      10
+    ],
+    "crossref_print_date": [
+      2016,
+      10
+    ],
+    "openalex": "https://openalex.org/W2964048390"
+  },
+  {
+    "file": "Marolf_Ori_2012_Inner_Shock.pdf",
+    "title": "Outgoing gravitational shock wave at the inner horizon: The late-time limit of black hole interiors",
+    "authors": [
+      "Donald Marolf",
+      "Amos Ori"
+    ],
+    "year": 2012,
+    "date_parts": [
+      2012,
+      12,
+      11
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.86.124026",
+    "arxiv": "1109.5139v2",
+    "url": "https://arxiv.org/pdf/1109.5139v2",
+    "pages": 23,
+    "bytes": 692627,
+    "sha256": "5ddd71418fbeff97cb575882fc3c979fddab2b6e27eb649b423cea62184aff38",
+    "source": "Versioned arXiv download",
+    "crossref_online_date": [
+      2012,
+      12,
+      11
+    ],
+    "crossref_print_date": [
+      2012,
+      12,
+      11
+    ],
+    "openalex": "https://openalex.org/W2050149402"
+  },
+  {
+    "file": "Bakun_2025_Kerr_Geodesics.pdf",
+    "title": "Kerr geodesics in horizon-penetrating Kerr coordinates: description in terms of Weierstrass functions",
+    "authors": [
+      "Zuzanna Bakun",
+      "Angelika Łukanty",
+      "Anastasiia Untilova",
+      "Adam Cieślik",
+      "Patryk Mach"
+    ],
+    "year": 2025,
+    "date_parts": [
+      2025,
+      1,
+      3
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/1361-6382/ad9797",
+    "arxiv": "2409.03722v2",
+    "url": "https://arxiv.org/pdf/2409.03722v2",
+    "pages": 23,
+    "bytes": 8049196,
+    "sha256": "950508f5702c2f2d6395c96aaec3b17dfc8911dc80695e788cd04a2e3bafed3e",
+    "source": "Versioned arXiv download",
+    "crossref_online_date": [
+      2024,
+      12,
+      12
+    ],
+    "crossref_print_date": [
+      2025,
+      1,
+      3
+    ],
+    "openalex": "https://openalex.org/W4404710271"
+  },
+  {
+    "file": "Ma_Zhang_Scalar_Tails_v2.pdf",
+    "title": "Precise late-time asymptotics of scalar field in the interior of a subextreme Kerr black hole and its application in Strong Cosmic Censorship conjecture",
+    "authors": [
+      "Siyuan Ma",
+      "Lin Zhang"
+    ],
+    "year": 2022,
+    "date_parts": [
+      2022
+    ],
+    "status": "arXiv preprint",
+    "doi": "https://doi.org/10.48550/arXiv.2208.08702",
+    "arxiv": "2208.08702v2",
+    "url": "https://arxiv.org/pdf/2208.08702v2",
+    "pages": 33,
+    "bytes": 552103,
+    "sha256": "cb2f2166065d6b6e68b64ab11c236e0be554a3674bf8674e700076dd0c9ae7ec",
+    "source": "Versioned arXiv download"
+  },
+  {
+    "file": "Luk_Sbierski_2026_Weak_Null_Singularity.pdf",
+    "title": "The formation of a weak null singularity in the interior of generic rotating black holes",
+    "authors": [
+      "Jonathan Luk",
+      "Jan Sbierski"
+    ],
+    "year": 2026,
+    "date_parts": [
+      2026
+    ],
+    "status": "arXiv preprint",
+    "doi": "https://doi.org/10.48550/arXiv.2604.04877",
+    "arxiv": "2604.04877v1",
+    "url": "https://arxiv.org/pdf/2604.04877v1",
+    "pages": 139,
+    "bytes": 1906035,
+    "sha256": "4178701b87a610e87fe346748d42289aa688c7cb8b74ca8f5cc9328d7059595d",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W7151317792"
+  }
+]

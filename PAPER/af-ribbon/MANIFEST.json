@@ -1,0 +1,161 @@
+[
+  {
+    "file": "Tonita_2012_Momentum_Green.pdf",
+    "title": "Distributional sources for black hole initial data",
+    "authors": [
+      "Aaryn Tonita"
+    ],
+    "year": 2012,
+    "date_parts": [
+      2012,
+      1,
+      7
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/0264-9381/29/1/015001",
+    "arxiv": "1107.4691v1",
+    "url": "https://arxiv.org/pdf/1107.4691v1",
+    "pages": 13,
+    "bytes": 258994,
+    "sha256": "bf6cea5e1d487b015db0cd63ab33e27923309a0af14bd338981095c5f90c7648",
+    "source": "Versioned arXiv download",
+    "crossref_online_date": [
+      2011,
+      12,
+      12
+    ],
+    "crossref_print_date": [
+      2012,
+      1,
+      7
+    ],
+    "openalex": "https://openalex.org/W2067262681"
+  },
+  {
+    "file": "Joudioux_Thaller_Valiente_Kroon_2021_Massless_Vlasov.pdf",
+    "title": "The conformal Einstein field equations with massless Vlasov matter",
+    "authors": [
+      "Jérémie Joudioux",
+      "Maximilian Thaller",
+      "Juan A. Valiente Kroon"
+    ],
+    "year": 2021,
+    "date_parts": [
+      2021,
+      12,
+      8
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.5802/aif.3414",
+    "arxiv": "1903.12251v2",
+    "url": "https://arxiv.org/pdf/1903.12251v2",
+    "pages": 27,
+    "bytes": 440002,
+    "sha256": "03d1a48a22330ba73e007da1d9baaab881f0142c75cbf2fd7903bd1428d83007",
+    "source": "Versioned arXiv download",
+    "crossref_online_date": [
+      2021,
+      12,
+      8
+    ],
+    "crossref_print_date": [
+      2021,
+      12,
+      8
+    ],
+    "openalex": "https://openalex.org/W2948362988"
+  },
+  {
+    "file": "Taylor_2017_Massless_Einstein_Vlasov.pdf",
+    "title": "The Global Nonlinear Stability of Minkowski Space for the Massless Einstein–Vlasov System",
+    "authors": [
+      "Martin Taylor"
+    ],
+    "year": 2017,
+    "date_parts": [
+      2017,
+      6
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1007/s40818-017-0026-8",
+    "arxiv": "1602.02611v1",
+    "url": "https://arxiv.org/pdf/1602.02611v1",
+    "pages": 121,
+    "bytes": 1290026,
+    "sha256": "b0f8077ce3ca96193600e7c2cf88046778c3128df28a67e177eecf8761fcbc01",
+    "source": "Versioned arXiv download",
+    "crossref_online_date": [
+      2017,
+      3,
+      28
+    ],
+    "crossref_print_date": [
+      2017,
+      6
+    ],
+    "openalex": "https://openalex.org/W2264738337"
+  },
+  {
+    "file": "../dipole-junction/Mars_Senovilla_1993_junctions.pdf",
+    "title": "Geometry of general hypersurfaces in spacetime: junction conditions",
+    "authors": [
+      "M Mars",
+      "J M M Senovilla"
+    ],
+    "year": 1993,
+    "date_parts": [
+      1993,
+      9,
+      1
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/0264-9381/10/9/026",
+    "arxiv": "gr-qc/0201054v1",
+    "url": "https://arxiv.org/pdf/gr-qc/0201054v1",
+    "pages": 41,
+    "bytes": 364797,
+    "sha256": "5b8cc16b83cb461c6b09cd33d18a37e2c006972b90cfb2bf2497271ab596c865",
+    "source": "Existing archive copy, PDF title and authors reopened",
+    "crossref_online_date": [
+      1999,
+      1,
+      1
+    ],
+    "crossref_print_date": [
+      1993,
+      9,
+      1
+    ],
+    "openalex": "https://openalex.org/W2004052172"
+  },
+  {
+    "file": "../annular-chart/minguzzi-1406.5919v2.pdf",
+    "title": "Area Theorem and Smoothness of Compact Cauchy Horizons",
+    "authors": [
+      "E. Minguzzi"
+    ],
+    "year": 2015,
+    "date_parts": [
+      2015,
+      10
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1007/s00220-015-2415-8",
+    "arxiv": "1406.5919v2",
+    "url": "https://arxiv.org/pdf/1406.5919v2",
+    "pages": 44,
+    "bytes": 682806,
+    "sha256": "b5ee39d0155bd07ce058668324de12160bd0b0d7764364d47a7b3dc44fc8a463",
+    "source": "Existing archive copy, PDF title and authors reopened",
+    "crossref_online_date": [
+      2015,
+      6,
+      30
+    ],
+    "crossref_print_date": [
+      2015,
+      10
+    ],
+    "openalex": "https://openalex.org/W1587970644"
+  }
+]

@@ -288,6 +288,34 @@ Replay the numerical results from the repository root with Python 3.11; supply s
 
 Use uv with sympy==1.13.3 for the [aperture symbolic audit](research-mission/finite-aperture-source-verification/symbolic.py) and the [pump symbolic audit](research-mission/closed-scalar-pump-verification/symbolic.py). See the [aperture references](PAPER/finite-aperture-source/MANIFEST.json), [pump references](PAPER/closed-scalar-pump/MANIFEST.json), and [next experiment](research-mission/NEXT_EXPERIMENT.md).
 
+## Compact-horizon, ribbon, and Kerr research checkpoint
+
+Twelve verified computational studies, including unsuccessful physical-route checks. The results do not demonstrate transmission to an earlier time.
+
+- [Late Scalar Stress](chronos/chronos_next_drive/LATE_SCALAR_STRESS.md) · [Compact Horizon Station](chronos/chronos_next_drive/COMPACT_HORIZON_STATION.md) · [Results](research-mission/late-scalar-stress-verification/results.json) · [Verification](research-mission/late-scalar-stress-verification/VERIFICATION.txt) · [References](PAPER/late-scalar-stress/MANIFEST.json)
+- [Slit Source](chronos/chronos_next_drive/SLIT_SOURCE.md) · [Results](research-mission/slit-source-verification/results.json) · [Verification](research-mission/slit-source-verification/VERIFICATION.txt) · [References](PAPER/slit-source/MANIFEST.json)
+- [Finite Gott](chronos/chronos_next_drive/FINITE_GOTT.md) · [Results](research-mission/finite-gott-verification/results.json) · [Verification](research-mission/finite-gott-verification/VERIFICATION.txt) · [References](PAPER/finite-gott/MANIFEST.json)
+- [Cross Ribbon](chronos/chronos_next_drive/CROSS_RIBBON.md) · [Results](research-mission/cross-ribbon-verification/results.json) · [Verification](research-mission/cross-ribbon-verification/VERIFICATION.txt)
+- [Af Ribbon](chronos/chronos_next_drive/AF_RIBBON.md) · [Results](research-mission/af-ribbon-verification/results.json) · [Verification](research-mission/af-ribbon-verification/VERIFICATION.txt) · [References](PAPER/af-ribbon/MANIFEST.json)
+- [Kerr Packet Gate](chronos/chronos_next_drive/KERR_PACKET_GATE.md) · [Results](research-mission/kerr-packet-verification/results.json) · [Verification](research-mission/kerr-packet-verification/VERIFICATION.txt) · [References](PAPER/kerr-packet/MANIFEST.json)
+- [Finite V Retarded Gate](chronos/chronos_next_drive/FINITE_V_RETARDED_GATE.md) · [Results](research-mission/finite-v-collapse-verification/results.json) · [Verification](research-mission/finite-v-collapse-verification/VERIFICATION.txt) · [References](PAPER/finite-v-collapse/MANIFEST.json)
+- [Incoming Kerr Corner](chronos/chronos_next_drive/INCOMING_KERR_CORNER.md) · [Results](research-mission/incoming-kerr-verification/results.json) · [Verification](research-mission/incoming-kerr-verification/VERIFICATION.txt) · [References](PAPER/incoming-kerr/MANIFEST.json)
+- [Inner Vertex Cap](chronos/chronos_next_drive/INNER_VERTEX_CAP.md) · [Results](research-mission/inner-cap-verification/results.json) · [Verification](research-mission/inner-cap-verification/VERIFICATION.txt) · [References](PAPER/inner-cap/MANIFEST.json)
+- [Kerr Shoulder](chronos/chronos_next_drive/KERR_SHOULDER.md) · [Results](research-mission/kerr-shoulder-verification/results.json) · [Verification](research-mission/kerr-shoulder-verification/VERIFICATION.txt) · [References](PAPER/kerr-shoulder/MANIFEST.json)
+- [Kerr Null Shoot](chronos/chronos_next_drive/KERR_NULL_SHOOT.md) · [Results](research-mission/kerr-null-shoot-verification/results.json) · [Verification](research-mission/kerr-null-shoot-verification/VERIFICATION.txt) · [References](PAPER/kerr-null-shoot/MANIFEST.json)
+- [Kerr Distributed Gate](chronos/chronos_next_drive/KERR_DISTRIBUTED_GATE.md) · [Results](research-mission/kerr-distributed-verification/results.json) · [Verification](research-mission/kerr-distributed-verification/VERIFICATION.txt) · [References](PAPER/kerr-distributed/MANIFEST.json)
+
+The latest [Kerr replay](research-mission/kerr-distributed-verification/replay.py) runs with Python 3.11 and NumPy 2.4.6 from the repository root:
+
+    python -X utf8 -B research-mission/kerr-distributed-verification/replay.py --output kerr-replay.json
+
+The cross-ribbon unit tests do not need a native binary. For a numerical replay on Linux, build the included C++17 source (the originating verification used Zig 0.17.1 for x86_64 Linux/musl), for example:
+
+    zig c++ -O3 -DNDEBUG -std=c++17 -pthread -target x86_64-linux-musl chronos/chronos_next_drive/cross_ribbon.cpp -o cross-ribbon-linux
+    python -B research-mission/cross-ribbon-verification/replay.py --binary cross-ribbon-linux --runs cross-ribbon-runs --output cross-ribbon-replay.json
+
+See the [next experiment](research-mission/NEXT_EXPERIMENT.md) and [research log](research-mission/RESEARCH_LOG.md).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

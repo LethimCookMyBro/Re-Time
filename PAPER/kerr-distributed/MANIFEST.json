@@ -1,0 +1,53 @@
+[
+  {
+    "file": "Touati_2023_Geometric_Optics_Vacuum_v4.pdf",
+    "url": "https://arxiv.org/pdf/2206.12318v4",
+    "arxiv_version": "2206.12318v4",
+    "doi": "https://doi.org/10.1007/s00220-023-04790-x",
+    "title": "Geometric Optics Approximation for the Einstein Vacuum Equations",
+    "authors": [
+      "Arthur Touati"
+    ],
+    "dates": {
+      "published-online": [
+        2023,
+        7,
+        7
+      ],
+      "published-print": [
+        2023,
+        9
+      ],
+      "published": [
+        2023,
+        7,
+        7
+      ]
+    },
+    "pages": 76,
+    "bytes": 979206,
+    "sha256": "66d403df243af21ab99ba9d4de2b77a772d2ae5424532fab3ea8a0c118ab7373",
+    "openalex": "https://openalex.org/W4383499304",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Huneau_Luk_2024_Burnett_Generalized_Wave_v1.pdf",
+    "url": "https://arxiv.org/pdf/2403.03470v1",
+    "arxiv_version": "2403.03470v1",
+    "doi": "https://doi.org/10.48550/arXiv.2403.03470",
+    "title": "Burnett's conjecture in generalized wave coordinates",
+    "authors": [
+      "Cécile Huneau",
+      "Jonathan Luk"
+    ],
+    "dates": {
+      "preprint_year": 2024,
+      "status": "arXiv preprint"
+    },
+    "pages": 28,
+    "bytes": 498226,
+    "sha256": "f83188fe5a6bdda282725d1f165a3e1ec139d0856b97c05aa30503810ee692ba",
+    "openalex": "https://openalex.org/W4392575744",
+    "metadata_source": "DataCite"
+  }
+]

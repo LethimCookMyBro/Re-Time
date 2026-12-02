@@ -482,3 +482,85 @@ For a distinct direction, keep the [finite opposing Krasnikov pair](../chronos/c
 [ผลที่ตรวจแล้ว](../chronos/chronos_next_drive/CLOSED_SCALAR_PUMP.md): matched free positive Gaussian carrier + order-g retarded vacuum stress มี common time ที่แสดงเทอม O(G)+O(Gg). Quantum metric เป็น conformal modulo gauge; ผลลบใน sampled Tkk ที่ sigma/L=0.001 ไม่ใช่การเปิดกรวย. Born energy 0.212961201500 lambda²/L ตรง retarded pump loss 0.212961201498 lambda²/L. ไม่มี external work ไม่ได้แปลว่าไม่มี depletion.
 
 ด่านถัดไปที่ไม่ปน contact และ pump recoil: ใช้ compact spherical profile เดิมที่ t−r>L. W1 diagonal และ chi0 หายพอดีบนโดเมนเปิด, แต่ห้ามทิ้ง W1 off-diagonal ก่อนทำ second Born. ใช้ radial Green g_l(a;r,r')=P_l((r²+r'²−a²)/(2rr'))/2 เมื่อ |r−r'|≤a≤r+r' สำหรับ rφ_l. คำนวณ differentiated W2=(L_x²+L_x'²+L_x L_x')W0 โดย L_x เป็น retarded iterate ของ V (ไม่ใช่ความยาวพัลส์); เก็บ 0×2 และ 1×1. ตรวจสองสมการ conservation เชิงรัศมี, mass-flux, และตัวแก้พลังงาน asymptotic ให้ตรงก่อนใช้ orthonormal angular Weyl ที่ t=2L,r=0.35L; ศูนย์ r=0 ใช้เป็น control เท่านั้น. ถ้าไม่พบส่วน nonconformal ที่ converged ให้ตัด portal นี้เป็น route. ถ้าพบ ต้องเลือก causal setting ที่มีกลไกใกล้ threshold จากกฎจริง; weak t failure เชิงพิกัดหรือเปลี่ยน incoming pulse ตามบิตยังไม่ผ่าน.
+
+## เปลี่ยน topology ก่อนปรับความแรง: คัดผู้สมัครที่ไม่ใช่ compactly generated horizon
+
+[สรุปขอบเขตที่ปิดแล้ว](../chronos/chronos_next_drive/COMPACT_HORIZON_STATION.md): ปั๊มทรงกลมศูนย์เรียบไม่มีเส้นย้อนใน fixed-topology class แม้ late Ricci ไม่เป็นศูนย์. Exact periodic electrovac มี S→R ถึงสถานีทดสอบหลัง H แต่การให้ finite positive-enthalpy station ข้าม actual compactly generated H ภายใต้ Einstein + NCC ไม่สอดคล้อง. ไม่ไล่เพิ่ม cutoff เพื่อหา Weyl และไม่ปรับขนาด Brill echo ด้วยการเลือก n เพื่ออ้างการใช้งานจริง.
+
+**ด่านถัดไปเดียว:** อ่านและทำซ้ำ [Krasnikov, geodesically complete cut-and-paste example, §§2.1–2.2](https://arxiv.org/pdf/gr-qc/9702031) ใน Q_e×S² จากข้อมูลต่อรอยเดิม (ไม่ใช้สาขา Friedmann). ตรึง embedded station นอกริม slit และวัดสองเหตุการณ์คนละจุดบน quotient; ปิดการระบุตัวตนที่ seam เป็น negative control. จากนั้นตรวจ complete radial null congruences และ Einstein tensor ของ warped product: ภายใต้ NEC, R''=−4πG R Tkk ตาม affine parameter และ R>0 บนทั้งเส้น จะบังคับ R คงที่หรือไม่. ถ้าใช่ ให้ตรวจว่าการอิ่มตัวของทั้งสอง radial null constraints บังคับ source-free Maxwell + minimally coupled canonical scalars + constant Λ ให้ความดันเชิงมุมคงที่ ขณะที่ curvature ของฐานเปลี่ยนใกล้ slit tips หรือไม่. แยก algebraic energy condition จากการมี action/field solution จริง. ถ้าไม่ผ่าน ให้ตัด source class นี้ ไม่ประกาศว่า topology ไม่มีทางสร้างในทุกทฤษฎี. ต่อให้ geometry ผ่าน ต้องแสดง continuation กฎเดียว, actual finite controller, และทุกผลที่อ่านก่อนเลือก (รวม no-click); การอยู่นอก D⁺ ไม่ได้พิสูจน์ว่าทุก PDE บน extension ไม่มีคำตอบ.
+
+## ตัด shortcut แบบ slit ที่ไม่มี source dynamics และไปยังแหล่งกำเนิดที่วิวัฒน์เอง
+
+[ผลสำหรับ slit](../chronos/chronos_next_drive/SLIT_SOURCE.md) ผ่านเฉพาะ fixed-background input–output: ไม่ใช่ผลของรังสีอย่างเดียว แต่ยังต้องเลือกรูป drive ที่เข้ากันได้, metric กับ relay ถูกกำหนดไว้ และมี phase space ของข้อมูลเตรียมที่ใกล้กันซึ่งไม่ให้ smooth solution. Square-root electrodynamics ไม่แก้ปัญหานี้: แม้สร้าง source ของ background ได้ แต่วิวัฒนาการ Einstein–matter ไม่กำหนดจากข้อมูลเดิมแม้ก่อนมี CTC. ห้ามวางผล field และผล background ซ้อนเป็น claimed solution.
+
+**ด่านถัดไปหนึ่งตัวเลือก:** ตรวจช่วง overlap ของวง cosmic string จำกัดความยาวแบบ Einstein–Abelian–Higgs ที่เรียบและ asymptotically flat. ตั้ง \(w\ll b_{\rm impact}\ll L\); ใช้ [Gott](https://doi.org/10.1103/PhysRevLett.66.1126) แบบเส้นตรงอนันต์และ [Carroll–Farhi–Guth–Olum](https://arxiv.org/abs/gr-qc/9404065) แบบ \(2+1\) เป็น controls ไม่ใช่ผลสำหรับ finite \(3+1\) pair. เริ่มจาก conserved energy/near-arc approximation: threshold \(\gamma\sin(4\pi G\mu)>1\) ต้องการ \(\gamma G\mu>1/(4\pi)\); สำหรับสองขาที่กำหนดความยาว \(L\) และ energy ~\(2\gamma\mu L\), \(2GE_{\rm legs}/L\) ไม่เล็กแบบพารามิเตอร์. ตรวจว่ามี scaling/matching ที่ยังคุมผลของส่วนโค้งปิดวงและ causal access ของสถานีได้หรือไม่ ก่อนวิ่ง NR. แยก compactly generated exclusion จาก strong-backreaction estimate; [Helfer et al.](https://doi.org/10.1103/PhysRevD.99.104028) เป็น single-loop calibration ไม่ใช่ผลคู่ลูป. ถ้าไม่มี overlap ให้ตัด controlled weak-matching class ไม่อ้างว่า \(3+1\) pair ย่อม collapse ทุกกรณี. ถ้ามี ต้องแก้ constraints ของ finite cores และไม่ใช้เพียงข้อความ “ไม่พบ CTC ใน globally hyperbolic evolution” เป็นผลต่อทุก extension.
+
+
+## Finite Gott — แยก incoming screen ออกจาก postcollision causality
+
+[Derivation and results](../chronos/chronos_next_drive/FINITE_GOTT.md): คู่สตริงอนันต์ที่ \(\kappa=1.07994874292>1\) ไม่ยกเป็น finite channel ได้. ที่ \(\alpha=1.08\) proof คัด closed EG contour สำหรับแผ่นริบบอนนี้ (\(\alpha>1.09432125856\) จำเป็น) แต่ smooth kick ที่รัศมี inherited route อยู่เพียง \([.398532,.419826]\). ที่ \(\alpha=1.45,1.50\) มีเพียง numerical boundary candidates, ไม่ใช่ CTC หรือ event horizon.
+
+ด่านถัดไป: ใช้โปรไฟล์ transverse เดิมในสองเคส \(\alpha=1.08\) และ \(1.50\), ความหนาตาม null coordinate มีขอบเขต; แก้ constraints บนคู่ characteristic sheets พร้อม corner matching, ไม่บวก \(\Delta u,\Delta v\) จาก pp-wave เดี่ยว. วัด constraint residual และ convergence, \(\det D\) ของ optical Jacobi map และ escape/return ของ null front บน observer เดิม โดยแยก chart caustic จาก curvature หรือ horizon. ถ้าไม่มีวงกลับในส่วนที่คำนวณได้ ให้ทิ้ง inherited route (ไม่ตัด extension อื่น); ถ้ามี candidate ต้องให้ prep ร่วมและ independent late bit เปลี่ยน record ก่อนส่งบน proper time สถานีเดียวโดยรวมทุก trial. อย่านับ positive focal result, small free-boundary residual หรือ 3+1 MGHD อย่างเดียวเป็น evidence of chronology violation.
+
+
+## Cross-ribbon — Echo ผ่านเขตปฏิสัมพันธ์ แต่ยังไม่พ้น causal gate
+
+[ผลและ derivation](../chronos/chronos_next_drive/CROSS_RIBBON.md): finite thickness |Δτ−flat| ลดลงราว 4 เท่าในหน่วยจริงเมื่อย่อครึ่งหนึ่งทั้งพัลส์และสเกลวัด ตาม ordinary finite-tip tide. Nonlinear vacuum evolution ผ่าน controls, 4 refinements, enlarged box และ direct component Ricci สำหรับจุดที่ระบุ; echo กลับหลังส่งทั้ง α1.08/1.50. ไม่ขยายข้อสรุปไปถึง matter cores, horizon หรือ continuum ทั้งกล่อง.
+
+**ด่านต่อไป:** เลือกทางออกและส่วนต่อที่ระบุขอบจริงจาก finite Einstein–matter data โดยไม่ใส่ metric quotient/เงื่อนไขขอบที่เปลี่ยนตามบิต. ก่อนเพิ่ม resolution หรือ evolve ทั้งวง ให้สร้าง causal map ของสถานีและทดสอบว่าจุดอ่าน R ยังอยู่ใน ambient D⁺(Σ) ของแผ่นเตรียม achronal หรือไม่. ถ้าใช่ ตัด late-bit route นี้แม้เส้นทางออกนอกกล่อง. ถ้าไม่ใช่ ต้องให้ extension/กฎการวิวัฒน์และเลือก 0/1 ทั้งคู่จริงโดยไม่คัดผลย้อนหลัง. การคำนวณ kinetic matter เคสเยื้องศูนย์เป็นด่าน feasibility ของ exterior ไม่ใช่หลักฐานว่าสร้าง CTC ใน MGHD ได้.
+
+
+## AF ribbon — ปิด direct seam และหยุดไล่เพิ่มค่า seed
+
+[ผลและสมการ](../chronos/chronos_next_drive/AF_RIBBON.md): มี complete AF Einstein–Vlasov initial data ใน family ใหม่. ที่ seed 1.08/1.50 ขอบ α_area กลางลำ .488586/.588922; fixed-coordinate shape มี saturation ไม่ใช่คง proper apparatus. Direct vacuum pp→Kerr D ที่ non-null ไม่ผ่าน Weyl continuity, และที่ null แบบไม่มี singular Riemann ก็ไม่ผ่าน self-dual rank; ไม่ตัด radiative collar. เหตุการณ์อ่านใน D⁺ ของเต็ม development ไม่เปิดทางผ่าน exterior โดยอ้อมถ้า prep ยังคง achronal.
+
+**ด่านถัดไป:** หยุดไล่ retune pp/AF seed เพื่อหวังลูป. เลือกสถานีตกเข้า black hole ใน exact Kerr control (ไม่ใช่สถานีที่คงอยู่ภายนอกในปลายเดิม) และทดสอบ inner-horizon branch ที่จำเป็น: นิยาม finite apparatus/packet จากการเตรียมและเปรียบเทียบ parallel-propagated tidal response กับ finite local stress/flux ภายใต้ Price tail ที่ระบุ; finite strain หรือ C⁰ metric ไม่ใช่หลักฐานว่าส่งสัญญาณผ่านได้. ผ่านด่านนี้ก่อนคำนวณช่องทางระหว่างเหตุการณ์สองจุดที่อยู่นอก ambient D⁺ บนสถานีเดียว. ต้องใช้ regularity/continuation rule เดียวกันและทั้งสอง late choices โดยไม่เลือกอนาคตตามบิต.
+
+
+## Kerr packet — มีวงนาฬิกาใน exact extension แต่ข้อมูลพัลส์มีผลต่างระหว่างชุดตั้งต้น
+
+[สมการและผล](../chronos/chronos_next_drive/KERR_PACKET_GATE.md): ทดสอบ observer/courier ได้ \(\tau_R-\tau_S=-12.5033808913M\) หลัง CH ทั้งสอง analytic branches (ไม่ใช่กลับภายนอกเดิม). พัลส์สเกลาร์ strict-band จากขอบฟ้าขวานิรันดร์ที่มี unweighted norm จำกัดให้ proper-time stress integral ลู่ออกทั้งสองแขนง; ไม่ใช่พัลส์ที่เริ่มเมื่อบิตถูกเลือก. DSR one-sided scalar data ชั้นเฉพาะเรียบได้ถึง finite-\(v\); จึงไม่ใช้ผล strict-band เป็นข้อห้ามทั่วไป.
+
+**ด่านถัดไป:** finite-\(v\) ที่ finite entry \(v_{\rm EH}\) ใน one-ended collapse ด้วยข้อมูลเริ่มต้นผ่าน constraints, compact-time retarded drive และ no-drive control. ประเมิน flux, counterstreaming, parallel-frame tidal/Jacobi, convergence และเงื่อนไข D⁺ โดยไม่สมมติส่วนต่อ negative-\(r\) เอง. หากสิ้นสุดที่ขอบ MGHD ให้บันทึกว่าการเลือกพลวัตหลังขอบยังไม่กำหนด แยกจากเครื่องรับล้มจริง. ต้องมีส่วนต่อกฎเดียวกันก่อนทดสอบบิต 0/1 จาก prep เดิมต่อ read เดิม.
+
+
+## Finite-v retarded collar — ตัด pointwise proxy และกำหนด incoming corner
+
+[สมการและผล](../chronos/chronos_next_drive/FINITE_V_RETARDED_GATE.md): negative control ที่ปรับ compact-time pulse ให้ \(\partial_r\Phi\) growth term หายไป ณ Kerr inner root ยังมี reflected exposure \(\gtrsim e^{\kappa_- b}\) ตามกลุ่ม late translated observers. Charged shell หนึ่งปลายให้ retarded signal ผ่าน local root แต่ไม่ใช่การออกนอก \(D^+\) หรือย้อนนาฬิกา. **แก้ขอบหลักฐาน:** KU ฉบับตีพิมพ์ Remark 1.6 มี very-slow exact Kerr interior slab; comparator เป็น outgoing construction ไป CH จาก \(i^+\), ไม่ให้แขนง finite-\(v\).
+
+**ด่านถัดไป:** สร้าง incoming Kerr corner ที่ \(r_f=.9r_-\) ด้วย true null normals ของ Kerr sphere และ outer matching sheet; ตรวจ Jacobi determinant, optical coverage และ null constraints. ผิว normalize แล้วโค้ง \(\sim(a/M)^{-4}\), smooth outgoing trapped→untrapped sheet ขัด Raychaudhuri, globally axisymmetric regular vacuum data ขัด \(J=Ma\); จึงต้องใช้ 3D nonaxisymmetric preparation หรือ conserved matter current ไม่แปะ negative-r extension เอง. ถ้าส่วนต่ออยู่นอก MGHD ให้ระบุกฎเดียวกันสำหรับทั้งสองบิตและคง ambient \(D^+\) test.
+
+
+## Incoming Kerr corner — exact finite-v sheet passes; complementary regular-center cap remains
+
+[สมการและผล](../chronos/chronos_next_drive/INCOMING_KERR_CORNER.md): true ingoing normals from any finite \(r_f>0\) have analytic no-caustic proof outward/backward, cover both roots at finite \(v\) in exact Kerr. Future outgoing leg of the same cut tends to \(v=+\infty\); its past leg instead reaches inward, so still need data from a regular-center cap. All graph tilts with \(.9r_-\le r\le r_-\) on this sheet obey \(\mathrm{diam}/R_A<.956\pi\), not a near-round substitution. At \(a=.05M\), inner axial normal-connection signed profile includes \(+.556334M^2,-.506334M^2\) despite net \(.05M^2\). Chiral scalar charge match on a large-radius control leaves open caps with \(d\Omega=0\), unlike the exact exterior target.
+
+**ด่านถัดไป:** freeze \(a=.05M,r_f=.9r_-\), build outgoing cap from regular center in common area labels. Test a signed two-helicity profile inverse including polar neighborhoods under affine NEC/Raychaudhuri + shape budget, with both null expansions, full \(d\Omega\) and corner jets. Do not import the positive extremal-outer inverse as a fit to a sign-changing inner profile. If the two faces match, check actual past Goursat development and an untrapped common spacelike preparation; no assumed negative-r extension. An eventual backward bit still requires a common continuation and causal read before independent send.
+
+
+### 2026-12-03 — ข้ามด่านผิว inner Kerr ลึก: เปลี่ยนไปทดสอบ positive-mass shoulder
+
+[Derivation](../chronos/chronos_next_drive/INNER_VERTEX_CAP.md) · [Results](inner-cap-verification/results.json) · [Source checks](inner-cap-verification/PRIMARY_SOURCES.md)
+
+ตัด smooth embedded caustic-free outgoing cone จากจุดยอดปกติ ใน vacuum/DEC (\(\Lambda=0\)) ไปผิว Kerr \(j=.05, r=.9r_-\): \(m_H/M=-19.2871325371\) ขณะที่ cross-focusing และ Raychaudhuri ให้ \(m_H\ge0\) เมื่อ \(\theta_U\le0\) เฉพาะปลาย. ค่าเท่าศูนย์ไม่พอสำหรับ \(J\ne0\). เปลี่ยนไปที่ \(r/r_-=.999916986663\), \(m_H/M=.01250636\). สร้าง cap แบบ nonround ที่เทียบ \(q,d\Omega,\theta_\pm,\hat\chi_\pm\) และ transverse jets บน overlap; สำหรับผิวนี้ผ่านเพียง necessary sign gate และ signed round inverse เดิมเกิน budget. ถ้าผ่านจึงหา constructible one-ended past และ causal return ในส่วนต่อเดียวกัน ไม่ใช้ Evans/finite receiver gate แทนการทดสอบบิตจริง.
+
+
+### 2026-12-03 — ใช้ Kerr overlap สั้นจริงและแก้ optical/torsion ก่อน transverse jets
+
+[Derivation](../chronos/chronos_next_drive/KERR_SHOULDER.md) · [numerical ledger](kerr-shoulder-verification/results.json) · [primary sources](kerr-shoulder-verification/PRIMARY_DISCOVERY.md)
+
+ที่ \(r_f/r_-=.999916986663\) ช่วง exact Kerr ย้อนไปถึงหน้าตัด outgoing จริง \(r=.999833r_-\) ทั้งผืนถูกตัด (\(\alpha>1.0056,\ \theta_U<0\) ภายใต้ vacuum/DEC). ที่ \(.99985r_-\) ไม่ติดด่านนี้. ใช้ช่วงสั้นกว่านั้นสำหรับ two-ended nonaxisymmetric shooting; ที่ BL reference ห้าม constant boost (ต้องทดสอบ angular map, scalar range critical \(1.34<C<1.36\)); track \(Q_{\rm avg}[x^2]\ge .00794617\) และ \(\int\|\zeta_{\rm coex}\|_2^2ds\le6.2845\) กับ rate ขั้นต่ำ \(3.0263\times10^6\) ใน affine fraction. แก้ \(q,\chi_L,\zeta,\theta_U\) ก่อน แล้วตรวจ incoming shear/Bianchi และ curvature jets ทั้งสองหน้าใน overlap. ไม่ใช้ frozen inner-horizon damping ไปข้างหน้า. หากผ่านจึงตรวจ one-ended development, ambient \(D^+\) และการส่งบิตก่อนเวลาโดยใช้กฎส่วนต่อเดียวกัน.
+
+
+### 2026-12-03 — กระจาย shape/torque แทนการย่อพัลส์ท้าย
+
+[Derivation](../chronos/chronos_next_drive/KERR_NULL_SHOOT.md) · [replay](kerr-null-shoot-verification/results.json) · [แหล่งปฐมภูมิ](kerr-null-shoot-verification/PRIMARY_DISCOVERY.md)
+
+ตัวแก้ Raychaudhuri–torsion–cross-focusing จาก regular flat vertex ให้ \(J=.05M^2\) ใน net ratio แต่ \(I_\zeta=5637.82>6.28450\), transverse expansion ผิดเครื่องหมาย และ axial torsion profile ผิด ~99.95%. สำหรับ thin fixed-reference waveform เมื่อ \(\ell\to0\) พิสูจน์ \(I_\zeta\ge81.1859\) แม้บังคับแค่ \(J\) รวม จึงไม่เพิ่ม \(m\) เพื่อยัด spin-up ทั้งหมดท้ายกรวย. ด่านต่อไป: distributed conformal shape/torque ด้วย **full weighted square balance** และ fitted-boost cross-focus budget; ถ้าผ่านค่อยเทียบ exact Kerr incoming shear และ curvature jets บน overlap จริง. Finite-sphere/spacelike fill-in เป็นคนละกรณี ต้องพิสูจน์ one-ended development และ causal return ภายใต้กฎส่วนต่อเดียวกัน.
+
+
+### 2026-12-03 — เปลี่ยนกลไกเตรียม Kerr ไม่เพิ่ม winding ในลิมิตเดิม
+
+[Proof](../chronos/chronos_next_drive/KERR_DISTRIBUTED_GATE.md) · [replay](kerr-distributed-verification/results.json) · [primary sources](kerr-distributed-verification/PRIMARY_DISCOVERY.md)
+
+สำหรับ moving axial base และ finite-width single-phase WKB, นับทั้งต้นทุนสร้าง spin และคง signed torsion จนปลาย: lower \(22.2210>6.28528\) แม้บังคับ \(J\) รวมที่ \(a=.05M\); belt floor \(343.255\) หลังอนุญาต meridional drift. Exact conformally axial tail \(1.1\times10^{-4}\) ก็เกินเพดานแม้ไม่สมมติ WKB. ขั้นถัดไปทดสอบ **smooth single-sheet Kerr–Schild interior fill** ที่ต่อกับ exact Kerr: derive ภาระ NEC ที่ควบคุมได้จาก profile และแยก station access/return จากโครงสร้าง horizons. Parallel evidence สำหรับ finite-sphere/ingoing หรือ spacelike fill ต้องมี source หรือ nonaxisymmetric \(J\) และการเตรียมหนึ่งปลายจริง ก่อนทดสอบการเลือกบิตทั้งสองภายใต้ส่วนต่อเดียวกัน.

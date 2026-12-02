@@ -1,0 +1,122 @@
+[
+  {
+    "file": "Kehle_Unger_2024_Published_Slow_Kerr.pdf",
+    "title": "Event horizon gluing and black hole formation in vacuum: The very slowly rotating case",
+    "authors": [
+      "Christoph Kehle",
+      "Ryan Unger"
+    ],
+    "dates": {
+      "published-print": [
+        2024,
+        8
+      ],
+      "published": [
+        2024,
+        8
+      ]
+    },
+    "doi": "https://doi.org/10.1016/j.aim.2024.109816",
+    "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/35222f31-3f3d-465e-bf62-1ade4439800d/content",
+    "pages": 41,
+    "bytes": 740217,
+    "sha256": "b3a61d1bd26e815865fee811c941ab021549678cb77a92d7555aea5a41aa57b1",
+    "full_text_marker": "Remark 1.6",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Kehle_Unger_2025_Charged_Collapse_v2.pdf",
+    "title": "Gravitational collapse to extremal black holes and the third law of black hole thermodynamics",
+    "authors": [
+      "Christoph Kehle",
+      "Ryan Unger"
+    ],
+    "dates": {
+      "published-print": [
+        2025,
+        1,
+        27
+      ],
+      "published": [
+        2025,
+        1,
+        27
+      ]
+    },
+    "doi": "https://doi.org/10.4171/jems/1591",
+    "url": "https://arxiv.org/pdf/2211.15742v2",
+    "pages": 49,
+    "bytes": 1072337,
+    "sha256": "5c35c58615dcc49c603b6a7b966c3e9a165c5d3fbec82cabd3f549fb3dd8695a",
+    "full_text_marker": "Corollary 3",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Van_de_Moortel_2026_One_Ended_Interior_v2.pdf",
+    "title": "Asymptotically flat black holes with a singular Cauchy horizon and a spacelike singularity",
+    "authors": [
+      "Van de Moortel, Maxime"
+    ],
+    "dates": {
+      "registered_year": 2025,
+      "version_year": 2026
+    },
+    "doi": "https://doi.org/10.48550/arXiv.2510.07431",
+    "url": "https://arxiv.org/pdf/2510.07431v2",
+    "pages": 72,
+    "bytes": 2561634,
+    "sha256": "e89598c1ca0ef6d420f93ae288a4d3eeeacb4840e8be20a825c31e115fe2ae9a",
+    "full_text_marker": "Theorem 6.11",
+    "metadata_source": "DataCite"
+  },
+  {
+    "file": "Czimek_2026_Extremal_Kerr_v1.pdf",
+    "title": "Characteristic gluing to extremal Kerr horizons and the third law of black hole thermodynamics in vacuum",
+    "authors": [
+      "Czimek, Stefan"
+    ],
+    "dates": {
+      "registered_year": 2026,
+      "version_year": 2026
+    },
+    "doi": "https://doi.org/10.48550/arXiv.2610.35836",
+    "url": "https://arxiv.org/pdf/2610.35836v1",
+    "pages": 84,
+    "bytes": 885943,
+    "sha256": "8e75e1efca2f7fbe9f960f848bf89f588fd363f7e3164acbb5677952a4cbc0da",
+    "full_text_marker": "Theorem 13.3",
+    "metadata_source": "DataCite"
+  },
+  {
+    "file": "Gao_Lemos_2008_Charged_Thin_Shells.pdf",
+    "title": "COLLAPSING AND STATIC THIN MASSIVE CHARGED DUST SHELLS IN A REISSNER–NORDSTRÖM BLACK HOLE BACKGROUND IN HIGHER DIMENSIONS",
+    "authors": [
+      "SIJIE GAO",
+      "JOSÉ P. S. LEMOS"
+    ],
+    "dates": {
+      "published-online": [
+        2012,
+        1,
+        25
+      ],
+      "published-print": [
+        2008,
+        7,
+        30
+      ],
+      "published": [
+        2008,
+        7,
+        30
+      ]
+    },
+    "doi": "https://doi.org/10.1142/S0217751X08041402",
+    "url": "https://arxiv.org/pdf/0804.0295",
+    "pages": 21,
+    "bytes": 224222,
+    "sha256": "29d7ecb5b32e21ee8534e380ac498117b2cafe432172db00701e10fb140d97d6",
+    "full_text_marker": "(44)",
+    "metadata_source": "Crossref"
+  }
+]

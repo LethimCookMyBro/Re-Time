@@ -1,0 +1,67 @@
+[
+  {
+    "file": "Chrusciel_Paetz_2015_Characteristic_Framework_v3.pdf",
+    "url": "https://arxiv.org/pdf/1403.3558v3",
+    "arxiv_version": "1403.3558v3",
+    "doi": "https://doi.org/10.1007/s00023-014-0364-y",
+    "title": "Characteristic Initial Data and Smoothness of Scri. I. Framework and Results",
+    "authors": [
+      "Piotr T. Chruściel",
+      "Tim-Torben Paetz"
+    ],
+    "dates": {
+      "published-online": [
+        2014,
+        9,
+        30
+      ],
+      "published-print": [
+        2015,
+        9
+      ],
+      "published": [
+        2014,
+        9,
+        30
+      ]
+    },
+    "pages": 32,
+    "bytes": 324344,
+    "sha256": "c171edb13240ee911a0b72f837de5f0be1aa1423e8c7ec06c9d425af6aa2b339",
+    "openalex": "https://openalex.org/W2074732279",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Chrusciel_Paetz_2012_Characteristic_Cauchy_v2.pdf",
+    "url": "https://arxiv.org/pdf/1203.4534v2",
+    "arxiv_version": "1203.4534v2",
+    "doi": "https://doi.org/10.1088/0264-9381/29/14/145006",
+    "title": "The many ways of the characteristic Cauchy problem",
+    "authors": [
+      "Piotr T Chruściel",
+      "Tim-Torben Paetz"
+    ],
+    "dates": {
+      "published-online": [
+        2012,
+        6,
+        19
+      ],
+      "published-print": [
+        2012,
+        7,
+        21
+      ],
+      "published": [
+        2012,
+        6,
+        19
+      ]
+    },
+    "pages": 25,
+    "bytes": 379166,
+    "sha256": "f5a2dff7aec7a79564da4f31f4a9be9ad8afb28c66b4039845b586cd47b95578",
+    "openalex": "https://openalex.org/W2092860113",
+    "metadata_source": "Crossref"
+  }
+]

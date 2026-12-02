@@ -1,0 +1,176 @@
+{
+  "model": "Krasnikov-type complete slit product; external test fields, no self-gravitating device",
+  "geometric": {
+    "paths_glued_uncut": [
+      [
+        [
+          0.125,
+          1.25
+        ],
+        [
+          1.0,
+          0.375
+        ],
+        [
+          -1.0,
+          0.375
+        ],
+        [
+          -0.96875,
+          0.34375
+        ],
+        [
+          -0.0625,
+          1.25
+        ]
+      ],
+      [
+        [
+          0.125,
+          1.25
+        ],
+        [
+          1.0,
+          0.375
+        ],
+        [
+          1.0,
+          0.375
+        ],
+        [
+          1.03125,
+          0.34375
+        ],
+        [
+          1.9375,
+          1.25
+        ]
+      ]
+    ],
+    "offsets": [
+      -0.1875,
+      1.8125
+    ],
+    "abs_K_bound": 3904,
+    "sphere_radius": 0.015625
+  },
+  "protocol": {
+    "zero_prep_t": -2.0,
+    "choice_t": 0.03125,
+    "read_t": -0.5,
+    "station": 1.25,
+    "proper_read_minus_choice": -0.53125,
+    "test_bits": [
+      0,
+      1
+    ],
+    "ideal_outputs": [
+      0,
+      1
+    ],
+    "relay_disabled": [
+      0,
+      0
+    ],
+    "read_window": [
+      -0.50390625,
+      -0.49609375
+    ],
+    "bit_1_window_mean": 0.9787703141824337,
+    "relay_solve": [
+      {
+        "n": 64,
+        "max_field_error": 0.0016753045799411757,
+        "net_box_source": [
+          2.3282473190968903e-15,
+          2.5028144280462654e-15
+        ],
+        "outgoing_peak": 0.9998664789475367
+      },
+      {
+        "n": 128,
+        "max_field_error": 0.00042716350586775517,
+        "net_box_source": [
+          2.445896898959175e-16,
+          -1.4072193105906419e-14
+        ],
+        "outgoing_peak": 0.99996511124816
+      },
+      {
+        "n": 256,
+        "max_field_error": 0.00010687800888139337,
+        "net_box_source": [
+          3.539865221557676e-14,
+          -8.611320890127911e-14
+        ],
+        "outgoing_peak": 0.9999912674741478
+      }
+    ],
+    "open_neighborhood_of_smooth_initial_data": false,
+    "physical_earlier_bit_observed": false
+  },
+  "horizon": {
+    "backward_footpoints": [
+      3.814697265625e-06,
+      -2.0000038146972656
+    ],
+    "one_sided_slopes_unit_bump": [
+      0.49999999927240424,
+      0.0
+    ]
+  },
+  "matter": {
+    "normalized_8piG_mu": 1,
+    "examples": [
+      {
+        "K": -83.30758791511725,
+        "degenerate_E_D_rho_p": [
+          4179.307587915117,
+          1.0,
+          4096.0,
+          83.30758791511744
+        ],
+        "kinetic_E_D_rho_p": [
+          4179.307587915117,
+          5.179307587915117,
+          12829.30595720244,
+          8816.613545117554
+        ]
+      },
+      {
+        "K": 83.30758791511725,
+        "degenerate_E_D_rho_p": [
+          4012.6924120848826,
+          1.0,
+          4096.0,
+          -83.30758791511744
+        ],
+        "kinetic_E_D_rho_p": [
+          4012.6924120848826,
+          5.012692412084883,
+          12146.850197001799,
+          7967.54260908668
+        ]
+      },
+      {
+        "K": 0.0,
+        "degenerate_E_D_rho_p": [
+          4096.0,
+          1.0,
+          4096.0,
+          0.0
+        ],
+        "kinetic_E_D_rho_p": [
+          4096.0,
+          5.096,
+          12484.608,
+          8388.608
+        ]
+      }
+    ],
+    "uncut_same_initial_data_two_curvatures_K": [
+      0.0,
+      0.2593110294488237
+    ]
+  }
+}

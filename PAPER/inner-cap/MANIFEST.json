@@ -1,0 +1,166 @@
+[
+  {
+    "file": "Chrusciel_Paetz_2014_Mass_of_Light_Cones_v2.pdf",
+    "url": "https://arxiv.org/pdf/1401.3789v2",
+    "arxiv_version": "1401.3789v2",
+    "doi": "https://doi.org/10.1088/0264-9381/31/10/102001",
+    "title": "The mass of light-cones",
+    "authors": [
+      "Piotr T Chruściel",
+      "Tim-Torben Paetz"
+    ],
+    "dates": {
+      "published-online": [
+        2014,
+        4,
+        29
+      ],
+      "published-print": [
+        2014,
+        5,
+        21
+      ],
+      "published": [
+        2014,
+        4,
+        29
+      ]
+    },
+    "pages": 11,
+    "bytes": 183196,
+    "sha256": "38a72278a798c7892d45cedecbcc1c59b8dd477b4f369c00c498f3d5739fcfc0",
+    "openalex": "https://openalex.org/W2044815795",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Hayward_1994_Quasi_Localisation_v1.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/9405071v1",
+    "arxiv_version": "gr-qc/9405071v1",
+    "doi": "https://doi.org/10.1088/0264-9381/11/12/017",
+    "title": "Quasi-localization of Bondi-Sachs energy loss",
+    "authors": [
+      "Sean A Hayward"
+    ],
+    "dates": {
+      "published-online": [
+        1999,
+        1,
+        1
+      ],
+      "published-print": [
+        1994,
+        12,
+        1
+      ],
+      "published": [
+        1994,
+        12,
+        1
+      ]
+    },
+    "pages": 13,
+    "bytes": 128877,
+    "sha256": "c1914f904a65470cb00d16d1d25c0921a2592f916d334d5529ef1a23b5b1ed9e",
+    "openalex": "https://openalex.org/W2085977317",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Bray_Hayward_Mars_Simon_2007_Null_Flow_v1.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/0603014v1",
+    "arxiv_version": "gr-qc/0603014v1",
+    "doi": "https://doi.org/10.1007/s00220-007-0203-9",
+    "title": "Generalized Inverse Mean Curvature Flows in Spacetime",
+    "authors": [
+      "Hubert Bray",
+      "Sean Hayward",
+      "Marc Mars",
+      "Walter Simon"
+    ],
+    "dates": {
+      "published-online": [
+        2007,
+        3,
+        3
+      ],
+      "published-print": [
+        2007,
+        3,
+        28
+      ],
+      "published": [
+        2007,
+        3,
+        3
+      ]
+    },
+    "pages": 21,
+    "bytes": 220485,
+    "sha256": "2fcd6b212393b9c4285b7f81711fad03cc393984f0352716f3b859e95bcb6da3",
+    "openalex": "https://openalex.org/W1976957611",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Le_2023_Hawking_Mass_Transport_v2.pdf",
+    "url": "https://arxiv.org/pdf/2209.14095v2",
+    "arxiv_version": "2209.14095v2",
+    "doi": "https://doi.org/10.1007/s00220-023-04648-2",
+    "title": "Linearised Perturbation of Constant Mass Aspect Function Foliation in Schwarzschild Black Hole Spacetime",
+    "authors": [
+      "Pengyu Le"
+    ],
+    "dates": {
+      "published-online": [
+        2023,
+        2,
+        13
+      ],
+      "published-print": [
+        2023,
+        7
+      ],
+      "published": [
+        2023,
+        2,
+        13
+      ]
+    },
+    "pages": 59,
+    "bytes": 694371,
+    "sha256": "1889cbc0738a3ee514c0d1b5ac17d57d9ef4ed5caa3b443c9e8250b900dbfec7",
+    "openalex": "https://openalex.org/W4320492927",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Mars_Soria_2016_Null_Penrose_v1.pdf",
+    "url": "https://arxiv.org/pdf/1511.06242v1",
+    "arxiv_version": "1511.06242v1",
+    "doi": "https://doi.org/10.1088/0264-9381/33/11/115019",
+    "title": "On the Penrose inequality along null hypersurfaces",
+    "authors": [
+      "Marc Mars",
+      "Alberto Soria"
+    ],
+    "dates": {
+      "published-online": [
+        2016,
+        5,
+        9
+      ],
+      "published-print": [
+        2016,
+        6,
+        9
+      ],
+      "published": [
+        2016,
+        5,
+        9
+      ]
+    },
+    "pages": 32,
+    "bytes": 370176,
+    "sha256": "9b1995a754b331f4f5d3da91f1ea8cec094bf552ef9298b021e4796e0f16fb25",
+    "openalex": "https://openalex.org/W2256212689",
+    "metadata_source": "Crossref"
+  }
+]

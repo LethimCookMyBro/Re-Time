@@ -1,0 +1,22 @@
+Scoped research runs from the originating workspace (not physical observations). The checkpoint verification reruns the full unit suite on the public snapshot.
+
+BASELINE
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 450 tests in 39.191s
+
+OK
+Exit: 0
+
+MODIFIED
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 456 tests in 56.226s
+
+OK
+Exit: 0
+
+ROLLBACK
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 450 tests in 54.657s
+
+OK
+Exit: 0

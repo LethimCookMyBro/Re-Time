@@ -1,0 +1,93 @@
+[
+  {
+    "file": "Krasnikov_1998_Singularity_free_WEC.pdf",
+    "title": "A singularity-free WEC-respecting time machine",
+    "authors": [
+      "S V Krasnikov"
+    ],
+    "year": 1998,
+    "date_parts": [
+      1998,
+      4
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/0264-9381/15/4/020",
+    "arxiv": "gr-qc/9702031v3",
+    "url": "https://arxiv.org/pdf/gr-qc/9702031v3",
+    "pages": 7,
+    "bytes": 125198,
+    "sha256": "c16e9209c5b0429359552f38e283bcbdc4b9e807b4a43e897ea6610857250655",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W1766471453"
+  },
+  {
+    "file": "Arefeva_Ishiwatari_Volovich_2008_Cauchy_problem.pdf",
+    "title": "Cauchy problem on non-globally hyperbolic space-times",
+    "authors": [
+      "I. Ya. Aref’eva",
+      "T. Ishiwatari",
+      "I. V. Volovich"
+    ],
+    "year": 2008,
+    "date_parts": [
+      2008,
+      12
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1007/s11232-008-0137-1",
+    "arxiv": "0903.0567v1",
+    "url": "https://arxiv.org/pdf/0903.0567v1",
+    "pages": 12,
+    "bytes": 144811,
+    "sha256": "f9e4f7079570cd02ce88a6009aca37042e4a9901cc690c2cf2a38bca5c612d8c",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W1985679994"
+  },
+  {
+    "file": "Bronnikov_Kim_Skvortsova_2016_Birkhoff.pdf",
+    "title": "The Birkhoff theorem and string clouds",
+    "authors": [
+      "K A Bronnikov",
+      "S-W Kim",
+      "M V Skvortsova"
+    ],
+    "year": 2016,
+    "date_parts": [
+      2016,
+      9,
+      8
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/0264-9381/33/19/195006",
+    "arxiv": "1604.04905v1",
+    "url": "https://arxiv.org/pdf/1604.04905v1",
+    "pages": 9,
+    "bytes": 196370,
+    "sha256": "3a88aa54e0d53bc11d77232a160a832c9a0bdb03e4611740f6fdcaca4a27f0d9",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2338697563"
+  },
+  {
+    "file": "Russo_Townsend_2023_NLED.pdf",
+    "title": "Nonlinear electrodynamics without birefringence",
+    "authors": [
+      "Jorge G. Russo",
+      "Paul K. Townsend"
+    ],
+    "year": 2023,
+    "date_parts": [
+      2023,
+      1,
+      10
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1007/JHEP01(2023)039",
+    "arxiv": "2211.10689v3",
+    "url": "https://arxiv.org/pdf/2211.10689v3",
+    "pages": 26,
+    "bytes": 264884,
+    "sha256": "248fefb9a1f18e114f90a7b5bb54e5399306df32275bf4a54ac70f4b475de3bd",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W4315498154"
+  }
+]

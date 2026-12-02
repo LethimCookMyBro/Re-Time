@@ -1,0 +1,138 @@
+[
+  {
+    "file": "Pretorius_Israel_1998_Quasi_Spherical_Cones_v1.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/9803080v1",
+    "arxiv_version": "gr-qc/9803080v1",
+    "doi": "https://doi.org/10.1088/0264-9381/15/8/012",
+    "title": "Quasi-spherical light cones of the Kerr geometry",
+    "authors": [
+      "Frans Pretorius",
+      "Werner Israel"
+    ],
+    "dates": {
+      "published-online": [
+        1999,
+        1,
+        1
+      ],
+      "published-print": [
+        1998,
+        8,
+        1
+      ],
+      "published": [
+        1998,
+        8,
+        1
+      ]
+    },
+    "pages": 14,
+    "bytes": 181955,
+    "sha256": "3052a50e6f2699062c6bf46f17de1f760b9fce2506c3b2c90532c950c6c363b3",
+    "openalex": "https://openalex.org/W1991085524",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Kofron_2024_Kerr_Isolated_Horizons_v1.pdf",
+    "url": "https://arxiv.org/pdf/2404.09887v1",
+    "arxiv_version": "2404.09887v1",
+    "doi": "https://doi.org/10.1103/PhysRevD.109.084029",
+    "title": "Kerr black hole in the formalism of isolated horizons",
+    "authors": [
+      "David Kofroň"
+    ],
+    "dates": {
+      "published-online": [
+        2024,
+        4,
+        15
+      ],
+      "published": [
+        2024,
+        4,
+        15
+      ]
+    },
+    "pages": 13,
+    "bytes": 966364,
+    "sha256": "9f3f668ce1668a3882c96d82b6d9c28345fb93b6c2446830b55c94628ab7b50e",
+    "openalex": "https://openalex.org/W4394808283",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Flandera_Kofron_Ledvinka_2026_Kerr_Caustic_Free_v2.pdf",
+    "url": "https://arxiv.org/pdf/2512.20517v2",
+    "arxiv_version": "2512.20517v2",
+    "doi": "https://doi.org/10.1103/k1lm-tbwz",
+    "title": "Kerr isolated horizon revisited: Caustic-free congruence and adapted tetrad",
+    "authors": [
+      "Aleš Flandera",
+      "David Kofroň",
+      "Tomáš Ledvinka"
+    ],
+    "dates": {
+      "published-online": [
+        2026,
+        3,
+        16
+      ],
+      "published": [
+        2026,
+        3,
+        16
+      ]
+    },
+    "pages": 26,
+    "bytes": 6268156,
+    "sha256": "272f0a897b415282556b26a201d46e977763e1b4384967b2dfc779a67c05a721",
+    "openalex": "https://openalex.org/W7127155210",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "An_He_2025_Kerr_Formation_v1.pdf",
+    "url": "https://arxiv.org/pdf/2505.11399v1",
+    "arxiv_version": "2505.11399v1",
+    "doi": "https://doi.org/10.48550/arXiv.2505.11399",
+    "title": "On Kerr black hole formation with complete apparent horizon and a new approach toward Penrose inequality",
+    "authors": [
+      "Xinliang An",
+      "Taoran He"
+    ],
+    "dates": {
+      "preprint_year": 2025,
+      "status": "arXiv preprint"
+    },
+    "pages": 105,
+    "bytes": 1434763,
+    "sha256": "b3efdf16218953a9142d62fd1d571d8c38c080c85b99482cf6db11adfe1c868e",
+    "openalex": "https://openalex.org/W4417094345",
+    "metadata_source": "DataCite"
+  },
+  {
+    "file": "Gourgoulhon_2005_Null_Momentum_Constraint_v2.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/0508003v2",
+    "arxiv_version": "gr-qc/0508003v2",
+    "doi": "https://doi.org/10.1103/PhysRevD.72.104007",
+    "title": "Generalized Damour-Navier-Stokes equation applied to trapping horizons",
+    "authors": [
+      "Eric Gourgoulhon"
+    ],
+    "dates": {
+      "published-online": [
+        2005,
+        11,
+        11
+      ],
+      "published": [
+        2005,
+        11,
+        11
+      ]
+    },
+    "pages": 16,
+    "bytes": 327658,
+    "sha256": "26f80b2ee47e20060a2b45cb8cbf04931cb5a4c76d9dbb70da8b62e8d4278c72",
+    "openalex": "https://openalex.org/W2102822589",
+    "metadata_source": "Crossref"
+  }
+]
