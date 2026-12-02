@@ -247,6 +247,23 @@ Replay from the repository root. Numerical inputs are pinned in the commands; th
 
 Neither study establishes self-consistent two-mouth backreaction or backward signaling.
 
+## Retarded dipole, balanced current, and Krasnikov wall checkpoint
+
+- [Retarded magnetic dipole and matter matching](chronos/chronos_next_drive/DIPOLE_JUNCTION.md): the tested dust-loaded cut cannot match electrovac without a surface source. The separate positive-dust control shortens a forward echo. [Verification](research-mission/dipole-junction-verification/VERIFICATION.txt).
+- [Balanced current on one extremal RN arm](chronos/chronos_next_drive/CURRENT_DRIVE.md): the model includes the current's mechanical reaction and checks the retarded response at two cut depths. The supported synchronized control still gives a forward echo. [Current data](research-mission/current-drive-verification/current-results.json).
+- [Finite Krasnikov pair](chronos/chronos_next_drive/KRASNIKOV_WALL.md): the modeled same-clock interval of -5.5 in the prescribed formed geometry requires negative wall energy. [Wall data](research-mission/current-drive-verification/krasnikov-results.json). No physical formation or earlier signal was demonstrated.
+
+Run from the repository root with Python 3.11. The full tests use NumPy and the external Maeda fixture. To replay the numerical data, prefix each script and its arguments with:
+
+    uv run --no-project --with scipy==1.15.3 --with numpy==2.2.6 --python 3.11 python -B
+
+- [Dipole pulse](research-mission/dipole-junction-verification/verify_pulse.py): pass --output pulse.json.
+- [Matter gate](research-mission/dipole-junction-verification/matter_gate.py): pass --pulse pulse.json --output matter.json.
+- [Current gate](research-mission/current-drive-verification/verify_current.py) and [wall gate](research-mission/current-drive-verification/krasnikov_gate.py): pass --output with a separate JSON path for each.
+- Symbolic checks: use uv with --with sympy==1.13.3 instead, and run [dipole](research-mission/dipole-junction-verification/symbolic.py) or [current/wall](research-mission/current-drive-verification/symbolic.py) without arguments.
+
+[Dipole references](PAPER/dipole-junction/MANIFEST.json) · [Current/wall references](PAPER/current-drive/MANIFEST.json) · [Next experiment](research-mission/NEXT_EXPERIMENT.md).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

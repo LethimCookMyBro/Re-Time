@@ -1,0 +1,33 @@
+{
+  "scope": "Prescribed smooth formed pair; no stress source, formation or bit intervention solution.",
+  "geometry": {
+    "length": 12.0,
+    "cap_length": 1.0,
+    "axis_separation": 3.0,
+    "delta": 0.25,
+    "radii": [
+      0.5,
+      1.0
+    ],
+    "null_route_delta_t": -8.5,
+    "strict_future_timelike_leg_delta_t": [
+      -6.05,
+      3.3000000000000003,
+      -6.05,
+      3.3000000000000003
+    ],
+    "same_station_proper_time_difference": -5.499999999999998,
+    "max_axial_squared_norm": -0.034999999999999996,
+    "max_axial_inner_product_with_future_K": -0.225,
+    "connector_squared_norm": -0.2100000000000002,
+    "axial_null_threshold_delta": 0.6363636363636365
+  },
+  "wall": {
+    "transverse_density_integral": -0.795579297396728,
+    "square_identity": -0.7955792973967222,
+    "profile_independent_upper_bound": -0.3898952890649692,
+    "sample_radius": 0.625,
+    "density_for_static_geodesic": -3.4955716675070043,
+    "null_contraction_for_unit_K_energy": -6.828844299667495
+  }
+}

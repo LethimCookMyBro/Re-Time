@@ -1,0 +1,72 @@
+[
+  {
+    "file": "Dotti_Fernandez_Tio_2020_RN_even.pdf",
+    "title": "Black hole nonmodal linear stability: even perturbations in the Reissner–Nordström case",
+    "authors": [
+      "Gustavo Dotti",
+      "Julián M. Fernández Tío"
+    ],
+    "year": 2020,
+    "doi": "https://doi.org/10.1103/PhysRevD.101.024034",
+    "arxiv": "1911.04562v2",
+    "url": "https://arxiv.org/pdf/1911.04562v2",
+    "pages": 20,
+    "bytes": 416670,
+    "sha256": "9dbf560e8ce8a1c7e292f8db2cfc09eeb96c7e3d9a80d33749c32d7340ce9f33",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  },
+  {
+    "file": "Boehmer_Harko_2007_Einstein_clusters.pdf",
+    "title": "On Einstein clusters as galactic dark matter halos",
+    "authors": [
+      "Christian G. Böhmer",
+      "Tiberiu Harko"
+    ],
+    "year": 2007,
+    "doi": "https://doi.org/10.1111/j.1365-2966.2007.11977.x",
+    "arxiv": "0705.1756v2",
+    "url": "https://arxiv.org/pdf/0705.1756v2",
+    "pages": 7,
+    "bytes": 200100,
+    "sha256": "65127e52fb3b2b0a69b872d3d5833cfb4eb1f575c8cbcb19f8d2eecdba7bd819",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  },
+  {
+    "file": "Gonzalez_Vera_2011_static_charged.pdf",
+    "title": "A local characterisation for static charged black holes",
+    "authors": [
+      "Guillermo A. González",
+      "Raül Vera"
+    ],
+    "year": 2011,
+    "doi": "https://doi.org/10.1088/0264-9381/28/2/025008",
+    "arxiv": "1011.0678v1",
+    "url": "https://arxiv.org/pdf/1011.0678v1",
+    "pages": 31,
+    "bytes": 377344,
+    "sha256": "828590a4818ca00bf7732bf633381a3436e233b2a7b15cd1659da67c58c968ee",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true,
+    "published_online": "2010-12-22",
+    "year_convention": "2011 journal issue; online in 2010"
+  },
+  {
+    "file": "Everett_Roman_1997_Krasnikov.pdf",
+    "title": "A Superluminal Subway: The Krasnikov Tube",
+    "authors": [
+      "Allen E. Everett",
+      "Thomas A. Roman"
+    ],
+    "year": 1997,
+    "doi": "https://doi.org/10.1103/PhysRevD.56.2100",
+    "arxiv": "gr-qc/9702049v1",
+    "url": "https://arxiv.org/pdf/gr-qc/9702049v1",
+    "pages": 20,
+    "bytes": 203880,
+    "sha256": "b44b4fff2a3bd1d290f1dcecf7e570bab9673affa2aff5fc6011a097af81bd9f",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "file": "Mars_Senovilla_1993_junctions.pdf",
+    "title": "Geometry of general hypersurfaces in spacetime: junction conditions",
+    "authors": [
+      "Marc Mars",
+      "José M. M. Senovilla"
+    ],
+    "year": 1993,
+    "doi": "https://doi.org/10.1088/0264-9381/10/9/026",
+    "arxiv": "gr-qc/0201054v1",
+    "url": "https://arxiv.org/pdf/gr-qc/0201054v1",
+    "pages": 41,
+    "bytes": 364797,
+    "sha256": "5b8cc16b83cb461c6b09cd33d18a37e2c006972b90cfb2bf2497271ab596c865",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  },
+  {
+    "file": "Michelson_Spradlin_1999_BR_spectrum.pdf",
+    "title": "Supergravity spectrum on AdS2 × S2",
+    "authors": [
+      "Jeremy Michelson",
+      "Marcus Spradlin"
+    ],
+    "year": 1999,
+    "doi": "https://doi.org/10.1088/1126-6708/1999/09/029",
+    "arxiv": "hep-th/9906056v3",
+    "url": "https://arxiv.org/pdf/hep-th/9906056v3",
+    "pages": 20,
+    "bytes": 229049,
+    "sha256": "d88c67971a8182819761473e6b3683eb886fc4d529c2430587f0bf0c70e81364",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  },
+  {
+    "file": "Kadlecova_et_al_2009_Kundt_gyratons.pdf",
+    "title": "Gyratons on direct-product spacetimes",
+    "authors": [
+      "Hedvika Kadlecová",
+      "Andrei Zelnikov",
+      "Pavel Krtouš",
+      "Jiří Podolský"
+    ],
+    "year": 2009,
+    "doi": "https://doi.org/10.1103/PhysRevD.80.024004",
+    "arxiv": "0905.2476v2",
+    "url": "https://arxiv.org/pdf/0905.2476v2",
+    "pages": 22,
+    "bytes": 440797,
+    "sha256": "17ce50017296ec53fd4c79821651609308eeabf10a27af92dbc1a3761d50386a",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  },
+  {
+    "file": "Hadar_et_al_2021_anabasis.pdf",
+    "title": "Extreme black hole anabasis",
+    "authors": [
+      "Shahar Hadar",
+      "Alexandru Lupsasca",
+      "Achilleas P. Porfyriadis"
+    ],
+    "year": 2021,
+    "doi": "https://doi.org/10.1007/JHEP03(2021)223",
+    "arxiv": "2012.06562v3",
+    "url": "https://arxiv.org/pdf/2012.06562v3",
+    "pages": 21,
+    "bytes": 430433,
+    "sha256": "504f10e7f9c5f2dbc36d8671f7839985837b73cf11ca3293e81da22a0ef57487",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  },
+  {
+    "file": "Pereniguez_2023_RN_duality.pdf",
+    "title": "Black hole perturbations and electric-magnetic duality",
+    "authors": [
+      "David Pereñiguez"
+    ],
+    "year": 2023,
+    "doi": "https://doi.org/10.1103/PhysRevD.108.084046",
+    "arxiv": "2302.10942v4",
+    "url": "https://arxiv.org/pdf/2302.10942v4",
+    "pages": 17,
+    "bytes": 344900,
+    "sha256": "70366d7fdbd144fee88b611bea0428bf2fa8e88e801f33ca44ddb2e325ff83aa",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  },
+  {
+    "file": "Ovcharenko_Podolsky_2026_RN_in_BR.pdf",
+    "title": "Static black holes in an external uniform electromagnetic field: Reissner-Nordström black holes accelerating in Bertotti-Robinson spacetime",
+    "authors": [
+      "Hryhorii Ovcharenko",
+      "Jiří Podolský"
+    ],
+    "year": 2026,
+    "doi": "https://doi.org/10.1103/824d-8zbj",
+    "arxiv": "2602.15462v2",
+    "url": "https://arxiv.org/pdf/2602.15462v2",
+    "pages": 47,
+    "bytes": 4204756,
+    "sha256": "f6e7200d1da75d202b837b59318b5679be79bffc44ba28b4da1c951f7c016127",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  },
+  {
+    "file": "Bernal_Sanchez_2005_temporal_function.pdf",
+    "title": "Smoothness of time functions and the metric splitting of globally hyperbolic spacetimes",
+    "authors": [
+      "Antonio N. Bernal",
+      "Miguel Sánchez"
+    ],
+    "year": 2005,
+    "doi": "https://doi.org/10.1007/s00220-005-1346-1",
+    "arxiv": "gr-qc/0401112v3",
+    "url": "https://arxiv.org/pdf/gr-qc/0401112v3",
+    "pages": 9,
+    "bytes": 152400,
+    "sha256": "59bcf21fb7e46eb7585ca1640cfc89d0629cfd7508630c15ebdb89086f794885",
+    "metadata_source": "publisher or versioned arXiv record, and original PDF",
+    "crossref": true
+  }
+]

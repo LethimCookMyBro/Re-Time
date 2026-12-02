@@ -1,0 +1,62 @@
+{
+  "upstream": {
+    "dust_direction": "right to left, outgoing at the recoiling left cut",
+    "left_output_support_T": [
+      0,
+      6.0
+    ],
+    "required_right_input_support_T": [
+      -3.1290475166186953,
+      2.8709524833813047
+    ],
+    "exclusive_left_start_at_T_zero_possible": false,
+    "transit_lead_T": 3.1290475166186953,
+    "normalized_dipole_H_bound": 7.685038752370263e-07,
+    "signed_dipole_counterpropagating_shift_bound_T": 2.414327731238322e-06,
+    "signed_dipole_relative_shift_bound": 7.715855123374053e-07,
+    "scope": "Pressure and velocity for transmitted single-stream source-free dust at leading cuts. The signed l=1 part alone is not NEC matter; exact fixed-sphere Kundt cannot support positive angular average."
+  },
+  "positive_monopole": {
+    "pulse_support_v": [
+      0.9,
+      1.4
+    ],
+    "mirror_affine_position": 1.0,
+    "lab_y": 0.0,
+    "launch_v": 0.0,
+    "unperturbed_round_trip": 1.5707963267948966,
+    "first_order_proper_time_derivative": -0.060631769996769364,
+    "refinements": [
+      {
+        "epsilon": 0.0,
+        "round_trip_lab_proper_time": 1.570796326794905,
+        "difference_quotient": null,
+        "certified_max_abs_lapse_error": 0.0
+      },
+      {
+        "epsilon": 0.001,
+        "round_trip_lab_proper_time": 1.5707356985035643,
+        "difference_quotient": -0.06062829133224312,
+        "certified_max_abs_lapse_error": 0.009491266729115395
+      },
+      {
+        "epsilon": 0.00025,
+        "round_trip_lab_proper_time": 1.5707811690697777,
+        "difference_quotient": -0.0606309004753669,
+        "certified_max_abs_lapse_error": 0.0023663970276824498
+      },
+      {
+        "epsilon": 6.25e-05,
+        "round_trip_lab_proper_time": 1.570792537322864,
+        "difference_quotient": -0.06063155252178376,
+        "certified_max_abs_lapse_error": 0.0005911992369933442
+      }
+    ],
+    "difference_quotient_absolute_errors": [
+      3.4786645262407934e-06,
+      8.695214024634357e-07,
+      2.1747498560320544e-07
+    ],
+    "scope": "Exact conserved NEC dust on local classical Einstein-Maxwell segment with specified inflow; numerical rays and independent linear quadrature. Not a two-ended join."
+  }
+}
