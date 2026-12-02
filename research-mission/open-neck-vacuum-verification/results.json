@@ -1,0 +1,798 @@
+{
+  "br_swave_comparison": [
+    {
+      "reference_half_strip": 5.0,
+      "core_lapse": 0.3141592653589793,
+      "contribution_bounds": [
+        0.0005553525824697048,
+        0.000755964211056466
+      ],
+      "contribution_estimate": 0.0006596213435684962,
+      "critical_half_strip": [
+        5.8245684037566265,
+        6.240895177429554
+      ]
+    },
+    {
+      "reference_half_strip": 8.0,
+      "core_lapse": 0.19634954084936207,
+      "contribution_bounds": [
+        -0.0018712358572535344,
+        -0.001357670088071426
+      ],
+      "contribution_estimate": -0.0016043078288406284,
+      "critical_half_strip": [
+        5.8245684037566265,
+        6.240895177429554
+      ]
+    }
+  ],
+  "units": "a=1; Tkk in hbar/a^4 for one real massless scalar; k=(1,1,0,0)",
+  "scan": [
+    {
+      "L": 0.5,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 39,
+      "Z": 39.0,
+      "null_lower": -0.00266948086087148,
+      "null_estimate": -0.001117306759008235,
+      "null_upper": 0.0002224336496005956,
+      "tail_abs": 6.980905814070911e-10,
+      "minimal_s_wave_estimate": -0.0008824752156210268,
+      "minimal_s_wave_bounds": [
+        -0.0014034023296184829,
+        -0.0005676468407320273
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.020833333333333332,
+      "scattering_length_bounds": [
+        2.1087304773552358,
+        2.1125007080112472
+      ],
+      "far_gamma": -0.3830514162263854,
+      "length_corrected_leading": -0.000764210351422081,
+      "minimal_required_F3": -0.030482263175390142,
+      "minimal_required_lapse_squared3": 0.010160754391796714
+    },
+    {
+      "L": 1.0,
+      "flare_width": 0.25,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 21,
+      "Z": 21.0,
+      "null_lower": -0.002200991877442534,
+      "null_estimate": -0.0017168323806282405,
+      "null_upper": -0.0013339292410197393,
+      "tail_abs": 6.537526340968814e-12,
+      "minimal_s_wave_estimate": -0.001176013573800093,
+      "minimal_s_wave_bounds": [
+        -0.0015674932678197097,
+        -0.0008823296806660331
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.005208333333333333,
+      "scattering_length_bounds": [
+        1.2938103613123302,
+        1.2956800027599902
+      ],
+      "far_gamma": -0.43577823273287614,
+      "length_corrected_leading": -0.0009890763964780665,
+      "minimal_required_F3": -0.03467812991564381,
+      "minimal_required_lapse_squared3": 0.011559376638547938
+    },
+    {
+      "L": 1.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 21,
+      "Z": 21.0,
+      "null_lower": -0.000938830244936566,
+      "null_estimate": -0.0006408106168005334,
+      "null_upper": -0.00041954524671708004,
+      "tail_abs": 6.537526340968814e-12,
+      "minimal_s_wave_estimate": -0.0005952528381481106,
+      "minimal_s_wave_bounds": [
+        -0.000841810027376103,
+        -0.000424373346276498
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.005208333333333333,
+      "scattering_length_bounds": [
+        2.1087304773552358,
+        2.1125007080112472
+      ],
+      "far_gamma": -0.3214797747276102,
+      "length_corrected_leading": -0.0005382773206193489,
+      "minimal_required_F3": -0.025582547625984067,
+      "minimal_required_lapse_squared3": 0.008527515875328023
+    },
+    {
+      "L": 1.0,
+      "flare_width": 4.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 21,
+      "Z": 21.0,
+      "null_lower": -0.0002983846198946657,
+      "null_estimate": -0.00014804547438719296,
+      "null_upper": -4.3934044096365566e-05,
+      "tail_abs": 6.537526340968814e-12,
+      "minimal_s_wave_estimate": -0.00014802307378334895,
+      "minimal_s_wave_bounds": [
+        -0.00025138384008144006,
+        -9.088983541077316e-05
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.005208333333333333,
+      "scattering_length_bounds": [
+        5.034926621398591,
+        5.044369692421411
+      ],
+      "far_gamma": -0.1655725588676707,
+      "length_corrected_leading": -0.00014278266796868895,
+      "minimal_required_F3": -0.013175845592081811,
+      "minimal_required_lapse_squared3": 0.004391948530693936
+    },
+    {
+      "L": 2.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 12,
+      "Z": 12.0,
+      "null_lower": -0.0004359280610707695,
+      "null_estimate": -0.00032882676672803235,
+      "null_upper": -0.0002474518360480822,
+      "tail_abs": 1.180351919306127e-14,
+      "minimal_s_wave_estimate": -0.00032670900651711747,
+      "minimal_s_wave_bounds": [
+        -0.00043275761251336097,
+        -0.00024634399915825553
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.0013020833333333333,
+      "scattering_length_bounds": [
+        2.1087304773552358,
+        2.1125007080112472
+      ],
+      "far_gamma": -0.24327256525274868,
+      "length_corrected_leading": -0.000308237192732567,
+      "minimal_required_F3": -0.019359015639310306,
+      "minimal_required_lapse_squared3": 0.0064530052131034354
+    },
+    {
+      "L": 4.0,
+      "flare_width": 0.25,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": -0.0002400291420128025,
+      "null_estimate": -0.00019240510041818599,
+      "null_upper": -0.00015045859564483498,
+      "tail_abs": 3.147457700306865e-20,
+      "minimal_s_wave_estimate": -0.0001923529511406526,
+      "minimal_s_wave_bounds": [
+        -0.00023997131915568963,
+        -0.0001504119844925948
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.0003255208333333333,
+      "scattering_length_bounds": [
+        1.2938103613123302,
+        1.2956800027599902
+      ],
+      "far_gamma": -0.1888665017143351,
+      "length_corrected_leading": -0.00018578414307193202,
+      "minimal_required_F3": -0.01502951866615518,
+      "minimal_required_lapse_squared3": 0.005009839555385059
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": -0.000183808070592958,
+      "null_estimate": -0.00014337177196926693,
+      "null_upper": -0.00011020931460225118,
+      "tail_abs": 3.147457700306865e-20,
+      "minimal_s_wave_estimate": -0.00014336608687305361,
+      "minimal_s_wave_bounds": [
+        -0.0001838006792406268,
+        -0.00011020525209836702
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.0003255208333333333,
+      "scattering_length_bounds": [
+        2.1087304773552358,
+        2.1125007080112472
+      ],
+      "far_gamma": -0.16364963313964387,
+      "length_corrected_leading": -0.00013948542930593763,
+      "minimal_required_F3": -0.013022824024674785,
+      "minimal_required_lapse_squared3": 0.004340941341558262
+    },
+    {
+      "L": 4.0,
+      "flare_width": 4.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": -8.989025939973426e-05,
+      "null_estimate": -6.475851441003974e-05,
+      "null_upper": -4.677297019972723e-05,
+      "tail_abs": 3.147457700306865e-20,
+      "minimal_s_wave_estimate": -6.475851091139993e-05,
+      "minimal_s_wave_bounds": [
+        -8.988918163569056e-05,
+        -4.677404088883861e-05
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.0003255208333333333,
+      "scattering_length_bounds": [
+        5.034926621398591,
+        5.044369692421411
+      ],
+      "far_gamma": -0.11062377458082698,
+      "length_corrected_leading": -6.373760157557094e-05,
+      "minimal_required_F3": -0.008803160274011087,
+      "minimal_required_lapse_squared3": 0.002934386758003696
+    },
+    {
+      "L": 8.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 6,
+      "Z": 5.25,
+      "null_lower": -6.529875188702214e-05,
+      "null_estimate": -5.1523877728353135e-05,
+      "null_upper": -3.913227192980905e-05,
+      "tail_abs": 1.3828205853321724e-30,
+      "minimal_s_wave_estimate": -5.1523877676912404e-05,
+      "minimal_s_wave_bounds": [
+        -6.52987518245497e-05,
+        -3.913227188888442e-05
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -8.138020833333333e-05,
+      "scattering_length_bounds": [
+        2.1087304773552358,
+        2.1125007080112472
+      ],
+      "far_gamma": -0.09890594601615266,
+      "length_corrected_leading": -5.094992790286512e-05,
+      "minimal_required_F3": -0.007870685104825425,
+      "minimal_required_lapse_squared3": 0.002623561701608475
+    },
+    {
+      "L": 16.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 5,
+      "Z": 4.125,
+      "null_lower": -2.0413099534402106e-05,
+      "null_estimate": -1.5959331774997104e-05,
+      "null_upper": -1.1600176330401094e-05,
+      "tail_abs": 1.109282127688299e-50,
+      "minimal_s_wave_estimate": -1.5959331774997104e-05,
+      "minimal_s_wave_bounds": [
+        -2.0413099534402106e-05,
+        -1.1600176330401094e-05
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -2.0345052083333332e-05,
+      "scattering_length_bounds": [
+        2.1087304773552358,
+        2.1125007080112472
+      ],
+      "far_gamma": -0.05521623463776702,
+      "length_corrected_leading": -1.587933628944241e-05,
+      "minimal_required_F3": -0.004393968340761276,
+      "minimal_required_lapse_squared3": 0.0014646561135870917
+    },
+    {
+      "L": 32.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 4,
+      "Z": 3.5625,
+      "null_lower": -5.932161694438116e-06,
+      "null_estimate": -4.494013303868525e-06,
+      "null_upper": -3.0124999761753446e-06,
+      "tail_abs": 1.2258410509737169e-80,
+      "minimal_s_wave_estimate": -4.494013303868525e-06,
+      "minimal_s_wave_bounds": [
+        -5.932161694438116e-06,
+        -3.0124999761753446e-06
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -5.086263020833333e-06,
+      "scattering_length_bounds": [
+        2.1087304773552358,
+        2.1125007080112472
+      ],
+      "far_gamma": -0.029316386779442965,
+      "length_corrected_leading": -4.476304863551553e-06,
+      "minimal_required_F3": -0.0023329239347711192,
+      "minimal_required_lapse_squared3": 0.000777641311590373
+    },
+    {
+      "L": 0.5,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 39,
+      "Z": 39.0,
+      "null_lower": -0.0007173851589926449,
+      "null_estimate": 5.579447479575097e-05,
+      "null_upper": 0.000837441621322036,
+      "tail_abs": 1.6157011201523701e-09,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0591120356846605,
+        0.07460889070817874
+      ],
+      "long_limit_estimate": 0.00017424781903655813
+    },
+    {
+      "L": 1.0,
+      "flare_width": 0.25,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 21,
+      "Z": 21.0,
+      "null_lower": 4.2777222018472645e-05,
+      "null_estimate": 0.00010447671720353635,
+      "null_upper": 0.00017512098733626493,
+      "tail_abs": 1.217598312127929e-11,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.1630814330592024,
+        0.20008935263673966
+      ],
+      "long_limit_estimate": 0.0001878554702777793
+    },
+    {
+      "L": 1.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 21,
+      "Z": 21.0,
+      "null_lower": -3.0609014750685676e-05,
+      "null_estimate": 2.054648061248622e-05,
+      "null_upper": 7.3767282870385e-05,
+      "tail_abs": 1.217598312127929e-11,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0591120356846605,
+        0.07460889070817874
+      ],
+      "long_limit_estimate": 6.91691306209265e-05
+    },
+    {
+      "L": 1.0,
+      "flare_width": 4.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 21,
+      "Z": 21.0,
+      "null_lower": -4.804193623445041e-05,
+      "null_estimate": 4.1931201601659514e-07,
+      "null_upper": 4.890676078738328e-05,
+      "tail_abs": 1.217598312127929e-11,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0017228296198496765,
+        0.0025464320924512597
+      ],
+      "long_limit_estimate": 2.208338881571472e-06
+    },
+    {
+      "L": 2.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 12,
+      "Z": 12.0,
+      "null_lower": 1.3645985350102403e-06,
+      "null_estimate": 4.4846826634447e-06,
+      "null_upper": 7.864343891596128e-06,
+      "tail_abs": 1.805610948320035e-14,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0591120356846605,
+        0.07460889070817874
+      ],
+      "long_limit_estimate": 1.5414067171093674e-05
+    },
+    {
+      "L": 4.0,
+      "flare_width": 0.25,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": 8.092670066429048e-07,
+      "null_estimate": 1.0287514856547688e-06,
+      "null_upper": 1.2685625095176543e-06,
+      "tail_abs": 8.166115385018877e-20,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.1630814330592024,
+        0.20008935263673966
+      ],
+      "long_limit_estimate": 2.9400426744224473e-06
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": 2.501275410768178e-07,
+      "null_estimate": 3.643969950203761e-07,
+      "null_upper": 4.883814305617335e-07,
+      "tail_abs": 8.166115385018877e-20,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0591120356846605,
+        0.07460889070817874
+      ],
+      "long_limit_estimate": 1.0825353953095878e-06
+    },
+    {
+      "L": 4.0,
+      "flare_width": 4.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": -4.176950174150203e-08,
+      "null_estimate": 1.1619922415500305e-08,
+      "null_upper": 6.539010767679399e-08,
+      "tail_abs": 8.166115385018877e-20,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0017228296198496765,
+        0.0025464320924512597
+      ],
+      "long_limit_estimate": 3.456173270762855e-08
+    },
+    {
+      "L": 8.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 6,
+      "Z": 5.25,
+      "null_lower": 2.5165202460430194e-09,
+      "null_estimate": 3.2312894156870652e-09,
+      "null_upper": 3.991654879421094e-09,
+      "tail_abs": 6.075319425448583e-28,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0591120356846605,
+        0.07460889070817874
+      ],
+      "long_limit_estimate": 7.551040839462849e-09
+    },
+    {
+      "L": 16.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 5,
+      "Z": 4.125,
+      "null_lower": 2.2941601590944145e-13,
+      "null_estimate": 2.816912602871879e-13,
+      "null_upper": 3.3722189712060644e-13,
+      "tail_abs": 4.489285433082823e-43,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0591120356846605,
+        0.07460889070817874
+      ],
+      "long_limit_estimate": 5.19578587280719e-13
+    },
+    {
+      "L": 32.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 4,
+      "Z": 3.5625,
+      "null_lower": 1.9011915831795843e-21,
+      "null_estimate": 2.276606566648829e-21,
+      "null_upper": 2.6772260539461413e-21,
+      "tail_abs": 6.57867630391794e-73,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0591120356846605,
+        0.07460889070817874
+      ],
+      "long_limit_estimate": 3.4790053277010085e-21
+    }
+  ],
+  "refinement": [
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 256,
+      "panels": 100,
+      "outer": 60.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": -0.00021469226213745283,
+      "null_estimate": -0.00014370318711482043,
+      "null_upper": -9.013356845627806e-05,
+      "tail_abs": 3.147457700306865e-20,
+      "minimal_s_wave_estimate": -0.0001436975107515225,
+      "minimal_s_wave_bounds": [
+        -0.0002146834960196773,
+        -9.013075413567099e-05
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.0003255208333333333
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": -0.000183808070592958,
+      "null_estimate": -0.00014337177196926693,
+      "null_upper": -0.00011020931460225118,
+      "tail_abs": 3.147457700306865e-20,
+      "minimal_s_wave_estimate": -0.00014336608687305361,
+      "minimal_s_wave_bounds": [
+        -0.0001838006792406268,
+        -0.00011020525209836702
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.0003255208333333333
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 1024,
+      "panels": 360,
+      "outer": 240.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": -0.00016376292100564395,
+      "null_estimate": -0.00014326308826588345,
+      "null_upper": -0.00012521657317113424,
+      "tail_abs": 3.147457700306865e-20,
+      "minimal_s_wave_estimate": -0.0001432573998890745,
+      "minimal_s_wave_bounds": [
+        -0.00016375635145573876,
+        -0.00012521174358287086
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.0003255208333333333
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.0,
+      "cells": 2048,
+      "panels": 720,
+      "outer": 480.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": -0.00015352837737400547,
+      "null_estimate": -0.00014323700569029028,
+      "null_upper": -0.00013372789407627747,
+      "tail_abs": 3.147457700306865e-20,
+      "minimal_s_wave_estimate": -0.0001432313161779723,
+      "minimal_s_wave_bounds": [
+        -0.00015352223041233996,
+        -0.00013372265628824396
+      ],
+      "zero_reflection": [
+        -1.0,
+        -1.0
+      ],
+      "long_limit_estimate": -0.0003255208333333333
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 256,
+      "panels": 100,
+      "outer": 60.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": 1.563785448767395e-07,
+      "null_estimate": 3.649401836560991e-07,
+      "null_upper": 5.964241781407815e-07,
+      "tail_abs": 8.166115385018877e-20,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.05206063171906332,
+        0.07928572252585493
+      ],
+      "long_limit_estimate": 1.0633120884706186e-06
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 512,
+      "panels": 180,
+      "outer": 120.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": 2.501275410768178e-07,
+      "null_estimate": 3.643969950203761e-07,
+      "null_upper": 4.883814305617335e-07,
+      "tail_abs": 8.166115385018877e-20,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.0591120356846605,
+        0.07460889070817874
+      ],
+      "long_limit_estimate": 1.0825353953095878e-06
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 1024,
+      "panels": 360,
+      "outer": 240.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": 3.033929132092434e-07,
+      "null_estimate": 3.641385946856125e-07,
+      "null_upper": 4.2789836857613913e-07,
+      "tail_abs": 8.166115385018877e-20,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.06316039948686145,
+        0.07183965423794877
+      ],
+      "long_limit_estimate": 1.0928905480094622e-06
+    },
+    {
+      "L": 4.0,
+      "flare_width": 1.0,
+      "xi": 0.16666666666666666,
+      "cells": 2048,
+      "panels": 720,
+      "outer": 480.0,
+      "J": 8,
+      "Z": 7.5,
+      "null_lower": 3.3154732288054597e-07,
+      "null_estimate": 3.640561997868986e-07,
+      "null_upper": 3.973559684705823e-07,
+      "tail_abs": 8.166115385018877e-20,
+      "minimal_s_wave_estimate": null,
+      "minimal_s_wave_bounds": null,
+      "zero_reflection": [
+        0.06543628113778495,
+        0.07023855171171958
+      ],
+      "long_limit_estimate": 1.0983532104827364e-06
+    }
+  ]
+}

@@ -166,6 +166,26 @@ python -B chronos/chronos_next_drive/compensated_shell_loop.py --output compensa
 
 This is a classical calculation with exotic supports, not experimental backward signaling.
 
+## Vacuum-source checkpoint
+
+Three source tests follow the [compensated shell loop](chronos/chronos_next_drive/COMPENSATED_SHELL_LOOP.md):
+[finite-width compensation](chronos/chronos_next_drive/COMPENSATED_SMOOTH_SOURCE.md),
+[optical Ellis tails](chronos/chronos_next_drive/OPTICAL_ELLIS_SOURCE.md), and the
+[open-neck vacuum](chronos/chronos_next_drive/OPEN_NECK_VACUUM.md).
+At L=4a and d=a the computed center null stress is negative for a minimally coupled scalar
+and positive for a conformally coupled scalar on the fixed ultrastatic neck.
+This is not a self-consistent spacetime or evidence of a signal returning before emission.
+
+With Python and NumPy, from the repository root:
+
+    python -B -m unittest discover -s chronos/chronos_next_drive -p test_open_neck_vacuum.py
+    python -B chronos/chronos_next_drive/open_neck_vacuum.py --output replay.json
+
+[Reference output](research-mission/open-neck-vacuum-verification/results.json) ·
+[Flat and RN controls](research-mission/open-neck-vacuum-verification/rn-results.json) ·
+[Sources](research-mission/open-neck-vacuum-verification/PRIMARY_SOURCES.md) ·
+[Next experiment and physical gates](research-mission/NEXT_EXPERIMENT.md).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

@@ -1,0 +1,57 @@
+[
+  {
+    "arxiv": "1008.1433v2",
+    "doi": "10.1103/PhysRevD.82.124070",
+    "title": "Semiclassical gravity in the far field limit of stars, black holes, and wormholes",
+    "authors": [
+      "Eric D. Carlson",
+      "Paul R. Anderson",
+      "Alessandro Fabbri",
+      "Serena Fagnocchi",
+      "William H. Hirsch",
+      "Sarah A. Klyap"
+    ],
+    "year": 2010,
+    "journal": "Physical Review D",
+    "file": "arxiv-1008.1433v2.pdf",
+    "url": "https://arxiv.org/pdf/1008.1433v2",
+    "sha256": "6a83455c96071de26a936c8edb704735a47052fa13ab623485ff0b03e36c6ad6",
+    "bytes": 433677,
+    "pages": 43,
+    "role": "4D static-vacuum RSET and semiclassical exterior tail, §§ VI and VIII"
+  },
+  {
+    "arxiv": "1209.6088v2",
+    "doi": "10.1103/PhysRevD.87.024046",
+    "title": "Self-force on an arbitrarily coupled static scalar particle in a wormhole space-time",
+    "authors": [
+      "Peter Taylor"
+    ],
+    "year": 2013,
+    "journal": "Physical Review D",
+    "file": "arxiv-1209.6088v2.pdf",
+    "url": "https://arxiv.org/pdf/1209.6088v2",
+    "sha256": "5a35fb266d03e9e519e76409230c2564f7833a34d8b4540b7aadc3fe66a997ca",
+    "bytes": 440280,
+    "pages": 6,
+    "role": "Exact static zero-frequency Green function; not the full 4D RSET"
+  },
+  {
+    "arxiv": "2611.00541v1",
+    "doi": "10.48550/arXiv.2611.00541",
+    "title": "Exact scalarization thresholds and onset laws for a nonminimally coupled scalar field on the Ellis wormhole",
+    "authors": [
+      "Abdullah Guvendi",
+      "Omar Mustafa",
+      "Claudio Furtado"
+    ],
+    "year": 2026,
+    "journal": "arXiv preprint",
+    "file": "arxiv-2611.00541v1.pdf",
+    "url": "https://arxiv.org/pdf/2611.00541v1",
+    "sha256": "8b260ff3090af35329b23793d76e198a18ebf149d0613afbfb2dfe3464b58577",
+    "bytes": 698011,
+    "pages": 9,
+    "role": "Preprint: full-line spectral thresholds for the undeformed Ellis optical operator"
+  }
+]

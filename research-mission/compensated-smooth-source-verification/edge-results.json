@@ -1,0 +1,27 @@
+[
+  {
+    "edge_distance_fraction": 0.05,
+    "scaled_box_over_R": 0.5376882127724473,
+    "abs_anomaly_over_R": 4.443939030659615e-06
+  },
+  {
+    "edge_distance_fraction": 0.025,
+    "scaled_box_over_R": 0.7590670915385224,
+    "abs_anomaly_over_R": 1.626597146451394e-13
+  },
+  {
+    "edge_distance_fraction": 0.0125,
+    "scaled_box_over_R": 0.8772260200507449,
+    "abs_anomaly_over_R": 1.155421949837436e-29
+  },
+  {
+    "edge_distance_fraction": 0.00625,
+    "scaled_box_over_R": 0.938051622351794,
+    "abs_anomaly_over_R": 3.4049873418336084e-63
+  },
+  {
+    "edge_distance_fraction": 0.003125,
+    "scaled_box_over_R": 0.9688873080064735,
+    "abs_anomaly_over_R": 1.7920598088489729e-131
+  }
+]

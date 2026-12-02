@@ -1,0 +1,56 @@
+[
+  {
+    "arxiv": "2509.04049v2",
+    "url": "https://arxiv.org/pdf/2509.04049v2",
+    "file": "arxiv-2509.04049v2.pdf",
+    "role": "Closest prior wormhole trace-based closure, §§ II–III",
+    "bytes": 685521,
+    "pages": 20,
+    "sha256": "1c8fdd57633a4caa10b2131ea890f0cbafd2a18cb1088955907ca2db56fc8eb7",
+    "doi": "10.1103/bnvn-h9f6",
+    "title": "Trace anomaly contributions to semiclassical wormhole geometries",
+    "authors": [
+      "Mohammad Reza Mehdizadeh",
+      "Amir Hadi Ziaie",
+      "Francisco S. N. Lobo"
+    ],
+    "year": 2026,
+    "journal": "Physical Review D"
+  },
+  {
+    "arxiv": "0708.2450v2",
+    "url": "https://arxiv.org/pdf/0708.2450v2",
+    "file": "arxiv-0708.2450v2.pdf",
+    "role": "Nonminimal state-dependent QEI",
+    "bytes": 289790,
+    "pages": 23,
+    "sha256": "43264d1d641bc0070ecb76089dda74b829a6e5453ed6930ded0da03b79f4d2f4",
+    "doi": "10.1088/1751-8113/41/2/025402",
+    "title": "Quantum energy inequalities for the non-minimally coupled scalar field",
+    "authors": [
+      "Christopher J Fewster",
+      "Lutz W Osterbrink"
+    ],
+    "year": 2008,
+    "journal": "Journal of Physics A: Mathematical and Theoretical",
+    "online_year": 2007,
+    "citation_note": "Crossref online publication 2007; Journal of Physics A volume 41 issue year 2008."
+  },
+  {
+    "arxiv": "1702.00566v2",
+    "url": "https://arxiv.org/pdf/1702.00566v2",
+    "file": "arxiv-1702.00566v2.pdf",
+    "role": "Conformal coefficients and Ricci-flat cancellation",
+    "bytes": 205696,
+    "pages": 21,
+    "sha256": "b7fa6533fb849bc856d13bbbdb8ff4beca609c487f436db0f6eadb727e058ae5",
+    "doi": "10.1016/j.physletb.2017.03.026",
+    "title": "Holographic calculation of boundary terms in conformal anomaly",
+    "authors": [
+      "Amin Faraji Astaneh",
+      "Sergey N. Solodukhin"
+    ],
+    "year": 2017,
+    "journal": "Physics Letters B"
+  }
+]

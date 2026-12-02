@@ -1,0 +1,17 @@
+Historical local checks for compensated-smooth-source; complete discovery used the external Maeda fixture.
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+
+BASELINE
+Ran 341 tests in 35.168s
+OK
+Exit: 0
+
+MODIFIED
+Ran 347 tests in 54.841s
+OK
+Exit: 0
+
+ROLLBACK
+Ran 341 tests in 54.973s
+OK
+Exit: 0

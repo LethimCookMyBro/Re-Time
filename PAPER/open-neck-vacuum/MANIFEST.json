@@ -1,0 +1,66 @@
+{
+  "scope": "CHRONOS-X open-neck vacuum source benchmarks",
+  "accessed_utc_date": "2026-12-02",
+  "duplicate_check": "First-page titles screened in all 263 existing PAPER PDFs before download; no matches or unreadable files for these titles.",
+  "verification": "HTTPS response type, PDF header/trailer, parsed title/author/pages and SHA-256 checked; local PDF and manifest read back.",
+  "papers": [
+    {
+      "filename": "Arrechea_et_al_2025_RN_Boulware_arXiv_2409.04528v2.pdf",
+      "title": "Renormalized stress-energy tensor for scalar fields in the Boulware state with applications to extremal black holes",
+      "authors": [
+        "Julio Arrechea",
+        "Cormac Breen",
+        "Adrian Ottewill",
+        "Lorenzo Pisani",
+        "Peter Taylor"
+      ],
+      "publication_year": 2025,
+      "journal": "Physical Review D 111, 085009",
+      "doi": "10.1103/PhysRevD.111.085009",
+      "arxiv_version": "2409.04528v2",
+      "source_url": "https://arxiv.org/pdf/2409.04528v2",
+      "source_access": "Public arXiv full-text preprint; APS version of record is CC BY 4.0.",
+      "effective_url": "https://arxiv.org/pdf/2409.04528v2",
+      "pages": 23,
+      "bytes": 862058,
+      "sha256": "d006843acf11ba90f791621b1160450a1b111cb591481e4dbe6fec99993d9bb9"
+    },
+    {
+      "filename": "Butcher_2014_Long_Throat_Casimir_arXiv_1405.1283v1.pdf",
+      "title": "Casimir energy of a long wormhole throat",
+      "authors": [
+        "Luke M. Butcher"
+      ],
+      "publication_year": 2014,
+      "journal": "Physical Review D 90, 024019",
+      "doi": "10.1103/PhysRevD.90.024019",
+      "arxiv_version": "1405.1283v1",
+      "source_url": "https://arxiv.org/pdf/1405.1283v1",
+      "source_access": "Public arXiv full-text preprint; no broader reuse license asserted.",
+      "effective_url": "https://arxiv.org/pdf/1405.1283v1",
+      "pages": 17,
+      "bytes": 389913,
+      "sha256": "76764d6e2e1c0773293bdd89cbf848774b907bba609d35fb26635e3305cff1c2"
+    },
+    {
+      "filename": "Azad_Loran_Mostafazadeh_2020_Low_Energy_Scattering_arXiv_2010.15023v3.pdf",
+      "title": "Transmission of low-energy scalar waves through a traversable wormhole",
+      "authors": [
+        "Bahareh Azad",
+        "Farhang Loran",
+        "Ali Mostafazadeh"
+      ],
+      "publication_year": 2020,
+      "journal": "European Physical Journal C 80, 1097",
+      "doi": "10.1140/epjc/s10052-020-08668-3",
+      "arxiv_version": "2010.15023v3",
+      "source_url": "https://arxiv.org/pdf/2010.15023v3",
+      "source_access": "Public arXiv full-text preprint.",
+      "duplicate_check": "Scanned first-page titles of all 265 existing PAPER PDFs; zero matches and zero unreadable files.",
+      "effective_url": "https://arxiv.org/pdf/2010.15023v3",
+      "pages": 21,
+      "bytes": 625343,
+      "sha256": "4f4ed01f9c4cd28cbaee4dad952e8da223e883a4010a3841fffaeb0fc271d6b4"
+    }
+  ]
+}

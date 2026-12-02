@@ -1,0 +1,17 @@
+Historical local checks for open-neck-vacuum; complete discovery used the external Maeda fixture.
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+
+BASELINE
+Ran 353 tests in 43.301s
+OK
+Exit: 0
+
+MODIFIED
+Ran 360 tests in 34.599s
+OK
+Exit: 0
+
+ROLLBACK
+Ran 353 tests in 36.626s
+OK
+Exit: 0

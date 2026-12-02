@@ -1,4 +1,3 @@
-
 # CHRONOS-X · การทดสอบถัดไปที่ตัดสินแรงขับได้
 
 **คำถามเดียว:** ผลของแรงขับจากเปลือก RN ที่ระบุ stress ได้ ทำให้หน้าคลื่นขาออกและกลับมาถึงนาฬิกาภายนอกเดิมเร็วขึ้นมากกว่าความคลาดเคลื่อนหรือไม่เมื่อรวมผลของสนามที่พยุงคอ?
@@ -377,3 +376,21 @@ Use the neutral shell trajectory as a positive-energy local actuator control, th
 The [exact compensated shell](../chronos/chronos_next_drive/COMPENSATED_SHELL_LOOP.md) closes a classical same-clock A→B→A circuit using a positive-stress actuator, negative static twin skins and an exotic throat. It is not the MMP branch and does not implement a retarded independent bit. Its affine stress bound survives weakening the driver; a fixed-mass symmetric local barotropic neck with 0<=dp/dsigma<=1 also has a radial growing mode before the necessary hold. Use the known negative stress as input to a source test, not a target time offset.
 
 Form a smooth finite-width version starting from the common causal precursor, identify definite quantum field species and state, and derive allowed energy integral and radial susceptibility at the compensator and neck. Check state-dependent timelike sampling, total static constraints, and field response to the actuator separately; the delta-shell result is not a directly usable QEI source. If realistic negative support or stability fails, remove the exact-flat shields or switch to another conserved branch before increasing the clock offset. Only with a source-qualified state follow the held-stage blueshift with finite aperture/loss and a same-clock, unconditional bit protocol.
+
+## Drop the exact vacuum weld before spending effort on a clock drive
+
+The [smooth support test](../chronos/chronos_next_drive/COMPENSATED_SMOOTH_SOURCE.md) retains the negative stress and thin-shell limits, but free conformal scalars fail in the exact Schwarzschild collars for all Hadamard states. A mixture that cancels the Ricci-flat anomaly still fails the fixed cap near its flat edge for every constant four-derivative trace coefficient. Tuning the two widths does match the integrated scalar test and is a negative control: it does not match the local equation or keep curvature weak in the required species units.
+
+Next remove exact-flat shielding and exact Ricci-flat collar jets from a fixed candidate in the common causal precursor. Begin with an explicit static field spectral problem with correct asymptotic conditions (including negative/zero-mode checks); then compute one conserved renormalized stress including tails and response rather than fitting an arbitrary tensor. Keep the same outside-clock operational test and ordinary forward-aging control. Do not optimize phase or apply a minimally coupled absolute QEI to this nonminimal source.
+
+## Match both independent vacuum tails before a full two-end state solve
+
+The [optical Ellis source test](../chronos/chronos_next_drive/OPTICAL_ELLIS_SOURCE.md) removes the exact weld and has no growing or bounded zero modes for the conformal free scalar. It still fails to be self-sourcing: the static vacuum falls faster than the independent pressures demanded by the fixed optical shape. A first-order trace correction changes the scaled lapse tail by -chi/1440; even dropping the 1/R coefficient by hand leaves an R^-4 tensor mismatch. The one-parameter optical-mass family also has unequal leading masses throughout its positive trace-flat branch.
+
+Next reproduce the Boulware RSET prescription of [Arrechea et al. (2025)](https://doi.org/10.1103/PhysRevD.111.085009) on Minkowski and one RN control, then replace its radial conditions by two decaying Euclidean ends. Vary lapse and optical radius independently, enforcing F_opt=1-4M/s-3M^2/s^2-(6M^3+n*l_P^2*M/(5*pi))/s^3 at either source-free end at the displayed order. Require both independent static constraints and the actual fixed-state pressure at the throat. Common-exterior embedding, radial stability, causal driving and unconditional same-clock earlier receipt are separate later gates.
+
+## Check the total vacuum stress on the D=8a curved core
+
+The [open-neck calculation](../chronos/chronos_next_drive/OPEN_NECK_VACUUM.md) resolves the center radial null stress of the two-ended ultrastatic scalar ground state. It is negative for minimal coupling but positive for conformal coupling at L=4a, d=a. Neither is a self-consistent cylindrical core. On a flux-supported Bertotti-Robinson (BR) reference core the minimally coupled **s-wave difference** remains negative at D=8a; this is not the total stress.
+
+Fix one positive lapse extension to the two asymptotically flat ends; specify the transition before computing angular modes. Compare all partial waves on the actual geometry with the same fast-falloff Dirichlet global BR ground state. Check the center reference impedances, frequency and angular tails, numerical convergence and signs. Only if the full sign survives, evaluate the renormalized transition-region flare integral, other stress components and both exterior constraints. Keep proper and optical lengths separate; do not infer a clock shift, CTC or earlier receipt.

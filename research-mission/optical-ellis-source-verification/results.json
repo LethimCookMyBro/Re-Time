@@ -1,0 +1,170 @@
+{
+  "exact_Ellis": {
+    "theta_inf": 1.5707963267948966,
+    "optical_mass_over_a": 0.0,
+    "lapse_tail_over_a": 0.737952654878809,
+    "ADM_over_a": 0.737952654878809,
+    "Komar_over_a": -0.737952654878809,
+    "mass_gap_over_a": 1.475905309757618,
+    "left_zero_solution_slope": 1.681162749828647
+  },
+  "mass_deformed_optics": [
+    {
+      "theta_inf": 0.2,
+      "optical_mass_over_a": 4.933154875586893,
+      "lapse_tail_over_a": 0.06696455178452251,
+      "ADM_over_a": 5.000119427371415,
+      "Komar_over_a": -0.06696455178452251,
+      "mass_gap_over_a": 5.067083979155938,
+      "left_zero_solution_slope": 0.3964539138948637
+    },
+    {
+      "theta_inf": 1.0,
+      "optical_mass_over_a": 0.6420926159343306,
+      "lapse_tail_over_a": 0.376078971726262,
+      "ADM_over_a": 1.0181715876605926,
+      "Komar_over_a": -0.376078971726262,
+      "mass_gap_over_a": 1.3942505593868546,
+      "left_zero_solution_slope": 1.5842617716242458
+    },
+    {
+      "theta_inf": 1.5707963267948966,
+      "optical_mass_over_a": 0.0,
+      "lapse_tail_over_a": 0.737952654878809,
+      "ADM_over_a": 0.737952654878809,
+      "Komar_over_a": -0.737952654878809,
+      "mass_gap_over_a": 1.475905309757618,
+      "left_zero_solution_slope": 1.681162749828647
+    },
+    {
+      "theta_inf": 2.0,
+      "optical_mass_over_a": -0.45765755436028577,
+      "lapse_tail_over_a": 1.3065242597997078,
+      "ADM_over_a": 0.848866705439422,
+      "Komar_over_a": -1.3065242597997078,
+      "mass_gap_over_a": 2.1553909652391297,
+      "left_zero_solution_slope": 1.2806933317945757
+    },
+    {
+      "theta_inf": 2.4,
+      "optical_mass_over_a": -1.0916860263790569,
+      "lapse_tail_over_a": 3.082473321635016,
+      "ADM_over_a": 1.9907872952559593,
+      "Komar_over_a": -3.082473321635016,
+      "mass_gap_over_a": 5.073260616890975,
+      "left_zero_solution_slope": 0.6268390690480764
+    },
+    {
+      "theta_inf": 2.7,
+      "optical_mass_over_a": -2.1153830206569895,
+      "lapse_tail_over_a": 48.3091045336664,
+      "ADM_over_a": 46.19372151300941,
+      "Komar_over_a": -48.3091045336664,
+      "mass_gap_over_a": 94.5028260466758,
+      "left_zero_solution_slope": 0.041394151252048414
+    }
+  ],
+  "scalar_flat_curvature_tail": [
+    {
+      "x_over_a": 10.0,
+      "areal_over_a": 10.772009222882904,
+      "r3_rho": 0.010396580109903193,
+      "r3_radial": -2.7689510072025874,
+      "r3_tangential": 1.389673793656245
+    },
+    {
+      "x_over_a": 30.0,
+      "areal_over_a": 30.749151386629258,
+      "r3_rho": 0.00579875450446454,
+      "r3_radial": -2.887829325575727,
+      "r3_tangential": 1.4468140400400984
+    },
+    {
+      "x_over_a": 100.0,
+      "areal_over_a": 100.74129409463488,
+      "r3_rho": 0.001999059924250864,
+      "r3_radial": -2.9322845210535986,
+      "r3_tangential": 1.4671417904889306
+    },
+    {
+      "x_over_a": 1000.0,
+      "areal_over_a": 1000.7382860701688,
+      "r3_rho": 0.00021010159535932412,
+      "r3_radial": -2.949845014709295,
+      "r3_tangential": 1.4750275581522423
+    },
+    {
+      "x_over_a": 10000.0,
+      "areal_over_a": 10000.737985979571,
+      "r3_rho": 2.1112681424240077e-05,
+      "r3_radial": -2.9516139284611533,
+      "r3_tangential": 1.4758175205710198
+    }
+  ],
+  "fast_tail_control": [
+    {
+      "x_over_a": 10.0,
+      "r4_trace": 0.04598724358456824,
+      "r4_rho": -0.34647848890498467,
+      "r4_radial": 0.3223341003941064,
+      "r4_tangential": -0.31141267285726143
+    },
+    {
+      "x_over_a": 30.0,
+      "r4_trace": 0.005176693523149374,
+      "r4_rho": -0.33481246354769195,
+      "r4_radial": 0.33210015853653846,
+      "r4_tangential": -0.33086796428054055
+    },
+    {
+      "x_over_a": 100.0,
+      "r4_trace": 0.00046659779063841646,
+      "r4_rho": -0.33346664759682326,
+      "r4_radial": 0.33322223351905844,
+      "r4_tangential": -0.3331111416626216
+    },
+    {
+      "x_over_a": 1000.0,
+      "r4_trace": 4.666476332430295e-06,
+      "r4_rho": -0.3333346665730365,
+      "r4_radial": 0.3333322221316287,
+      "r4_tangential": -0.33333111111416636
+    },
+    {
+      "x_over_a": 10000.0,
+      "r4_trace": 4.036104557638164e-08,
+      "r4_rho": -0.3333333435138562,
+      "r4_radial": 0.33333331906941205,
+      "r4_tangential": -0.3333333111111113
+    }
+  ],
+  "trace_order_reduction": [
+    {
+      "nodes": 32,
+      "lapse_center_derivative_per_chi": -0.0007429416273333073,
+      "lapse_tail_derivative_per_chi": -0.0006944444444444445,
+      "formal_linear_zero_chi": 1062.6518230254849
+    },
+    {
+      "nodes": 64,
+      "lapse_center_derivative_per_chi": -0.0007429416273333067,
+      "lapse_tail_derivative_per_chi": -0.0006944444444444444,
+      "formal_linear_zero_chi": 1062.651823025485
+    },
+    {
+      "nodes": 128,
+      "lapse_center_derivative_per_chi": -0.0007429416273333091,
+      "lapse_tail_derivative_per_chi": -0.000694444444444445,
+      "formal_linear_zero_chi": 1062.6518230254842
+    }
+  ],
+  "optical_end_control": {
+    "M": 1.0,
+    "species_length2": 0.25,
+    "coefficients": [
+      -4.0,
+      -3.0,
+      -6.01591549430919
+    ]
+  }
+}
