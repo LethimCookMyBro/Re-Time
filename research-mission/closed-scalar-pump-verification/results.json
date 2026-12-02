@@ -1,0 +1,270 @@
+{
+  "scope": "continuous 3+1 flat QFT and classical radial pump at leading orders, no earlier bit",
+  "fourier_log_symbol_error": 1.2178105614473824e-10,
+  "compact_behind_wave_checks": [
+    {
+      "event": [
+        -2.0,
+        0.5
+      ],
+      "wick": -0.0
+    },
+    {
+      "event": [
+        0.25,
+        0.4
+      ],
+      "wick": 0.009820317458509897
+    },
+    {
+      "event": [
+        2.0,
+        0.0
+      ],
+      "wick": -3.515284717562412e-19
+    },
+    {
+      "event": [
+        2.0,
+        0.5
+      ],
+      "wick": -4.394105896953015e-20
+    },
+    {
+      "event": [
+        2.0,
+        0.7
+      ],
+      "wick": 1.757642358781206e-19
+    },
+    {
+      "event": [
+        3.0,
+        0.9
+      ],
+      "wick": -3.855827924576271e-18
+    }
+  ],
+  "mu_shift_residual": -2.6020852139652106e-18,
+  "local_null_stress_nodes": [
+    {
+      "t": -1.0,
+      "r": 0.0,
+      "pump_Tkk_at_free_node": 0.0,
+      "samples": [
+        {
+          "step": 0.016,
+          "Tkk_mu1_over_lambda": -0.007754868521142732,
+          "Tkk_mu2_over_lambda": 0.0037279531927526034
+        },
+        {
+          "step": 0.008,
+          "Tkk_mu1_over_lambda": -0.0077548777432684375,
+          "Tkk_mu2_over_lambda": 0.0037279462953397854
+        },
+        {
+          "step": 0.004,
+          "Tkk_mu1_over_lambda": -0.007754878316038517,
+          "Tkk_mu2_over_lambda": 0.003727945861616753
+        }
+      ]
+    },
+    {
+      "t": 1.0,
+      "r": 0.0,
+      "pump_Tkk_at_free_node": 0.0,
+      "samples": [
+        {
+          "step": 0.016,
+          "Tkk_mu1_over_lambda": -0.00948164666253441,
+          "Tkk_mu2_over_lambda": 0.002001175051299069
+        },
+        {
+          "step": 0.008,
+          "Tkk_mu1_over_lambda": -0.009481639128548098,
+          "Tkk_mu2_over_lambda": 0.0020011849093958638
+        },
+        {
+          "step": 0.004,
+          "Tkk_mu1_over_lambda": -0.009481638662573814,
+          "Tkk_mu2_over_lambda": 0.0020011855201817223
+        }
+      ]
+    }
+  ],
+  "temporal_control": {
+    "G": 1e-06,
+    "classical_2abs_nu_upper": 0.001047411429888453,
+    "quantum_abs_conformal_upper": 1.246411514983809e-07,
+    "g_tt_upper": -0.9989524639289601,
+    "slices": [
+      {
+        "t": 0.0,
+        "r": 1.0,
+        "mass": 76.19135100007469,
+        "admissible_slice_energy": 178.18649589861468,
+        "nu": -0.00022412445177331266
+      },
+      {
+        "t": 1.0,
+        "r": 1.0,
+        "mass": 9.832435101984597,
+        "admissible_slice_energy": 178.18649589861468,
+        "nu": -0.0001985058634656144
+      },
+      {
+        "t": 3.0,
+        "r": 1.0,
+        "mass": 2.2671137105945114,
+        "admissible_slice_energy": 178.1864958986148,
+        "nu": -0.00012263339946610486
+      }
+    ]
+  },
+  "gaussian_time_smear": [
+    {
+      "width": 0.0005,
+      "pump": 2.3544270991314268e-05,
+      "field_mu1": -0.00018963290615900616,
+      "combined": -0.0001660886351676919,
+      "quad_difference": 9.369954194048818e-12,
+      "vacuum_rms_reference": 111869214821.40672,
+      "mean_over_vacuum_rms": -1.4846679261389616e-15
+    },
+    {
+      "width": 0.001,
+      "pump": 9.417692504144881e-05,
+      "field_mu1": -0.0001896333050498054,
+      "combined": -9.54563800083566e-05,
+      "quad_difference": 9.331473555017691e-12,
+      "vacuum_rms_reference": 6991825926.33792,
+      "mean_over_vacuum_rms": -1.3652568158022405e-14
+    },
+    {
+      "width": 0.0014,
+      "pump": 0.00018458637437356843,
+      "field_mu1": -0.00018963381555603886,
+      "combined": -5.0474411824704335e-06,
+      "quad_difference": 9.33115780824001e-12,
+      "vacuum_rms_reference": 1820029655.9605167,
+      "mean_over_vacuum_rms": -2.7732741419571306e-15
+    },
+    {
+      "width": 0.00145,
+      "pump": 0.0001980064937183107,
+      "field_mu1": -0.00018963389135903726,
+      "combined": 8.372602359273443e-06,
+      "quad_difference": 9.310317518025982e-12,
+      "vacuum_rms_reference": 1581679909.7021801,
+      "mean_over_vacuum_rms": 5.293487201749909e-15
+    },
+    {
+      "width": 0.002,
+      "pump": 0.00037670515739016147,
+      "field_mu1": -0.0001896349003446187,
+      "combined": 0.00018707025704554277,
+      "quad_difference": 9.342487964887972e-12,
+      "vacuum_rms_reference": 436989120.39612,
+      "mean_over_vacuum_rms": 4.2808904916435477e-13
+    }
+  ],
+  "spectral_pair_energy_gaussian": 0.21296120150022932,
+  "spectral_pair_energy_lorentzian": 0.15421256876702125,
+  "analytical_gaussian_pair_energy": 0.21296120150022926,
+  "pair_probability_coefficients": {
+    "gaussian": 0.12150151871966065,
+    "lorentzian": 0.07710628438351061
+  },
+  "retarded_pump_loss_convergence": [
+    {
+      "u_order": 6,
+      "r_order": 24,
+      "loss": 0.21296068920950215,
+      "recoil_wave_derivative": [
+        [
+          -2.0,
+          -0.001603147823370996
+        ],
+        [
+          -1.0,
+          -0.0025761308565256918
+        ],
+        [
+          0.0,
+          0.0037861974845153417
+        ],
+        [
+          1.0,
+          0.009162393663523309
+        ],
+        [
+          2.0,
+          0.003039459197488931
+        ]
+      ]
+    },
+    {
+      "u_order": 9,
+      "r_order": 40,
+      "loss": 0.2129612009614488,
+      "recoil_wave_derivative": [
+        [
+          -2.0,
+          -0.0016028356193237825
+        ],
+        [
+          -1.0,
+          -0.002575184657502298
+        ],
+        [
+          0.0,
+          0.003790414833063743
+        ],
+        [
+          1.0,
+          0.009163326980177088
+        ],
+        [
+          2.0,
+          0.003039125557269076
+        ]
+      ]
+    },
+    {
+      "u_order": 12,
+      "r_order": 64,
+      "loss": 0.21296120149847286,
+      "recoil_wave_derivative": [
+        [
+          -2.0,
+          -0.0016028319357754245
+        ],
+        [
+          -1.0,
+          -0.0025748553699608836
+        ],
+        [
+          0.0,
+          0.0037918905984476387
+        ],
+        [
+          1.0,
+          0.009163656268093645
+        ],
+        [
+          2.0,
+          0.0030391292288314345
+        ]
+      ]
+    }
+  ],
+  "weak_coupling_example": {
+    "amplitude": 4.0,
+    "lambda": 0.02,
+    "width": 1.0,
+    "incoming_pump_energy": 178.18649589861465,
+    "produced_energy": 8.518448060009171e-05,
+    "fraction": 4.780636162717984e-07,
+    "leading_pair_probability": 4.860060748786426e-05
+  }
+}

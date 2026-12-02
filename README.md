@@ -276,6 +276,18 @@ From the repository root, replay the numerical results using Python 3.11 (use a 
 
 For the symbolic checks, use uv with only sympy==1.13.3 and run [wall](research-mission/krasnikov-qei-verification/symbolic.py) or [pp](research-mission/pp-null-momentum-verification/symbolic.py). See the [wall references](PAPER/krasnikov-qei/MANIFEST.json), [pp references](PAPER/pp-null-momentum/MANIFEST.json), and [next experiment](research-mission/NEXT_EXPERIMENT.md).
 
+## Finite-aperture source and closed scalar pump checkpoint
+
+- [Finite-aperture retarded source](chronos/chronos_next_drive/FINITE_APERTURE_SOURCE.md): the explicitly conserved source changes the sign of the on/off echo contrast in the tested range; the proper-time return still occurs after emission. [Data](research-mission/finite-aperture-source-verification/results.json) · [Verification](research-mission/finite-aperture-source-verification/VERIFICATION.txt).
+- [Closed scalar pump](chronos/chronos_next_drive/CLOSED_SCALAR_PUMP.md): the order-g conformal response does not tilt metric light cones in the stated linearized model. The Gaussian pair-production energy matches the independent retarded pump-loss calculation. Neither is a demonstration of backward transmission. [Data](research-mission/closed-scalar-pump-verification/results.json) · [Verification](research-mission/closed-scalar-pump-verification/VERIFICATION.txt).
+
+Replay the numerical results from the repository root with Python 3.11; supply separate output paths:
+
+    uv run --no-project --with numpy==2.2.6 --python 3.11 python -B research-mission/finite-aperture-source-verification/verify_source.py --output aperture-replay.json
+    uv run --no-project --with scipy==1.15.3 --with numpy==2.2.6 --python 3.11 python -B research-mission/closed-scalar-pump-verification/verify_pump.py --output pump-replay.json
+
+Use uv with sympy==1.13.3 for the [aperture symbolic audit](research-mission/finite-aperture-source-verification/symbolic.py) and the [pump symbolic audit](research-mission/closed-scalar-pump-verification/symbolic.py). See the [aperture references](PAPER/finite-aperture-source/MANIFEST.json), [pump references](PAPER/closed-scalar-pump/MANIFEST.json), and [next experiment](research-mission/NEXT_EXPERIMENT.md).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

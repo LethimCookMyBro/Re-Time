@@ -1,0 +1,20 @@
+# Council · closed scalar pump and true causal target
+
+Five independently dispatched lenses, three fresh anonymized reviews, and one primary-source specialist (all Codex subagents, not asserted cross-provider models). Objective given to each lens: independently selected later bit changes earlier immutable proper-clock station record, no future sorting. Separate A (retarded order-g/closed order-g² energy), B (full g² local stress), C (physically supplied topology/evolution beyond common-time).
+
+| Route | Novelty | Validity | Physical plausibility | Feasibility | Falsifiability | Publication |
+|---|---:|---:|---:|---:|---:|---:|
+| A · analytical/numerical baseline | 2 | 5 | 5 | 5 | 5 | 3 |
+| B · second-order physical stress | 3 | 4 | 4 | 3 | 4 | 4 |
+| C · access and control beyond weak chart | 3 | 2 | 1 | 1 | 2 | 2 |
+
+Medians of scope-dependent 1–5 ratings. Physical plausibility for A/B mainly rated the model as physics, not time-machine likelihood; Contrarian explicitly rated only the time-machine use and scored both 1 there. Numerical agreement was checked independently using the Gaussian and Lorentzian coefficients; not independent experimental data.
+
+- **เห็นตรงกัน:** finish A first. Positive work/depletion observable, conformal-only quantum metric at O(Gg); split pump and target from one renormalized action, don't claim a cone opening from one sign of hkk or Tkk.
+- **ขัดแย้ง:** B is worthwhile only for a precise physical residual, not endless weak-field sensitivity tuning. Expansionist singled out Ori as a strong-field access audit. The repository already tested [Ori access](../../chronos/chronos_next_drive/ORI_ACCESS_GATE.md) and [an LTB exterior separator](../../chronos/chronos_next_drive/ORI_LTB_SHIELD.md) in their stated classes; do not repeat those as a new mechanism or misapply KRW without its compact generation hypothesis.
+- **การทบทวน:** Reviewer 1 derived the two translated radial kernel integrals and exact cancellation behind the compact shell, then checked that dropping only the coincident W1 does not drop second-order interference. Reviewer 2 cross-checked identical-pair factors, the Gaussian vacuum variance coefficient, counterterm sensitivity, and a finite-energy-but-IR-bad spectrum showing why the work statement specifies convergent profiles. Reviewer 3 checked the global polar-areal constraint + w envelope, and distinguished finite energy incoming radiation from empty past preparation.
+- **จุดบอดสำคัญ:** A and B do not implement a local controller. Two separate incoming pulses are not two choices after a shared preparation. A closed perfect bit that promises arbitrary ordinary feedback faces b=1−r; this is conditional on that composability, not a ban of noisy/global-context channels. Any real device has to include controllers, records, misses/abort events, and a regular future-directed path to the earlier proper-clock event. The station record itself must be in a chronology-violating region for an actual backward leg, not merely an unrelated core.
+- **คำแนะนำและการกระทำแรก:** use the compact-pulse late interior for one second-Born RSET evaluation at fixed t=2L and r=0.35L, with both terms, exact absence of O(g²) local pump/counterterm stress there, and the independently verified retarded energy as asymptotic check. Evaluate Weyl/mass-flux, then test prospects only in a consistent candidate not already bounded by common time. Do not use local negative mean or nonzero Weyl alone as progress of an actual bit.
+- **หลักฐานที่จะเปลี่ยนการตัดสิน:** same incoming preparation and matched source across a globally consistent, physically accessible regular path without common time; on the same clock the earlier record law changes under a genuinely later setting, with all outcomes and controlled validity/backreaction. A coordinate singularity, retrodiction, or discarded trials do not suffice.
+
+Primary comparisons: [Fulling et al.](https://doi.org/10.3390/sym10030054), [Mirzabekian–Vilkovisky](https://doi.org/10.1006/aphy.1998.5860), [Fewster–Verch](https://arxiv.org/abs/1810.06512), [Ori](https://arxiv.org/abs/gr-qc/0701024), [KRW](https://arxiv.org/abs/gr-qc/9603012).

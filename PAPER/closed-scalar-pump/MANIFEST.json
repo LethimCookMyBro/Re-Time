@@ -1,0 +1,143 @@
+[
+  {
+    "file": "../mmp-squeezed-pump/fulling-settlemyre-milton-1802.02883v1.pdf",
+    "title": "Renormalization for a Scalar Field in an External Scalar Potential",
+    "authors": [
+      "Stephen Fulling",
+      "Thomas Settlemyre",
+      "Kimball Milton"
+    ],
+    "year": 2018,
+    "date_parts": [
+      2018,
+      2,
+      27
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.3390/sym10030054",
+    "arxiv": "1802.02883v1",
+    "url": "https://arxiv.org/pdf/1802.02883v1",
+    "pages": 19,
+    "bytes": 240078,
+    "sha256": "6f8f8ca3b5d0043401baf54cbb2b25a545ada8379e4d9c0d34b92353deee21e7",
+    "source": "Existing archive copy, PDF title and authors reopened",
+    "openalex": "https://openalex.org/W2785522505"
+  },
+  {
+    "file": "Mirzabekian_Vilkovisky_1998_Particle_creation.pdf",
+    "title": "Particle Creation in the Effective Action Method",
+    "authors": [
+      "A.G. Mirzabekian",
+      "G.A. Vilkovisky"
+    ],
+    "year": 1998,
+    "date_parts": [
+      1998,
+      12
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1006/aphy.1998.5860",
+    "arxiv": "gr-qc/9803006v1",
+    "url": "https://arxiv.org/pdf/gr-qc/9803006v1",
+    "pages": 129,
+    "bytes": 776116,
+    "sha256": "f505223999e333bc190e9010754597a7ce75d3cf07c9078166e7cdfa2c165469",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2075195159"
+  },
+  {
+    "file": "Olle_et_al_2019_Quantum_evaporation.pdf",
+    "title": "Quantum evaporation of classical breathers",
+    "authors": [
+      "Jan Ollé",
+      "Oriol Pujolàs",
+      "Tanmay Vachaspati",
+      "George Zahariade"
+    ],
+    "year": 2019,
+    "date_parts": [
+      2019,
+      8,
+      13
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.100.045011",
+    "arxiv": "1904.12962v2",
+    "url": "https://arxiv.org/pdf/1904.12962v2",
+    "pages": 8,
+    "bytes": 1127417,
+    "sha256": "3824551b63a5ed078a31321f011b44816374e9bf34bad8de5c7738c7b1fbd261",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2942752863"
+  },
+  {
+    "file": "Van_Dissel_Zahariade_2025_Semiclassical_backreaction.pdf",
+    "title": "Semiclassical backreaction: A qualitative assessment",
+    "authors": [
+      "Fabio van Dissel",
+      "George Zahariade"
+    ],
+    "year": 2025,
+    "date_parts": [
+      2025,
+      3,
+      4
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.111.065008",
+    "arxiv": "2411.19825v2",
+    "url": "https://arxiv.org/pdf/2411.19825v2",
+    "pages": 37,
+    "bytes": 2123580,
+    "sha256": "4ae1ffe873c712ecb7657eaeda9b4f175255968637234df8ffce829d1f7cfbce",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W4408150210"
+  },
+  {
+    "file": "Duarte_Baptista_et_al_2026_Particle_creation.pdf",
+    "title": "A numerical approach to particle creation in accelerating toy models",
+    "authors": [
+      "Pedro Duarte-Baptista",
+      "Alex Vañó-Viñuales",
+      "Adrián del Río"
+    ],
+    "year": 2026,
+    "date_parts": [
+      2026,
+      2,
+      18
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/1361-6382/ae4201",
+    "arxiv": "2506.18610v2",
+    "url": "https://arxiv.org/pdf/2506.18610v2",
+    "pages": 24,
+    "bytes": 1278951,
+    "sha256": "e883ab979c3a21b4dd6caf6e39d051b51ad52db90c6b565d128b1fad91ca035f",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W7127609154"
+  },
+  {
+    "file": "Fewster_Ford_2015_Stress_distributions.pdf",
+    "title": "Probability distributions for quantum stress tensors measured in a finite time interval",
+    "authors": [
+      "Christopher J. Fewster",
+      "L. H. Ford"
+    ],
+    "year": 2015,
+    "date_parts": [
+      2015,
+      11,
+      4
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.92.105008",
+    "arxiv": "1508.02359v1",
+    "url": "https://arxiv.org/pdf/1508.02359v1",
+    "pages": 28,
+    "bytes": 912833,
+    "sha256": "370a00f3141ef52e999aac7b42322ddecb1e91feaf54b58bb156c54bb5a78b42",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W1957389515"
+  }
+]

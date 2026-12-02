@@ -1,0 +1,144 @@
+[
+  {
+    "file": "../pp-null-momentum/Ratzel_Wilkens_Menzel_2016_Finite_pulse.pdf",
+    "title": "Gravitational properties of light—the gravitational field of a laser pulse",
+    "authors": [
+      "Dennis Rätzel",
+      "Martin Wilkens",
+      "Ralf Menzel"
+    ],
+    "year": 2016,
+    "date_parts": [
+      2016,
+      1,
+      29
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/1367-2630/18/2/023009",
+    "arxiv": "1511.01023v1",
+    "url": "https://arxiv.org/pdf/1511.01023v1",
+    "pages": 19,
+    "bytes": 2668450,
+    "sha256": "7368430e3b5596c218da57d099864830d21a7213fddb0e5254d13b169b28b8af",
+    "source": "Existing archive copy, PDF title and authors reopened",
+    "openalex": "https://openalex.org/W2230422634"
+  },
+  {
+    "file": "Ratzel_Wilkens_Menzel_2017_Opposed_pulses.pdf",
+    "title": "Gravitational properties of light: The emission of counter-propagating laser pulses from an atom",
+    "authors": [
+      "Dennis Rätzel",
+      "Martin Wilkens",
+      "Ralf Menzel"
+    ],
+    "year": 2017,
+    "date_parts": [
+      2017,
+      4,
+      6
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.95.084008",
+    "arxiv": "1607.01310v4",
+    "url": "https://arxiv.org/pdf/1607.01310v4",
+    "pages": 17,
+    "bytes": 1089424,
+    "sha256": "95366db87dd73baed886ac7ce41319bf81c5d61c58887d2eef3f97104b8bd50c",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2470501777"
+  },
+  {
+    "file": "Tolish_et_al_2014_Simple_memory.pdf",
+    "title": "Examination of a simple example of gravitational wave memory",
+    "authors": [
+      "Alexander Tolish",
+      "Lydia Bieri",
+      "David Garfinkle",
+      "Robert M. Wald"
+    ],
+    "year": 2014,
+    "date_parts": [
+      2014,
+      8,
+      26
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1103/PhysRevD.90.044060",
+    "arxiv": "1405.6396v1",
+    "url": "https://arxiv.org/pdf/1405.6396v1",
+    "pages": 16,
+    "bytes": 176557,
+    "sha256": "24ae077b21aff8fdc05230f2469ce2ef483230804d3f7359e30899e9605c4fd5",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2016430993"
+  },
+  {
+    "file": "Schneiter_Ratzel_Braun_2018_Diffraction.pdf",
+    "title": "The gravitational field of a laser beam beyond the short wavelength approximation",
+    "authors": [
+      "Fabienne Schneiter",
+      "Dennis Rätzel",
+      "Daniel Braun"
+    ],
+    "year": 2018,
+    "date_parts": [
+      2018,
+      9,
+      10
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1088/1361-6382/aadc81",
+    "arxiv": "1804.08706v2",
+    "url": "https://arxiv.org/pdf/1804.08706v2",
+    "pages": 31,
+    "bytes": 837255,
+    "sha256": "7430847664533efbb29209d84cc2078ca9f7ff249504df7b8ae38d1fa32b4b27",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W2798952659"
+  },
+  {
+    "file": "Visser_Bassett_Liberati_1999_Perturbative_censorship.pdf",
+    "title": "Perturbative superluminal censorship and the null energy condition",
+    "authors": [
+      "Matt Visser",
+      "Bruce Bassett",
+      "Stefano Liberati"
+    ],
+    "year": 1999,
+    "date_parts": [
+      1999
+    ],
+    "status": "published version with author preprint archived",
+    "doi": "https://doi.org/10.1063/1.1301601",
+    "arxiv": "gr-qc/9908023v1",
+    "url": "https://arxiv.org/pdf/gr-qc/9908023v1",
+    "pages": 5,
+    "bytes": 84552,
+    "sha256": "515e11a05ca92771e8da15b2d73148fdd8fd3ff912a6917ac9ffad513c688016",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W1967670412"
+  },
+  {
+    "file": "Cui_et_al_2026_Covariant_kinetic_preprint.pdf",
+    "title": "Covariant kinetic theory of photons coupled to massive particles in curved spacetime",
+    "authors": [
+      "Long Cui",
+      "Yi-fan Cai",
+      "Xin Hao",
+      "Bin Wu"
+    ],
+    "year": 2026,
+    "date_parts": [
+      2026
+    ],
+    "status": "arXiv preprint",
+    "doi": "https://doi.org/10.48550/arXiv.2609.22837",
+    "arxiv": "2609.22837v1",
+    "url": "https://arxiv.org/pdf/2609.22837v1",
+    "pages": 35,
+    "bytes": 1962777,
+    "sha256": "fd9b4ef4a5192cfec534c2f0e1317c0afd7a349a91900d2779dc79f62c0125d1",
+    "source": "Versioned arXiv download",
+    "openalex": "https://openalex.org/W7214034737"
+  }
+]
