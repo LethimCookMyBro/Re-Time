@@ -225,6 +225,28 @@ Run from the repository root using Python 3.11+, NumPy, and SciPy for the numeri
 [Source manifest](PAPER/magnetic-return/MANIFEST.json) |
 [Next gate](research-mission/NEXT_EXPERIMENT.md).
 
+## Finite RN–BR ports and charged recoil checkpoint
+
+- [Finite magnetic RN–BR ports and driven-clock controls](chronos/chronos_next_drive/RN_DIRAC_PORT.md): adding the collars made little difference to the sampled real-mode returns at fixed discretization, while fringe cutoff sensitivity remains. The sourced RN–Vaidya annulus tests flux conservation and clock normalization, not a wormhole crossing.
+- [Charged recoil collar](chronos/chronos_next_drive/RECOIL_DRIVE.md): the corrected Maxwell field is locally source-free, and the finite positive-dust strokes separate two outcomes under the stipulated near-extremal mass budget. The compact boost estimate compares auxiliary clocks, not a same-clock round trip through a driven wormhole.
+
+Replay from the repository root. Numerical inputs are pinned in the commands; the full suite additionally uses the Maeda fixture described below.
+
+    python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_rn_dirac_port.py'
+    python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_recoil_drive.py'
+    uv run --no-project --with scipy==1.15.3 --with numpy==2.2.6 --python 3.11 python -B research-mission/rn-port-verification/verify_model.py vaidya --output vaidya-replay.json
+    uv run --no-project --with scipy==1.15.3 --with numpy==2.2.6 --python 3.11 python -B research-mission/rn-port-verification/verify_model.py exterior --output exterior-replay.json
+    uv run --no-project --with sympy==1.13.3 --python 3.11 python -B research-mission/recoil-drive-verification/derive_bv.py
+    uv run --no-project --with scipy==1.15.3 --with numpy==2.2.6 --python 3.11 python -B research-mission/recoil-drive-verification/verify_drive.py --output recoil-replay.json
+
+[Port data](research-mission/rn-port-verification/exterior-results.json) ·
+[Recoil data](research-mission/recoil-drive-verification/drive-results.json) ·
+[Port references](PAPER/rn-port/MANIFEST.json) ·
+[Recoil references](PAPER/recoil-drive/MANIFEST.json) ·
+[Next experiment](research-mission/NEXT_EXPERIMENT.md).
+
+Neither study establishes self-consistent two-mouth backreaction or backward signaling.
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

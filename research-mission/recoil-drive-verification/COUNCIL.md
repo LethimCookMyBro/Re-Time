@@ -1,0 +1,13 @@
+# CHRONOS-X · Council: recoil, external force, or another topology
+
+Five separately dispatched advisory lenses used the same task brief and model family, plus two fresh reviews of anonymized arguments. Model agreement is not evidence of a physical effect.
+
+| Option | Novelty and validity | Physical and numerical status | Falsifier and research potential |
+| --- | --- | --- | --- |
+| A: compact fixed-charge recoil | Exact sourced exterior known; new project-specific compact/fuel discriminator and deforming-cut continuity test | Positive stress and source-free Maxwell verified locally. Bare spherical metric fails; corrected exterior is not a moving throat. Kinematic budget fails even granting complete inheritance. | Keep corrected branch as a boundary benchmark; no more pure-boost trajectory tuning. A reproducible non-kinematic positive contribution above the deficit, with both junctions closed, could reopen A. |
+| B: finite externally supplied force | Removes the local recoil fuel relation, not the flux constraints or integrated geometry requirement | Actionable after specifying matter/current, mechanical reaction, no incoming data and both ports. A point-force law or infinite Ernst field is insufficient. | Solve one retarded dipole matching with common preparation; fail if Maxwell/Israel data require unsupported surface charge/stress or the causal front has no gain. |
+| C: topology/carrier change | Can change causal structure and state, but a geometry chosen to identify time does not test formation | No competing sourced end-to-end candidate passed this same gate in the screened work. | Up-rank only once a counterexample has a physical precursor, controllable inputs and earlier unconditional same-clock result. |
+
+The disagreement was whether A should be a candidate driver or an intermediate check. A resolves a real source discrepancy and supplies boundary data, but the quantitative deficit and unchanged-throat mismatch forbid treating its flat lag as a loop advance. Reviewers flagged angular dipole translations as potentially gauge and clock corrections that can integrate over long drives; the pure-recoil calculation is not a theorem about those corrections. Their second concern was that a loop alone does not make both bit values admissible under one preparation. The readout test is earliest distinguishability of 0/1/no-send on the same station clock with no retrospective conditioning.
+
+One next action: compute the retarded l=1 Einstein–Maxwell junction response to these exact local dipole boundary data, including the evolving l=0 mass, before trying a two-mouth acceleration history or claiming inherited clock lag.

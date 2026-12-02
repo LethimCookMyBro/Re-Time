@@ -1,0 +1,42 @@
+[
+  {
+    "file": "Husain_1996_null_fluid_collapse.pdf",
+    "title": "Exact solutions for null fluid collapse",
+    "author": "Viqar Husain",
+    "year": 1996,
+    "doi": "https://doi.org/10.1103/PhysRevD.53.R1759",
+    "source": "https://arxiv.org/pdf/gr-qc/9511011v1",
+    "arxiv": "gr-qc/9511011v1",
+    "pages": 11,
+    "bytes": 109485,
+    "sha256": "cedf857a31b93d0b3f8e81741b6a454bb719ae61c7c794f035663c683b9c8513",
+    "crossref_verified": true
+  },
+  {
+    "file": "Hayward_1998_unified_first_law.pdf",
+    "title": "Unified first law of black-hole dynamics and relativistic thermodynamics",
+    "author": "Sean A. Hayward",
+    "year": 1998,
+    "doi": "https://doi.org/10.1088/0264-9381/15/10/017",
+    "source": "https://arxiv.org/pdf/gr-qc/9710089v2",
+    "arxiv": "gr-qc/9710089v2",
+    "pages": 18,
+    "bytes": 161750,
+    "sha256": "571e93eac3d22332eeeb71e0de0dbcc8d964dd2acdb02e031297baef9d0b4d8f",
+    "crossref_verified": true
+  },
+  {
+    "file": "Fredriksen_2026_MMP_symmetric_mouth_clock.pdf",
+    "title": "The symmetric MMP mouth clock is not an independent boundary mode",
+    "author": "Daniel Eric Fredriksen",
+    "year": 2026,
+    "doi": "https://doi.org/10.5281/zenodo.23323433",
+    "repository_concept_doi": "https://doi.org/10.5281/zenodo.23323432",
+    "status": "Zenodo preprint, not a journal article",
+    "source": "https://zenodo.org/api/records/23323433/files/clock-mode-obstruction.pdf/content",
+    "pages": 3,
+    "bytes": 165066,
+    "sha256": "416bb2d8a140e91690a988364dec4fdb13dc7e54859d80b51fe6bed6fb93ba26",
+    "datacite_verified": true
+  }
+]

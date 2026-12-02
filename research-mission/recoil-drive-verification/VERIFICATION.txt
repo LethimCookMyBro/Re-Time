@@ -1,0 +1,16 @@
+Historical scoped local runs (Python with the external Maeda fixture). See root README for checkpoint replay.
+
+BASELINE
+Ran 396 tests in 43.939s
+OK
+Exit: 0
+
+MODIFIED
+Ran 402 tests in 51.991s
+OK
+Exit: 0
+
+ROLLBACK
+Ran 396 tests in 58.956s
+OK
+Exit: 0

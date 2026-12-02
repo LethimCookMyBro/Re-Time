@@ -1,0 +1,15 @@
+# CHRONOS-X · Council decision for the physical port vs driver
+
+Five independently dispatched analyses (Contrarian, First Principles, Expansionist, Outsider, Executor), followed by two fresh reviews of the anonymized arguments; all used the same Codex model family. This is advisory evidence, not independent physical proof.
+
+| Option | Novelty | Math | Physical state | Feasibility | Falsifier | Publication potential |
+|---|---|---|---|---|---|---|
+| A finite RN–BR reactive load and calibrated return | Angular-load comparator, not the known free LLL result | Subgap bound; checked against constant matrix products | Leading, static, test field only | Reproduced with independent limits | If port change controls converged return, keep improving A; if not, stop tuning it | Narrow benchmark if exterior continuation is resolved |
+| B materially sourced asymmetric drive | Retarded common-exterior transfer still missing in checked papers | Two-cut null + mixed constraint verified on RN–Vaidya | Needs a single conserved actuator/state/geometry | Hard, can reject individual histories on earliest null front first | With actual geometry/stress and uncertainty, positive same-clock lower bound rejects that history | Strongest if it constrains a supported class |
+| C different topology/carrier | Multi-mouth topology changes single-seam assumptions | Existing static proposals | No stronger same-clock evidence; formation, state and loss still required | Only when candidate branches pass an earlier gate | Same unconditional read criterion, no relaxed definition | Uncertain |
+
+**Agreement and disagreement.** The key distinction is throughput versus causal front. Two analyses favored starting with a bounded A audit, two prioritized the cheapest B rejection first, and one ranked B as the decision with A as an entry qualification. A higher-mode pole with evidence across cuts would reverse the decision to stop A; the sampled subgap transfer excludes this only within the isolated collar. The high-fringe exterior remains unresolved, but a better far absorber cannot overturn the existence of a common time function in this stationary stitching.
+
+**Blind review.** A future-directed route to an earlier event on the same station implies a causal loop with the station worldline. One common increasing temporal function must agree across the actual junctions; it is not evidence for a dynamical theorem if global retarded time is imposed by assumption. A loop is not an unconditional bit: both interventions must be admissible with identical preparation/exogenous inputs (not identical readout), a fixed read window, and a blinded 0/1/no-send test without postselection. A lower bound rejects one history; a conservative negative upper bound plus admissible readout would change the recommendation.
+
+**Next test.** Fix one conserved, finite, asymmetric driver and its prepared state; first require both optical maps and the mixed/null constraints, then test the ideal earliest same-clock null echo. A nominal earlier peak, isolated Bessel/echo response or fixed clock shift cannot reverse the decision. No evidence yet for earlier reception.

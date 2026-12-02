@@ -1,0 +1,65 @@
+[
+  {
+    "file": "Gurses_Sarioglu_2002_accelerated_charge.pdf",
+    "title": "Accelerated charge Kerr$ndash$Schild metrics in D dimensions",
+    "authors": [
+      "Metin Gürses",
+      "$Ouml$zgür Sarioglu"
+    ],
+    "year": 2002,
+    "doi": "https://doi.org/10.1088/0264-9381/19/16/302",
+    "arxiv": "gr-qc/0203097v3",
+    "url": "https://arxiv.org/pdf/gr-qc/0203097v3",
+    "pages": 23,
+    "sha256": "bbc77bcd5016f7f3de827aa600cf9d2a7db3af46f522f16d25b7d17ac3620724",
+    "bytes": 174971,
+    "crossref": true
+  },
+  {
+    "file": "Hogan_Puetzfeld_2021_external_Maxwell.pdf",
+    "title": "Bonnor-Vaidya charged point mass in an external Maxwell field",
+    "authors": [
+      "Peter A. Hogan",
+      "Dirk Puetzfeld"
+    ],
+    "year": 2021,
+    "doi": "https://doi.org/10.1103/physrevd.103.044039",
+    "arxiv": "2011.13838v2",
+    "url": "https://arxiv.org/pdf/2011.13838v2",
+    "pages": 14,
+    "sha256": "0fa54c1dfc88da81af5a8f9142ea3d73215faf653a04807f89dc5d3b118f4022",
+    "bytes": 497625,
+    "crossref": true
+  },
+  {
+    "file": "Podolsky_2011_photon_rockets.pdf",
+    "title": "PHOTON ROCKETS MOVING ARBITRARILY IN ANY DIMENSION",
+    "authors": [
+      "JIŘÍ PODOLSKÝ"
+    ],
+    "year": 2011,
+    "doi": "https://doi.org/10.1142/s0218271811018846",
+    "arxiv": "1006.1583v2",
+    "url": "https://arxiv.org/pdf/1006.1583v2",
+    "pages": 22,
+    "sha256": "5bcb911c9000ebb8709f43875fd150b8ea9aeb614bad53074771e95e4230b7f2",
+    "bytes": 587608,
+    "crossref": true
+  },
+  {
+    "file": "Gurses_Sarioglu_2005_accelerated_BR.pdf",
+    "title": "Accelerated Levi-Civita-Bertotti-Robinson metric in D dimensions",
+    "authors": [
+      "Metin Gürses",
+      "Özgür Sarıoğlu"
+    ],
+    "year": 2005,
+    "doi": "https://doi.org/10.1007/s10714-005-0176-y",
+    "arxiv": "gr-qc/0502035v1",
+    "url": "https://arxiv.org/pdf/gr-qc/0502035v1",
+    "pages": 12,
+    "sha256": "7d192965388f69c46fb64bdfd82570e35eb73f5da85da7b3f28ee1ad5ad17a0f",
+    "bytes": 112760,
+    "crossref": true
+  }
+]

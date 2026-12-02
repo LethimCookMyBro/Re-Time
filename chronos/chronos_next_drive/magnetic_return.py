@@ -66,19 +66,24 @@ def prepare(q,m,n=48,nx=192,b=4.,r_cap=6.,absorb=2.,far=0):
     cap=absorb/r_cap*np.maximum(R/r_cap-1,0)**2
     return dict(q=q,m=m,n=n,nx=nx,b=b,r_cap=r_cap,absorb=absorb,far=far,dx=dx,
                 coupling=(a,c),u=u,V=V,g=g,z=z,hfield=hfield,cap=cap,h_lead=math.exp(-b),
-                min_gap=math.tanh(b/2),lead_links=mat(b))
+                min_gap=math.tanh(b/2),lead_links=mat(b),theta_edges=theta_edges)
 
 
-def solve(p,E,uniform=False):
+def solve(p,E,uniform=False,ports=None):
     from scipy.sparse import coo_matrix
     from scipy.sparse.linalg import splu
 
     if not np.isfinite(E) or complex(E).imag<0: raise ValueError("require upper-half-plane or real energy")
     n,nx=p['n'],p['nx'];D=2*n-1; dx=p['dx'];g=p['g'];u,V,z=p['u'],p['V'],p['z']
-    if abs(complex(E).real*p['h_lead'])>=g.min():raise ValueError("tested only below first higher-mode port threshold")
-    # Higher modes decay into constant single-slice collars. The upper chiral channel is one-way.
-    w=E*p['h_lead']; root=np.sqrt((g*g-w*w).astype(complex))
-    ratio_left=(root-1j*w)/g; ratio_right=(-root-1j*w)/g
+    if ports is None:
+        threshold=float(g.min()/p['h_lead'])
+        if abs(complex(E).real*p['h_lead'])>=g.min():raise ValueError("tested only below first higher-mode port threshold")
+        # Higher modes decay into constant single-slice collars. The upper chiral channel is one-way.
+        w=E*p['h_lead']; root=np.sqrt((g*g-w*w).astype(complex))
+        ratio_left=(root-1j*w)/g; ratio_right=(-root-1j*w)/g
+    else:
+        if uniform:raise ValueError("uniform control requires its own constant ports")
+        u,V,z,reflection,through,threshold=ports
     h,cap=p['hfield'],p['cap'];a,c=p['coupling']
     if uniform:
         # Independent exact one-channel propagation control on a translationally invariant guide.
@@ -97,9 +102,17 @@ def solve(p,E,uniform=False):
     for off,vals in [(upper,a),(upper+1,c)]:
         for shift in (0,D):
             add(off,lower+shift,-dx/2*vals);add(lower,off+shift,-dx/2*vals)
-    B_left=np.r_[np.c_[z[None,:],np.zeros((1,n-1))],np.c_[-ratio_left[:,None]*V,u.T]]
-    B_right=np.c_[-ratio_right[:,None]*V,u.T]
     end=nx*D
+    source=np.c_[z[None,:],np.zeros((1,n-1))]
+    if ports is None:
+        B_left=np.r_[source,np.c_[-ratio_left[:,None]*V,u.T]]
+        B_right=np.c_[-ratio_right[:,None]*V,u.T]
+    else:
+        # Collar orientation is right-mouth -> left-mouth, reverse of the exterior coordinate.
+        B_left=np.r_[source,np.c_[V,-reflection[:,None]*u.T]]
+        B_right=np.c_[reflection[:,None]*V,u.T]
+        add(end+1+np.arange(n-1)[:,None],end+np.arange(n),-through[:,None]*V)
+        add(end+n+np.arange(n-1)[:,None],n+np.arange(n-1),-through[:,None]*u.T)
     add(end+np.arange(n)[:,None],np.arange(D),B_left)
     add(end+n+np.arange(n-1)[:,None],end+np.arange(D),B_right)
     matrix=coo_matrix((np.concatenate(bv),(np.concatenate(br),np.concatenate(bc))),shape=(end+D,end+D)).tocsc()
@@ -114,14 +127,22 @@ def solve(p,E,uniform=False):
     removed=float(2*np.sum(dx*cap*h*mid))
     bulk_dwell=float(np.sum(dx*h*mid))
     gram=v[nx//2]@v[nx//2]
+    details={}
+    if ports is not None:
+        # Bilinear reflector identity including higher-mode paths through the collar.
+        gram-=through@((V@v[-1,:n])**2+(u.T@v[0,n:])**2)
+        sink=(r-abs(t)**2)-(l-1)
+        if sink < -2e-6 or (not complex(E).imag and abs(sink)>2e-6):
+            raise ArithmeticError("finite collar current balance failed")
+        details['collar_off_lll_absorption']=float(sink)
     mismatch=l-r-removed-2*complex(E).imag*bulk_dwell
     if err>2e-7 or abs(mismatch)>2e-6 or abs(t-gram)>2e-6:raise ArithmeticError("linear, reflection Gram or current-balance check failed")
     return dict(E=[float(complex(E).real),float(complex(E).imag)],amplitude=[float(t.real),float(t.imag)],
                 returned=float(abs(t)**2),left_flux=l,right_flux=r,far_absorption=removed,
                 bulk_dwell=bulk_dwell,flux_error=mismatch,linear_residual=err,
-                threshold=float(g.min()/p['h_lead']),euclidean_distance=p['min_gap'],
+                threshold=threshold,euclidean_distance=p['min_gap'],
                 midplane_gram_error=float(abs(t-gram)),
-                boundary_evanescent_norm=[float(np.sum(abs(v[0])**2)-1),float(np.sum(abs(v[-1])**2)-abs(t)**2)])
+                boundary_evanescent_norm=[float(np.sum(abs(v[0])**2)-1),float(np.sum(abs(v[-1])**2)-abs(t)**2)],**details)
 
 
 def passive_length_floor(d0_over_D):

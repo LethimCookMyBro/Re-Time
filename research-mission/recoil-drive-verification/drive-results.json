@@ -1,0 +1,83 @@
+{
+  "model": "Exact source-free Maxwell plus neutral null-dust recoil collar, not a coupled throat. Clock is an auxiliary flat vertex label. No actual time offset inferred.",
+  "q": 1.0,
+  "d": 10000.0,
+  "ell": 25464.790894703256,
+  "cut": 1.0063,
+  "excursion_radius": 2500.0,
+  "starting_mass": 1.000009859994077,
+  "conditional_budget": {
+    "static_mass_ceiling": 1.000019720759217,
+    "mass_floor": 0.9999999992289371,
+    "peak_acceleration_ceiling": 6.546262516980038e-06,
+    "log_mass_budget": 1.972133582819809e-05,
+    "minimum_cost_per_rapidity": 2.9999607224248677,
+    "auxiliary_clock_lag_ceiling": 0.008217330847359119
+  },
+  "clock_lag_ceiling_over_d": 8.217330847359119e-07,
+  "separate_static_flat_exterior_gap_over_d": 0.9640275800758169,
+  "cut_sweep_r_and_lag_over_d": [
+    [
+      1.00315,
+      2.061019269298032e-07
+    ],
+    [
+      1.0063,
+      8.217330847359119e-07
+    ],
+    [
+      1.0126,
+      3.2664174497238018e-06
+    ],
+    [
+      1.0252,
+      1.2905453308339612e-05
+    ],
+    [
+      1.05,
+      4.961177804822304e-05
+    ],
+    [
+      1.1,
+      0.00018950151021690978
+    ]
+  ],
+  "drives": [
+    {
+      "refined": {
+        "rapidity_peak": 5e-07,
+        "proper_parameter_duration": 48783435632.226,
+        "auxiliary_clock_lag": 0.0018670640402343973,
+        "total_acceleration": 2e-06,
+        "peak_acceleration": 1.244160000000032e-16,
+        "log_mass_loss": 6.000005997410494e-06,
+        "m_final": 1.0000038599469196,
+        "delta_x": 1.2912867893985887e-12,
+        "branch_floor_cross_fraction": null,
+        "fixed_cut_lower_bound": 1.959806248548143e-05,
+        "auxiliary_lag_upper_bound_for_this_mass_loss": 0.0025000024989210398,
+        "max_abs_radial_mixed_stress_at_samples": 2.30952602285932e-12,
+        "max_du_wedge_dz_em_pullback_coefficient_at_samples": 1.2441600000000322e-16
+      },
+      "log_mass_refinement_error": 2.0407115870735813e-15
+    },
+    {
+      "refined": {
+        "rapidity_peak": 1e-06,
+        "proper_parameter_duration": 24391717816.111107,
+        "auxiliary_clock_lag": 0.0037341280804686736,
+        "total_acceleration": 4e-06,
+        "peak_acceleration": 4.976640000000514e-16,
+        "log_mass_loss": 1.20000120125763e-05,
+        "m_final": 0.9999978599357449,
+        "delta_x": 0.0,
+        "branch_floor_cross_fraction": 0.7127357242569107,
+        "fixed_cut_lower_bound": 1.9598062483246588e-05,
+        "auxiliary_lag_upper_bound_for_this_mass_loss": 0.0050000050052401305,
+        "max_abs_radial_mixed_stress_at_samples": 7.570889284767807e-12,
+        "max_du_wedge_dz_em_pullback_coefficient_at_samples": 4.976640000000514e-16
+      },
+      "log_mass_refinement_error": 3.914340843103568e-15
+    }
+  ]
+}
