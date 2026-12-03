@@ -1,0 +1,61 @@
+[
+  {
+    "file": "Gralla_Lupsasca_2020_Null_Geodesics_v3.pdf",
+    "url": "https://arxiv.org/pdf/1910.12881v3",
+    "arxiv_version": "1910.12881v3",
+    "doi": "https://doi.org/10.1103/PhysRevD.101.044032",
+    "title": "Null geodesics of the Kerr exterior",
+    "authors": [
+      "Samuel E. Gralla",
+      "Alexandru Lupsasca"
+    ],
+    "dates": {
+      "published-online": [
+        2020,
+        2,
+        14
+      ],
+      "published": [
+        2020,
+        2,
+        14
+      ]
+    },
+    "pages": 24,
+    "bytes": 932627,
+    "sha256": "1ff6ec0061d38fafe5c788bad12e688238115333ae40257d84cd75ac120c794a",
+    "openalex": "https://openalex.org/W2982515193",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Sbierski_2016_Maximal_Cauchy_Development_v3.pdf",
+    "url": "https://arxiv.org/pdf/1309.7591v3",
+    "arxiv_version": "1309.7591v3",
+    "doi": "https://doi.org/10.1007/s00023-015-0401-5",
+    "title": "On the Existence of a Maximal Cauchy Development for the Einstein Equations: a Dezornification",
+    "authors": [
+      "Jan Sbierski"
+    ],
+    "dates": {
+      "published-online": [
+        2015,
+        2,
+        15
+      ],
+      "published-print": [
+        2016,
+        2
+      ],
+      "published": [
+        2015,
+        2,
+        15
+      ]
+    },
+    "pages": 25,
+    "bytes": 630229,
+    "sha256": "43e03ecafa05cb95b3818ac35efa6d09d710b2555ffb41e66b5673c975afbda6",
+    "openalex": "https://openalex.org/W1973377318",
+    "metadata_source": "Crossref"
+  }
+]

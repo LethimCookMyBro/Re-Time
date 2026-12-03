@@ -564,3 +564,25 @@ For a distinct direction, keep the [finite opposing Krasnikov pair](../chronos/c
 [Proof](../chronos/chronos_next_drive/KERR_DISTRIBUTED_GATE.md) · [replay](kerr-distributed-verification/results.json) · [primary sources](kerr-distributed-verification/PRIMARY_DISCOVERY.md)
 
 สำหรับ moving axial base และ finite-width single-phase WKB, นับทั้งต้นทุนสร้าง spin และคง signed torsion จนปลาย: lower \(22.2210>6.28528\) แม้บังคับ \(J\) รวมที่ \(a=.05M\); belt floor \(343.255\) หลังอนุญาต meridional drift. Exact conformally axial tail \(1.1\times10^{-4}\) ก็เกินเพดานแม้ไม่สมมติ WKB. ขั้นถัดไปทดสอบ **smooth single-sheet Kerr–Schild interior fill** ที่ต่อกับ exact Kerr: derive ภาระ NEC ที่ควบคุมได้จาก profile และแยก station access/return จากโครงสร้าง horizons. Parallel evidence สำหรับ finite-sphere/ingoing หรือ spacelike fill ต้องมี source หรือ nonaxisymmetric \(J\) และการเตรียมหนึ่งปลายจริง ก่อนทดสอบการเลือกบิตทั้งสองภายใต้ส่วนต่อเดียวกัน.
+
+### 2026-12-03 — Kerr–Schild: ตัด fixed-ray NEC และย้ายไปตรวจการเตรียมหนึ่งปลายจริง
+
+[Proof](../chronos/chronos_next_drive/KERR_SCHILD_CORE.md) · [Replay](kerr-schild-core-verification/results.json) · [Council](kerr-schild-core-verification/COUNCIL.md)
+
+เปลี่ยน \(F\) ตามเวลา/มุมไม่ได้แก้ flat cap-to-Kerr ภายใต้ NEC เมื่อรังสีเดิมเชื่อมสองฝั่ง: \(G'=-(r/\Sigma)\Xi\) และ \(G=0\) ทั้งสอง collar. การเปลี่ยน \(k\) ก็ไม่ช่วยขณะ \(H>0\) หากยังอยู่ใน flat rank-one ansatz; NEC บังคับทิศ affine เดิม และ first zero ก่อน disk ต้องข้ามเป็นลบ (มี slope floor) ไม่ใช่บรรจบ flat plateau จาก \(H\ge0\). อย่าคิดว่า projection ใกล้ null นี้เป็น ANEC/QEI.
+
+Smooth horizonless control ไปถึงนาฬิกาเดิมนอกแหล่งที่ \(r=4M\) ก่อนออก \(0.080218208094M\), แต่ละเมิด NEC และ stationary spacetime เป็น totally vicious จึงไม่มี achronal common prep. Subinner detector เข้าถึงได้แต่ไม่กลับออกผ่าน trapped Kerr slab. **ขั้นถัดไปขั้นเดียว:** audit ที่มาของ domain of dependence สำหรับ Li–Yu one-ended vacuum data และ exterior station; ระบุ \(R,I\) แบบ proper time, ตรวจว่าส่วนใดเกิดจาก initial data และกฎ continuation ใดให้ผลของทั้งสอง later interventions โดยไม่ postselect. ถ้าอยู่นอก \(D^+\) ต้องระบุและทดสอบกฎ ซึ่ง initial gluing เพียงอย่างเดียวไม่ให้.
+
+
+### 2026-12-03 — แยก Kerr-subset front ออกจากขอบของข้อมูลตั้งต้นทั้งผืน
+
+[Proof](../chronos/chronos_next_drive/LI_YU_CAUSAL_FRONT.md) · [Replay](li-yu-causal-front-verification/results.json) · [Council](li-yu-causal-front-verification/COUNCIL.md)
+
+ข้อมูล BL \(t=0,r\ge r_2\) ของ Li–Yu ให้ all-latitude optical front \(t=T(r,\theta)\) ที่คำนวณได้แน่นอนใน reference; ก่อน front รับรองด้วยข้อมูลชิ้นนอก, หลัง front ไม่ได้แปลว่าหลุด full Cauchy domain. First-exit ตัดทุก extension smooth ที่รักษา achronal prep เมื่อ earlier read ยังอยู่ใน \(D_U^+(\Sigma_0)\). Late Kerr station ของ Kehle–Unger มีเวลาที่กำหนดโดย development ไปได้ไม่จำกัด; return จากส่วนที่ซ่อนจาก \(\mathcal I^+\) เดิมถูกตัดด้วย causal transitivity. **ขั้นถัดไป:** คัด candidate one-ended ที่ earlier receiver เองข้าม future Cauchy boundary ซึ่งยังมองเห็นได้จากปลายเดิม แล้วตรวจ continuation under both later interventions ก่อนลงแรงวิวัฒน์ probe; don't count inner horizon or an unspecified \(C^0\) continuation as a pass.
+
+
+### 2026-12-03 — Exposed \(D^+\) ผ่านได้; ส่วนต่อที่เลือกคือคอขวด
+
+[Proof](../chronos/chronos_next_drive/VISIBLE_CAUCHY_GATE.md) · [Replay](visible-cauchy-gate-verification/results.json) · [Council](visible-cauchy-gate-verification/COUNCIL.md)
+
+Smooth one-ended Vaidya full-prep horizon ข้ามนาฬิกาที่ \(R=L\) ที่ \(\tau_H=3.121692981849L\). Standard continuation รับ echo หลังส่งแม้เลยขอบ; cross-glued Schwarzschild banks หลังขอบให้ \(\Delta\tau=-.389871773792L\) แต่เลือก global topology เองและมี excised edges. ทั้งสองคง prep achronal เดิมและ local EFE บน regular points. การเลื่อน pulse มวลปลายเท่ากันเปลี่ยน Misner–Sharp mass บน annulus ตั้งต้น จึงไม่ใช่สวิตช์หลังเตรียม. ขั้นถัดไปตรวจ **source/junction และกฎเลือก continuation จริง** ของ candidate ที่มีปลายเดิม: ต้องให้ negative same-clock margin เมื่อใช้ geometry ที่ประกบจริง ก่อนจำลอง sender/receiver สองค่าบิต. ไม่ใช้ spacelike bank identification เป็นพลวัต.

@@ -1,0 +1,178 @@
+[
+  {
+    "file": "Ortaggio_Pravda_Pravdova_2009_Kerr_Schild_v2.pdf",
+    "url": "https://arxiv.org/pdf/0808.2165v2",
+    "arxiv_version": "0808.2165v2",
+    "doi": "https://doi.org/10.1088/0264-9381/26/2/025008",
+    "title": "Higher dimensional Kerr–Schild spacetimes",
+    "authors": [
+      "Marcello Ortaggio",
+      "Vojtěch Pravda",
+      "Alena Pravdová"
+    ],
+    "dates": {
+      "published-online": [
+        2009,
+        1,
+        6
+      ],
+      "published-print": [
+        2009,
+        1,
+        21
+      ],
+      "published": [
+        2009,
+        1,
+        6
+      ]
+    },
+    "pages": 33,
+    "bytes": 327722,
+    "sha256": "00bf271c0eee18fcb2d41fec74272ccfa2aaea69fe8bfc389949715f958ff349",
+    "openalex": "https://openalex.org/W2023505305",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Burinskii_etal_2002_Regular_Sources_v2.pdf",
+    "url": "https://arxiv.org/pdf/gr-qc/0109085v2",
+    "arxiv_version": "gr-qc/0109085v2",
+    "doi": "https://doi.org/10.1103/PhysRevD.65.064039",
+    "title": "Regular sources of the Kerr-Schild class for rotating and nonrotating black hole solutions",
+    "authors": [
+      "Alexander Burinskii",
+      "Emilio Elizalde",
+      "Sergi R. Hildebrandt",
+      "Giulio Magli"
+    ],
+    "dates": {
+      "published-online": [
+        2002,
+        3,
+        5
+      ],
+      "published": [
+        2002,
+        3,
+        5
+      ]
+    },
+    "pages": 27,
+    "bytes": 272584,
+    "sha256": "f13a1223e9fc048a2114f7205287c631af5c39b78d78103312387a0d3cf5ed92",
+    "openalex": "https://openalex.org/W1985543263",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Torres_Fayos_2017_Regular_Rotating_v1.pdf",
+    "url": "https://arxiv.org/pdf/1611.03654v1",
+    "arxiv_version": "1611.03654v1",
+    "doi": "https://doi.org/10.1007/s10714-016-2166-7",
+    "title": "On regular rotating black holes",
+    "authors": [
+      "R. Torres",
+      "F. Fayos"
+    ],
+    "dates": {
+      "published-online": [
+        2016,
+        11,
+        26
+      ],
+      "published-print": [
+        2017,
+        1
+      ],
+      "published": [
+        2016,
+        11,
+        26
+      ]
+    },
+    "pages": 11,
+    "bytes": 138050,
+    "sha256": "009506b4577df38af27fa747c2552041817e72ecce937114ec54ae34d658acea",
+    "openalex": "https://openalex.org/W2555822174",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Gibbons_Volkov_2017_Zero_Mass_Kerr_v2.pdf",
+    "url": "https://arxiv.org/pdf/1705.07787v2",
+    "arxiv_version": "1705.07787v2",
+    "doi": "https://doi.org/10.1103/PhysRevD.96.024053",
+    "title": "Zero mass limit of Kerr spacetime is a wormhole",
+    "authors": [
+      "Gary W. Gibbons",
+      "Mikhail S. Volkov"
+    ],
+    "dates": {
+      "published-online": [
+        2017,
+        7,
+        27
+      ],
+      "published": [
+        2017,
+        7,
+        27
+      ]
+    },
+    "pages": 14,
+    "bytes": 472992,
+    "sha256": "f60045b42aa2057cf25c01a231c8dd6ab6ee820bf83763f8d7f72c7517846220",
+    "openalex": "https://openalex.org/W2617988030",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Li_Yu_2015_Cauchy_Data_v1.pdf",
+    "url": "https://arxiv.org/pdf/1207.3164v1",
+    "arxiv_version": "1207.3164v1",
+    "doi": "https://doi.org/10.4007/annals.2015.181.2.6",
+    "title": "Construction of Cauchy data of vacuum Einstein field equations evolving to black holes",
+    "authors": [
+      "Junbin Li",
+      "Pin Yu"
+    ],
+    "dates": {
+      "published-online": [
+        2015,
+        3,
+        1
+      ],
+      "published-print": [
+        2015,
+        3,
+        1
+      ],
+      "published": [
+        2015,
+        3,
+        1
+      ]
+    },
+    "pages": 64,
+    "bytes": 755841,
+    "sha256": "61881bd316f997b15e70af857af396fe44aff7fa635672066c616fbd0dfb92ef",
+    "openalex": "https://openalex.org/W2963313690",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "Rahman_2026_Time_Orientation_Twisted_Kerr_v15.pdf",
+    "url": "https://zenodo.org/api/records/21812629/files/finite_core_time_twisted_kerr_quotients_v15.pdf/content",
+    "arxiv_version": null,
+    "doi": "https://doi.org/10.5281/zenodo.21812629",
+    "title": "Finite-Core Time-Orientation-Twisted Kerr Quotients: Smooth Existence, Core Classification, and Rotation Classes",
+    "authors": [
+      "Sabbir Rahman"
+    ],
+    "dates": {
+      "preprint_year": 2026,
+      "status": "Zenodo preprint"
+    },
+    "pages": 19,
+    "bytes": 860174,
+    "sha256": "d7e8c8e4586513cfd0a46493b41bd9ffcb0780a1b025c17f2eb531a9f809df0d",
+    "openalex": null,
+    "metadata_source": "DataCite"
+  }
+]

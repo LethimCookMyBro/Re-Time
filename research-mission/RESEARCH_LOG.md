@@ -658,3 +658,27 @@ A smooth chiral trial, evolved from a flat regular vertex with exact tip data an
 Joint tail averaging of stored mean torsion and fast shear production gives a whole-axis charge floor \(22.2210106\) at the positive \(a=.05M\) subinner cut, vs conservative upper \(6.2852784\). This covers arbitrary smooth axially symmetric moving reference (including meridional axial shift) in the prescribed single-phase nonstationary WKB limit, not general finite-amplitude vacuum data. A signed equatorial belt floor \(343.2553\) includes upper-bounded angular drift; a separate exact conformally axisymmetric final interval of \(1.1\times10^{-4}\) costs at least \(6.6192292\). A moving-base WKB trial fits \(J=.05M^2\) but fails full cross-focusing. The fixed smooth reference comparator resolves non-averaged vacuum optical and torsion transport toward the limit. This closes a construction class, not chronologically earlier information transfer or all regular preparations.
 
 [Proof](../chronos/chronos_next_drive/KERR_DISTRIBUTED_GATE.md) · [results](kerr-distributed-verification/results.json) · [verification](kerr-distributed-verification/VERIFICATION.txt) · [PDFs](../PAPER/kerr-distributed/MANIFEST.json).
+
+### 2026-12-03 — Smooth Kerr–Schild core / same exterior clock
+
+- [Derivation](../chronos/chronos_next_drive/KERR_SCHILD_CORE.md) · [Replay](kerr-schild-core-verification/results.json) · [Source delta](kerr-schild-core-verification/PRIMARY_DISCOVERY.md) · [Manifest](../PAPER/kerr-schild-core/MANIFEST.json).
+- General \(F\) fixed Kerr congruence: strict flat-to-Kerr NEC obstruction, high-order time/angular cross-check, sharp peak and weighted exposure infima, plus mandatory sign-changing first exit of an NEC positive-\(H\) flat KS collar even if \(k\) may vary. Most restrictive peak ray at \(|\cos\theta|=.0094951052\) for subinner benchmark: \(1.452920327\times10^9 M^{-2}\). Worst optical exposure is instead equatorial (\(1.546179547\times10^9 M^{-2}\), not ANEC).
+- Positive deposit alone stays temporal despite transverse NEC violation. Sign-changing family: thresholds \(.4859088693<.6379809866\) for KS slicing vs axial chronology in horizonless control. Free courier orbit and radial legs yield \(\Delta\tau=-.080218208094M\) at \(r=4M\); stationary model is already totally vicious and needs prescribed exotic stress. Exact Kerr slab blocks same-end return for the subinner benchmark despite successful infall. No verified bit control, source evolution or backreaction.
+
+
+### 2026-12-03 — Li–Yu outer data, optical prediction and extension gate
+
+[Derivation](../chronos/chronos_next_drive/LI_YU_CAUSAL_FRONT.md) · [Results](li-yu-causal-front-verification/results.json) · [Sources](li-yu-causal-front-verification/PRIMARY_DISCOVERY.md)
+
+- For \(R_0>r_+\), \(p_\phi=0\) exact outward normal atlas gives true earliest front and uniform \(\partial_b\theta\ge\cos(|a|/R_0)-(|a|/R_0)^4/12\), verified against independent elliptic quadrature. Exact delay from equator to pole bounded by \(a^2(1/R_0-1/r)/2\); not a coordinate-only proxy for the same-station cutoff.
+- Static equator benchmark \(M=1,a=.05,R_0=3,r=4\): proper time to Kerr-subset front \(1.686766085786M\). Forward same-clock round trip has \(+0.607574302293M\) and margin to front \(0.404485349178M\). These are geometric controls, not sourced transfer.
+- Open isometric first-exit inclusion for \(D^+\) means an extension that preserves the old achronal prep cannot send to any earlier read still in the original Cauchy future. A full late exterior station in a verified collapsed Kerr DOC therefore does not become a candidate by postulating a Kerr inner continuation.
+
+
+### 2026-12-03 — Post-\(D^+\) Vaidya controls
+
+[Derivation](../chronos/chronos_next_drive/VISIBLE_CAUCHY_GATE.md) · [Numerics](visible-cauchy-gate-verification/results.json) · [Primary gap matrix](visible-cauchy-gate-verification/PRIMARY_DISCOVERY.md)
+
+- Complete one-ended smooth initial slice \(T_0=-2L\), positive null dust and final \(M=.025L\); finite regular station crosses actual ambient \(D^+\) from the whole slice via outgoing tip generator. Verified smooth-onset truncation and convergence from finite-radius origins.
+- Standard answer still temporal (\(+.412912101845L\) post-cut echo); imposed late Schwarzschild cross-gluing yields \(-.389871773792L\) at same clock with both events beyond original D+, and sharp station threshold \(D>2(x_R-B)\). No claim about formation, regular filling of the excisions, or controllable intervention.
+- Finite matched-mass preload changes actual initial annulus \(2.55L<r<2.75L\), producing \(+.001367376117L\) clock-front shift. This cannot be used as a late command under common initial data. Nonspherical naked-horizon work has trace/regularity evidence, not a selected measurable continuation.

@@ -316,6 +316,22 @@ The cross-ribbon unit tests do not need a native binary. For a numerical replay 
 
 See the [next experiment](research-mission/NEXT_EXPERIMENT.md) and [research log](research-mission/RESEARCH_LOG.md).
 
+## Kerr and Cauchy-boundary research checkpoint
+
+Three verified computational studies: a fixed-congruence Kerr-Schild energy-condition bound, the outward front of Kerr-subset data, and a same-clock Vaidya comparison across an exposed Cauchy boundary. The negative interval in the comparison uses imposed gluing; it is not a demonstrated physical signal to the past.
+
+- [Kerr Schild Core](chronos/chronos_next_drive/KERR_SCHILD_CORE.md) · [Results](research-mission/kerr-schild-core-verification/results.json) · [Verification](research-mission/kerr-schild-core-verification/VERIFICATION.txt) · [References](PAPER/kerr-schild-core/MANIFEST.json)
+- [Li Yu Causal Front](chronos/chronos_next_drive/LI_YU_CAUSAL_FRONT.md) · [Results](research-mission/li-yu-causal-front-verification/results.json) · [Verification](research-mission/li-yu-causal-front-verification/VERIFICATION.txt) · [References](PAPER/li-yu-causal-front/MANIFEST.json)
+- [Visible Cauchy Gate](chronos/chronos_next_drive/VISIBLE_CAUCHY_GATE.md) · [Results](research-mission/visible-cauchy-gate-verification/results.json) · [Verification](research-mission/visible-cauchy-gate-verification/VERIFICATION.txt) · [References](PAPER/visible-cauchy-gate/MANIFEST.json)
+
+Run the replays from the repository root (Python 3.11 and NumPy 2.4.6 for the Kerr studies):
+
+    python -X utf8 -B research-mission/kerr-schild-core-verification/replay.py --output kerr-schild-replay.json
+    python -X utf8 -B research-mission/li-yu-causal-front-verification/replay.py --output li-yu-replay.json
+    python -X utf8 -B research-mission/visible-cauchy-gate-verification/replay.py --output visible-cauchy-replay.json
+
+See the [next experiment](research-mission/NEXT_EXPERIMENT.md) and [research log](research-mission/RESEARCH_LOG.md).
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

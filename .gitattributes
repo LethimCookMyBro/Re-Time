@@ -143,3 +143,24 @@ research-mission/late-scalar-stress-verification/verify_late.py text eol=lf
 research-mission/slit-source-verification/results.json -text
 research-mission/slit-source-verification/symbolic.py text eol=lf
 research-mission/slit-source-verification/verify_slit.py text eol=lf
+PAPER/kerr-schild-core/MANIFEST.json -text
+PAPER/li-yu-causal-front/MANIFEST.json -text
+PAPER/visible-cauchy-gate/MANIFEST.json -text
+chronos/chronos_next_drive/kerr_schild_core.py text eol=lf
+chronos/chronos_next_drive/li_yu_causal_front.py text eol=lf
+chronos/chronos_next_drive/test_kerr_schild_core.py text eol=lf
+chronos/chronos_next_drive/test_li_yu_causal_front.py text eol=lf
+chronos/chronos_next_drive/test_visible_cauchy_gate.py text eol=lf
+chronos/chronos_next_drive/visible_cauchy_gate.py text eol=lf
+research-mission/kerr-schild-core-verification/replay.py text eol=lf
+research-mission/kerr-schild-core-verification/results.json -text
+research-mission/kerr-schild-core-verification/ricci_check.py text eol=lf
+research-mission/kerr-schild-core-verification/symbolic.py text eol=lf
+research-mission/li-yu-causal-front-verification/elliptic_oracle.py text eol=lf
+research-mission/li-yu-causal-front-verification/replay.py text eol=lf
+research-mission/li-yu-causal-front-verification/results.json -text
+research-mission/li-yu-causal-front-verification/symbolic.py text eol=lf
+research-mission/visible-cauchy-gate-verification/independent.py text eol=lf
+research-mission/visible-cauchy-gate-verification/replay.py text eol=lf
+research-mission/visible-cauchy-gate-verification/results.json -text
+research-mission/visible-cauchy-gate-verification/symbolic.py text eol=lf

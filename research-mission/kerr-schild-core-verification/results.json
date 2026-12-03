@@ -1,0 +1,217 @@
+{
+  "units": "G=c=M=1",
+  "moment": {
+    "p": 0.00025011892215136814,
+    "q": 0.0012505946107568408,
+    "b": 0.00047475525876554804,
+    "cos_theta": 0.00949510517531096,
+    "sharp_infimum": 1452920327.0249317,
+    "equator": 1199440569.0023096,
+    "axis": 999099.4828568186,
+    "both_signs": 3956572363.411793,
+    "optical_exposure_floor_at_worst_peak_ray": 793497483.178792,
+    "worst_optical_exposure_floor_at_equator": 1546179547.023266,
+    "quadrature": [
+      {
+        "b": 0.0004747552587655571,
+        "cos_theta": 0.00949510517531114,
+        "sharp_infimum": 1452920327.0249274
+      },
+      {
+        "b": 0.00047475525876554804,
+        "cos_theta": 0.00949510517531096,
+        "sharp_infimum": 1452920327.0249317
+      },
+      {
+        "b": 0.0004747552587655571,
+        "cos_theta": 0.00949510517531114,
+        "sharp_infimum": 1452920327.0249238
+      }
+    ],
+    "smooth": [
+      {
+        "epsilon": 0.05,
+        "sharp_infimum": 1452920327.0249276,
+        "ceiling": 2255237999.927263
+      },
+      {
+        "epsilon": 0.01,
+        "sharp_infimum": 1452920327.0249276,
+        "ceiling": 1640770424.543279
+      },
+      {
+        "epsilon": 0.002,
+        "sharp_infimum": 1452920327.0249276,
+        "ceiling": 1500414945.609726
+      },
+      {
+        "epsilon": 0.0005,
+        "sharp_infimum": 1452920327.0249276,
+        "ceiling": 1467298609.798259
+      }
+    ],
+    "smooth_balanced": [
+      {
+        "epsilon": 0.05,
+        "sharp_infimum": 3956572363.4117937,
+        "ceiling": 4848683473.433386
+      },
+      {
+        "epsilon": 0.01,
+        "sharp_infimum": 3956572363.4117937,
+        "ceiling": 4133158388.3429112
+      },
+      {
+        "epsilon": 0.002,
+        "sharp_infimum": 3956572363.4117937,
+        "ceiling": 3992307705.631396
+      },
+      {
+        "epsilon": 0.0005,
+        "sharp_infimum": 3956572363.4117937,
+        "ceiling": 3965563297.9223247
+      }
+    ]
+  },
+  "small_spin": [
+    {
+      "a": 0.01,
+      "q": 4.999374987499454e-05,
+      "b": 1.8978808523892382e-05,
+      "cos_theta": 0.0018978808523892382,
+      "sharp_infimum": 22742820262310.676,
+      "scaled_floor": 2.841786575025203
+    },
+    {
+      "a": 0.02,
+      "q": 0.00019999000100040014,
+      "b": 7.59209290195214e-05,
+      "cos_theta": 0.0037960464509760703,
+      "sharp_infimum": 355276605373.6779,
+      "scaled_floor": 2.841786575025203
+    },
+    {
+      "a": 0.05,
+      "q": 0.0012505946107568408,
+      "b": 0.00047475525876554804,
+      "cos_theta": 0.00949510517531096,
+      "sharp_infimum": 1452920327.0249317,
+      "scaled_floor": 2.8417865750252043
+    },
+    {
+      "a": 0.1,
+      "q": 0.005011811008946039,
+      "b": 0.0019026018599234613,
+      "cos_theta": 0.019026018599234612,
+      "sharp_infimum": 22573941.79793665,
+      "scaled_floor": 2.8417865750252025
+    },
+    {
+      "a": 0.2,
+      "q": 0.020201072271295757,
+      "b": 0.007668804271990733,
+      "cos_theta": 0.03834402135995366,
+      "sharp_infimum": 344721.3573550878,
+      "scaled_floor": 2.8417865750252034
+    }
+  ],
+  "models": {
+    "subinner": {
+      "profile": {
+        "a": 0.05,
+        "join": 0.0012505946107568408,
+        "ramp": 0.001012981634713041,
+        "center": 0.0007503567664541045,
+        "width": 0.00025011892215136814,
+        "depth": 1.0,
+        "mass": 1.0
+      },
+      "thresholds": {
+        "ks_slice": 0.4859088692902506,
+        "ks_slice_r": 0.0007086380142300053,
+        "chronology": 0.4860064702260198,
+        "chronology_r": 0.0007086221416466042
+      },
+      "orbit": {
+        "radius": 0.0007086267364135427,
+        "epsilon": 0.008646928705636584,
+        "null_orientation": 0.04135307129436342,
+        "courier_norm": -0.001093603070211413,
+        "stationary_derivative": -4.135580766728708e-15,
+        "time_shift": -0.05433025539548518,
+        "station_proper_shift": -0.09500805352252935,
+        "courier_elapsed": 0.20778286430601917
+      },
+      "between_thresholds_norms": [
+        0.00010043131741110933,
+        -0.00010039548167016173
+      ],
+      "orbit_gphiphi": -0.002644495505784751,
+      "at_orbit": {
+        "eight_pi_rho": -4099529.539701404,
+        "Xi": -40843235.20546628
+      },
+      "peak_negative_eight_pi_rho_strict_floor": 9218370.895084228,
+      "sampled_negative_eight_pi_rho_lower_estimate": 41865927.40878239
+    },
+    "horizonless": {
+      "profile": {
+        "a": 0.05,
+        "join": 3.0,
+        "ramp": 2.5,
+        "center": 0.03,
+        "width": 0.010000000000000002,
+        "depth": 1.6,
+        "mass": 1.0
+      },
+      "thresholds": {
+        "ks_slice": 0.48590886929025057,
+        "ks_slice_r": 0.028332043339014085,
+        "chronology": 0.637980986613627,
+        "chronology_r": 0.027633129369494518
+      },
+      "orbit": {
+        "radius": 0.027874557912313053,
+        "epsilon": 0.010269037643298212,
+        "null_orientation": 0.03973096235670179,
+        "courier_norm": -0.002013762403292221,
+        "stationary_derivative": -2.5673907444456745e-16,
+        "time_shift": -0.06452226643924541,
+        "station_proper_shift": -0.13356033548050908,
+        "courier_elapsed": 0.2819577151154491
+      },
+      "between_thresholds_norms": [
+        0.15648213783944986,
+        -0.09725775347950927
+      ],
+      "orbit_gphiphi": -0.004935137743956136,
+      "at_orbit": {
+        "eight_pi_rho": -5494.64320891416,
+        "Xi": -44773.0271122338
+      },
+      "peak_negative_eight_pi_rho_strict_floor": 8025.432886905052,
+      "sampled_negative_eight_pi_rho_lower_estimate": 41905.909440145035
+    }
+  },
+  "inward_access": {
+    "launch": 4.0,
+    "received_radius": 0.0007086267364135427,
+    "energy": 81.16826334475097,
+    "angular_momentum": 4.058413167237549,
+    "elapsed_tau": 0.0492644036703949,
+    "elapsed_T": 3.9999339122351962,
+    "minimum_inward_radial_speed": 40.08310465137571,
+    "norm_residual": 2.658762099372325e-12,
+    "outward_trapped_slab": true
+  },
+  "exterior_return": {
+    "station": 4.0,
+    "radial_T_per_r": 10.000000000000002,
+    "connector_total_T": 79.44250884175375,
+    "turns": 1233,
+    "radial_norm_upper": -2.200000000000003,
+    "coordinate_shift": -0.11344567783584125,
+    "station_proper_shift": -0.08021820809402777
+  },
+  "scope": "stationary geometry and necessary classical stress only; no source law or common preparation"
+}

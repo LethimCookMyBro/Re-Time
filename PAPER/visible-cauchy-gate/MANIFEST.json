@@ -1,0 +1,115 @@
+[
+  {
+    "file": "Rodnianski_SR_2023_Vacuum_Naked_Exterior_v2.pdf",
+    "url": "https://arxiv.org/pdf/1912.08478v2",
+    "arxiv_version": "1912.08478v2",
+    "doi": "https://doi.org/10.4007/annals.2023.198.1.3",
+    "title": "Naked singularities for the Einstein vacuum equations: The exterior solution",
+    "authors": [
+      "Igor Rodnianski",
+      "Yakov Shlapentokh-Rothman"
+    ],
+    "dates": {
+      "published-print": [
+        2023,
+        7,
+        1
+      ],
+      "published": [
+        2023,
+        7,
+        1
+      ]
+    },
+    "pages": 116,
+    "bytes": 1159701,
+    "sha256": "56f9dc771582bdc6790d1aee8aac7072a3a61d758d9b92cb8477ba3a67e2697a",
+    "openalex": "https://openalex.org/W2995725907",
+    "metadata_source": "Crossref"
+  },
+  {
+    "file": "SR_2022_Vacuum_Naked_Interior_v1.pdf",
+    "url": "https://arxiv.org/pdf/2204.09891v1",
+    "arxiv_version": "2204.09891v1",
+    "doi": "https://doi.org/10.48550/arXiv.2204.09891",
+    "title": "Naked Singularities for the Einstein Vacuum Equations: The Interior Solution",
+    "authors": [
+      "Yakov Shlapentokh-Rothman"
+    ],
+    "dates": {
+      "preprint_year": 2022,
+      "status": "arXiv preprint"
+    },
+    "pages": 166,
+    "bytes": 1572062,
+    "sha256": "bdc40c6e7e7566c2b6cc66f12cd50ee04d5f735662d54f042fb51db4e001b6f8",
+    "openalex": "https://openalex.org/W4224291757",
+    "metadata_source": "DataCite"
+  },
+  {
+    "file": "An_Wu_2026_Singular_Inner_Cauchy_Horizon_v1.pdf",
+    "url": "https://arxiv.org/pdf/2607.07134v1",
+    "arxiv_version": "2607.07134v1",
+    "doi": "https://doi.org/10.48550/arXiv.2607.07134",
+    "title": "Naked Singularities beyond Spherical Symmetry: Singular Inner Cauchy Horizons for the Einstein-Scalar Field System",
+    "authors": [
+      "Xinliang An",
+      "Shengrong Wu"
+    ],
+    "dates": {
+      "preprint_year": 2026,
+      "status": "arXiv preprint"
+    },
+    "pages": 116,
+    "bytes": 1180754,
+    "sha256": "9e783b0595e6dfe61c9ab4e697ac3e1d11f880ce49021f1811b61e2c65fe645e",
+    "openalex": "https://openalex.org/W7167841601",
+    "metadata_source": "DataCite"
+  },
+  {
+    "file": "Zheng_2026_CSS_Stability_I_v1.pdf",
+    "url": "https://arxiv.org/pdf/2605.16235v1",
+    "arxiv_version": "2605.16235v1",
+    "doi": "https://doi.org/10.48550/arXiv.2605.16235",
+    "title": "Nonlinear stability of continuously self-similar naked singularities for the Einstein-scalar field equations I: main results",
+    "authors": [
+      "Weihao Zheng"
+    ],
+    "dates": {
+      "preprint_year": 2026,
+      "status": "arXiv preprint"
+    },
+    "pages": 54,
+    "bytes": 876636,
+    "sha256": "5cd2e077044a22b566d2d2ba50b829a3c04373a56472607f4ca72d5a6ed7924f",
+    "openalex": "https://openalex.org/W7161538732",
+    "metadata_source": "DataCite"
+  },
+  {
+    "file": "Chih_Hung_Wu_2026_Quantum_Choptuik_v2.pdf",
+    "url": "https://arxiv.org/pdf/2606.17135v2",
+    "arxiv_version": "2606.17135v2",
+    "doi": "https://doi.org/10.1103/75b7-wjrq",
+    "title": "Quantum fate of the Choptuik naked singularity",
+    "authors": [
+      "Chih-Hung Wu"
+    ],
+    "dates": {
+      "published-online": [
+        2026,
+        8,
+        28
+      ],
+      "published": [
+        2026,
+        8,
+        28
+      ]
+    },
+    "pages": 65,
+    "bytes": 3936606,
+    "sha256": "af9b17287ae382c491fae3dbdc155adb39ad528530ea3a6a450cb06adb446c8b",
+    "openalex": "https://openalex.org/W7202296264",
+    "metadata_source": "Crossref"
+  }
+]
