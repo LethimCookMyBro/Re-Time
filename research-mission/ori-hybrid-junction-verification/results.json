@@ -1,0 +1,49 @@
+{
+  "U_edge_epsilon_p01_ell_1": -0.13686463690048187,
+  "constant_H_example": {
+    "ADM_mass_strict_floor_kg": 7.254361866667253e+38,
+    "ADM_mass_strict_floor_m": 538720538720.53876,
+    "H_inverse_m": 2.2e-12
+  },
+  "deep_reference_umbilical_core": {
+    "a": 0.02,
+    "center_slice_to_N_failure_fraction": 0.9999999999975354,
+    "edge_radius": 0.5601,
+    "epsilon_star": 5.165289256185617e+22,
+    "initial_area": 5.165289256198347e+22,
+    "longitudinal_distance_at_star": 2.464440000001518e-12
+  },
+  "diagnostic_pure_trace_band": {
+    "L0": 20,
+    "R1": 38.1,
+    "inverse_final_H_upper": 30.5,
+    "min_constant_compactness": 2.2298156682027654,
+    "min_variable_compactness": 1.5604514915345338,
+    "s2": 4,
+    "s3": 18,
+    "universal_constant_compactness_strict_floor": 1.7777777777777777,
+    "width": 14
+  },
+  "literal_handoff": {
+    "F_at_2p7": 2.7284628973774643,
+    "F_at_3p7": 3.521400122328111,
+    "Fprime_at_2p7": 0.7929372249506468,
+    "Ldeform_end_minor_radius_strict_floor": 8.3,
+    "axial_circumference": 20.0,
+    "coordinate_L_star": 20.0,
+    "final_inner_orbit_signed_radius_strict_ceiling": -5.116901138162094,
+    "ori_circumference_if_same_coefficient": 125.66370614359172,
+    "period": 1.0,
+    "period_strict_floor_for_fig2_widths": 2.6075219024795286,
+    "physical_axial_radius": 3.183098861837907
+  },
+  "past_signal_with_physical_source": false,
+  "reference_umbilical_core": {
+    "a": 0.02,
+    "center_slice_to_N_failure_fraction": 0.5754460969974937,
+    "edge_radius": 0.5601,
+    "epsilon_star": 0.5754460969974937,
+    "initial_area": 1.0,
+    "longitudinal_distance_at_star": 0.6287728254270737
+  }
+}

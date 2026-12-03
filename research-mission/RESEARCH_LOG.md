@@ -682,3 +682,11 @@ Joint tail averaging of stored mean torsion and fast shear production gives a wh
 - Complete one-ended smooth initial slice \(T_0=-2L\), positive null dust and final \(M=.025L\); finite regular station crosses actual ambient \(D^+\) from the whole slice via outgoing tip generator. Verified smooth-onset truncation and convergence from finite-radius origins.
 - Standard answer still temporal (\(+.412912101845L\) post-cut echo); imposed late Schwarzschild cross-gluing yields \(-.389871773792L\) at same clock with both events beyond original D+, and sharp station threshold \(D>2(x_R-B)\). No claim about formation, regular filling of the excisions, or controllable intervention.
 - Finite matched-mass preload changes actual initial annulus \(2.55L<r<2.75L\), producing \(+.001367376117L\) clock-front shift. This cannot be used as a late command under common initial data. Nonspherical naked-horizon work has trace/regularity evidence, not a selected measurable continuation.
+
+### 2026-12-03 — Ori hybrid period, pure-trace taper, and reference core cut
+
+[Derivation](../chronos/chronos_next_drive/ORI_HYBRID_GATE.md) · [Results](ori-hybrid-junction-verification/results.json) · [Verification](ori-hybrid-junction-verification/VERIFICATION.txt)
+
+- Literal Schemoul v1.0 circumference \(L_zL_*=20\) m versus \(2\pi L_0=125.6637\) m under the direct coefficient identification. Period-normalized \(L_0=3.1831\) m, yet \(s_3>8.3\) m under the two shown Ori stages; fails the positive inner orbit test independently of the Stage 2 profile.
+- Necessary dust current gate in the cosine band implies \(1/H_3\le(L_0+s_3)/4+1.5w<L_0+s_3\), even with nonmonotone \(H\). The first round sphere is trapped if \(H_3\) is kept there. The same-end LTB corollary additionally assumes the earlier regular spherical exterior.
+- Exact reference core has a sharp finite-side exit criterion verified by symbolic and independent numerical checks. This restricts use of the core-only proof, not the actual development from complete initial data. No proof of physical backward signalling or universal prohibition.

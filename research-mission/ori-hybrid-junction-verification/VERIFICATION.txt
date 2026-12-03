@@ -1,0 +1,38 @@
+Scoped research runs from the originating workspace (not physical observations). The checkpoint verification reruns the full unit suite on the public snapshot.
+
+BASELINE
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 532 tests in 58.641s
+
+OK
+Exit: 0
+
+MODIFIED
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 539 tests in 71.859s
+
+OK
+Exit: 0
+
+ROLLBACK
+Command: python -B -m unittest discover -s chronos/chronos_next_drive -p 'test_*.py'
+Ran 532 tests in 58.511s
+
+OK
+Exit: 0
+
+REPLAY
+ORI_HYBRID_REPLAY_PASS
+Exit: 0
+
+INDEPENDENT
+ORI_HYBRID_INDEPENDENT_ORACLE_PASS
+Exit: 0
+
+SYMBOLIC-REVIEWED
+ORI_HYBRID_SYMBOLIC_IDENTITIES_PASS
+Exit: 0
+
+FIGURE
+band edges: 15.700329 m, 16.200330 m, 24.000385 m
+Exit: 0

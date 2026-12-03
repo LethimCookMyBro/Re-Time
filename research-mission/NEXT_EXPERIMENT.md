@@ -586,3 +586,9 @@ Smooth horizonless control ไปถึงนาฬิกาเดิมนอ�
 [Proof](../chronos/chronos_next_drive/VISIBLE_CAUCHY_GATE.md) · [Replay](visible-cauchy-gate-verification/results.json) · [Council](visible-cauchy-gate-verification/COUNCIL.md)
 
 Smooth one-ended Vaidya full-prep horizon ข้ามนาฬิกาที่ \(R=L\) ที่ \(\tau_H=3.121692981849L\). Standard continuation รับ echo หลังส่งแม้เลยขอบ; cross-glued Schwarzschild banks หลังขอบให้ \(\Delta\tau=-.389871773792L\) แต่เลือก global topology เองและมี excised edges. ทั้งสองคง prep achronal เดิมและ local EFE บน regular points. การเลื่อน pulse มวลปลายเท่ากันเปลี่ยน Misner–Sharp mass บน annulus ตั้งต้น จึงไม่ใช่สวิตช์หลังเตรียม. ขั้นถัดไปตรวจ **source/junction และกฎเลือก continuation จริง** ของ candidate ที่มีปลายเดิม: ต้องให้ negative same-clock margin เมื่อใช้ geometry ที่ประกบจริง ก่อนจำลอง sender/receiver สองค่าบิต. ไม่ใช้ spacelike bank identification เป็นพลวัต.
+
+### 2026-12-03 — ปิดการตรวจ Ori Hybrid; หยุดก่อนตั้งสมมติฐานถัดไป
+
+[Derivation](../chronos/chronos_next_drive/ORI_HYBRID_GATE.md) · [Replay](ori-hybrid-junction-verification/results.json) · [Sources](ori-hybrid-junction-verification/PRIMARY_DISCOVERY.md)
+
+รอยต่อของ v1.0 ตามคาบและช่วงใน Fig. 2 ไม่ให้ torus ที่ไม่เสื่อม; ผล retune เฉพาะ collar ยังตรงจุดตรวจอิสระ. การเปลี่ยน \(H(s)\) อย่างเดียวใน cosine band โดยคง pure trace, full dust constraint และ \(H(s_3)\) ถึงทรงกลมแรกยังให้ future trapping. ภายใน reference vacuum ผิวตั้งต้นในแกนอย่างเดียวไม่กำหนดเหตุการณ์ใกล้แกนทั้งหมด: causal past ออกด้านข้างก่อนถึงผิวเดิมได้. ไม่มีผลวิวัฒนาการของรอยต่อที่แก้แล้วหรือการทดลองกายภาพ; คงงานที่ยังเปิดไว้และหยุดตาม checkpoint นี้.

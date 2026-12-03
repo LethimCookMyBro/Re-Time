@@ -332,6 +332,18 @@ Run the replays from the repository root (Python 3.11 and NumPy 2.4.6 for the Ke
 
 See the [next experiment](research-mission/NEXT_EXPERIMENT.md) and [research log](research-mission/RESEARCH_LOG.md).
 
+## December 3 research closeout
+
+[Accumulated results, unresolved constraints, and paused work](research-mission/RESEARCH_CLOSEOUT_2026-12-03.md).
+
+- [Ori Hybrid Gate](chronos/chronos_next_drive/ORI_HYBRID_GATE.md) · [Results](research-mission/ori-hybrid-junction-verification/results.json) · [Verification](research-mission/ori-hybrid-junction-verification/VERIFICATION.txt) · [References](PAPER/ori-hybrid-junction/MANIFEST.json)
+
+Replay the literal Ori-hybrid seam and reference-core check (the script uses Python's standard library):
+
+    python -X utf8 -B research-mission/ori-hybrid-junction-verification/replay.py --output ori-hybrid-replay.json
+
+The primary-source audit tests a specific preprint and a restricted repair. It does not demonstrate physical transmission to the past.
+
 ## Public checkpoint scope
 
 This snapshot contains original project source, documentation, and generated research results. It does not redistribute third-party PDFs or the external Maeda and PTB archives. The preset and dashboard use the included readouts. For offline PDFs and the full `npm test` / `data:check`, place originals in `PAPER/` using the download URLs, exact names and hashes in the [PDF manifest](PAPER/CHRONOS_PDF_MANIFEST.md), then run `npm run data:sync` from `chronos-x`. Offline PDF links require this step; publisher links do not. Obtain the external archives using the linked [Maeda](chronos/maeda_replication/README.md) and [PTB](chronos/real_clock_evidence/README.md) instructions for their replay tests. The full scratch rollback snapshots remain in the original local workspace.

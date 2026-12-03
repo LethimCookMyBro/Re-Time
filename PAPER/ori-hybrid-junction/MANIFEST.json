@@ -1,0 +1,24 @@
+[
+  {
+    "file": "Schemoul_2026_Hybrid_Construction_v1.pdf",
+    "url": "https://labs.libertai.io/papers/hybrid-construction.pdf",
+    "doi": "https://doi.org/10.5281/zenodo.23696342",
+    "title": "Initial data for a time machine from dust: an explicit composite construction with a certified ordinary-density scaling regime",
+    "authors": [
+      "Jonathan Schemoul"
+    ],
+    "version": "1.0",
+    "dates": [
+      {
+        "date": "2026-10-27",
+        "dateType": "Issued"
+      }
+    ],
+    "status": "preprint (not peer reviewed)",
+    "pages": 15,
+    "bytes": 158508,
+    "sha256": "6b6844a17539016302b1a2c26b2b05d0399975bee47092004267f4243443b866",
+    "openalex": null,
+    "metadata_source": "DataCite"
+  }
+]
